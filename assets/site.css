@@ -1,4 +1,4 @@
-/* HomeNest UA — спільні стилі та теми оформлення (Світла та Синя теми) */
+/* URBAN — спільні стилі та теми оформлення (Світла та Синя теми) */
 html, body { overflow-x: clip; max-width: 100%; }
 body { -webkit-tap-highlight-color: transparent; transition: background-color 0.25s ease, color 0.25s ease; }
 
@@ -817,3 +817,65 @@ a[href^="tel:"].hidden, .js-phone-link.hidden {
 @media (prefers-reduced-motion: reduce) {
   .cta-pulse, .fire-glow::before, .stock-bar, .homenest-logo-badge, .homenest-logo-img { animation: none !important; }
 }
+
+/* ==========================================================
+   URBAN — логотип, вибір розміру, фільтр категорій
+   ========================================================== */
+.urban-mark {
+  font-family: Montserrat, Inter, system-ui, sans-serif;
+  font-weight: 800;
+  font-size: 1.15rem;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+html:not(.dark) .urban-mark { background: #0F172A !important; color: #FFFFFF !important; border-color: #0F172A !important; }
+html.dark .urban-mark { color: #FFFFFF !important; }
+
+.size-grid { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.size-btn {
+  min-width: 3rem; min-height: 44px; padding: 0 0.85rem;
+  border-radius: 0.75rem; border: 2px solid #E2E8F0; background: #FFFFFF;
+  font-weight: 700; font-size: 0.95rem; color: #0F172A;
+  transition: border-color .15s ease, background-color .15s ease, color .15s ease, transform .1s ease;
+}
+.size-btn:hover { border-color: #1D4ED8; }
+.size-btn:active { transform: scale(0.96); }
+.size-btn.is-active { background: #0F172A; border-color: #0F172A; color: #FFFFFF; }
+html.dark .size-btn { background: #0B1530; border-color: #1E3566; color: #E2E8F0; }
+html.dark .size-btn.is-active { background: #2563EB; border-color: #2563EB; color: #FFFFFF; }
+
+.cat-filter { display: flex; gap: 0.5rem; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+.cat-filter::-webkit-scrollbar { display: none; }
+.cat-chip {
+  flex: 0 0 auto; min-height: 40px; padding: 0 1rem; border-radius: 9999px;
+  border: 1px solid #E2E8F0; background: #FFFFFF; color: #334155;
+  font-weight: 600; font-size: 0.875rem; white-space: nowrap; transition: all .15s ease;
+}
+.cat-chip:hover { border-color: #1D4ED8; color: #1D4ED8; }
+.cat-chip.is-active { background: #0F172A; border-color: #0F172A; color: #FFFFFF; }
+html.dark .cat-chip { background: #0B1530; border-color: #1E3566; color: #CBD5E1; }
+html.dark .cat-chip.is-active { background: #2563EB; border-color: #2563EB; color: #FFFFFF; }
+
+/* ==========================================================
+   Доповнення утиліт, яких бракувало у зібраному tw.css
+   ========================================================== */
+.inline-block{display:inline-block}.text-right{text-align:right}.font-normal{font-weight:400}
+.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.line-clamp-1,.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical}
+.line-clamp-1{-webkit-line-clamp:1}.line-clamp-2{-webkit-line-clamp:2}
+.min-h-\[2\.5rem\]{min-height:2.5rem}
+.tracking-wider{letter-spacing:.05em}.tracking-\[0\.18em\]{letter-spacing:.18em}
+.leading-relaxed{line-height:1.625}.list-disc{list-style-type:disc}.pl-5{padding-left:1.25rem}
+.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}
+.mr-2{margin-right:.5rem}.mt-2\.5{margin-top:.625rem}.p-0\.5{padding:.125rem}.pb-1{padding-bottom:.25rem}.pb-4{padding-bottom:1rem}.pt-3{padding-top:.75rem}
+.top-4{top:1rem}.-top-3\.5{top:-.875rem}.w-1\/2{width:50%}.w-3{width:.75rem}.h-3{height:.75rem}.w-3\.5{width:.875rem}.h-3\.5{height:.875rem}
+.max-w-7xl{max-width:80rem}.scroll-mt-24{scroll-margin-top:6rem}
+.space-y-1>:not([hidden])~:not([hidden]){margin-top:.25rem}.space-y-1\.5>:not([hidden])~:not([hidden]){margin-top:.375rem}.space-y-3>:not([hidden])~:not([hidden]){margin-top:.75rem}
+.hover\:shadow-md:hover{box-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1)}
+.text-orange-200{color:#fed7aa}.text-amber-600{color:#d97706}.text-blue-600{color:#2563eb}.text-emerald-600{color:#059669}.text-indigo-600{color:#4f46e5}.text-purple-600{color:#9333ea}.text-yellow-600{color:#ca8a04}
+.bg-slate-50{background-color:#f8fafc}.bg-blue-50{background-color:#eff6ff}.bg-emerald-50{background-color:#ecfdf5}.bg-indigo-50{background-color:#eef2ff}.bg-amber-50{background-color:#fffbeb}.bg-purple-50{background-color:#faf5ff}.bg-yellow-50{background-color:#fefce8}
+.hover\:bg-slate-800:hover{background-color:#1e293b}
+@media (min-width:640px){.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:max-w-md{max-width:28rem}.sm\:mb-6{margin-bottom:1.5rem}.sm\:mb-8{margin-bottom:2rem}.sm\:pt-8{padding-top:2rem}.sm\:p-10{padding:2.5rem}.sm\:gap-2\.5{gap:.625rem}.sm\:gap-4{gap:1rem}.sm\:min-h-\[3\.25rem\]{min-height:3.25rem}}
+@media (min-width:768px){.md\:pb-16{padding-bottom:4rem}.md\:pt-10{padding-top:2.5rem}}
+@media (min-width:1024px){.lg\:gap-5{gap:1.25rem}.lg\:text-4xl{font-size:2.25rem;line-height:2.5rem}}
+@media (min-width:1280px){.xl\:text-base{font-size:1rem;line-height:1.5rem}}

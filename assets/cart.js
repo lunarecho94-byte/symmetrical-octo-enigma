@@ -1,5 +1,6 @@
 /* ==========================================================
-   HomeNest UA — КОШИК (спільний для всіх сторінок)
+   URBAN — КОШИК (спільний для всіх сторінок)
+   - кожна позиція = товар + розмір
    - кнопки: .js-cart-open (відкрити кошик), .js-cart-count (лічильник),
              [data-add-to-cart="<slug>"] (додати товар)
    - товари беруться з window.PRODUCTS (assets/products.js)
@@ -9,7 +10,7 @@
   const LEADS_URL = 'https://script.google.com/macros/s/AKfycbxV8jAtsjSV5_v5c-Ut88A3b4ymgJSWugq5SjGMv-I1SX_I65oECgysxCKZsab6ERq4/exec';
   const NP_API_KEY = '';
   const CODES = ['050','066','095','099','075','067','068','096','097','098','077','063','073','093','091','092','094'];
-  const KEY = 'wh_cart_v1';
+  const KEY = 'urban_cart_v1';
 
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -30,7 +31,8 @@
   let items = [];
   try { items = JSON.parse(localStorage.getItem(KEY) || '[]').filter(i => i && i.slug && i.qty > 0); } catch (e) { items = []; }
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(items)); } catch (e) {} };
-  const lines = () => items.map(i => ({ ...i, p: bySlug(i.slug) })).filter(i => i.p);
+  const keyOf = (i) => i.slug + '|' + (i.size || '');
+  const lines = () => items.map(i => ({ ...i, key: keyOf(i), p: bySlug(i.slug) })).filter(i => i.p);
   const count = () => lines().reduce((s, i) => s + i.qty, 0);
   const total = () => lines().reduce((s, i) => s + i.qty * i.p.price, 0);
 
@@ -125,16 +127,17 @@
         <a href="${esc(i.p.url)}" class="shrink-0 w-20 h-20 rounded-xl overflow-hidden bg-white"><img src="${esc(i.p.image)}" alt="" class="w-full h-full object-cover"></a>
         <div class="flex-1 min-w-0">
           <a href="${esc(i.p.url)}" class="block font-semibold text-sm text-graphite leading-snug hover:text-fire-600">${esc(i.p.name)}</a>
+          ${i.size ? `<span class="mt-1 inline-block text-xs font-semibold text-slate-600 bg-slate-100 rounded-md px-2 py-0.5">Розмір: ${esc(i.size)}</span>` : ''}
           <div class="mt-2 flex items-center justify-between gap-2">
             <div class="flex items-center rounded-lg border border-slate-200">
-              <button type="button" class="w-9 h-9 grid place-items-center text-graphite hover:text-fire-600" data-dec="${esc(i.slug)}" aria-label="Менше"><i data-lucide="minus" class="w-4 h-4"></i></button>
+              <button type="button" class="w-9 h-9 grid place-items-center text-graphite hover:text-fire-600" data-dec="${esc(i.key)}" aria-label="Менше"><i data-lucide="minus" class="w-4 h-4"></i></button>
               <span class="w-7 text-center font-semibold text-graphite">${i.qty}</span>
-              <button type="button" class="w-9 h-9 grid place-items-center text-graphite hover:text-fire-600" data-inc="${esc(i.slug)}" aria-label="Більше"><i data-lucide="plus" class="w-4 h-4"></i></button>
+              <button type="button" class="w-9 h-9 grid place-items-center text-graphite hover:text-fire-600" data-inc="${esc(i.key)}" aria-label="Більше"><i data-lucide="plus" class="w-4 h-4"></i></button>
             </div>
             <span class="font-display font-extrabold text-fire-600 whitespace-nowrap">${fmt(i.qty * i.p.price)} грн</span>
           </div>
         </div>
-        <button type="button" class="self-start w-8 h-8 grid place-items-center rounded-lg text-slate-400 hover:text-red-600" data-del="${esc(i.slug)}" aria-label="Видалити"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+        <button type="button" class="self-start w-8 h-8 grid place-items-center rounded-lg text-slate-400 hover:text-red-600" data-del="${esc(i.key)}" aria-label="Видалити"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
       </div>`).join('');
     const empty = !ls.length;
     $('#cartItems').classList.toggle('hidden', empty);
@@ -157,16 +160,26 @@
     document.body.style.overflow = '';
   }
 
-  function add(slug, qty = 1) {
+  function add(slug, qty = 1, size = '') {
     const p = bySlug(slug); if (!p) return;
-    const it = items.find(i => i.slug === slug);
-    if (it) it.qty += qty; else items.push({ slug, qty });
+    const sizes = p.sizes || [];
+    if (!size && sizes.length === 1) size = sizes[0];
+    if (!size && sizes.length > 1) {
+      // На сторінці цього товару — беремо обраний розмір; інакше ведемо на сторінку обрати розмір
+      const onPage = location.pathname.replace(/\/+$/, '/') === p.url;
+      if (onPage && window.getSelectedSize) {
+        size = window.getSelectedSize();
+        if (!size) { window.requireSize && window.requireSize(); return; }
+      } else { location.href = p.url + '#sizes'; return; }
+    }
+    const it = items.find(i => i.slug === slug && (i.size || '') === size);
+    if (it) it.qty += qty; else items.push({ slug, size, qty });
     save(); render();
     if (typeof fbq === 'function') fbq('track', 'AddToCart', { content_ids: [p.sku || p.slug], content_type: 'product', value: p.price, currency: 'UAH' });
     const t = $('#cartToast'); t.classList.remove('hidden'); clearTimeout(add._t); add._t = setTimeout(() => t.classList.add('hidden'), 3500);
   }
-  function setQty(slug, d) {
-    const it = items.find(i => i.slug === slug); if (!it) return;
+  function setQty(key, d) {
+    const it = items.find(i => keyOf(i) === key); if (!it) return;
     it.qty += d; if (it.qty <= 0) items = items.filter(i => i !== it);
     save(); render();
   }
@@ -177,7 +190,7 @@
     if (e.target.closest('.js-cart-close') || e.target === overlay || e.target.closest('#cartClose')) { close(); return; }
     const inc = e.target.closest('[data-inc]'); if (inc) return setQty(inc.dataset.inc, 1);
     const dec = e.target.closest('[data-dec]'); if (dec) return setQty(dec.dataset.dec, -1);
-    const del = e.target.closest('[data-del]'); if (del) { items = items.filter(i => i.slug !== del.dataset.del); save(); render(); }
+    const del = e.target.closest('[data-del]'); if (del) { items = items.filter(i => keyOf(i) !== del.dataset.del); save(); render(); }
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !drawer.classList.contains('translate-x-full')) close(); });
   $('#cartCheckout').addEventListener('click', () => {
@@ -244,7 +257,7 @@
     if (!ok.firstName) return form.firstName.focus(); if (!ok.lastName) return form.lastName.focus(); if (!ok.phone) return form.phone.focus(); if (!ok.np) return (cityRef ? form.warehouse : form.city).focus();
     const ls = lines(); if (!ls.length) return show('items');
     const sum = total();
-    const list = ls.map(i => `• ${i.p.name} (арт. ${i.p.sku || i.slug}) × ${i.qty} = ${i.qty * i.p.price} грн`).join('\n');
+    const list = ls.map(i => `• ${i.p.name}${i.size ? `, розмір ${i.size}` : ''} (арт. ${i.p.sku || i.slug}) × ${i.qty} = ${i.qty * i.p.price} грн`).join('\n');
     const utm = window.getStoredUTM();
     const text = ['🛒 <b>Нове замовлення (кошик)</b>', '', esc(list), '', `💰 <b>Разом:</b> ${sum} грн`, '', `👤 <b>Імʼя:</b> ${esc(name)}`, `📞 <b>Телефон:</b> ${esc(phone)}`, `🚚 <b>НП:</b> ${esc(city)}, ${esc(wh)}`,
       noCall ? '\n📵 <b>НЕ ТЕЛЕФОНУВАТИ</b> — клієнт підтвердив дані, відправляти без дзвінка' : '☎️ Потрібен дзвінок-підтвердження',
@@ -252,7 +265,7 @@
     busy = true; const btn = $('#cartSubmit'), lbl = $('.c-btn', btn), orig = lbl.innerHTML;
     btn.disabled = true; lbl.textContent = 'Відправляємо...'; $('.c-form-err', form).classList.add('hidden');
     try {
-      const r = await fetch(LEADS_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ text, page: location.href, fields: { type: 'Замовлення (кошик)', name, phone, city, warehouse: wh, message: list + (noCall ? '\nНе телефонувати — відправити без дзвінка' : ''), product: ls.map(i => `${i.p.name} × ${i.qty}`).join('; '), price: sum, utm } }) });
+      const r = await fetch(LEADS_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ text, page: location.href, fields: { type: 'Замовлення (кошик)', name, phone, city, warehouse: wh, message: list + (noCall ? '\nНе телефонувати — відправити без дзвінка' : ''), product: ls.map(i => `${i.p.name}${i.size ? ` (розмір ${i.size})` : ''} × ${i.qty}`).join('; '), price: sum, utm } }) });
       const j = await r.json().catch(() => ({})); if (!r.ok || !j.ok) throw new Error(j.error || 'send');
       const eid = 'cart_' + Date.now();
       if (typeof fbq === 'function') {

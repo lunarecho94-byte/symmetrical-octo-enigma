@@ -1,4 +1,4 @@
-/* HomeNest UA — картки товарів для каталогу і блоку «Дивіться також» */
+/* URBAN — картки товарів для каталогу і блоку «Дивіться також» */
 (function () {
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fmt = (n) => Number(n).toLocaleString('uk-UA').replace(/ /g, ' ');
@@ -17,6 +17,7 @@
         </a>
         <div class="flex flex-col flex-1 p-4 sm:p-5">
           <a href="${esc(p.url)}" class="font-display font-bold text-base sm:text-lg text-graphite leading-snug hover:text-fire-600 line-clamp-2 min-h-[2.5rem] sm:min-h-[3.25rem]">${esc(p.name)}</a>
+          ${(p.sizes && p.sizes.length) ? `<p class="mt-2 text-xs text-slate-500 line-clamp-1">Розміри: ${esc(p.sizes.join(', '))}</p>` : ''}
           <div class="mt-auto pt-4 flex items-end gap-2 flex-wrap">
             <span class="font-display font-extrabold text-2xl text-fire-600">${fmt(p.price)} грн</span>
             ${discount ? `<span class="text-sm text-slate-400 line-through mb-1">${fmt(p.oldPrice)} грн</span>` : ''}
@@ -30,9 +31,14 @@
   }
 
   // Вивести картки в контейнер; повертає кількість показаних товарів
-  window.renderProducts = function (container, { exclude = null, limit = 0 } = {}) {
+  window.renderProducts = function (container, { exclude = null, limit = 0, cat = '' } = {}) {
     if (!container) return 0;
-    let list = (window.PRODUCTS || []).filter(p => p.slug !== exclude);
+    let list = (window.PRODUCTS || []).filter(p => p.slug !== exclude && (!cat || p.cat === cat));
+    if (exclude && !cat) {
+      // «Дивіться також»: спершу товари з тієї ж категорії
+      const cur = (window.PRODUCTS || []).find(p => p.slug === exclude);
+      if (cur) list = [...list.filter(p => p.cat === cur.cat), ...list.filter(p => p.cat !== cur.cat)];
+    }
     if (limit) list = list.slice(0, limit);
     container.innerHTML = list.map(productCard).join('');
     if (window.lucide) lucide.createIcons();
