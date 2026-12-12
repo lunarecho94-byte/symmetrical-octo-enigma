@@ -10,6 +10,15 @@
   const esc = (t) => String(t ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const icons = () => { if (window.lucide) lucide.createIcons(); };
 
+  /* Відправка заявки в той самий сервіс, що й кошик: {text, page, fields}. Відповідь перевіряємо —
+     якщо сервіс не прийняв заявку, покупець бачить помилку, а не фальшиве «Дякуємо». */
+  async function sendLead(text, fields) {
+    const r = await fetch(LEADS_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ text, page: location.href, fields }) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || !j.ok) throw new Error(j.error || 'send');
+  }
+  const kyivTime = () => new Date().toLocaleString('uk-UA', { timeZone: 'Europe/Kyiv' });
+
   /* ---------- Галерея ---------- */
   const track = $('#galleryTrack'), dots = $('#galleryDots');
   if (track) {
@@ -96,10 +105,14 @@
     if (type === 'question') { phoneClean = (f.phone?.value || '').replace(/\D/g, ''); if (phoneClean.length !== 12 || !phoneClean.startsWith('380')) showErr('phone'); }
     if (!ok) return;
     const btn = $('.fb-submit', f); btn.disabled = true;
-    const payload = { action: type === 'review' ? 'add_review' : 'add_question', product_name: PRODUCT.name, product_sku: PRODUCT.sku, name, city: f.city?.value.trim() || '', text,
-      rating: type === 'review' ? +f.rating.value : '', phone: type === 'question' ? '+' + phoneClean : (f.contact?.value.trim() || ''), created_at: new Date().toISOString() };
+    const contact = type === 'question' ? '+' + phoneClean : (f.contact?.value.trim() || '');
+    const city = f.city?.value.trim() || '';
+    const rating = type === 'review' ? +f.rating.value : 0;
+    const msg = [type === 'review' ? '⭐ <b>Новий відгук</b>' : '❓ <b>Нове запитання</b>', '', `🛍 ${esc(PRODUCT.name)} (арт. ${esc(PRODUCT.sku)})`,
+      type === 'review' ? `Оцінка: ${'★'.repeat(rating)}${'☆'.repeat(5 - rating)}` : '', `👤 ${esc(name)}${city ? ', ' + esc(city) : ''}`, contact ? `📞 ${esc(contact)}` : '',
+      '', esc(f.text.value.trim()), '', `🕒 ${kyivTime()}`].filter((x, i, a) => x !== '' || a[i - 1] !== '').join('\n');
     try {
-      await fetch(LEADS_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+      await sendLead(msg, { type: type === 'review' ? 'Відгук' : 'Запитання', name, phone: contact, city, message: f.text.value.trim() + (rating ? ` (оцінка ${rating}/5)` : ''), product: `${PRODUCT.name} (арт. ${PRODUCT.sku})`, price: '' });
       f.reset(); if (starPicker) $$('.star-btn', starPicker).forEach(b => b.classList.remove('on'));
       $('#feedbackModalText').textContent = type === 'review' ? 'Ваш відгук надіслано. Він зʼявиться на сайті після перевірки.' : 'Запитання отримано! Менеджер звʼяжеться з вами найближчим часом.';
       openModal('#feedbackModal');
@@ -159,15 +172,19 @@
     if (!city || !wh) showErr('npCity');
     if (!valid) return;
     const btn = $('#submitBtn'); btn.disabled = true; $('.btn-text', btn).classList.add('hidden'); $('.btn-loader', btn).classList.remove('hidden');
-    const payload = { action: 'create_order', source: 'landing', product_name: PRODUCT.name + ' — розмір ' + size, product_sku: PRODUCT.sku, size, price: PRODUCT.price,
-      name, phone: '+' + digits, city, warehouse: wh, comment: ('Розмір: ' + size + '. ' + $('#fComment').value.trim()).trim(),
-      utm: window.getStoredUTM ? window.getStoredUTM() : '', created_at: new Date().toISOString() };
+    const comment = $('#fComment').value.trim();
+    const utm = window.getStoredUTM ? window.getStoredUTM() : '';
+    const line = `• ${PRODUCT.name}, розмір ${size} (арт. ${PRODUCT.sku}) × 1 = ${PRODUCT.price} грн`;
+    const text = ['⚡ <b>Нове замовлення (купити в 1 клік)</b>', '', esc(line), '', `💰 <b>Разом:</b> ${PRODUCT.price} грн`, '', `👤 <b>Імʼя:</b> ${esc(name)}`,
+      `📞 <b>Телефон:</b> +${digits}`, `🚚 <b>НП:</b> ${esc(city)}, ${esc(wh)}`, comment ? `💬 <b>Коментар:</b> ${esc(comment)}` : '', '☎️ Потрібен дзвінок-підтвердження',
+      '', `🕒 ${kyivTime()}`, utm ? `\n📊 <b>UTM:</b>\n${esc(utm)}` : ''].filter(Boolean).join('\n');
     try {
-      await fetch(LEADS_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+      await sendLead(text, { type: 'Замовлення (1 клік)', name, phone: '+' + digits, city, warehouse: wh, message: line + (comment ? '\nКоментар: ' + comment : ''),
+        product: `${PRODUCT.name} (розмір ${size}) × 1`, price: PRODUCT.price, utm });
       if (typeof fbq === 'function') fbq('track', 'Lead', { content_name: PRODUCT.name, content_ids: [PRODUCT.sku], value: PRODUCT.price, currency: 'UAH' });
       form.reset(); cityRef = ''; npWh.disabled = true; npWh.placeholder = 'Спершу оберіть місто';
       openModal('#successModal');
-    } catch (err) { alert('Виникла помилка звʼязку. Будь ласка, зателефонуйте нам: +38 (097) 452-44-35'); }
+    } catch (err) { console.error(err); alert('Не вдалося надіслати замовлення. Спробуйте ще раз або зателефонуйте нам: +38 (097) 452-44-35'); }
     finally { btn.disabled = false; $('.btn-text', btn).classList.remove('hidden'); $('.btn-loader', btn).classList.add('hidden'); }
   });
 
