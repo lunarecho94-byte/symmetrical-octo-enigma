@@ -1,0 +1,11 @@
+.git
+.gitignore
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+scripts
+scratch
+*.log
+*.pyc
+__pycache__
+.DS_Store

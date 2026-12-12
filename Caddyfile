@@ -1,0 +1,62 @@
+{
+	admin off
+	auto_https off
+}
+
+:{$PORT:8080} {
+	root * /srv
+	encode zstd gzip
+
+	@assets_js_css path_regexp ^/assets/.*\.(js|css)$
+	@not_assets_js_css not path_regexp ^/assets/.*\.(js|css)$
+	header @assets_js_css Cache-Control "no-cache, no-store, must-revalidate"
+	header @not_assets_js_css Cache-Control "public, max-age=0, must-revalidate"
+
+	route {
+		# Keep ad/UTM parameters on redirects
+		vars qs ""
+		@has_query expression {query} != ""
+		vars @has_query qs "?{query}"
+
+		# Clean URLs, as on Vercel: /page.html and /dir/index.html -> /page/ and /dir/
+		@index_html path_regexp idx ^(.*/)index\.html$
+		redir @index_html {re.idx.1}{vars.qs} 308
+
+		@plain_html {
+			path_regexp html ^(.+)\.html$
+			not path /404.html
+		}
+		redir @plain_html {re.html.1}/{vars.qs} 308
+
+		# Trailing slash, as on Vercel: /products/x -> /products/x/
+		@dir_no_slash {
+			not path */
+			file {path}/index.html
+		}
+		redir @dir_no_slash {path}/{vars.qs} 308
+
+		@page_no_slash {
+			not path */
+			file {path}.html
+		}
+		redir @page_no_slash {path}/{vars.qs} 308
+
+		@page_with_slash {
+			path_regexp pws ^(.+)/$
+			not file {path}index.html
+			file {re.pws.1}.html
+		}
+		rewrite @page_with_slash {re.pws.1}.html
+
+		file_server
+	}
+
+	handle_errors {
+		@not_found expression {err.status_code} == 404
+		handle @not_found {
+			rewrite * /404.html
+			file_server
+		}
+		respond "{err.status_code} {err.status_text}"
+	}
+}
