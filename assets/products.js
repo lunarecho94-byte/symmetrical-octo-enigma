@@ -22,6 +22,7 @@ window.CATEGORIES = {
   "vests": "Жилети",
   "knit": "Костюми й кофти",
   "pants": "Утеплені штани",
+  "hoodies": "Худі й світшоти",
   "acc": "Аксесуари"
 };
 
@@ -665,5 +666,722 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5468508-1.webp",
     "url": "/products/shapka-cholovicha-doker-svitlo-korychneva/"
+  },
+  {
+    "slug": "zhinoche-kashemirove-palto-sire",
+    "sku": "Kashemir1",
+    "name": "Жіноче кашемірове пальто з поясом, сіре",
+    "short": "Пояс на талії • Класичний крій",
+    "price": 1510,
+    "oldPrice": null,
+    "badge": "✨ Кашемір",
+    "cat": "women",
+    "sizes": [
+      "S/M",
+      "L/XL"
+    ],
+    "image": "/assets/img/w-4232474-1.webp",
+    "url": "/products/zhinoche-kashemirove-palto-sire/"
+  },
+  {
+    "slug": "zhinoche-kashemirove-palto-bezheve",
+    "sku": "Kashemir2",
+    "name": "Жіноче кашемірове пальто з поясом, бежеве",
+    "short": "Пояс на талії • Класичний крій",
+    "price": 1510,
+    "oldPrice": null,
+    "badge": "✨ Кашемір",
+    "cat": "women",
+    "sizes": [
+      "S/M",
+      "L/XL"
+    ],
+    "image": "/assets/img/w-4232475-1.webp",
+    "url": "/products/zhinoche-kashemirove-palto-bezheve/"
+  },
+  {
+    "slug": "khudi-na-flisi-bazove-chorne",
+    "sku": "BAZA001",
+    "name": "Базове худі на флісі, чорне",
+    "short": "Капюшон • Кишеня-кенгуру",
+    "price": 1450,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-4053244-1.webp",
+    "url": "/products/khudi-na-flisi-bazove-chorne/"
+  },
+  {
+    "slug": "khudi-na-flisi-bazove-khaki",
+    "sku": "BAZA002",
+    "name": "Базове худі на флісі, хакі",
+    "short": "Капюшон • Кишеня-кенгуру",
+    "price": 1450,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-4053253-1.webp",
+    "url": "/products/khudi-na-flisi-bazove-khaki/"
+  },
+  {
+    "slug": "khudi-na-flisi-bazove-koiot",
+    "sku": "BAZA003",
+    "name": "Базове худі на флісі, койот",
+    "short": "Капюшон • Кишеня-кенгуру",
+    "price": 1450,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-4053256-1.webp",
+    "url": "/products/khudi-na-flisi-bazove-koiot/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-bazove-chorne",
+    "sku": "BAZAZIP1",
+    "name": "Базове зіп-худі на флісі, чорне",
+    "short": "Блискавка на всю довжину • Капюшон",
+    "price": 1550,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-4121928-1.webp",
+    "url": "/products/zip-khudi-na-flisi-bazove-chorne/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-bazove-khaki",
+    "sku": "BAZAZIP2",
+    "name": "Базове зіп-худі на флісі, хакі",
+    "short": "Блискавка на всю довжину • Капюшон",
+    "price": 1550,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-4121930-1.webp",
+    "url": "/products/zip-khudi-na-flisi-bazove-khaki/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-bazove-sire",
+    "sku": "BAZAZIP3",
+    "name": "Базове зіп-худі на флісі, сіре",
+    "short": "Блискавка на всю довжину • Капюшон",
+    "price": 1550,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-4121931-1.webp",
+    "url": "/products/zip-khudi-na-flisi-bazove-sire/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-bazove-koiot",
+    "sku": "BAZAZIP4",
+    "name": "Базове зіп-худі на флісі, койот",
+    "short": "Блискавка на всю довжину • Капюшон",
+    "price": 1550,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-4121932-1.webp",
+    "url": "/products/zip-khudi-na-flisi-bazove-koiot/"
+  },
+  {
+    "slug": "svitshot-na-flisi-z-gerbom-ukrainy-siryi",
+    "sku": "MST0001816",
+    "name": "Світшот на флісі з гербом України, сірий",
+    "short": "Герб — якісний термодрук • Манжети й низ на рібані",
+    "price": 1430,
+    "oldPrice": null,
+    "badge": "🇺🇦 Герб",
+    "cat": "hoodies",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-3256038-1.webp",
+    "url": "/products/svitshot-na-flisi-z-gerbom-ukrainy-siryi/"
+  },
+  {
+    "slug": "svitshot-na-flisi-z-gerbom-ukrainy-khaki",
+    "sku": "MST0001871",
+    "name": "Світшот на флісі з гербом України, хакі",
+    "short": "Герб — якісний термодрук • Манжети й низ на рібані",
+    "price": 1430,
+    "oldPrice": null,
+    "badge": "🇺🇦 Герб",
+    "cat": "hoodies",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-3276646-1.webp",
+    "url": "/products/svitshot-na-flisi-z-gerbom-ukrainy-khaki/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-kyiv",
+    "sku": "TZPHR33",
+    "name": "Зіп-худі на флісі з принтом «Київ»",
+    "short": "Принт — якісний термодрук • Кишеня-кенгуру, капюшон зі шнурком",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "🇺🇦 Міста України",
+    "cat": "hoodies",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-5662455-1.webp",
+    "url": "/products/zip-khudi-na-flisi-kyiv/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-lviv",
+    "sku": "TZPHR21",
+    "name": "Зіп-худі на флісі з принтом «Львів»",
+    "short": "Принт — якісний термодрук • Кишеня-кенгуру, капюшон зі шнурком",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "🇺🇦 Міста України",
+    "cat": "hoodies",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-5662318-1.webp",
+    "url": "/products/zip-khudi-na-flisi-lviv/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-odesa",
+    "sku": "TZPHR17",
+    "name": "Зіп-худі на флісі з принтом «Одеса»",
+    "short": "Принт — якісний термодрук • Кишеня-кенгуру, капюшон зі шнурком",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "🇺🇦 Міста України",
+    "cat": "hoodies",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-5662300-1.webp",
+    "url": "/products/zip-khudi-na-flisi-odesa/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-kharkiv",
+    "sku": "TZPHR13",
+    "name": "Зіп-худі на флісі з принтом «Харків»",
+    "short": "Принт — якісний термодрук • Кишеня-кенгуру, капюшон зі шнурком",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "🇺🇦 Міста України",
+    "cat": "hoodies",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-5662285-1.webp",
+    "url": "/products/zip-khudi-na-flisi-kharkiv/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-dnipro",
+    "sku": "TZPHR49",
+    "name": "Зіп-худі на флісі з принтом «Дніпро»",
+    "short": "Принт — якісний термодрук • Кишеня-кенгуру, капюшон зі шнурком",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "🇺🇦 Міста України",
+    "cat": "hoodies",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-5662554-1.webp",
+    "url": "/products/zip-khudi-na-flisi-dnipro/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-zaporizhzhia",
+    "sku": "TZPHR01",
+    "name": "Зіп-худі на флісі з принтом «Запоріжжя»",
+    "short": "Принт — якісний термодрук • Кишеня-кенгуру, капюшон зі шнурком",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "🇺🇦 Міста України",
+    "cat": "hoodies",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-5662226-1.webp",
+    "url": "/products/zip-khudi-na-flisi-zaporizhzhia/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-chernivtsi",
+    "sku": "TZPHR05",
+    "name": "Зіп-худі на флісі з принтом «Чернівці»",
+    "short": "Принт — якісний термодрук • Кишеня-кенгуру, капюшон зі шнурком",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "🇺🇦 Міста України",
+    "cat": "hoodies",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-5662240-1.webp",
+    "url": "/products/zip-khudi-na-flisi-chernivtsi/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-ivano-frankivsk",
+    "sku": "TZPHR09",
+    "name": "Зіп-худі на флісі з принтом «Івано-Франківськ»",
+    "short": "Принт — якісний термодрук • Кишеня-кенгуру, капюшон зі шнурком",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "🇺🇦 Міста України",
+    "cat": "hoodies",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-5662269-1.webp",
+    "url": "/products/zip-khudi-na-flisi-ivano-frankivsk/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-kherson",
+    "sku": "TZPHR25",
+    "name": "Зіп-худі на флісі з принтом «Херсон»",
+    "short": "Принт — якісний термодрук • Кишеня-кенгуру, капюшон зі шнурком",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "🇺🇦 Міста України",
+    "cat": "hoodies",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-5662338-1.webp",
+    "url": "/products/zip-khudi-na-flisi-kherson/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-mariupol",
+    "sku": "TZPHR29",
+    "name": "Зіп-худі на флісі з принтом «Маріуполь»",
+    "short": "Принт — якісний термодрук • Кишеня-кенгуру, капюшон зі шнурком",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "🇺🇦 Міста України",
+    "cat": "hoodies",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-5662364-1.webp",
+    "url": "/products/zip-khudi-na-flisi-mariupol/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-avdiivka",
+    "sku": "TZPHR37",
+    "name": "Зіп-худі на флісі з принтом «Авдіївка»",
+    "short": "Принт — якісний термодрук • Кишеня-кенгуру, капюшон зі шнурком",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "🇺🇦 Міста України",
+    "cat": "hoodies",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-5662467-1.webp",
+    "url": "/products/zip-khudi-na-flisi-avdiivka/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-kramatorsk",
+    "sku": "TZPHR41",
+    "name": "Зіп-худі на флісі з принтом «Краматорськ»",
+    "short": "Принт — якісний термодрук • Кишеня-кенгуру, капюшон зі шнурком",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "🇺🇦 Міста України",
+    "cat": "hoodies",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-5662545-1.webp",
+    "url": "/products/zip-khudi-na-flisi-kramatorsk/"
+  },
+  {
+    "slug": "zip-khudi-na-flisi-melitopol",
+    "sku": "TZPHR45",
+    "name": "Зіп-худі на флісі з принтом «Мелітополь»",
+    "short": "Принт — якісний термодрук • Кишеня-кенгуру, капюшон зі шнурком",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "🇺🇦 Міста України",
+    "cat": "hoodies",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-5662550-1.webp",
+    "url": "/products/zip-khudi-na-flisi-melitopol/"
+  },
+  {
+    "slug": "cholovicha-kurtka-softshell-na-flisi-chorna",
+    "sku": "W155",
+    "name": "Чоловіча куртка Softshell на флісі, чорна",
+    "short": "Регульований капюшон • 3 кишені на блискавках",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "💧 Не продуває",
+    "cat": "men-jackets",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-5575168-1.webp",
+    "url": "/products/cholovicha-kurtka-softshell-na-flisi-chorna/"
+  },
+  {
+    "slug": "cholovicha-stobana-kurtka-orange",
+    "sku": "W069",
+    "name": "Чоловіча стьобана куртка Orange, помаранчева",
+    "short": "Комір-стійка на кнопці • Манжети з резинкою всередині",
+    "price": 920,
+    "oldPrice": null,
+    "badge": "💸 Найкраща ціна",
+    "cat": "men-jackets",
+    "sizes": [
+      "S"
+    ],
+    "image": "/assets/img/w-1932216-1.webp",
+    "url": "/products/cholovicha-stobana-kurtka-orange/"
+  },
+  {
+    "slug": "zhinochyi-kostium-na-flisi-polu-zip-bordo",
+    "sku": "0588-бордо",
+    "name": "Жіночий костюм на флісі з полу-зіпом, бордо",
+    "short": "Кофта з полу-зіпом + штани • Пояс на резинці",
+    "price": 1600,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "women",
+    "sizes": [
+      "42-44",
+      "46-48"
+    ],
+    "image": "/assets/img/w-5556900-1.webp",
+    "url": "/products/zhinochyi-kostium-na-flisi-polu-zip-bordo/"
+  },
+  {
+    "slug": "zhinochyi-kostium-na-flisi-polu-zip-temno-synii",
+    "sku": "0588-синій",
+    "name": "Жіночий костюм на флісі з полу-зіпом, темно-синій",
+    "short": "Кофта з полу-зіпом + штани • Пояс на резинці",
+    "price": 1600,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "women",
+    "sizes": [
+      "42-44",
+      "46-48"
+    ],
+    "image": "/assets/img/w-5556903-1.webp",
+    "url": "/products/zhinochyi-kostium-na-flisi-polu-zip-temno-synii/"
+  },
+  {
+    "slug": "zhinochyi-kostium-na-flisi-polu-zip-shoko",
+    "sku": "0588-шоко",
+    "name": "Жіночий костюм на флісі з полу-зіпом, шоколад",
+    "short": "Кофта з полу-зіпом + штани • Пояс на резинці",
+    "price": 1600,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "women",
+    "sizes": [
+      "46-48"
+    ],
+    "image": "/assets/img/w-5556905-1.webp",
+    "url": "/products/zhinochyi-kostium-na-flisi-polu-zip-shoko/"
+  },
+  {
+    "slug": "zhinochyi-kostium-na-flisi-zip-melanzh",
+    "sku": "1007-меланж",
+    "name": "Жіночий костюм на флісі з блискавкою, меланж",
+    "short": "Кофта на блискавці + штани • Пояс на резинці",
+    "price": 1700,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "women",
+    "sizes": [
+      "46-48"
+    ],
+    "image": "/assets/img/w-5560252-1.webp",
+    "url": "/products/zhinochyi-kostium-na-flisi-zip-melanzh/"
+  },
+  {
+    "slug": "zhinochyi-kostium-na-flisi-zip-temno-synii",
+    "sku": "1007-синій",
+    "name": "Жіночий костюм на флісі з блискавкою, темно-синій",
+    "short": "Кофта на блискавці + штани • Пояс на резинці",
+    "price": 1700,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "women",
+    "sizes": [
+      "42-44",
+      "46-48"
+    ],
+    "image": "/assets/img/w-5560256-1.webp",
+    "url": "/products/zhinochyi-kostium-na-flisi-zip-temno-synii/"
+  },
+  {
+    "slug": "kurtka-dvostoronnia-militari-melanzh",
+    "sku": "Jp127",
+    "name": "Двостороння утеплена куртка: мілітарі та меланж",
+    "short": "Дві куртки в одній • Камуфляж з одного боку, меланж — з іншого",
+    "price": 3900,
+    "oldPrice": null,
+    "badge": "🔄 Двостороння",
+    "cat": "men-jackets",
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "image": "/assets/img/w-5510748-1.webp",
+    "url": "/products/kurtka-dvostoronnia-militari-melanzh/"
+  },
+  {
+    "slug": "zhinocha-korotka-kurtka-rozheva",
+    "sku": "Jp125",
+    "name": "Жіноча коротка утеплена куртка, рожева",
+    "short": "Укорочений крій • Низ на резинці",
+    "price": 4600,
+    "oldPrice": null,
+    "badge": "✨ Обʼємна",
+    "cat": "women",
+    "sizes": [
+      "S"
+    ],
+    "image": "/assets/img/w-5512326-1.webp",
+    "url": "/products/zhinocha-korotka-kurtka-rozheva/"
+  },
+  {
+    "slug": "utepleny-zhylet-khaki",
+    "sku": "Jp124",
+    "name": "Утеплений обʼємний жилет, хакі",
+    "short": "Обʼємний стьобаний • Комір-стійка",
+    "price": 3400,
+    "oldPrice": null,
+    "badge": "🧥 Жилет",
+    "cat": "vests",
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-5512332-1.webp",
+    "url": "/products/utepleny-zhylet-khaki/"
+  },
+  {
+    "slug": "bomber-militari-fashion",
+    "sku": "Jp114",
+    "name": "Утеплений бомбер мілітарі з капюшоном",
+    "short": "Камуфляжний принт • Капюшон з хутряною опушкою",
+    "price": 3600,
+    "oldPrice": null,
+    "badge": "🪖 Мілітарі",
+    "cat": "men-jackets",
+    "sizes": [
+      "L"
+    ],
+    "image": "/assets/img/w-5512359-1.webp",
+    "url": "/products/bomber-militari-fashion/"
+  },
+  {
+    "slug": "briuky-klosh-chorni-na-flisi",
+    "sku": "Jp98",
+    "name": "Жіночі брюки кльош на флісі, чорні",
+    "short": "Крій кльош • Універсальний чорний колір",
+    "price": 2200,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "image": "/assets/img/w-5512386-1.webp",
+    "url": "/products/briuky-klosh-chorni-na-flisi/"
+  },
+  {
+    "slug": "kurtka-tepla-bilo-chorno-chervona-enjoy-life",
+    "sku": "Jp95",
+    "name": "Тепла куртка Enjoy Life, біло-чорно-червона",
+    "short": "Контрастні смуги • Комір-стійка",
+    "price": 3300,
+    "oldPrice": null,
+    "badge": "🔥 Тепла",
+    "cat": "men-jackets",
+    "sizes": [
+      "XL"
+    ],
+    "image": "/assets/img/w-5512393-1.webp",
+    "url": "/products/kurtka-tepla-bilo-chorno-chervona-enjoy-life/"
+  },
+  {
+    "slug": "kurtka-tepla-synio-chervona-enjoy-life",
+    "sku": "Jp94",
+    "name": "Тепла куртка Enjoy Life, синьо-червона",
+    "short": "Контрастні смуги • Комір-стійка",
+    "price": 2400,
+    "oldPrice": null,
+    "badge": "🔥 Тепла",
+    "cat": "men-jackets",
+    "sizes": [
+      "XL"
+    ],
+    "image": "/assets/img/w-5512396-1.webp",
+    "url": "/products/kurtka-tepla-synio-chervona-enjoy-life/"
+  },
+  {
+    "slug": "bomber-demisezon-decency-concept",
+    "sku": "Jp74",
+    "name": "Бомбер демісезонний Decency Concept, чорний",
+    "short": "Класичний силует бомбера • Блискавка на всю довжину",
+    "price": 3700,
+    "oldPrice": null,
+    "badge": "🖤 Бомбер",
+    "cat": "men-jackets",
+    "sizes": [
+      "M"
+    ],
+    "image": "/assets/img/w-5512445-1.webp",
+    "url": "/products/bomber-demisezon-decency-concept/"
+  },
+  {
+    "slug": "palto-ukorochene-korychneve-milko",
+    "sku": "Jp69",
+    "name": "Укорочене пальто Milko, коричневе",
+    "short": "Укорочений крій • Відкладний комір",
+    "price": 3500,
+    "oldPrice": null,
+    "badge": "✨ Пальто",
+    "cat": "women",
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-5512539-1.webp",
+    "url": "/products/palto-ukorochene-korychneve-milko/"
   }
 ];
