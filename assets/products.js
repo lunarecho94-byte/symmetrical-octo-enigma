@@ -1458,5 +1458,3060 @@ window.PRODUCTS = [
     "image": "/assets/img/w-5512539-1.webp",
     "image2": null,
     "url": "/products/palto-ukorochene-korychneve-milko/"
+  },
+  {
+    "slug": "zymova-podovzhena-parka-cholovicha-temno-synia-batal",
+    "sku": "2593 син",
+    "name": "Зимова подовжена парка чоловіча темно-синя БАТАЛ",
+    "short": "Дві бічні кишені на застібках + дві кишені на кнопках • Одна внутрішня",
+    "price": 2200,
+    "oldPrice": null,
+    "badge": "❄️ До −25°C",
+    "cat": "men-jackets",
+    "sizes": [
+      "7XL"
+    ],
+    "image": "/assets/img/w-5628999-1.webp",
+    "image2": "/assets/img/w-5628999-2.webp",
+    "url": "/products/zymova-podovzhena-parka-cholovicha-temno-synia-batal/"
+  },
+  {
+    "slug": "chorna-zymova-kurtka-bahato-kyshen",
+    "sku": "2466 чор",
+    "name": "Чорна зимова куртка багато кишень",
+    "short": "Утеплена модель на холодну пору • Практичні кишені",
+    "price": 2150,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "L",
+      "2XL"
+    ],
+    "image": "/assets/img/w-4876205-1.webp",
+    "image2": "/assets/img/w-4876205-2.webp",
+    "url": "/products/chorna-zymova-kurtka-bahato-kyshen/"
+  },
+  {
+    "slug": "cholovicha-stobana-zymova-kurtka-es-synia",
+    "sku": "2290 син",
+    "name": "Чоловіча стьобана зимова куртка ES синя",
+    "short": "Утеплювач - холлофайбер 200 • Знімний капюшон з утяжками",
+    "price": 2100,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "S"
+    ],
+    "image": "/assets/img/w-3874048-1.webp",
+    "image2": "/assets/img/w-3874048-2.webp",
+    "url": "/products/cholovicha-stobana-zymova-kurtka-es-synia/"
+  },
+  {
+    "slug": "cholovicha-stobana-zymova-kurtka-es-chorna",
+    "sku": "2290 чор",
+    "name": "Чоловіча стьобана зимова куртка ES чорна",
+    "short": "Утеплювач - холлофайбер 200 • Знімний капюшон з утяжками",
+    "price": 2100,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "S"
+    ],
+    "image": "/assets/img/w-3856461-1.webp",
+    "image2": "/assets/img/w-3856461-2.webp",
+    "url": "/products/cholovicha-stobana-zymova-kurtka-es-chorna/"
+  },
+  {
+    "slug": "zymova-kurtka-casual-chorna-cholovicha",
+    "sku": "2089 чор",
+    "name": "Зимова куртка Casual чорна чоловіча",
+    "short": "Мужская зимняя куртка чёрная • Размеры: S,M,L,XL,XXL,3XL",
+    "price": 2050,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "S",
+      "XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-260383-1.webp",
+    "image2": "/assets/img/w-260383-2.webp",
+    "url": "/products/zymova-kurtka-casual-chorna-cholovicha/"
+  },
+  {
+    "slug": "zymova-kurtka-casual-temno-synia-cholovicha",
+    "sku": "2089 син",
+    "name": "Зимова куртка Casual темно-синя чоловіча",
+    "short": "Застібається на прогумовану блискавку • Є вітрозахисна планка",
+    "price": 2050,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "XL"
+    ],
+    "image": "/assets/img/w-241062-1.webp",
+    "image2": "/assets/img/w-241062-2.webp",
+    "url": "/products/zymova-kurtka-casual-temno-synia-cholovicha/"
+  },
+  {
+    "slug": "dublianka-cholovicha-chorna-na-khutri-klasychna-poias-na-rezyntsi",
+    "sku": "2587",
+    "name": "Дублянка чоловіча чорна на хутрі класична пояс на резинці",
+    "short": "Дві бічні кишені • Дві внутрішні кишені",
+    "price": 2750,
+    "oldPrice": null,
+    "badge": "🧥 На хутрі",
+    "cat": "leather",
+    "sizes": [
+      "52",
+      "56"
+    ],
+    "image": "/assets/img/w-5602093-1.webp",
+    "image2": "/assets/img/w-5602093-2.webp",
+    "url": "/products/dublianka-cholovicha-chorna-na-khutri-klasychna-poias-na-rezyntsi/"
+  },
+  {
+    "slug": "dublianka-kosukha-cholovicha-chorna-na-khutri",
+    "sku": "2589",
+    "name": "Дублянка косуха чоловіча чорна на хутрі",
+    "short": "Дві бічні кишені • Дві внутрішні кишені",
+    "price": 2250,
+    "oldPrice": null,
+    "badge": "🧥 На хутрі",
+    "cat": "leather",
+    "sizes": [
+      "50"
+    ],
+    "image": "/assets/img/w-5602092-1.webp",
+    "image2": "/assets/img/w-5602092-2.webp",
+    "url": "/products/dublianka-kosukha-cholovicha-chorna-na-khutri/"
+  },
+  {
+    "slug": "cholovicha-kurtka-z-eko-shkiry-chorna-vidkladnyi-komir",
+    "sku": "2557",
+    "name": "Чоловіча куртка з еко-шкіри чорна відкладний комір",
+    "short": "Щільна еко-шкіра • Кишені",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "48",
+      "50",
+      "56"
+    ],
+    "image": "/assets/img/w-5442863-1.webp",
+    "image2": "/assets/img/w-5442863-2.webp",
+    "url": "/products/cholovicha-kurtka-z-eko-shkiry-chorna-vidkladnyi-komir/"
+  },
+  {
+    "slug": "cholovicha-kurtka-z-eko-shkiry-chorna-uteplena",
+    "sku": "2560",
+    "name": "Чоловіча куртка з еко-шкіри чорна утеплена",
+    "short": "Підкладка м'яка приємна тканина • Кишені на застібках",
+    "price": 1700,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "50",
+      "52",
+      "54",
+      "56"
+    ],
+    "image": "/assets/img/w-5442862-1.webp",
+    "image2": "/assets/img/w-5442862-2.webp",
+    "url": "/products/cholovicha-kurtka-z-eko-shkiry-chorna-uteplena/"
+  },
+  {
+    "slug": "cholovicha-kurtka-z-eko-shkiry-z-zastibkamy-chorna-uteplena",
+    "sku": "2558",
+    "name": "Чоловіча куртка з еко-шкіри з застібками чорна утеплена",
+    "short": "Підкладка м'яка приємна тканина • Кишені на застібках",
+    "price": 1700,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "52",
+      "54",
+      "56"
+    ],
+    "image": "/assets/img/w-5442860-1.webp",
+    "image2": "/assets/img/w-5442860-2.webp",
+    "url": "/products/cholovicha-kurtka-z-eko-shkiry-z-zastibkamy-chorna-uteplena/"
+  },
+  {
+    "slug": "cholovicha-kurtka-bomber-z-eko-shkiry-chorna-uteplena",
+    "sku": "2556",
+    "name": "Чоловіча куртка бомбер з еко-шкіри чорна утеплена",
+    "short": "Підкладка м'яка приємна тканина • Кишені на застібках",
+    "price": 1700,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "48",
+      "50",
+      "52",
+      "54",
+      "56"
+    ],
+    "image": "/assets/img/w-5442859-1.webp",
+    "image2": "/assets/img/w-5442859-2.webp",
+    "url": "/products/cholovicha-kurtka-bomber-z-eko-shkiry-chorna-uteplena/"
+  },
+  {
+    "slug": "cholovicha-kurtka-bomber-z-eko-shkiry-chorna-uteplena-kysheni-na-hrudi",
+    "sku": "2555",
+    "name": "Чоловіча куртка бомбер з еко-шкіри чорна утеплена кишені на грудях",
+    "short": "Підкладка м'яка приємна тканина • Кишені на застібках",
+    "price": 1700,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "48",
+      "50",
+      "52"
+    ],
+    "image": "/assets/img/w-5442853-1.webp",
+    "image2": "/assets/img/w-5442853-2.webp",
+    "url": "/products/cholovicha-kurtka-bomber-z-eko-shkiry-chorna-uteplena-kysheni-na-hrudi/"
+  },
+  {
+    "slug": "cholovicha-kurtka-chorna-komir-knopka-z-eko-shkiry",
+    "sku": "2520",
+    "name": "Чоловіча куртка чорна комір кнопка, з еко-шкіри",
+    "short": "Підкладка м'яка приємна тканина • Кишені на застібках",
+    "price": 1550,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "48",
+      "50"
+    ],
+    "image": "/assets/img/w-5263534-1.webp",
+    "image2": "/assets/img/w-5263534-2.webp",
+    "url": "/products/cholovicha-kurtka-chorna-komir-knopka-z-eko-shkiry/"
+  },
+  {
+    "slug": "cholovicha-kurtka-z-eko-shkiry-korychneva",
+    "sku": "2508",
+    "name": "Чоловіча куртка з еко-шкіри коричнева",
+    "short": "Підкладка м'яка приємна тканина • Кишені на грудях на застібках",
+    "price": 1700,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "48",
+      "60"
+    ],
+    "image": "/assets/img/w-5224538-1.webp",
+    "image2": "/assets/img/w-5224538-2.webp",
+    "url": "/products/cholovicha-kurtka-z-eko-shkiry-korychneva/"
+  },
+  {
+    "slug": "cholovicha-kurtka-chorna-z-eko-shkiry-slim-fit",
+    "sku": "2506",
+    "name": "Чоловіча куртка чорна з еко-шкіри Slim Fit",
+    "short": "Підкладка м'яка приємна тканина • Кишені на грудях на застібках",
+    "price": 1800,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "50",
+      "54",
+      "56"
+    ],
+    "image": "/assets/img/w-5224534-1.webp",
+    "image2": "/assets/img/w-5224534-2.webp",
+    "url": "/products/cholovicha-kurtka-chorna-z-eko-shkiry-slim-fit/"
+  },
+  {
+    "slug": "chorna-cholovicha-kurtka-z-eko-shkiry-kysheni-na-hrudiakh",
+    "sku": "2504",
+    "name": "Чорна чоловіча куртка з еко-шкіри кишені на грудях",
+    "short": "Підкладка м'яка приємна тканина • Кишені на грудях на застібках",
+    "price": 1450,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "54",
+      "56",
+      "58",
+      "60"
+    ],
+    "image": "/assets/img/w-5224532-1.webp",
+    "image2": "/assets/img/w-5224532-2.webp",
+    "url": "/products/chorna-cholovicha-kurtka-z-eko-shkiry-kysheni-na-hrudiakh/"
+  },
+  {
+    "slug": "cholovicha-shkiriana-kurtka-chorna-prime-matova",
+    "sku": "2411-1 чор",
+    "name": "Чоловіча шкіряна куртка чорна \"Prime\" матова",
+    "short": "Застібається на блискавку • Прямий пояс",
+    "price": 1750,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "S"
+    ],
+    "image": "/assets/img/w-5214101-1.webp",
+    "image2": "/assets/img/w-5214101-2.webp",
+    "url": "/products/cholovicha-shkiriana-kurtka-chorna-prime-matova/"
+  },
+  {
+    "slug": "kosukha-korychneva-cholovicha-miaka-eko-shkira",
+    "sku": "2500 кор",
+    "name": "Косуха коричнева чоловіча м'яка еко-шкіра",
+    "short": "Щільна еко-шкіра • Кишені",
+    "price": 1800,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "S",
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-5212463-1.webp",
+    "image2": "/assets/img/w-5212463-2.webp",
+    "url": "/products/kosukha-korychneva-cholovicha-miaka-eko-shkira/"
+  },
+  {
+    "slug": "kosukha-hrafit-cholovicha-miaka-eko-shkira",
+    "sku": "2500 сір",
+    "name": "Косуха графіт чоловіча м'яка еко-шкіра",
+    "short": "Щільна еко-шкіра • Кишені",
+    "price": 1800,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "2XL"
+    ],
+    "image": "/assets/img/w-5212461-1.webp",
+    "image2": "/assets/img/w-5212461-2.webp",
+    "url": "/products/kosukha-hrafit-cholovicha-miaka-eko-shkira/"
+  },
+  {
+    "slug": "cholovicha-kurtka-chorna-batal-shtuchna-shkira",
+    "sku": "2234",
+    "name": "Чоловіча куртка чорна БАТАЛ штучна шкіра",
+    "short": "Підкладка тканинна • Дві бічні кишені ( прошиті рядком - зрізати при використанні )",
+    "price": 1800,
+    "oldPrice": null,
+    "badge": "📏 Великі розміри",
+    "cat": "leather",
+    "sizes": [
+      "6XL",
+      "7XL"
+    ],
+    "image": "/assets/img/w-3056182-1.webp",
+    "image2": "/assets/img/w-3056182-2.webp",
+    "url": "/products/cholovicha-kurtka-chorna-batal-shtuchna-shkira/"
+  },
+  {
+    "slug": "cholovicha-kurtka-chorna-batal-shtuchna-shkira-poias-na-rezyntsi",
+    "sku": "2233",
+    "name": "Чоловіча куртка чорна БАТАЛ штучна шкіра , пояс на резинці",
+    "short": "Підкладка тканинна • Дві бічні кишені ( прошиті рядком - зрізати при використанні )",
+    "price": 1800,
+    "oldPrice": null,
+    "badge": "📏 Великі розміри",
+    "cat": "leather",
+    "sizes": [
+      "6XL",
+      "7XL"
+    ],
+    "image": "/assets/img/w-3056181-1.webp",
+    "image2": "/assets/img/w-3056181-2.webp",
+    "url": "/products/cholovicha-kurtka-chorna-batal-shtuchna-shkira-poias-na-rezyntsi/"
+  },
+  {
+    "slug": "cholovicha-zymova-shkiriana-kurtka-na-khutri-kysheni-na-hrudiakh",
+    "sku": "2297",
+    "name": "Чоловіча зимова шкіряна куртка на хутрі кишені на грудях",
+    "short": "Всередині хутро • Дві додаткові кишені на грудях",
+    "price": 2400,
+    "oldPrice": null,
+    "badge": "🧥 На хутрі",
+    "cat": "leather",
+    "sizes": [
+      "S"
+    ],
+    "image": "/assets/img/w-3970709-1.webp",
+    "image2": "/assets/img/w-3970709-2.webp",
+    "url": "/products/cholovicha-zymova-shkiriana-kurtka-na-khutri-kysheni-na-hrudiakh/"
+  },
+  {
+    "slug": "cholovicha-shkiriana-kurtka-chorna",
+    "sku": "2341 чор",
+    "name": "Чоловіча шкіряна куртка чорна",
+    "short": "Щільна еко-шкіра • Кишені",
+    "price": 1550,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "S"
+    ],
+    "image": "/assets/img/w-4290401-1.webp",
+    "image2": "/assets/img/w-4290401-2.webp",
+    "url": "/products/cholovicha-shkiriana-kurtka-chorna/"
+  },
+  {
+    "slug": "cholovicha-shkiriana-kurtka-bomber-chorna",
+    "sku": "2287 чор",
+    "name": "Чоловіча шкіряна куртка бомбер чорна",
+    "short": "Застібається на блискавку • Кишені на блискавках",
+    "price": 1350,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "S",
+      "M",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-3855603-1.webp",
+    "image2": "/assets/img/w-3855603-2.webp",
+    "url": "/products/cholovicha-shkiriana-kurtka-bomber-chorna/"
+  },
+  {
+    "slug": "shkiriana-kurtka-demisezon-bez-kapiushona-na-zastibtsi",
+    "sku": "2308",
+    "name": "Шкіряна куртка демісезон без капюшона на застібці",
+    "short": "Застібається на блискавку • Кишені на блискавках",
+    "price": 1580,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "L",
+      "3XL"
+    ],
+    "image": "/assets/img/w-4089425-1.webp",
+    "image2": "/assets/img/w-4089425-2.webp",
+    "url": "/products/shkiriana-kurtka-demisezon-bez-kapiushona-na-zastibtsi/"
+  },
+  {
+    "slug": "cholovicha-shkiriana-kurtka-uteplena-bez-kapiushona",
+    "sku": "2289",
+    "name": "Чоловіча шкіряна куртка утеплена без капюшона",
+    "short": "Застібається на блискавку • Кишені на блискавках",
+    "price": 1850,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-3849688-1.webp",
+    "image2": "/assets/img/w-3849688-2.webp",
+    "url": "/products/cholovicha-shkiriana-kurtka-uteplena-bez-kapiushona/"
+  },
+  {
+    "slug": "chorna-cholovicha-shkiriana-kurtka-lehka",
+    "sku": "2271 чор",
+    "name": "Чорна чоловіча шкіряна куртка легка",
+    "short": "Застібається на металеву блискавку • Кишені на блискавках",
+    "price": 1550,
+    "oldPrice": null,
+    "badge": "🖤 Еко-шкіра",
+    "cat": "leather",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-3754466-1.webp",
+    "image2": "/assets/img/w-3754466-2.webp",
+    "url": "/products/chorna-cholovicha-shkiriana-kurtka-lehka/"
+  },
+  {
+    "slug": "cholovichyi-uteplenyi-sportyvnyi-kostium-batal-fm-temno-synii",
+    "sku": "2600 син",
+    "name": "Чоловічий утеплений спортивний костюм БАТАЛ FM темно-синій",
+    "short": "Тканина тягнеться • Пояс - шнурок та резинка",
+    "price": 2950,
+    "oldPrice": null,
+    "badge": "📏 Великі розміри",
+    "cat": "knit",
+    "sizes": [
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "image": "/assets/img/w-5644925-1.webp",
+    "image2": "/assets/img/w-5644925-2.webp",
+    "url": "/products/cholovichyi-uteplenyi-sportyvnyi-kostium-batal-fm-temno-synii/"
+  },
+  {
+    "slug": "cholovichyi-sportyvnyi-uteplenyi-kostium-cycle-siryi-na-flisi",
+    "sku": "2569 сір",
+    "name": "Чоловічий спортивний утеплений костюм \"Cycle\" сірий на флісі",
+    "short": "Манжети та пояс на резинці • Кишені на застібках, підкладка - фліс",
+    "price": 1680,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-5515454-1.webp",
+    "image2": "/assets/img/w-5515454-2.webp",
+    "url": "/products/cholovichyi-sportyvnyi-uteplenyi-kostium-cycle-siryi-na-flisi/"
+  },
+  {
+    "slug": "cholovichyi-sportyvnyi-uteplenyi-kostium-cycle-chornyi-na-flisi",
+    "sku": "2569 чор",
+    "name": "Чоловічий спортивний утеплений костюм \"Cycle\" чорний на флісі",
+    "short": "Манжети та пояс на резинці • Кишені на застібках, підкладка - фліс",
+    "price": 1680,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "3XL"
+    ],
+    "image": "/assets/img/w-5515453-1.webp",
+    "image2": "/assets/img/w-5515453-2.webp",
+    "url": "/products/cholovichyi-sportyvnyi-uteplenyi-kostium-cycle-chornyi-na-flisi/"
+  },
+  {
+    "slug": "cholovichyi-sportyvnyi-uteplenyi-kostium-hood-siryi-na-flisi",
+    "sku": "2570 сір",
+    "name": "Чоловічий спортивний утеплений костюм \"Hood\" сірий на флісі",
+    "short": "4 кишені у штанах + кишеня у кофті • Штани на манжетах",
+    "price": 1750,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-5515450-1.webp",
+    "image2": "/assets/img/w-5515450-2.webp",
+    "url": "/products/cholovichyi-sportyvnyi-uteplenyi-kostium-hood-siryi-na-flisi/"
+  },
+  {
+    "slug": "cholovichyi-sportyvnyi-kostium-synii-uteplenyi-velyki-rozmiry-casual",
+    "sku": "2440 син",
+    "name": "Чоловічий спортивний костюм синій утеплений великі розміри \"Casual\"",
+    "short": "Штани прямі • Тканина тягнеться",
+    "price": 1750,
+    "oldPrice": null,
+    "badge": "📏 Великі розміри",
+    "cat": "knit",
+    "sizes": [
+      "5XL",
+      "6XL"
+    ],
+    "image": "/assets/img/w-4844074-1.webp",
+    "image2": "/assets/img/w-4844074-2.webp",
+    "url": "/products/cholovichyi-sportyvnyi-kostium-synii-uteplenyi-velyki-rozmiry-casual/"
+  },
+  {
+    "slug": "uteplenyi-chornyi-kostium-high-road",
+    "sku": "2438 чор",
+    "name": "Утеплений чорний костюм \"High Road\"",
+    "short": "Штани на манжетах • Кишеня кенгуру на кофті",
+    "price": 2300,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-4716062-1.webp",
+    "image2": "/assets/img/w-4716062-2.webp",
+    "url": "/products/uteplenyi-chornyi-kostium-high-road/"
+  },
+  {
+    "slug": "cholovichyi-sportyvnyi-kostium-chornyi-uteplenyi-velyki-rozmiry-casual",
+    "sku": "2440 чор",
+    "name": "Чоловічий спортивний костюм чорний утеплений великі розміри \"Casual\"",
+    "short": "Штани прямі • Тканина тягнеться",
+    "price": 1750,
+    "oldPrice": null,
+    "badge": "📏 Великі розміри",
+    "cat": "knit",
+    "sizes": [
+      "7XL",
+      "8XL"
+    ],
+    "image": "/assets/img/w-4450972-1.webp",
+    "image2": "/assets/img/w-4450972-2.webp",
+    "url": "/products/cholovichyi-sportyvnyi-kostium-chornyi-uteplenyi-velyki-rozmiry-casual/"
+  },
+  {
+    "slug": "cholovichyi-uteplenyi-kostium-softshell-chornyi-kurtka-shtany",
+    "sku": "2310 чор",
+    "name": "Чоловічий утеплений костюм Softshell чорний куртка + штани",
+    "short": "З внутрішньої сторони флісова поверхня • 3 кишені штани + 4 кишені куртка",
+    "price": 2300,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "2XL"
+    ],
+    "image": "/assets/img/w-4098044-1.webp",
+    "image2": "/assets/img/w-4098044-2.webp",
+    "url": "/products/cholovichyi-uteplenyi-kostium-softshell-chornyi-kurtka-shtany/"
+  },
+  {
+    "slug": "termo-bilyzna-cholovicha-chorna-na-mikroflisi-batal",
+    "sku": "2462 батал",
+    "name": "Термо білизна чоловіча чорна на мікрофлісі БАТАЛ",
+    "short": "Штани на манжетах • Добре тягнеться",
+    "price": 1195,
+    "oldPrice": null,
+    "badge": "📏 Великі розміри",
+    "cat": "knit",
+    "sizes": [
+      "3XL",
+      "4XL",
+      "5XL",
+      "6XL"
+    ],
+    "image": "/assets/img/w-5561912-1.webp",
+    "image2": "/assets/img/w-5561912-2.webp",
+    "url": "/products/termo-bilyzna-cholovicha-chorna-na-mikroflisi-batal/"
+  },
+  {
+    "slug": "termo-bilyzna-cholovicha-chorna-na-mikroflisi",
+    "sku": "2462",
+    "name": "Термо білизна чоловіча чорна на мікрофлісі (арт. 2462)",
+    "short": "Штани на манжетах • Добре тягнеться",
+    "price": 1170,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-4857037-1.webp",
+    "image2": "/assets/img/w-4857037-2.webp",
+    "url": "/products/termo-bilyzna-cholovicha-chorna-na-mikroflisi/"
+  },
+  {
+    "slug": "termo-bilyzna-cholovicha-chorna-na-mikroflisi-2109",
+    "sku": "2109",
+    "name": "Термо білизна чоловіча чорна на мікрофлісі (арт. 2109)",
+    "short": "Штани на манжетах • Добре тягнеться",
+    "price": 1000,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "XL",
+      "2XL",
+      "4XL"
+    ],
+    "image": "/assets/img/w-291684-1.webp",
+    "image2": "/assets/img/w-291684-2.webp",
+    "url": "/products/termo-bilyzna-cholovicha-chorna-na-mikroflisi-2109/"
+  },
+  {
+    "slug": "cholovichi-shtany-softshell-khaki-na-flisi",
+    "sku": "2299 хак",
+    "name": "Чоловічі штани Softshell хакі на флісі",
+    "short": "З внутрішньої сторони флісова поверхня • Пояс резинка + шнурок",
+    "price": 1250,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "M"
+    ],
+    "image": "/assets/img/w-4015763-1.webp",
+    "image2": "/assets/img/w-4015763-2.webp",
+    "url": "/products/cholovichi-shtany-softshell-khaki-na-flisi/"
+  },
+  {
+    "slug": "cholovichi-shtany-softshell-chorni-na-flisi",
+    "sku": "2299 чор",
+    "name": "Чоловічі штани Softshell чорні на флісі",
+    "short": "З внутрішньої сторони флісова поверхня • Пояс резинка + шнурок",
+    "price": 1250,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-4015761-1.webp",
+    "image2": "/assets/img/w-4015761-2.webp",
+    "url": "/products/cholovichi-shtany-softshell-chorni-na-flisi/"
+  },
+  {
+    "slug": "svitshot-cholovichyi-temno-synii-casual-na-flisi",
+    "sku": "2572 тсин",
+    "name": "Світшот чоловічий темно-синій Casual на флісі",
+    "short": "Тепла флісова сторона • Капюшон",
+    "price": 1280,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-5529337-1.webp",
+    "image2": "/assets/img/w-5529337-2.webp",
+    "url": "/products/svitshot-cholovichyi-temno-synii-casual-na-flisi/"
+  },
+  {
+    "slug": "svitshot-cholovichyi-chervonyi-casual-na-flisi",
+    "sku": "2572 чер",
+    "name": "Світшот чоловічий червоний Casual на флісі",
+    "short": "Манжети та пояс на резинці • Тепла флісова сторона",
+    "price": 1280,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "2XL"
+    ],
+    "image": "/assets/img/w-5529335-1.webp",
+    "image2": "/assets/img/w-5529335-2.webp",
+    "url": "/products/svitshot-cholovichyi-chervonyi-casual-na-flisi/"
+  },
+  {
+    "slug": "svitshot-cholovichyi-blakytnyi-casual-na-flisi",
+    "sku": "2572 блак",
+    "name": "Світшот чоловічий блакитний Casual на флісі",
+    "short": "Манжети та пояс на резинці • Тепла флісова сторона",
+    "price": 1280,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-5529334-1.webp",
+    "image2": "/assets/img/w-5529334-2.webp",
+    "url": "/products/svitshot-cholovichyi-blakytnyi-casual-na-flisi/"
+  },
+  {
+    "slug": "svitshot-cholovichyi-synii-casual-na-flisi",
+    "sku": "2572 син",
+    "name": "Світшот чоловічий синій Casual на флісі",
+    "short": "Манжети та пояс на резинці • Тепла флісова сторона",
+    "price": 1280,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "M"
+    ],
+    "image": "/assets/img/w-5523293-1.webp",
+    "image2": "/assets/img/w-5523293-2.webp",
+    "url": "/products/svitshot-cholovichyi-synii-casual-na-flisi/"
+  },
+  {
+    "slug": "kofta-cholovicha-flisova-oversize-sira-z-kysheneiu-na-rukavi",
+    "sku": "2517 сір",
+    "name": "Кофта чоловіча флісова Oversize сіра з кишенею на рукаві",
+    "short": "Кишеня на рукаві, пояс та манжети на резинці • Тепло й комфорт",
+    "price": 1500,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-5516529-1.webp",
+    "image2": "/assets/img/w-5516529-2.webp",
+    "url": "/products/kofta-cholovicha-flisova-oversize-sira-z-kysheneiu-na-rukavi/"
+  },
+  {
+    "slug": "antratsyt-cholovicha-kofta-tb-na-flisi-oversize",
+    "sku": "2576 тсір",
+    "name": "Антрацит чоловіча кофта TB на флісі Oversize",
+    "short": "Манжети та пояс на резинці • Подвійна тканина у капюшоні",
+    "price": 1550,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "S",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-5516111-1.webp",
+    "image2": "/assets/img/w-5516111-2.webp",
+    "url": "/products/antratsyt-cholovicha-kofta-tb-na-flisi-oversize/"
+  },
+  {
+    "slug": "sira-cholovicha-kofta-tb-na-flisi",
+    "sku": "2576 сір",
+    "name": "Сіра чоловіча кофта TB на флісі",
+    "short": "Манжети та пояс на резинці • Подвійна тканина у капюшоні",
+    "price": 1550,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-5516107-1.webp",
+    "image2": "/assets/img/w-5516107-2.webp",
+    "url": "/products/sira-cholovicha-kofta-tb-na-flisi/"
+  },
+  {
+    "slug": "sira-cholovicha-kofta-bc-na-flisi",
+    "sku": "2574 сір",
+    "name": "Сіра чоловіча кофта BC на флісі",
+    "short": "Манжети та пояс на резинці • Кишені на застібках",
+    "price": 1260,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-5516105-1.webp",
+    "image2": "/assets/img/w-5516105-2.webp",
+    "url": "/products/sira-cholovicha-kofta-bc-na-flisi/"
+  },
+  {
+    "slug": "temno-sira-cholovicha-kofta-bc-na-flisi",
+    "sku": "2574 тс",
+    "name": "Темно-сіра чоловіча кофта BC на флісі",
+    "short": "Манжети та пояс на резинці • Кишені на застібках",
+    "price": 1260,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-5516104-1.webp",
+    "image2": "/assets/img/w-5516104-2.webp",
+    "url": "/products/temno-sira-cholovicha-kofta-bc-na-flisi/"
+  },
+  {
+    "slug": "kofta-cholovicha-flisova-chorna-z-pisochnym",
+    "sku": "2548 кой",
+    "name": "Кофта чоловіча флісова чорна з пісочним",
+    "short": "Манжети та пояс на тонкій резинці • Якісна приємна тканина",
+    "price": 1330,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-5516103-1.webp",
+    "image2": "/assets/img/w-5516103-2.webp",
+    "url": "/products/kofta-cholovicha-flisova-chorna-z-pisochnym/"
+  },
+  {
+    "slug": "svitshot-cholovichyi-chornyi-casual-na-flisi",
+    "sku": "2572 чор",
+    "name": "Світшот чоловічий чорний Casual на флісі",
+    "short": "Тепла флісова сторона • Капюшон",
+    "price": 1280,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "M",
+      "2XL"
+    ],
+    "image": "/assets/img/w-5515461-1.webp",
+    "image2": "/assets/img/w-5515461-2.webp",
+    "url": "/products/svitshot-cholovichyi-chornyi-casual-na-flisi/"
+  },
+  {
+    "slug": "svitshot-cholovichyi-siryi-na-flisi-prime",
+    "sku": "2575 сір",
+    "name": "Світшот чоловічий сірий на флісі Prime",
+    "short": "Манжети та пояс на резинці • Декор стрічка на грудях",
+    "price": 1350,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "XL"
+    ],
+    "image": "/assets/img/w-5503498-1.webp",
+    "image2": "/assets/img/w-5503498-2.webp",
+    "url": "/products/svitshot-cholovichyi-siryi-na-flisi-prime/"
+  },
+  {
+    "slug": "svitshot-cholovichyi-chornyi-na-flisi-prime",
+    "sku": "2575 чор",
+    "name": "Світшот чоловічий чорний на флісі Prime",
+    "short": "Манжети та пояс на резинці • Декор стрічка на грудях",
+    "price": 1350,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "M",
+      "L",
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-5503497-1.webp",
+    "image2": "/assets/img/w-5503497-2.webp",
+    "url": "/products/svitshot-cholovichyi-chornyi-na-flisi-prime/"
+  },
+  {
+    "slug": "kofta-cholovicha-flisova-temno-synia-fm",
+    "sku": "2549 син",
+    "name": "Кофта чоловіча флісова темно-синя FM",
+    "short": "Манжети та пояс на тонкій резинці • Якісна приємна тканина",
+    "price": 1400,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-5442846-1.webp",
+    "image2": "/assets/img/w-5442846-2.webp",
+    "url": "/products/kofta-cholovicha-flisova-temno-synia-fm/"
+  },
+  {
+    "slug": "kofta-cholovicha-flisova-chorna-z-bordovym",
+    "sku": "2548 бор",
+    "name": "Кофта чоловіча флісова чорна з бордовим",
+    "short": "Манжети та пояс на тонкій резинці • Якісна приємна тканина",
+    "price": 1330,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-5424120-1.webp",
+    "image2": "/assets/img/w-5424120-2.webp",
+    "url": "/products/kofta-cholovicha-flisova-chorna-z-bordovym/"
+  },
+  {
+    "slug": "kofta-cholovicha-flisova-temno-synia-z-synim",
+    "sku": "2548 син",
+    "name": "Кофта чоловіча флісова темно-синя з синім",
+    "short": "Манжети та пояс на тонкій резинці • Якісна приємна тканина",
+    "price": 1330,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-5424117-1.webp",
+    "image2": "/assets/img/w-5424117-2.webp",
+    "url": "/products/kofta-cholovicha-flisova-temno-synia-z-synim/"
+  },
+  {
+    "slug": "kofta-cholovicha-flisova-z-kysheneiu-na-hrudiakh-khaki",
+    "sku": "2547 хак",
+    "name": "Кофта чоловіча флісова з кишенею на грудях хакі",
+    "short": "Манжети та пояс на тонкій резинці • Якісна приємна тканина",
+    "price": 1330,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-5424115-1.webp",
+    "image2": "/assets/img/w-5424115-2.webp",
+    "url": "/products/kofta-cholovicha-flisova-z-kysheneiu-na-hrudiakh-khaki/"
+  },
+  {
+    "slug": "chornyi-uteplenyi-cholovichyi-khudi-na-flisi",
+    "sku": "2467",
+    "name": "Чорний утеплений чоловічий худі на флісі",
+    "short": "Тринитка на флісі, кишеня кенгуру • Тепла флісова сторона",
+    "price": 1150,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-4876265-1.webp",
+    "image2": "/assets/img/w-4876265-2.webp",
+    "url": "/products/chornyi-uteplenyi-cholovichyi-khudi-na-flisi/"
+  },
+  {
+    "slug": "cholovicha-bila-kofta-na-flisi-legend",
+    "sku": "2464 біл",
+    "name": "Чоловіча біла кофта на флісі \"Legend\"",
+    "short": "Манжети та пояс якісні резинки • Тепло й комфорт",
+    "price": 1350,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "S",
+      "M",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-4857030-1.webp",
+    "image2": "/assets/img/w-4857030-2.webp",
+    "url": "/products/cholovicha-bila-kofta-na-flisi-legend/"
+  },
+  {
+    "slug": "cholovichyi-khudi-na-flisi-lost-minds-bilyi",
+    "sku": "2453 біл",
+    "name": "Чоловічий худі на флісі \"Lost Minds\" білий",
+    "short": "Манжети та пояс якісні резинки • Тепла флісова сторона",
+    "price": 1400,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "M",
+      "L",
+      "2XL"
+    ],
+    "image": "/assets/img/w-4811784-1.webp",
+    "image2": "/assets/img/w-4811784-2.webp",
+    "url": "/products/cholovichyi-khudi-na-flisi-lost-minds-bilyi/"
+  },
+  {
+    "slug": "cholovichyi-khudi-na-flisi-lost-minds-chornyi",
+    "sku": "2453 чор",
+    "name": "Чоловічий худі на флісі \"Lost Minds\" чорний",
+    "short": "Манжети та пояс якісні резинки • Тепла флісова сторона",
+    "price": 1400,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "M",
+      "XL"
+    ],
+    "image": "/assets/img/w-4811783-1.webp",
+    "image2": "/assets/img/w-4811783-2.webp",
+    "url": "/products/cholovichyi-khudi-na-flisi-lost-minds-chornyi/"
+  },
+  {
+    "slug": "uteplena-cholovicha-chorna-tolstovka-khudi",
+    "sku": "2110",
+    "name": "Утеплена чоловіча чорна толстовка худі",
+    "short": "Тринитка на флісі, кишеня кенгуру • Тепла флісова сторона",
+    "price": 1250,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "XL"
+    ],
+    "image": "/assets/img/w-293910-1.webp",
+    "image2": "/assets/img/w-293910-2.webp",
+    "url": "/products/uteplena-cholovicha-chorna-tolstovka-khudi/"
+  },
+  {
+    "slug": "cholovichyi-holf-viazka-synii",
+    "sku": "2598 син",
+    "name": "Чоловічий гольф вязка синій",
+    "short": "Манжети та пояс на резинці • Комір хомут",
+    "price": 1250,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-5646278-1.webp",
+    "image2": "/assets/img/w-5646278-2.webp",
+    "url": "/products/cholovichyi-holf-viazka-synii/"
+  },
+  {
+    "slug": "cholovichyi-holf-viazka-blakytnyi",
+    "sku": "2598 блак",
+    "name": "Чоловічий гольф вязка блакитний",
+    "short": "Манжети та пояс на резинці • Комір хомут",
+    "price": 1250,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-5629020-1.webp",
+    "image2": "/assets/img/w-5629020-2.webp",
+    "url": "/products/cholovichyi-holf-viazka-blakytnyi/"
+  },
+  {
+    "slug": "cholovichyi-holf-viazka-molochnyi",
+    "sku": "2598 мол",
+    "name": "Чоловічий гольф вязка молочний",
+    "short": "Манжети та пояс на резинці • Комір хомут",
+    "price": 1250,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-5629018-1.webp",
+    "image2": "/assets/img/w-5629018-2.webp",
+    "url": "/products/cholovichyi-holf-viazka-molochnyi/"
+  },
+  {
+    "slug": "cholovichyi-holf-viazka-bezhevyi",
+    "sku": "2598 беж",
+    "name": "Чоловічий гольф вязка бежевий",
+    "short": "Манжети та пояс на резинці • Комір хомут",
+    "price": 1250,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-5629017-1.webp",
+    "image2": "/assets/img/w-5629017-2.webp",
+    "url": "/products/cholovichyi-holf-viazka-bezhevyi/"
+  },
+  {
+    "slug": "cholovichyi-holf-viazka-chornyi",
+    "sku": "2598 чор",
+    "name": "Чоловічий гольф вязка чорний",
+    "short": "Манжети та пояс на резинці • Комір хомут",
+    "price": 1250,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-5629014-1.webp",
+    "image2": "/assets/img/w-5629014-2.webp",
+    "url": "/products/cholovichyi-holf-viazka-chornyi/"
+  },
+  {
+    "slug": "cholovichyi-holf-vovna-siryi",
+    "sku": "2584 сір",
+    "name": "Чоловічий гольф вовна сірий",
+    "short": "Манжети та пояс на резинці • Комір хомут",
+    "price": 1200,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-5629021-1.webp",
+    "image2": "/assets/img/w-5629021-2.webp",
+    "url": "/products/cholovichyi-holf-vovna-siryi/"
+  },
+  {
+    "slug": "cholovichyi-holf-vovna-mokko",
+    "sku": "2584 мок",
+    "name": "Чоловічий гольф вовна мокко",
+    "short": "Манжети та пояс на резинці • Комір хомут",
+    "price": 1200,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-5629022-1.webp",
+    "image2": "/assets/img/w-5629022-2.webp",
+    "url": "/products/cholovichyi-holf-vovna-mokko/"
+  },
+  {
+    "slug": "cholovichyi-holf-vovna-synii",
+    "sku": "2584 син",
+    "name": "Чоловічий гольф вовна синій",
+    "short": "Манжети та пояс на резинці • Комір хомут",
+    "price": 1200,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-5561179-1.webp",
+    "image2": "/assets/img/w-5561179-2.webp",
+    "url": "/products/cholovichyi-holf-vovna-synii/"
+  },
+  {
+    "slug": "cholovichyi-holf-vovna-chornyi",
+    "sku": "2584 чор",
+    "name": "Чоловічий гольф вовна чорний",
+    "short": "Манжети та пояс на резинці • Комір хомут",
+    "price": 1200,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-5561178-1.webp",
+    "image2": "/assets/img/w-5561178-2.webp",
+    "url": "/products/cholovichyi-holf-vovna-chornyi/"
+  },
+  {
+    "slug": "cholovichyi-holf-vovna-temno-synii",
+    "sku": "2584 тсин",
+    "name": "Чоловічий гольф вовна темно-синій",
+    "short": "Манжети та пояс на резинці • Комір хомут",
+    "price": 1200,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-5561177-1.webp",
+    "image2": "/assets/img/w-5561177-2.webp",
+    "url": "/products/cholovichyi-holf-vovna-temno-synii/"
+  },
+  {
+    "slug": "cholovichyi-holf-vovna-hrafit",
+    "sku": "2584 грф",
+    "name": "Чоловічий гольф вовна графіт",
+    "short": "Манжети та пояс на резинці • Комір хомут",
+    "price": 1200,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "M",
+      "2XL"
+    ],
+    "image": "/assets/img/w-5561176-1.webp",
+    "image2": "/assets/img/w-5561176-2.webp",
+    "url": "/products/cholovichyi-holf-vovna-hrafit/"
+  },
+  {
+    "slug": "cholovichyi-svetr-holf-komir-pid-horlo-svitlo-korychnevyi",
+    "sku": "2583 кор",
+    "name": "Чоловічий светр гольф комір під горло світло-коричневий",
+    "short": "Манжети та пояс на резинці • Комір під горло",
+    "price": 1200,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "M"
+    ],
+    "image": "/assets/img/w-5561175-1.webp",
+    "image2": "/assets/img/w-5561175-2.webp",
+    "url": "/products/cholovichyi-svetr-holf-komir-pid-horlo-svitlo-korychnevyi/"
+  },
+  {
+    "slug": "bilyi-cholovichyi-svetr-slim-fit",
+    "sku": "2475 біл",
+    "name": "Білий чоловічий светр Slim fit",
+    "short": "50% акрил • Тепло й комфорт",
+    "price": 1300,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-4983052-1.webp",
+    "image2": "/assets/img/w-4983052-2.webp",
+    "url": "/products/bilyi-cholovichyi-svetr-slim-fit/"
+  },
+  {
+    "slug": "siryi-cholovichyi-svetr-slim-fit",
+    "sku": "2475 сір",
+    "name": "Сірий чоловічий светр Slim fit",
+    "short": "50% акрил • Тепло й комфорт",
+    "price": 1300,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "2XL"
+    ],
+    "image": "/assets/img/w-4983046-1.webp",
+    "image2": "/assets/img/w-4983046-2.webp",
+    "url": "/products/siryi-cholovichyi-svetr-slim-fit/"
+  },
+  {
+    "slug": "chornyi-cholovichyi-svetr-slim-fit",
+    "sku": "2475 чор",
+    "name": "Чорний чоловічий светр Slim fit",
+    "short": "50% акрил • Тепло й комфорт",
+    "price": 1300,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "2XL"
+    ],
+    "image": "/assets/img/w-4982825-1.webp",
+    "image2": "/assets/img/w-4982825-2.webp",
+    "url": "/products/chornyi-cholovichyi-svetr-slim-fit/"
+  },
+  {
+    "slug": "cholovichyi-chornyi-svetr",
+    "sku": "2443",
+    "name": "Чоловічий чорний светр",
+    "short": "Тепло й комфорт • Якісне пошиття",
+    "price": 1300,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "knit",
+    "sizes": [
+      "3XL"
+    ],
+    "image": "/assets/img/w-4780142-1.webp",
+    "image2": "/assets/img/w-4780142-2.webp",
+    "url": "/products/cholovichyi-chornyi-svetr/"
+  },
+  {
+    "slug": "blakytnyi-cholovichyi-svetr-fine-mesh",
+    "sku": "2283 блак",
+    "name": "Блакитний чоловічий светр \"fine mesh\"",
+    "short": "30% акрил • Тепло й комфорт",
+    "price": 1250,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "M"
+    ],
+    "image": "/assets/img/w-3839250-1.webp",
+    "image2": "/assets/img/w-3839250-2.webp",
+    "url": "/products/blakytnyi-cholovichyi-svetr-fine-mesh/"
+  },
+  {
+    "slug": "cholovichyi-uteplenyi-zhylet-zelenyi-batal",
+    "sku": "2431 зел",
+    "name": "Чоловічий утеплений жилет зелений БАТАЛ",
+    "short": "Кишені на застібках • Капюшон - знімний",
+    "price": 1450,
+    "oldPrice": null,
+    "badge": "📏 Великі розміри",
+    "cat": "vests",
+    "sizes": [
+      "64",
+      "66",
+      "68",
+      "70",
+      "72"
+    ],
+    "image": "/assets/img/w-5585264-1.webp",
+    "image2": "/assets/img/w-5585264-2.webp",
+    "url": "/products/cholovichyi-uteplenyi-zhylet-zelenyi-batal/"
+  },
+  {
+    "slug": "cholovichyi-uteplenyi-zhylet-siryi-batal",
+    "sku": "2431 сір",
+    "name": "Чоловічий утеплений жилет сірий БАТАЛ",
+    "short": "Кишені на застібках • Капюшон - знімний",
+    "price": 1450,
+    "oldPrice": null,
+    "badge": "📏 Великі розміри",
+    "cat": "vests",
+    "sizes": [
+      "64",
+      "66",
+      "68",
+      "70",
+      "72"
+    ],
+    "image": "/assets/img/w-5585263-1.webp",
+    "image2": "/assets/img/w-5585263-2.webp",
+    "url": "/products/cholovichyi-uteplenyi-zhylet-siryi-batal/"
+  },
+  {
+    "slug": "cholovichyi-uteplenyi-zhylet-chornyi-kyshenia-na-hrudiakh-batal",
+    "sku": "2559 чор",
+    "name": "Чоловічий утеплений жилет чорний кишеня на грудях БАТАЛ",
+    "short": "Бічні кишені на застібках + кишеня на грудях • Дві внутрішніх кишені",
+    "price": 1400,
+    "oldPrice": null,
+    "badge": "📏 Великі розміри",
+    "cat": "vests",
+    "sizes": [
+      "8XL",
+      "9XL",
+      "10XL",
+      "11XL"
+    ],
+    "image": "/assets/img/w-5442866-1.webp",
+    "image2": "/assets/img/w-5442866-2.webp",
+    "url": "/products/cholovichyi-uteplenyi-zhylet-chornyi-kyshenia-na-hrudiakh-batal/"
+  },
+  {
+    "slug": "synia-zhyletka-znimnyi-kapiushon",
+    "sku": "2524 син",
+    "name": "Синя жилетка знімний капюшон",
+    "short": "Дві бічні кишені на застібках + дві внутрішні • Капюшон - знімний",
+    "price": 1250,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "image": "/assets/img/w-5268725-1.webp",
+    "image2": "/assets/img/w-5268725-2.webp",
+    "url": "/products/synia-zhyletka-znimnyi-kapiushon/"
+  },
+  {
+    "slug": "sira-zhyletka-znimnyi-kapiushon",
+    "sku": "2524 сір",
+    "name": "Сіра жилетка знімний капюшон",
+    "short": "Дві бічні кишені на застібках + дві внутрішні • Капюшон - знімний",
+    "price": 1250,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "image": "/assets/img/w-5268723-1.webp",
+    "image2": "/assets/img/w-5268723-2.webp",
+    "url": "/products/sira-zhyletka-znimnyi-kapiushon/"
+  },
+  {
+    "slug": "synia-cholovicha-uteplena-zhyletka-wp-znimnyi-kapiushon",
+    "sku": "2486 син",
+    "name": "Синя чоловіча утеплена жилетка \"WP\" , знімний капюшон",
+    "short": "Кишені на застібках • Капюшон - знімний",
+    "price": 1150,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "3XL"
+    ],
+    "image": "/assets/img/w-5177382-1.webp",
+    "image2": "/assets/img/w-5177382-2.webp",
+    "url": "/products/synia-cholovicha-uteplena-zhyletka-wp-znimnyi-kapiushon/"
+  },
+  {
+    "slug": "chorna-cholovicha-uteplena-zhyletka-wp-znimnyi-kapiushon",
+    "sku": "2486 чор",
+    "name": "Чорна чоловіча утеплена жилетка \"WP\" , знімний капюшон",
+    "short": "Кишені на застібках • Капюшон - знімний",
+    "price": 1150,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-5177381-1.webp",
+    "image2": "/assets/img/w-5177381-2.webp",
+    "url": "/products/chorna-cholovicha-uteplena-zhyletka-wp-znimnyi-kapiushon/"
+  },
+  {
+    "slug": "cholovicha-zelena-zhyletka-r-q",
+    "sku": "2474 зел",
+    "name": "Чоловіча зелена жилетка R&Q",
+    "short": "Кишені на застібках, дві внутрішні кишені • Якісні зручні манжети",
+    "price": 1080,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "M",
+      "L",
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-5011575-1.webp",
+    "image2": "/assets/img/w-5011575-2.webp",
+    "url": "/products/cholovicha-zelena-zhyletka-r-q/"
+  },
+  {
+    "slug": "cholovicha-synia-zhyletka-r-q",
+    "sku": "2474 син",
+    "name": "Чоловіча синя жилетка R&Q",
+    "short": "Кишені на застібках, дві внутрішні кишені • Якісні зручні манжети",
+    "price": 1080,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-5011574-1.webp",
+    "image2": "/assets/img/w-5011574-2.webp",
+    "url": "/products/cholovicha-synia-zhyletka-r-q/"
+  },
+  {
+    "slug": "khaki-cholovicha-zhyletka-uteplena",
+    "sku": "2314 хак",
+    "name": "Хакі чоловіча жилетка утеплена",
+    "short": "Дві бічні кишені на застібках + дві внутрішні • Капюшон - знімний",
+    "price": 1050,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "3XL"
+    ],
+    "image": "/assets/img/w-4815918-1.webp",
+    "image2": null,
+    "url": "/products/khaki-cholovicha-zhyletka-uteplena/"
+  },
+  {
+    "slug": "chorna-cholovicha-zhyletka-uteplena",
+    "sku": "2314 чор",
+    "name": "Чорна чоловіча жилетка утеплена",
+    "short": "Дві бічні кишені на застібках + дві внутрішні • Капюшон - знімний",
+    "price": 1050,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-4142341-1.webp",
+    "image2": "/assets/img/w-4142341-2.webp",
+    "url": "/products/chorna-cholovicha-zhyletka-uteplena/"
+  },
+  {
+    "slug": "cholovichyi-uteplenyi-zhylet-chornyi-batal",
+    "sku": "2208 чор",
+    "name": "Чоловічий утеплений жилет чорний БАТАЛ",
+    "short": "Кишені на застібках • Капюшон - знімний",
+    "price": 1300,
+    "oldPrice": null,
+    "badge": "📏 Великі розміри",
+    "cat": "vests",
+    "sizes": [
+      "58"
+    ],
+    "image": "/assets/img/w-2003853-1.webp",
+    "image2": "/assets/img/w-2003853-2.webp",
+    "url": "/products/cholovichyi-uteplenyi-zhylet-chornyi-batal/"
+  },
+  {
+    "slug": "cholovichyi-uteplenyi-zhylet-synii-batal",
+    "sku": "2208 син",
+    "name": "Чоловічий утеплений жилет синій БАТАЛ",
+    "short": "Кишені на застібках • Капюшон - знімний",
+    "price": 1300,
+    "oldPrice": null,
+    "badge": "📏 Великі розміри",
+    "cat": "vests",
+    "sizes": [
+      "56",
+      "58"
+    ],
+    "image": "/assets/img/w-2003854-1.webp",
+    "image2": "/assets/img/w-2003854-2.webp",
+    "url": "/products/cholovichyi-uteplenyi-zhylet-synii-batal/"
+  },
+  {
+    "slug": "shapka-cholovicha-beanies-temno-zelena",
+    "sku": "5061 тзел",
+    "name": "Шапка чоловіча Beanies темно-зелена",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 780,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5573866-1.webp",
+    "image2": "/assets/img/w-5573866-2.webp",
+    "url": "/products/shapka-cholovicha-beanies-temno-zelena/"
+  },
+  {
+    "slug": "shapka-cholovicha-beanies-zelena",
+    "sku": "5061 зел",
+    "name": "Шапка чоловіча Beanies зелена",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 780,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5573865-1.webp",
+    "image2": "/assets/img/w-5573865-2.webp",
+    "url": "/products/shapka-cholovicha-beanies-zelena/"
+  },
+  {
+    "slug": "shapka-cholovicha-beanies-temno-synia",
+    "sku": "5061 тс",
+    "name": "Шапка чоловіча Beanies темно-синя",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 780,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5573863-1.webp",
+    "image2": "/assets/img/w-5573863-2.webp",
+    "url": "/products/shapka-cholovicha-beanies-temno-synia/"
+  },
+  {
+    "slug": "shapka-cholovicha-beanies-melanzh",
+    "sku": "5061 мел",
+    "name": "Шапка чоловіча Beanies меланж",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 780,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5573862-1.webp",
+    "image2": "/assets/img/w-5573862-2.webp",
+    "url": "/products/shapka-cholovicha-beanies-melanzh/"
+  },
+  {
+    "slug": "shapka-cholovicha-beanies-svitlo-sira",
+    "sku": "5061 сір",
+    "name": "Шапка чоловіча Beanies світло-сіра",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 780,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5573861-1.webp",
+    "image2": "/assets/img/w-5573861-2.webp",
+    "url": "/products/shapka-cholovicha-beanies-svitlo-sira/"
+  },
+  {
+    "slug": "shapka-cholovicha-beanies-indiho",
+    "sku": "5061 інд",
+    "name": "Шапка чоловіча Beanies індіго",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 780,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5573858-1.webp",
+    "image2": "/assets/img/w-5573858-2.webp",
+    "url": "/products/shapka-cholovicha-beanies-indiho/"
+  },
+  {
+    "slug": "shapka-cholovicha-beanies-rozheva",
+    "sku": "5061 рож",
+    "name": "Шапка чоловіча Beanies рожева",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 780,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5573857-1.webp",
+    "image2": "/assets/img/w-5573857-2.webp",
+    "url": "/products/shapka-cholovicha-beanies-rozheva/"
+  },
+  {
+    "slug": "shapka-cholovicha-beanies-chorna",
+    "sku": "5061 чор",
+    "name": "Шапка чоловіча Beanies чорна",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 780,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5561260-1.webp",
+    "image2": "/assets/img/w-5561260-2.webp",
+    "url": "/products/shapka-cholovicha-beanies-chorna/"
+  },
+  {
+    "slug": "shapka-cholovicha-indiho",
+    "sku": "5035 інд",
+    "name": "Шапка чоловіча індіго",
+    "short": "Бавовна + вовна + еластан • Тепло в холод",
+    "price": 660,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "acc",
+    "sizes": [
+      "56–58"
+    ],
+    "image": "/assets/img/w-5468504-1.webp",
+    "image2": "/assets/img/w-5468504-2.webp",
+    "url": "/products/shapka-cholovicha-indiho/"
+  },
+  {
+    "slug": "shapka-cholovicha-baklazhan",
+    "sku": "5035 бк",
+    "name": "Шапка чоловіча баклажан",
+    "short": "Бавовна + вовна + еластан • Шапка чоловіча докер щільна вязка",
+    "price": 660,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "acc",
+    "sizes": [
+      "56–58"
+    ],
+    "image": "/assets/img/w-5468501-1.webp",
+    "image2": "/assets/img/w-5468501-2.webp",
+    "url": "/products/shapka-cholovicha-baklazhan/"
+  },
+  {
+    "slug": "shapka-cholovicha",
+    "sku": "5039",
+    "name": "Шапка чоловіча",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 620,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "56–58"
+    ],
+    "image": "/assets/img/w-4782882-1.webp",
+    "image2": "/assets/img/w-4782882-2.webp",
+    "url": "/products/shapka-cholovicha/"
+  },
+  {
+    "slug": "shapka-cholovicha-zelena",
+    "sku": "5035 зел",
+    "name": "Шапка чоловіча зелена",
+    "short": "Бавовна + вовна + еластан • Шапка чоловіча докер щільна вязка",
+    "price": 660,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "acc",
+    "sizes": [
+      "56–58"
+    ],
+    "image": "/assets/img/w-4782872-1.webp",
+    "image2": "/assets/img/w-4782872-2.webp",
+    "url": "/products/shapka-cholovicha-zelena/"
+  },
+  {
+    "slug": "shapka-cholovicha-bezheva",
+    "sku": "5035 беж",
+    "name": "Шапка чоловіча бежева",
+    "short": "Бавовна + вовна + еластан • Тепло в холод",
+    "price": 660,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "acc",
+    "sizes": [
+      "56–58"
+    ],
+    "image": "/assets/img/w-4782870-1.webp",
+    "image2": "/assets/img/w-4782870-2.webp",
+    "url": "/products/shapka-cholovicha-bezheva/"
+  },
+  {
+    "slug": "zhinocha-uteplena-kurtka-podovzhena-chorna",
+    "sku": "6028 чор",
+    "name": "Жіноча утеплена куртка подовжена чорна",
+    "short": "Застібається на блискавку • Бічні кишені + обманки",
+    "price": 2000,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-5563088-1.webp",
+    "image2": "/assets/img/w-5563088-2.webp",
+    "url": "/products/zhinocha-uteplena-kurtka-podovzhena-chorna/"
+  },
+  {
+    "slug": "zhinocha-uteplena-kurtka-rozheva-korotka",
+    "sku": "6027 рож",
+    "name": "Жіноча утеплена куртка рожева коротка",
+    "short": "Застібається на блискавку • Пояс - шнурок утяжка",
+    "price": 1900,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-5582634-1.webp",
+    "image2": "/assets/img/w-5582634-2.webp",
+    "url": "/products/zhinocha-uteplena-kurtka-rozheva-korotka/"
+  },
+  {
+    "slug": "zhinocha-uteplena-kurtka-svitlo-sira-korotka",
+    "sku": "6027 сір",
+    "name": "Жіноча утеплена куртка світло-сіра коротка",
+    "short": "Застібається на блискавку • Пояс - шнурок утяжка",
+    "price": 1900,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-5563086-1.webp",
+    "image2": "/assets/img/w-5563086-2.webp",
+    "url": "/products/zhinocha-uteplena-kurtka-svitlo-sira-korotka/"
+  },
+  {
+    "slug": "zhinocha-uteplena-kurtka-chorna-na-pukhu",
+    "sku": "6025 чор",
+    "name": "Жіноча утеплена куртка чорна , на пуху",
+    "short": "Застібається на блискавку + вітрозахисна планка на кнопках • Пояс - шнурок утяжка",
+    "price": 2500,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-5508388-1.webp",
+    "image2": "/assets/img/w-5508388-2.webp",
+    "url": "/products/zhinocha-uteplena-kurtka-chorna-na-pukhu/"
+  },
+  {
+    "slug": "zhinocha-kurtka-kosukha-chorna",
+    "sku": "6018 чор",
+    "name": "Жіноча куртка косуха чорна",
+    "short": "Підкладка м'яка приємна тканина • Кишені на застібках, дві внутрішніх кишені",
+    "price": 1300,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-5243038-1.webp",
+    "image2": null,
+    "url": "/products/zhinocha-kurtka-kosukha-chorna/"
+  },
+  {
+    "slug": "zhinocha-kurtka-kosukha-hrafit",
+    "sku": "6018 графіт",
+    "name": "Жіноча куртка косуха графіт",
+    "short": "Підкладка м'яка приємна тканина • Кишені на застібках, дві внутрішніх кишені",
+    "price": 1270,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-5243036-1.webp",
+    "image2": "/assets/img/w-5243036-2.webp",
+    "url": "/products/zhinocha-kurtka-kosukha-hrafit/"
+  },
+  {
+    "slug": "uteplena-zhinocha-chorna-kurtka-korotka-z-kapiushonom",
+    "sku": "6003",
+    "name": "Утеплена жіноча чорна куртка коротка з капюшоном",
+    "short": "Комір - капюшон • Рукава з манжетами ( резинка )",
+    "price": 1850,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "L",
+      "2XL"
+    ],
+    "image": "/assets/img/w-4443535-1.webp",
+    "image2": "/assets/img/w-4443535-2.webp",
+    "url": "/products/uteplena-zhinocha-chorna-kurtka-korotka-z-kapiushonom/"
+  },
+  {
+    "slug": "uteplena-zhinocha-kurtka-demisezon-chorna-poias-rezynka",
+    "sku": "6002 чор",
+    "name": "Утеплена жіноча куртка демісезон чорна пояс резинка",
+    "short": "Комір - капюшон • Рукава з манжетами ( резинка )",
+    "price": 1800,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "XL"
+    ],
+    "image": "/assets/img/w-4443531-1.webp",
+    "image2": "/assets/img/w-4443531-2.webp",
+    "url": "/products/uteplena-zhinocha-kurtka-demisezon-chorna-poias-rezynka/"
+  },
+  {
+    "slug": "uteplena-zhinocha-kurtka-demisezon-svitlo-lavandova",
+    "sku": "6001 лав",
+    "name": "Утеплена жіноча куртка демісезон світло-лавандова",
+    "short": "Одна внутрішня кишеня • Комір стійка а зовні комір - капюшон",
+    "price": 1700,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "L",
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-4443530-1.webp",
+    "image2": "/assets/img/w-4443530-2.webp",
+    "url": "/products/uteplena-zhinocha-kurtka-demisezon-svitlo-lavandova/"
+  },
+  {
+    "slug": "zhinochyi-uteplenyi-kostium-taen-moko",
+    "sku": "6030 мок",
+    "name": "Жіночий утеплений костюм Taen моко",
+    "short": "Напис - вишивка • Штани на манжеті",
+    "price": 2600,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-5508380-1.webp",
+    "image2": "/assets/img/w-5508380-2.webp",
+    "url": "/products/zhinochyi-uteplenyi-kostium-taen-moko/"
+  },
+  {
+    "slug": "zhinochyi-holf-melanzh-teplyi",
+    "sku": "6026 мел",
+    "name": "Жіночий гольф меланж теплий",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 980,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "women",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5582656-1.webp",
+    "image2": "/assets/img/w-5582656-2.webp",
+    "url": "/products/zhinochyi-holf-melanzh-teplyi/"
+  },
+  {
+    "slug": "zhinochyi-holf-indiho-teplyi",
+    "sku": "6026 інд",
+    "name": "Жіночий гольф індіго теплий",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 980,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "women",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5582654-1.webp",
+    "image2": "/assets/img/w-5582654-2.webp",
+    "url": "/products/zhinochyi-holf-indiho-teplyi/"
+  },
+  {
+    "slug": "zhinochyi-holf-madzhenta-teplyi",
+    "sku": "6026 мад",
+    "name": "Жіночий гольф маджента теплий",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 980,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "women",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5582644-1.webp",
+    "image2": "/assets/img/w-5582644-2.webp",
+    "url": "/products/zhinochyi-holf-madzhenta-teplyi/"
+  },
+  {
+    "slug": "zhinochyi-holf-rozhevyi-teplyi",
+    "sku": "6026 рож",
+    "name": "Жіночий гольф рожевий теплий",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 980,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "women",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5582642-1.webp",
+    "image2": "/assets/img/w-5582642-2.webp",
+    "url": "/products/zhinochyi-holf-rozhevyi-teplyi/"
+  },
+  {
+    "slug": "zhinochyi-holf-fioletovyi-teplyi",
+    "sku": "6026 фіол",
+    "name": "Жіночий гольф фіолетовий теплий",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 980,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "women",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5582641-1.webp",
+    "image2": "/assets/img/w-5582641-2.webp",
+    "url": "/products/zhinochyi-holf-fioletovyi-teplyi/"
+  },
+  {
+    "slug": "zhinochyi-holf-bezhevyi-teplyi",
+    "sku": "6026 беж",
+    "name": "Жіночий гольф бежевий теплий",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 980,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "women",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5582638-1.webp",
+    "image2": "/assets/img/w-5582638-2.webp",
+    "url": "/products/zhinochyi-holf-bezhevyi-teplyi/"
+  },
+  {
+    "slug": "zhinochyi-holf-svitlo-siryi-teplyi",
+    "sku": "6026 ссір",
+    "name": "Жіночий гольф світло-сірий теплий",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 980,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "women",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5582637-1.webp",
+    "image2": "/assets/img/w-5582637-2.webp",
+    "url": "/products/zhinochyi-holf-svitlo-siryi-teplyi/"
+  },
+  {
+    "slug": "zhinochyi-holf-siryi-teplyi",
+    "sku": "6026 сір",
+    "name": "Жіночий гольф сірий теплий",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 980,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "women",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5582636-1.webp",
+    "image2": "/assets/img/w-5582636-2.webp",
+    "url": "/products/zhinochyi-holf-siryi-teplyi/"
+  },
+  {
+    "slug": "zhinochyi-holf-zelenyi-teplyi",
+    "sku": "6026 зел",
+    "name": "Жіночий гольф зелений теплий",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 980,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "women",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5561937-1.webp",
+    "image2": "/assets/img/w-5561937-2.webp",
+    "url": "/products/zhinochyi-holf-zelenyi-teplyi/"
+  },
+  {
+    "slug": "zhinochyi-holf-chervonyi-teplyi",
+    "sku": "6026 чер",
+    "name": "Жіночий гольф червоний теплий",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 980,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "women",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5561936-1.webp",
+    "image2": "/assets/img/w-5561936-2.webp",
+    "url": "/products/zhinochyi-holf-chervonyi-teplyi/"
+  },
+  {
+    "slug": "zhinocha-uteplena-kofta-khudi-chorna-ynt",
+    "sku": "6013 беж",
+    "name": "Жіноча утеплена кофта худі чорна YNT (арт. 6013 беж)",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 1230,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-4940921-1.webp",
+    "image2": "/assets/img/w-4940921-2.webp",
+    "url": "/products/zhinocha-uteplena-kofta-khudi-chorna-ynt/"
+  },
+  {
+    "slug": "zhinocha-uteplena-kofta-khudi-chorna-ynt-6013-chor",
+    "sku": "6013 чор",
+    "name": "Жіноча утеплена кофта худі чорна YNT (арт. 6013 чор)",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 1230,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-4940920-1.webp",
+    "image2": "/assets/img/w-4940920-2.webp",
+    "url": "/products/zhinocha-uteplena-kofta-khudi-chorna-ynt-6013-chor/"
+  },
+  {
+    "slug": "zhinocha-uteplena-kofta-khudi-bila-ynt",
+    "sku": "6013 біл2",
+    "name": "Жіноча утеплена кофта худі біла YNT (арт. 6013 біл2)",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 1230,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-4940913-1.webp",
+    "image2": "/assets/img/w-4940913-2.webp",
+    "url": "/products/zhinocha-uteplena-kofta-khudi-bila-ynt/"
+  },
+  {
+    "slug": "zhinocha-uteplena-kofta-khudi-bila-ynt-6013-bil",
+    "sku": "6013 біл",
+    "name": "Жіноча утеплена кофта худі біла YNT (арт. 6013 біл)",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 1230,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-4940908-1.webp",
+    "image2": "/assets/img/w-4940908-2.webp",
+    "url": "/products/zhinocha-uteplena-kofta-khudi-bila-ynt-6013-bil/"
+  },
+  {
+    "slug": "zhinocha-uteplena-kofta-khudi-bezheva",
+    "sku": "6012 беж",
+    "name": "Жіноча утеплена кофта худі бежева",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 1230,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-4940906-1.webp",
+    "image2": "/assets/img/w-4940906-2.webp",
+    "url": "/products/zhinocha-uteplena-kofta-khudi-bezheva/"
+  },
+  {
+    "slug": "zhinocha-uteplena-kofta-khudi-chorna",
+    "sku": "6012 чор",
+    "name": "Жіноча утеплена кофта худі чорна",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 1230,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-4940897-1.webp",
+    "image2": "/assets/img/w-4940897-2.webp",
+    "url": "/products/zhinocha-uteplena-kofta-khudi-chorna/"
+  },
+  {
+    "slug": "zhinocha-bila-uteplena-zhyletka-bez-kapiushona",
+    "sku": "6015 біл",
+    "name": "Жіноча біла утеплена жилетка без капюшона",
+    "short": "Дві бічні кишені • Комір - стійка",
+    "price": 1380,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "42",
+      "44",
+      "46",
+      "48",
+      "50"
+    ],
+    "image": "/assets/img/w-5179417-1.webp",
+    "image2": "/assets/img/w-5179417-2.webp",
+    "url": "/products/zhinocha-bila-uteplena-zhyletka-bez-kapiushona/"
+  },
+  {
+    "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-siri",
+    "sku": "6029 сір",
+    "name": "Жіночі рукавички мітенки „котячі лапки“ сірі",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 780,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5661487-1.webp",
+    "image2": "/assets/img/w-5661487-2.webp",
+    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-siri/"
+  },
+  {
+    "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-temno-siri",
+    "sku": "6029 тс",
+    "name": "Жіночі рукавички мітенки „котячі лапки“ темно-сірі",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 780,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5661484-1.webp",
+    "image2": "/assets/img/w-5661484-2.webp",
+    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-temno-siri/"
+  },
+  {
+    "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-rozhevi",
+    "sku": "6029 рож",
+    "name": "Жіночі рукавички мітенки „котячі лапки“ рожеві",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 780,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5661483-1.webp",
+    "image2": "/assets/img/w-5661483-2.webp",
+    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-rozhevi/"
+  },
+  {
+    "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-bili",
+    "sku": "6029 білі",
+    "name": "Жіночі рукавички мітенки „котячі лапки“ білі",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 780,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5661482-1.webp",
+    "image2": "/assets/img/w-5661482-2.webp",
+    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-bili/"
+  },
+  {
+    "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-molochni",
+    "sku": "6029 мол",
+    "name": "Жіночі рукавички мітенки „котячі лапки“ молочні",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 780,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5661480-1.webp",
+    "image2": "/assets/img/w-5661480-2.webp",
+    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-molochni/"
+  },
+  {
+    "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-chorni",
+    "sku": "6029 чор",
+    "name": "Жіночі рукавички мітенки „котячі лапки“ чорні",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 780,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5661479-1.webp",
+    "image2": "/assets/img/w-5661479-2.webp",
+    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-chorni/"
+  },
+  {
+    "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-korychnevi",
+    "sku": "6029 кор",
+    "name": "Жіночі рукавички мітенки „котячі лапки“ коричневі",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 780,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5661478-1.webp",
+    "image2": "/assets/img/w-5661478-2.webp",
+    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-korychnevi/"
+  },
+  {
+    "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-svitlo-korychnevi",
+    "sku": "6029 скор",
+    "name": "Жіночі рукавички мітенки „котячі лапки“ світло-коричневі",
+    "short": "Тепло в холод • Мʼякий матеріал",
+    "price": 780,
+    "oldPrice": null,
+    "badge": "🧶 Тепла",
+    "cat": "acc",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5661477-1.webp",
+    "image2": "/assets/img/w-5661477-2.webp",
+    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-svitlo-korychnevi/"
+  },
+  {
+    "slug": "zhinochi-utepleni-dzhynsy-siri-poias-rezynka",
+    "sku": "6010 сір",
+    "name": "Жіночі утеплені джинси сірі пояс резинка",
+    "short": "Пояс - резинка + шнурок • Утеплена модель",
+    "price": 1500,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "32",
+      "33",
+      "36",
+      "38"
+    ],
+    "image": "/assets/img/w-4815914-1.webp",
+    "image2": null,
+    "url": "/products/zhinochi-utepleni-dzhynsy-siri-poias-rezynka/"
+  },
+  {
+    "slug": "zhinochi-utepleni-dzhynsy-syni-dcl",
+    "sku": "6008 син",
+    "name": "Жіночі утеплені джинси сині DCL",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 1550,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "25",
+      "26",
+      "27",
+      "28",
+      "30"
+    ],
+    "image": "/assets/img/w-4815913-1.webp",
+    "image2": "/assets/img/w-4815913-2.webp",
+    "url": "/products/zhinochi-utepleni-dzhynsy-syni-dcl/"
+  },
+  {
+    "slug": "zhinochi-utepleni-dzhynsy-siri-dcl",
+    "sku": "6008 сір",
+    "name": "Жіночі утеплені джинси сірі DCL",
+    "short": "Дроп: 1050 грн | Ціна продажу від 1450 грн • Утеплена модель",
+    "price": 1550,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "26",
+      "29"
+    ],
+    "image": "/assets/img/w-4815912-1.webp",
+    "image2": "/assets/img/w-4815912-2.webp",
+    "url": "/products/zhinochi-utepleni-dzhynsy-siri-dcl/"
+  },
+  {
+    "slug": "teple-chorne-oversaiz-khudi",
+    "sku": "BZH1",
+    "name": "Тепле чорне оверсайз худі",
+    "short": "Капюшон зі шнурком • Манжети на рукавах і низ худи - рібана",
+    "price": 1540,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-4689285-1.webp",
+    "image2": "/assets/img/w-4689285-2.webp",
+    "url": "/products/teple-chorne-oversaiz-khudi/"
+  },
+  {
+    "slug": "tepli-chorni-karho-shtany-chorni",
+    "sku": "BZK01",
+    "name": "Теплі чорні карго-штани чорні",
+    "short": "Низ штанів резинка • Вільна посадка",
+    "price": 1550,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-5215916-1.webp",
+    "image2": "/assets/img/w-5215916-2.webp",
+    "url": "/products/tepli-chorni-karho-shtany-chorni/"
+  },
+  {
+    "slug": "tepli-chorni-oversaiz-shtany-koiot",
+    "sku": "BZH2",
+    "name": "Теплі чорні оверсайз штани койот",
+    "short": "Низ штанів резинка • Вільна посадка",
+    "price": 1550,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-5215905-1.webp",
+    "image2": "/assets/img/w-5215905-2.webp",
+    "url": "/products/tepli-chorni-oversaiz-shtany-koiot/"
+  },
+  {
+    "slug": "tepli-chorni-oversaiz-shtany-chorni",
+    "sku": "BZH1",
+    "name": "Теплі чорні оверсайз штани чорні",
+    "short": "Низ штанів резинка • Вільна посадка",
+    "price": 1550,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-4689290-1.webp",
+    "image2": "/assets/img/w-4689290-2.webp",
+    "url": "/products/tepli-chorni-oversaiz-shtany-chorni/"
+  },
+  {
+    "slug": "cholovichi-tepli-koiot-shtany",
+    "sku": "TEPLYSHTANY003",
+    "name": "Чоловічі теплі койот штани",
+    "short": "Вшита резинка внизу штанин • Тепла внутрішня сторона",
+    "price": 1430,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-4068929-1.webp",
+    "image2": "/assets/img/w-4068929-2.webp",
+    "url": "/products/cholovichi-tepli-koiot-shtany/"
+  },
+  {
+    "slug": "cholovichi-tepli-khaki-shtany",
+    "sku": "TEPLYSHTANY002",
+    "name": "Чоловічі теплі хакі штани",
+    "short": "Вшита резинка внизу штанин • Тепла внутрішня сторона",
+    "price": 1430,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-4068927-1.webp",
+    "image2": "/assets/img/w-4068927-2.webp",
+    "url": "/products/cholovichi-tepli-khaki-shtany/"
+  },
+  {
+    "slug": "cholovichi-tepli-chorni-shtany",
+    "sku": "TEPLYSHTANY001",
+    "name": "Чоловічі теплі чорні штани",
+    "short": "Вшита резинка внизу штанин • Тепла внутрішня сторона",
+    "price": 1430,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-4068926-1.webp",
+    "image2": "/assets/img/w-4068926-2.webp",
+    "url": "/products/cholovichi-tepli-chorni-shtany/"
+  },
+  {
+    "slug": "bazovyi-oversai-kostium",
+    "sku": "BZK1",
+    "name": "Базовий оверсай костюм",
+    "short": "Капюшон зі шнурком • Манжети на рукавах і низ худи - рібана",
+    "price": 2509,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "knit",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-4689078-1.webp",
+    "image2": "/assets/img/w-4689078-2.webp",
+    "url": "/products/bazovyi-oversai-kostium/"
+  },
+  {
+    "slug": "zip-khudi-yarm-crop-hot-black-oversize-fleece",
+    "sku": "Ya44",
+    "name": "Зіп худі Yarm Crop Hot Black, oversize, Fleece",
+    "short": "Тепла флісова сторона • Капюшон",
+    "price": 3000,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "XXXS",
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-5529166-1.webp",
+    "image2": "/assets/img/w-5529166-2.webp",
+    "url": "/products/zip-khudi-yarm-crop-hot-black-oversize-fleece/"
+  },
+  {
+    "slug": "zip-khudi-yarm-base-gray-fleece",
+    "sku": "YA10",
+    "name": "Зіп-худі YARM base, Gray, fleece",
+    "short": "Тепла флісова сторона • Капюшон",
+    "price": 2000,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "XXXS",
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-5506660-1.webp",
+    "image2": "/assets/img/w-5506660-2.webp",
+    "url": "/products/zip-khudi-yarm-base-gray-fleece/"
+  },
+  {
+    "slug": "zip-khudi-yarm-base-black-fleece",
+    "sku": "YA13",
+    "name": "Зіп-худі YARM base, black, fleece",
+    "short": "Тепла флісова сторона • Капюшон",
+    "price": 2000,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "XXXS",
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-5506656-1.webp",
+    "image2": "/assets/img/w-5506656-2.webp",
+    "url": "/products/zip-khudi-yarm-base-black-fleece/"
+  },
+  {
+    "slug": "zip-khudi-yarm-underlay-flis-chorna",
+    "sku": "YA17",
+    "name": "Зіп-худі YARM Underlay фліс, чорна",
+    "short": "Тепла флісова сторона • Капюшон",
+    "price": 2500,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S"
+    ],
+    "image": "/assets/img/w-5506651-1.webp",
+    "image2": null,
+    "url": "/products/zip-khudi-yarm-underlay-flis-chorna/"
+  },
+  {
+    "slug": "zip-khudi-yarm-gothic-flis-chorna",
+    "sku": "YA19",
+    "name": "Зіп-худі Yarm Gothic, фліс, чорна",
+    "short": "Тепла флісова сторона • Капюшон",
+    "price": 2300,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "XXXS",
+      "XXS",
+      "XS"
+    ],
+    "image": "/assets/img/w-5506646-1.webp",
+    "image2": null,
+    "url": "/products/zip-khudi-yarm-gothic-flis-chorna/"
+  },
+  {
+    "slug": "zip-khudi-yarm-gothic-flis-sira",
+    "sku": "YA21",
+    "name": "Зіп-худі Yarm Gothic, фліс, сіра",
+    "short": "Тепла флісова сторона • Капюшон",
+    "price": 2300,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-5506644-1.webp",
+    "image2": null,
+    "url": "/products/zip-khudi-yarm-gothic-flis-sira/"
+  },
+  {
+    "slug": "zip-khudi-scripture-flis-chorna",
+    "sku": "Ya23",
+    "name": "Zip худі Scripture , фліс, чорна",
+    "short": "Тепла флісова сторона • Капюшон",
+    "price": 2300,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "XXXS",
+      "XXS",
+      "XS",
+      "S"
+    ],
+    "image": "/assets/img/w-5506630-1.webp",
+    "image2": null,
+    "url": "/products/zip-khudi-scripture-flis-chorna/"
+  },
+  {
+    "slug": "shtany-yarm-flared-sport-black-fleece",
+    "sku": "Ya45",
+    "name": "Штани Yarm Flared Sport Black, Fleece",
+    "short": "Тепла внутрішня сторона • Зручний пояс",
+    "price": 2400,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "XXXS",
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-5529208-1.webp",
+    "image2": "/assets/img/w-5529208-2.webp",
+    "url": "/products/shtany-yarm-flared-sport-black-fleece/"
+  },
+  {
+    "slug": "shtany-yarm-harem-black-fleece",
+    "sku": "Ya43",
+    "name": "Штани Yarm Harem Black, Fleece",
+    "short": "Тепла внутрішня сторона • Зручний пояс",
+    "price": 2400,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "XXXS",
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-5522747-1.webp",
+    "image2": "/assets/img/w-5522747-2.webp",
+    "url": "/products/shtany-yarm-harem-black-fleece/"
+  },
+  {
+    "slug": "shtany-yarm-reverse-flis-siri",
+    "sku": "YA009",
+    "name": "Штани Yarm Reverse, фліс сірі",
+    "short": "Тепла внутрішня сторона • Зручний пояс",
+    "price": 2000,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "XXXS",
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-5506642-1.webp",
+    "image2": null,
+    "url": "/products/shtany-yarm-reverse-flis-siri/"
+  },
+  {
+    "slug": "shtany-yarm-reverse-flis-chorni",
+    "sku": "Ya12",
+    "name": "Штани Yarm Reverse, фліс чорні",
+    "short": "Тепла внутрішня сторона • Зручний пояс",
+    "price": 2000,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "XS",
+      "S",
+      "L",
+      "XXXS",
+      "XXS",
+      "M"
+    ],
+    "image": "/assets/img/w-5506641-1.webp",
+    "image2": null,
+    "url": "/products/shtany-yarm-reverse-flis-chorni/"
+  },
+  {
+    "slug": "shtany-yarm-flis-siri",
+    "sku": "YA14",
+    "name": "Штани YARM фліс сірі",
+    "short": "Тепла внутрішня сторона • Зручний пояс",
+    "price": 2000,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "XXXS",
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-5506640-1.webp",
+    "image2": null,
+    "url": "/products/shtany-yarm-flis-siri/"
+  },
+  {
+    "slug": "shtany-yarm-flis-chorni",
+    "sku": "Ya16",
+    "name": "Штани Yarm фліс чорні",
+    "short": "Тепла внутрішня сторона • Зручний пояс",
+    "price": 2000,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "XXS",
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XXXS"
+    ],
+    "image": "/assets/img/w-5506639-1.webp",
+    "image2": null,
+    "url": "/products/shtany-yarm-flis-chorni/"
+  },
+  {
+    "slug": "shtany-yarm-underlay-flis-chorni",
+    "sku": "YA18",
+    "name": "Штани YARM Underlay фліс, чорні",
+    "short": "Тепла внутрішня сторона • Зручний пояс",
+    "price": 2500,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "S"
+    ],
+    "image": "/assets/img/w-5506634-1.webp",
+    "image2": null,
+    "url": "/products/shtany-yarm-underlay-flis-chorni/"
+  },
+  {
+    "slug": "shtany-yarm-gothic-flis-chorni",
+    "sku": "YA20",
+    "name": "Штани Yarm Gothic, фліс, чорні",
+    "short": "Тепла внутрішня сторона • Зручний пояс",
+    "price": 2300,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "M",
+      "XXXS"
+    ],
+    "image": "/assets/img/w-5506633-1.webp",
+    "image2": null,
+    "url": "/products/shtany-yarm-gothic-flis-chorni/"
+  },
+  {
+    "slug": "shtany-yarm-gothic-flis-siri",
+    "sku": "YA22",
+    "name": "Штани Yarm Gothic, фліс, сірі",
+    "short": "Тепла внутрішня сторона • Зручний пояс",
+    "price": 2300,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "S",
+      "XXXS",
+      "L"
+    ],
+    "image": "/assets/img/w-5506632-1.webp",
+    "image2": null,
+    "url": "/products/shtany-yarm-gothic-flis-siri/"
+  },
+  {
+    "slug": "shtany-scripture-flis-chorni",
+    "sku": "Ya24",
+    "name": "Штани Scripture фліс чорні",
+    "short": "Тепла внутрішня сторона • Зручний пояс",
+    "price": 2300,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "pants",
+    "sizes": [
+      "XXS",
+      "S"
+    ],
+    "image": "/assets/img/w-5506628-1.webp",
+    "image2": null,
+    "url": "/products/shtany-scripture-flis-chorni/"
+  },
+  {
+    "slug": "kardyhan-alpaka-bilyi",
+    "sku": "42-8",
+    "name": "Кардиган альпака білий",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 1465,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "women",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5573756-1.webp",
+    "image2": null,
+    "url": "/products/kardyhan-alpaka-bilyi/"
+  },
+  {
+    "slug": "kardyhan-alpaka-shoko",
+    "sku": "42-6",
+    "name": "Кардиган альпака шоко",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 1465,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "women",
+    "sizes": [
+      "Універсальний"
+    ],
+    "image": "/assets/img/w-5556664-1.webp",
+    "image2": "/assets/img/w-5556664-2.webp",
+    "url": "/products/kardyhan-alpaka-shoko/"
+  },
+  {
+    "slug": "2-storonnii-flis",
+    "sku": "42-4",
+    "name": "2 сторонній фліс",
+    "short": "Утеплена модель • Сучасний крій",
+    "price": 1400,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "women",
+    "sizes": [
+      "42–46 шоколад",
+      "42–46 беж",
+      "42–46 графіт"
+    ],
+    "image": "/assets/img/w-5556656-1.webp",
+    "image2": "/assets/img/w-5556656-2.webp",
+    "url": "/products/2-storonnii-flis/"
+  },
+  {
+    "slug": "cholovichyi-holf-bordo",
+    "sku": "W033b",
+    "name": "Чоловічий гольф бордо",
+    "short": "Приталений чоловічий гольф рубчик • Комір з підворотом",
+    "price": 750,
+    "oldPrice": null,
+    "badge": "🧶 Вовна",
+    "cat": "knit",
+    "sizes": [
+      "XS–L"
+    ],
+    "image": "/assets/img/w-2003059-1.webp",
+    "image2": "/assets/img/w-2003059-2.webp",
+    "url": "/products/cholovichyi-holf-bordo/"
   }
 ];

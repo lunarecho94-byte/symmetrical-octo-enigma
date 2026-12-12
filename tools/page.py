@@ -30,7 +30,8 @@ def acc(title, body, open_=False):
 
 def body(p, n_img, img, cats, specs, faq, chart=None):
     cat_title = cats[p['cat']][0]
-    slides = ''.join(f'<div class="u-g-slide"><img src="{img(p, i)}" alt="{e(p["name"])} — фото {i}" width="1000" height="1000" {"fetchpriority=\"high\"" if i == 1 else "loading=\"lazy\""}></div>' for i in range(1, n_img + 1))
+    _FP, _LZ = 'fetchpriority="high"', 'loading="lazy"'
+    slides = ''.join(f'<div class="u-g-slide"><img src="{img(p, i)}" alt="{e(p["name"])} — фото {i}" width="1000" height="1000" {_FP if i == 1 else _LZ}></div>' for i in range(1, n_img + 1))
     thumbs = ''.join(f'<button type="button" class="u-g-thumb{" on" if i == 1 else ""}" data-thumb="{i-1}" aria-label="Фото {i}"><img src="{img(p, i)}" alt="" loading="lazy"></button>' for i in range(1, n_img + 1)) if n_img > 1 else ''
     sizes = ''.join(f'<button type="button" class="size-btn" data-size="{e(s)}" aria-pressed="false">{e(s)}</button>' for s in p['sizes'])
     feats = ''.join(f'<li>{e(f)}</li>' for f in p['feats'])
