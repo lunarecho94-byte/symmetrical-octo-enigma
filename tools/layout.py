@@ -7,8 +7,7 @@ NAV = [('/?cat=men-jackets#catalog', 'Куртки'), ('/?cat=leather#catalog', 
 def header():
     desk = ''.join(f'<a href="{h}" class="u-nav-link">{t}</a>' for h, t in NAV)
     mob = ''.join(f'<a href="{h}" class="u-mnav-link">{t}<i data-lucide="chevron-right" class="w-4 h-4"></i></a>' for h, t in NAV)
-    return f'''<div class="u-topbar"><div class="u-topbar-track"><span>Примірка перед оплатою</span><span>Доставка Новою Поштою 1–3 дні</span><span>Обмін і повернення 14 днів</span></div></div>
-  <header class="u-header sticky top-0 z-40">
+    return f'''<header class="u-header sticky top-0 z-40">
     <div class="u-header-row">
       <button id="menuBtn" class="u-icon-btn lg:hidden" aria-label="Меню" aria-expanded="false"><i data-lucide="menu" class="w-6 h-6"></i></button>
       <a href="/" class="u-logo" aria-label="URBAN — зимовий одяг">URBAN<span>.</span></a>
