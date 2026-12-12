@@ -41,3 +41,13 @@
 - На головній: розділ «Бренди» (плитки з кількістю товарів, порожні — «Скоро»), фільтр «Бренд» у каталозі, посилання `/?brand=<slug>`. На сторінці товару — бренд, позначка «Оригінал» і підстава.
 - Брендовий товар публікується ЛИШЕ з записом у `tools/data/brand_proofs.json` (підтвердження оригінальності від постачальника). Без підтвердження — `tools/data/pending_brand.json` (черга, на сайті немає). Не видавати непідтверджене за оригінал.
 - Імпорт з MyDrop: `tools/mydrop_export.js` (у браузері в кабінеті MyDrop) → `python3 tools/import_mydrop.py export.json` → фото через `URBAN_PHOTOS(...)` → `python3 tools/import_mydrop.py export.json --photos urban-photos.zip` → `python3 tools/build.py hn20261017-vXX`. Імпортовані товари — `tools/data/imported.json`.
+
+## База товарів і керування каталогом (з 13.12.2026)
+- Пульт керування — `tools/urban.py` (опис усіх команд — у його шапці). Цикл оновлення: у кабінеті MyDrop `URBAN_BASE()` з `tools/mydrop_export.js` → `python3 tools/urban.py base mydrop-base.json` → `python3 tools/urban.py batch --limit 150` → у браузері `URBAN_PHOTOS(...)` → `python3 tools/urban.py publish <zip>` → `python3 tools/build.py hn20261017-vXX`.
+- `tools/data/mydrop_db.json` — уся база товарів постачальників у наявності з групою (brand / unbranded) і статусом: published, confirmed (оригінал підтверджено → автопублікація), unconfirmed, replica (постачальник сам пише, що копія), ready, foreign_logo (замасковані бренди, чужі персонажі, непристойні написи), not_for_shop, no_price.
+- `tools/reports/brands_summary.csv` і `brands_items.csv` — таблиця по 14 брендах і повний список брендових товарів (постачальник, фото, ціни, розміри, артикули, статус). Їх же видно в Claude Sheet «URBAN — бренди та товари постачальників MyDrop».
+- `tools/data/stock.json` — свіжі розміри й закупівельні ціни товарів на сайті (ціна = дроп + 500 оновлюється автоматично). Товара немає в наявності → він ховається з каталогу, фіду й sitemap, сторінка лишається. Нічого не видаляється.
+- `tools/data/overrides.json` — ручні зміни: `urban.py hide/show/price <id>`.
+- Підтвердження оригінальності: `python3 tools/urban.py confirm <id> "<документ>"` → запис у brand_proofs.json, товар іде першим у чергу фото й публікується з позначкою «Оригінал».
+- Сторінки брендів `/brands/<slug>/` генерує build.py (з index.html). Плитки брендів на головній ведуть туди. Каталог на головній показує по 48 товарів з кнопкою «Показати ще».
+- Замасковані бренди (Stone, Bb, Tom, Prad, Emporio, Moncler-подібні тощо), ліцензійні персонажі й непристойні написи — `brands.DISGUISED` / `brands.OBSCENE`; такі товари не публікуються.

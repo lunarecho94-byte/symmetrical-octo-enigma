@@ -1177,3 +1177,19 @@ html:not(.dark) body.u-pdp .size-btn { min-height: 46px; }
 .u-card-brand + .u-card-name { margin-top: .2rem; }
 .u-buy-brand { color: #111 !important; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .u-origin { margin-top: 1rem; display: flex; gap: .6rem; align-items: flex-start; font-size: .88rem; background: #F4F4F4; padding: .8rem .9rem; }
+
+/* ===== СТОРІНКИ БРЕНДІВ і «ПОКАЗАТИ ЩЕ» (13.12.2026) ===== */
+html:not(.dark) body.u-theme .u-btn-dark, .u-btn-dark { display: inline-flex; align-items: center; justify-content: center; background: #111; color: #fff; border: 1px solid #111; padding: .9rem 2rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: .85rem; border-radius: 0; cursor: pointer; }
+html:not(.dark) body.u-theme .u-btn-dark:hover, .u-btn-dark:hover { background: #FFD400; color: #111; border-color: #FFD400; }
+.u-btn-dark.hidden { display: none; }
+.u-brand.is-soon { cursor: pointer; }
+.u-brand.is-active { background: #111; color: #fff; border-color: #111; }
+.u-bhero { background: #111; color: #fff; padding: 2.5rem 1rem 2rem; }
+.u-bhero-in { max-width: 72rem; margin: 0 auto; }
+.u-bhero-crumbs { font-size: .8rem; color: #aaa; margin-bottom: 1rem; }
+.u-bhero-crumbs a { color: #ddd; text-decoration: underline; }
+.u-bhero h1 { font-size: clamp(2rem, 6vw, 3.5rem); font-weight: 700; text-transform: uppercase; letter-spacing: .04em; line-height: 1.05; }
+.u-bhero p { margin-top: .9rem; max-width: 46rem; color: #ddd; line-height: 1.55; }
+.u-bhero-note { margin-top: 1.2rem; display: inline-block; background: #FFD400; color: #111; padding: .55rem .9rem; font-weight: 700; font-size: .85rem; }
+.u-bsoon { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1rem 0; }
+.u-bsoon h2 { font-size: 1.25rem; font-weight: 700; text-transform: uppercase; margin-bottom: 1rem; }

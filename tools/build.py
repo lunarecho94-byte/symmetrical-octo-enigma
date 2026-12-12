@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from catalog import P, CATS
 from layout import header, FONT
 import brands as BR
+SHOWN = [p for p in P if not p.get('hidden')]  # сховані (немає в наявності / вручну) — не в каталозі, фіді й sitemap; сторінка лишається
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VER = sys.argv[1] if len(sys.argv) > 1 else 'hn20261017-v88'
@@ -239,7 +240,7 @@ def page(p):
 
 def products_js():
     items = []
-    for p in P:
+    for p in SHOWN:
         items.append({'slug': p['slug'], 'sku': p['sku'], 'name': p['name'], 'short': short(p), 'price': p['price'], 'oldPrice': None,
                       'badge': p['badge'], 'cat': p['cat'], 'sizes': p['sizes'], 'image': img(p), 'image2': img(p, 2) if NIMG.get(p['id'], 1) > 1 else None, 'url': f'/products/{p["slug"]}/',
                       'brand': p.get('brand'), 'brandName': BR.name(p.get('brand')), 'origin': p.get('origin')})
@@ -266,7 +267,8 @@ def products_js():
     return head + 'window.CATEGORIES = ' + json.dumps(cats, ensure_ascii=False, indent=2) + ';\n\nwindow.PRODUCTS = ' + json.dumps(items, ensure_ascii=False, indent=2) + ';\n'
 
 def sitemap():
-    urls = ['https://urbangrid.com.ua/'] + [f'https://urbangrid.com.ua/products/{p["slug"]}/' for p in P]
+    urls = ['https://urbangrid.com.ua/'] + [f'https://urbangrid.com.ua/products/{p["slug"]}/' for p in SHOWN] + \
+        [f'https://urbangrid.com.ua/brands/{b}/' for b in BR.BRANDS]
     body = ''.join(f'''  <url>
     <loc>{u}</loc>
     <lastmod>{TODAY}</lastmod>
@@ -279,7 +281,7 @@ def sitemap():
 def feed():
     """XML-фід для каталогу Meta / Google Merchant (формат RSS 2.0 + g:)."""
     items = ''
-    for p in P:
+    for p in SHOWN:
         items += f'''    <item>
       <g:id>{e(p['sku'])}</g:id>
       <g:title>{e(p['name'])}</g:title>
@@ -314,6 +316,57 @@ def page2(p):
     import sizes as SZ
     return PG.head(TPL, p, VER, img, CATS, short(p)) + PG.body(p, NIMG.get(p['id'], 1), img, CATS, specs(p), faq_items, SZ.chart(p))
 
+BRAND_ABOUT = {
+    'nike': 'Американський спортивний бренд: худі, спортивні костюми, куртки й пуховики для міста та спорту.',
+    'adidas': 'Німецький спортивний бренд із фірмовими трьома смужками: костюми, худі, вітрівки.',
+    'puma': 'Німецький бренд спортивного та повсякденного одягу.',
+    'new-balance': 'Американський бренд, відомий кросівками та спортивним одягом у стилі casual.',
+    'the-north-face': 'Американський бренд одягу для активного відпочинку: пуховики, парки, флісові кофти.',
+    'columbia': 'Американський бренд одягу для активного відпочинку: куртки, термоодяг, фліс.',
+    'tommy-hilfiger': 'Американський бренд у класичному преппі-стилі: светри, худі, куртки.',
+    'calvin-klein': 'Американський бренд мінімалістичного одягу: худі, світшоти, джинси.',
+    'lacoste': 'Французький бренд із фірмовим крокодилом: поло, светри, спортивні костюми.',
+    'hugo-boss': 'Німецький бренд чоловічого одягу: светри, костюми, куртки.',
+    'jordan': 'Лінія Nike, присвячена баскетболу: худі, костюми, куртки.',
+    'reebok': 'Спортивний бренд: тренувальний і повсякденний одяг.',
+    'champion': 'Американський бренд спортивного одягу: худі та світшоти.',
+    'ea7': 'Спортивна лінія Emporio Armani: костюми, пуховики, худі.',
+}
+
+def brand_pages():
+    """Сторінки /brands/<slug>/ — з головної сторінки: шапка, каталог (лише цей бренд), доставка, FAQ, футер."""
+    src = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+    dbp = os.path.join(ROOT, 'tools', 'data', 'mydrop_db.json')
+    queue = {}
+    if os.path.exists(dbp):
+        for r in json.load(open(dbp, encoding='utf-8'))['items'].values():
+            if r['group'] == 'brand' and r['status'] in ('unconfirmed', 'replica', 'confirmed'):
+                queue[r['brand']] = queue.get(r['brand'], 0) + 1
+    for slug, (name, _) in BR.BRANDS.items():
+        n = sum(1 for p in SHOWN if p.get('brand') == slug)
+        s = src
+        title = f'{name} — оригінальний одяг {name} в Україні | URBAN'
+        s = re.sub(r'<title>.*?</title>', f'<title>{e(title)}</title>', s, count=1, flags=re.S)
+        s = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{e(name)} в магазині URBAN: лише оригінальні речі з підтвердженим походженням. Оплата при отриманні, примірка у відділенні Нової Пошти.">\n  <link rel="canonical" href="https://urbangrid.com.ua/brands/{slug}/">', s, count=1)
+        note = (f'{n} ' + ('товар' if n % 10 == 1 and n % 100 != 11 else 'товари' if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else 'товарів') + ' в наявності — оригінал, походження підтверджено постачальником') if n else \
+               'Скоро: товари зʼявляться, щойно постачальник підтвердить їхню оригінальність документами'
+        hero = f'''<section class="u-bhero"><div class="u-bhero-in">
+      <div class="u-bhero-crumbs"><a href="/">Головна</a> / <a href="/#brands">Бренди</a> / {e(name)}</div>
+      <h1>{e(name)}</h1>
+      <p>{e(BRAND_ABOUT.get(slug, ''))} У URBAN брендові речі продаються лише з підтвердженим походженням: ми не видаємо копії за оригінал.</p>
+      <span class="u-bhero-note">{e(note)}</span>
+    </div></section>'''
+        s = s[:s.index('<section class="u-hero">')] + hero + s[s.index('<!-- КАТЕГОРІЇ-КРУЖЕЧКИ -->'):]
+        s = s.replace('<h2 class="u-section-title">Бренди</h2>', '<h2 class="u-section-title">Інші бренди</h2>', 1)
+        soon = f'''<section id="brandSoon" class="u-bsoon hidden"><h2>Поки товари {e(name)} на перевірці — подивіться наш одяг</h2><div id="brandSoonGrid" class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-6"></div></section>'''
+        s = s.replace('<!-- КАТАЛОГ -->', soon + '\n\n    <!-- КАТАЛОГ -->', 1)
+        boot = f'''<script>window.URBAN_BRAND = {json.dumps(slug)};
+  window.URBAN_BRAND_EMPTY = function (total) {{ var b = document.getElementById('brandSoon'); if (!b || total) return; b.classList.remove('hidden'); document.getElementById('catalog').classList.add('hidden'); if (window.renderProducts) renderProducts(document.getElementById('brandSoonGrid'), {{ brand: 'none', limit: 12 }}); }};</script>
+  '''
+        s = s.replace('<script src="/assets/products.js', boot + '<script src="/assets/products.js', 1)
+        d = os.path.join(ROOT, 'brands', slug); os.makedirs(d, exist_ok=True)
+        open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(s)
+
 if __name__ == '__main__':
     missing = [p['id'] for p in P if p['id'] not in NIMG]
     if missing:
@@ -324,4 +377,5 @@ if __name__ == '__main__':
     open(os.path.join(ROOT, 'assets/products.js'), 'w', encoding='utf-8').write(products_js())
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(sitemap())
     open(os.path.join(ROOT, 'feed.xml'), 'w', encoding='utf-8').write(feed())
+    brand_pages()
     print('OK', len(P), 'товарів', VER)

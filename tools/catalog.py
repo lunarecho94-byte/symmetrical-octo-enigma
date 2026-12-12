@@ -566,3 +566,30 @@ if _os.path.exists(_IMP):
 for _p in P:
     _p.setdefault('brand', None)     # slug з tools/brands.py або None (без бренду / власний бренд постачальника)
     _p.setdefault('origin', None)    # 'original' — оригінальність підтверджена постачальником
+
+# ---------------------------------------------------------------
+# Автоматичне оновлення залишків і цін (tools/urban.py base → tools/data/stock.json)
+# та ручні зміни власника (tools/urban.py hide/show/price → tools/data/overrides.json).
+# Товар не видаляється: якщо його немає в наявності — він ховається з каталогу, сторінка лишається.
+# ---------------------------------------------------------------
+_ST = _os.path.join(_os.path.dirname(__file__), 'data', 'stock.json')
+_OV = _os.path.join(_os.path.dirname(__file__), 'data', 'overrides.json')
+_stock = _json.load(open(_ST, encoding='utf-8'))['items'] if _os.path.exists(_ST) else {}
+_over = _json.load(open(_OV, encoding='utf-8'))['items'] if _os.path.exists(_OV) else {}
+for _p in P:
+    _s, _o = _stock.get(str(_p['id'])), _over.get(str(_p['id']), {})
+    _p['hidden'] = None
+    if _s:
+        if not _s['in_stock']:
+            _p['hidden'] = 'немає в наявності у постачальника'
+        else:
+            if _s['sizes']:
+                _p['sizes'] = _s['sizes']
+            if _s.get('drop'):
+                _p['price'] = int(round(_s['drop'])) + 500
+    if _o.get('price'):
+        _p['price'] = _o['price']
+    if _o.get('hidden'):
+        _p['hidden'] = _o['hidden']
+    if _o.get('force_show'):
+        _p['hidden'] = None

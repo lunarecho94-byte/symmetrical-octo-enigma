@@ -38,7 +38,7 @@ EMOJI = re.compile(r'[\U0001F000-\U0001FAFF☀-➿⬀-⯿️‍‼️✔️]')
 def clean(s):
     return re.sub(r'\s+', ' ', EMOJI.sub('', s or '')).strip(' -•:;')
 
-SKIP = re.compile(r'кросівк|кросовк|черевик|ботинк|уггі|угги|чоботи|кеди|сумк|рюкзак|окуляр|годинник|білизн|трус|шкарпет|носки|піжам|футболк|шорт|сукн|плаття|купальник|база для індивід', re.I)
+SKIP = re.compile(r'кросівк|кросовк|черевик|ботинк|уггі|угги|чоботи|кеди|сумк|рюкзак|окуляр|годинник|білизн|трус|шкарпет|носки|піжам|футболк|шорт|сукн|плаття|купальник|база для індивід|льон|summer|літн|зажим|затискач|ремін|гаманец|брелок', re.I)
 def category(title, cats):
     t = (title + ' ' + ' '.join(cats)).lower()
     women = bool(re.search(r'жіноч|жін\b|женск|\bжін ', t))
@@ -59,24 +59,42 @@ def field(desc, *keys):
             if m: return m.group(1).strip()
     return ''
 
+# Рядки опису, які не можна показувати покупцю: ціни/дроп, службові примітки постачальника, контакти, заміри.
+JUNK = re.compile(r'дроп|drop|ціна|цена|грн|опт|поповнен|оновил|фото|відео|наявн|постачальн|http|@|instagram|telegram|viber|\+?380|\d+\s*см\b|^\W*\d|розмір|замір|заміри|відправ|оплат|накладен|повернен|обмін', re.I)
+
+WARM = re.compile(r'утепл|зим|фліс|флис|пух|хутр|синтепон|холлоф|хутро|термо', re.I)
+SUMMER = re.compile(r'літн|на літо|\bлітo\b|\bлето\b|летн|\bліто\b|весну або літо|весну или лето', re.I)
+RU = re.compile(r'[ыэъё]', re.I)
+
+def badge(title, desc, cat):
+    t = title + ' ' + desc
+    if cat == 'acc': return '🧶 Аксесуар'
+    if re.search(r'фліс|флис', t, re.I): return '🔥 На флісі'
+    if WARM.search(t): return '❄️ Зима'
+    if re.search(r'демі|деми', t, re.I): return '🍂 Демісезон'
+    return '🆕 Новинка'
+
 def build_item(x, brand=None, proof=None):
     title = clean(x['title']); title = title[:1].upper() + title[1:]
     cat = category(title, x.get('category', []))
     sizes = [s['title'] for s in x['sizes'] if s['count'] > 0 or x.get('alwaysInStock')] or (['Єдиний'] if x.get('alwaysInStock') else [])
     desc = x.get('description', '')
     lines = [clean(l) for l in desc.split('\n')]
-    feats = [l for l in lines if 8 < len(l) < 110 and not re.match(r'(артикул|розмір|виробник|матеріал|склад|сезон|утеплювач|ціна)', l, re.I)][:4]
+    tnorm = clean(x['title']).lower()
+    feats = [l for l in lines if 8 < len(l) < 110 and not re.match(r'(артикул|розмір|виробник|матеріал|склад|сезон|утеплювач|ціна)', l, re.I)
+             and not JUNK.search(l) and not RU.search(l) and l.lower() != tnorm][:4]
     while len(feats) < 4:
         feats.append(['Якісне пошиття', 'Зручна посадка', 'Тепло в холодну пору', 'Легко поєднується з іншим одягом'][len(feats)])
-    material = field(desc, 'матеріал', 'склад', 'тканина') or 'Див. фото та опис'
+    material = field(desc, 'матеріал', 'склад', 'тканина')
+    if not material or JUNK.search(material) and not re.search(r'\d+\s*%', material): material = 'Уточнюйте в менеджера'
     item = {
         'id': x['id'], 'sku': (x.get('sku') or str(x['id'])).strip(), 'slug': f"{slugify(title)}-{x['id']}", 'cat': cat,
         'name': title, 'price': int(round(x['dropPrice'])) + MARKUP,
-        'badge': '✅ Оригінал' if brand else {'acc': '🧶 Аксесуар', 'pants': '🔥 Тепло', 'hoodies': '🔥 На флісі'}.get(cat, '❄️ Зима'),
+        'badge': '✅ Оригінал' if brand else badge(title, desc, cat),
         'sizes': sizes, 'material': material[:120], 'fill': field(desc, 'утеплювач', 'наповнювач') or '—',
-        'season': field(desc, 'сезон') or 'Осінь / зима', 'lining': field(desc, 'підкладка') or '—',
+        'season': field(desc, 'сезон') or ('Демісезон' if re.search(r'демі|деми|осінь|весна|весн', title + ' ' + desc, re.I) and not re.search(r'утепл|зим|пух|хутр', title + ' ' + desc, re.I) else 'Осінь / зима'), 'lining': field(desc, 'підкладка') or '—',
         'made': field(desc, 'виробник', 'країна') or '—', 'feats': feats,
-        'fit': field(desc, 'розміри', 'розмір', 'посадка') or 'Стандартна розмірна сітка',
+        'fit': (lambda f: f if f and not re.search(r'дроп|грн|ціна|фото|опт', f, re.I) else 'Стандартна розмірна сітка')(field(desc, 'посадка')),
         'brand': brand, 'origin': 'original' if brand else None,
         'supplier': x.get('vendor'), 'imported': datetime.date.today().isoformat(),
     }

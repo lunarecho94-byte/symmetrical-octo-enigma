@@ -72,15 +72,15 @@
 
   <!-- Стилі та скрипти з оновленою версією кешування -->
   <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v99">
+  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v100">
 
   <!-- Іконки Lucide -->
-  <script src="/assets/products.js?v=hn20261017-v99"></script>
-  <script src="/assets/shop.js?v=hn20261017-v99"></script>
-  <script src="/assets/icons.js?v=hn20261017-v99" defer></script>
-  <script src="/assets/cart.js?v=hn20261017-v99" defer></script>
+  <script src="/assets/products.js?v=hn20261017-v100"></script>
+  <script src="/assets/shop.js?v=hn20261017-v100"></script>
+  <script src="/assets/icons.js?v=hn20261017-v100" defer></script>
+  <script src="/assets/cart.js?v=hn20261017-v100" defer></script>
 
-  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v99">
+  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v100">
   <link rel="icon" type="image/png" href="/assets/img/favicon.png">
   <link rel="apple-touch-icon" href="/assets/img/favicon.png">
 </head>
@@ -142,6 +142,7 @@
         <div class="u-brandbar"><label for="brandSelect">Бренд</label><select id="brandSelect" class="u-select"></select></div>
         <div id="catalogGrid" class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-6"></div>
         <p id="catalogEmpty" class="hidden mt-10 text-center text-slate-500">Товари скоро зʼявляться.</p>
+        <div class="text-center mt-8"><button type="button" id="catalogMore" class="u-btn u-btn-dark hidden">Показати ще</button></div>
       </div>
     </section>
 
@@ -267,17 +268,24 @@
 
   // Каталог
   const word = (k) => (k % 10 === 1 && k % 100 !== 11) ? 'товар' : (k % 10 >= 2 && k % 10 <= 4 && (k % 100 < 10 || k % 100 >= 20)) ? 'товари' : 'товарів';
-  const state = { cat: '', brand: '' };
+  const state = { cat: '', brand: window.URBAN_BRAND || '', shown: 48 };
+  const PAGE = 48;
+  function filtered() { return (window.PRODUCTS || []).filter(p => (!state.cat || p.cat === state.cat) && (!state.brand || (state.brand === 'none' ? !p.brand : p.brand === state.brand))); }
   function render() {
-    const n = window.renderProducts ? renderProducts($('#catalogGrid'), { cat: state.cat, brand: state.brand }) : 0;
-    $('#catalogEmpty').classList.toggle('hidden', !!n);
-    $('#catalogCount').textContent = n ? n + ' ' + word(n) : '';
+    const total = filtered().length;
+    if (window.renderProducts) renderProducts($('#catalogGrid'), { cat: state.cat, brand: state.brand, limit: state.shown });
+    $('#catalogEmpty').classList.toggle('hidden', !!total);
+    $('#catalogCount').textContent = total ? total + ' ' + word(total) : '';
+    $('#catalogMore').classList.toggle('hidden', total <= state.shown);
+    $('#catalogMore').textContent = 'Показати ще (' + Math.min(PAGE, total - state.shown) + ' з ' + (total - state.shown) + ')';
     $$('#catFilter .cat-chip').forEach(b => { const on = b.dataset.cat === state.cat; b.classList.toggle('is-active', on); b.setAttribute('aria-selected', String(on)); });
-    $('#brandSelect').value = state.brand;
+    if ($('#brandSelect')) $('#brandSelect').value = state.brand;
+    if (window.URBAN_BRAND) { if (window.URBAN_BRAND_EMPTY) window.URBAN_BRAND_EMPTY(total); return; }
     try { const u = new URL(location.href); state.cat ? u.searchParams.set('cat', state.cat) : u.searchParams.delete('cat'); state.brand ? u.searchParams.set('brand', state.brand) : u.searchParams.delete('brand'); history.replaceState(null, '', u); } catch (e) {}
   }
-  function showCat(cat) { state.cat = cat; render(); }
-  function showBrand(brand) { state.brand = brand; render(); }
+  $('#catalogMore').addEventListener('click', () => { state.shown += PAGE; render(); });
+  function showCat(cat) { state.cat = cat; state.shown = PAGE; render(); }
+  function showBrand(brand) { if (window.URBAN_BRAND && brand !== window.URBAN_BRAND) { location.href = brand && brand !== 'none' ? '/brands/' + brand + '/' : '/?brand=' + brand + '#catalog'; return; } state.brand = brand; state.shown = PAGE; render(); }
   (function catFilter() {
     const cats = window.CATEGORIES || {}, all = window.PRODUCTS || [];
     const used = Object.keys(cats).filter(k => all.some(p => p.cat === k));
@@ -294,9 +302,8 @@
     $('#brandSelect').addEventListener('change', e => showBrand(e.target.value));
     $('#brandTiles').innerHTML = Object.keys(brands).map(k => {
       const n = cnt(k);
-      return `<button type="button" class="u-brand${n ? '' : ' is-soon'}" data-brand="${k}"${n ? '' : ' aria-disabled="true"'}><span class="u-brand-name">${brands[k]}</span><span class="u-brand-n">${n ? n + ' ' + word(n) : 'Скоро'}</span></button>`;
+      return `<a href="/brands/${k}/" class="u-brand${n ? '' : ' is-soon'}${k === window.URBAN_BRAND ? ' is-active' : ''}" data-brand="${k}"><span class="u-brand-name">${brands[k]}</span><span class="u-brand-n">${n ? n + ' ' + word(n) : 'Скоро'}</span></a>`;
     }).join('');
-    $('#brandTiles').addEventListener('click', e => { const b = e.target.closest('.u-brand'); if (!b || b.classList.contains('is-soon')) return; state.cat = ''; showBrand(b.dataset.brand); $('#catalog').scrollIntoView({ behavior: 'smooth' }); });
   })();
   (function circles() {
     const cats = window.CATEGORIES || {}, all = window.PRODUCTS || [];
@@ -310,7 +317,7 @@
     const q = new URLSearchParams(location.search);
     const c = q.get('cat') || '', b = q.get('brand') || '';
     if ((window.CATEGORIES || {})[c]) state.cat = c;
-    if (b === 'none' || (window.BRANDS || {})[b]) state.brand = b;
+    if (!window.URBAN_BRAND && (b === 'none' || (window.BRANDS || {})[b])) state.brand = b;
   } catch (e) {}
   render();
   window.addEventListener('hashchange', () => {});
