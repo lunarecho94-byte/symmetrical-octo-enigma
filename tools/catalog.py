@@ -553,3 +553,16 @@ P3 = [
  _x(**{"id": 2003059, "sku": "W033b", "slug": "cholovichyi-holf-bordo", "cat": "knit", "drop": 250, "name": "Чоловічий гольф бордо", "badge": "🧶 Вовна", "sizes": ["XS–L"], "material": "Кашемір", "fill": "—", "season": "Демісезон", "lining": "—", "made": "Туреччина", "feats": ["Приталений чоловічий гольф рубчик", "Комір з підворотом", "Тепло й комфорт", "Якісне пошиття"], "fit": "Єдиний розмір"}),  # Friday drop
 ]
 P.extend(P3)
+
+# ---------------------------------------------------------------
+# Товари з системи імпорту (tools/import_mydrop.py → tools/data/imported.json)
+# Там і брендові товари з підтвердженим походженням (поля brand, origin, proof).
+# ---------------------------------------------------------------
+import json as _json, os as _os
+_IMP = _os.path.join(_os.path.dirname(__file__), 'data', 'imported.json')
+if _os.path.exists(_IMP):
+    _ids = {p['id'] for p in P}
+    P.extend(x for x in _json.load(open(_IMP, encoding='utf-8'))['products'] if x['id'] not in _ids)
+for _p in P:
+    _p.setdefault('brand', None)     # slug з tools/brands.py або None (без бренду / власний бренд постачальника)
+    _p.setdefault('origin', None)    # 'original' — оригінальність підтверджена постачальником

@@ -1154,3 +1154,26 @@ html:not(.dark) body.u-pdp .size-btn { min-height: 46px; }
 .u-sizetable td { padding: .55rem .4rem; border-bottom: 1px solid #ECECEC; white-space: nowrap; }
 .u-sizetable td:first-child { font-weight: 700; }
 .u-sizetable tbody tr:nth-child(even) td { background: #F7F7F7; }
+
+/* ==========================================================
+   БРЕНДИ (13.12.2026): плитки брендів, фільтр, бренд на картці/сторінці
+   ========================================================== */
+.u-brands-wrap { max-width: 80rem; margin: 0 auto; padding: 2rem 1rem 1rem; }
+.u-brands-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 1rem; margin-bottom: 1rem; }
+.u-brands { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+@media (min-width: 640px) { .u-brands { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .u-brands { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
+.u-brand { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: .3rem; min-height: 84px; padding: .75rem .5rem;
+  border: 1px solid #111; background: #fff; color: #111; cursor: pointer; transition: background .15s, color .15s; }
+.u-brand:hover { background: #111; color: #fff; }
+.u-brand-name { font-weight: 700; font-size: .95rem; letter-spacing: .04em; text-transform: uppercase; text-align: center; line-height: 1.15; }
+.u-brand-n { font-size: .72rem; color: inherit; opacity: .7; }
+.u-brand.is-soon { border-color: #E6E6E6; color: #9a9a9a; cursor: default; }
+.u-brand.is-soon:hover { background: #fff; color: #9a9a9a; }
+.u-brandbar { display: flex; align-items: center; gap: .6rem; margin: -0.5rem 0 1.25rem; }
+.u-brandbar label { font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+.u-select { border: 1px solid #CFCFCF; border-radius: 0; padding: .55rem 2rem .55rem .75rem; font-size: .9rem; background: #fff; color: #111; min-width: 13rem; }
+.u-card-brand { margin-top: .7rem; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: #111; }
+.u-card-brand + .u-card-name { margin-top: .2rem; }
+.u-buy-brand { color: #111 !important; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.u-origin { margin-top: 1rem; display: flex; gap: .6rem; align-items: flex-start; font-size: .88rem; background: #F4F4F4; padding: .8rem .9rem; }

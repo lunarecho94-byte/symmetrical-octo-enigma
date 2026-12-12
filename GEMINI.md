@@ -29,9 +29,15 @@
 9. **Клікабельні посилання file://:** усі згадані у звітах файли оформлювати як клікабельні `file://` посилання.
 
 ## Каталог і генератор (з 12.12.2026)
-- Товари — зимовий одяг з MyDrop (R.A drop, Ro&Go, She_dropShop, Friday drop, General Clothes). Ціна = дроп-ціна постачальника + 500 грн. Брендові репліки не додаються.
+- Товари — зимовий одяг з MyDrop (R.A drop, Ro&Go, She_dropShop, Friday drop, General Clothes). Ціна = дроп-ціна постачальника + 500 грн.
 - Дані всіх товарів — `tools/catalog.py`. Сторінки товарів, `assets/products.js`, `sitemap.xml`, `feed.xml` генерує `python3 tools/build.py hn20261017-vXX` (шаблон — `tools/template.html`). Руками сторінки товарів не правити.
 - Фото: `assets/img/w-<id MyDrop>-<n>.webp`, 1000×1000.
 - Одяг продається з розміром: вибір розміру на сторінці (`assets/size.js`), розмір іде в кошик і в замовлення.
 - Стара ціна (`oldPrice`) — лише якщо справді була. Відгуки — лише справжні (масив REVIEWS), вигаданих не додавати.
 - `tw.css` зібраний з обрізаним набором класів: нові утиліти додавати в кінець `assets/site.css`.
+
+## Бренди та імпорт (з 13.12.2026)
+- Бренди магазину: Nike, Adidas, Puma, New Balance, The North Face, Columbia, Tommy Hilfiger, Calvin Klein, Lacoste, Hugo Boss, Jordan, Reebok, Champion, EA7 — список і розпізнавання в `tools/brands.py`.
+- На головній: розділ «Бренди» (плитки з кількістю товарів, порожні — «Скоро»), фільтр «Бренд» у каталозі, посилання `/?brand=<slug>`. На сторінці товару — бренд, позначка «Оригінал» і підстава.
+- Брендовий товар публікується ЛИШЕ з записом у `tools/data/brand_proofs.json` (підтвердження оригінальності від постачальника). Без підтвердження — `tools/data/pending_brand.json` (черга, на сайті немає). Не видавати непідтверджене за оригінал.
+- Імпорт з MyDrop: `tools/mydrop_export.js` (у браузері в кабінеті MyDrop) → `python3 tools/import_mydrop.py export.json` → фото через `URBAN_PHOTOS(...)` → `python3 tools/import_mydrop.py export.json --photos urban-photos.zip` → `python3 tools/build.py hn20261017-vXX`. Імпортовані товари — `tools/data/imported.json`.

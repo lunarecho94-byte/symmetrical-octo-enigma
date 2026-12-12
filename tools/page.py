@@ -2,6 +2,7 @@
 """Сторінка товару URBAN у стилі fashion-магазину: галерея зліва, покупка справа, акордеони."""
 import html, json, re
 from layout import header, FONT
+import brands as BR
 
 e = lambda s: html.escape(str(s), quote=True)
 fmt = lambda n: f'{n:,}'.replace(',', ' ')
@@ -63,7 +64,7 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
 
       <!-- Покупка -->
       <div class="u-buy">
-        <p class="u-buy-kicker">{e(cat_title)}</p>
+        <p class="u-buy-kicker">{('<a href="/?brand=' + p['brand'] + '#catalog" class="u-buy-brand">' + e(BR.name(p['brand'])) + '</a> · ') if p.get('brand') else ''}{e(cat_title)}</p>
         <h1 class="u-buy-title">{e(p['name'])}</h1>
         <p class="u-buy-sku">Артикул: {e(p['sku'])}</p>
         <p class="u-buy-price">{fmt(p['price'])} грн</p>
@@ -79,6 +80,7 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
           <a href="#orderForm" class="js-need-size u-btn-line">Купити в 1 клік</a>
         </div>
 
+        {('<p class="u-origin"><i data-lucide="shield-check" class="w-5 h-5"></i><span><b>Оригінал ' + e(BR.name(p['brand'])) + '.</b> Походження підтверджено постачальником' + ((': ' + e(p['proof'].get('proof'))) if p.get('proof') and p['proof'].get('proof') else '') + '.</span></p>') if p.get('origin') == 'original' else ''}
         <ul class="u-perks">
           <li><i data-lucide="shirt" class="w-5 h-5"></i><span><b>Примірка перед оплатою</b> у відділенні Нової Пошти</span></li>
           <li><i data-lucide="truck" class="w-5 h-5"></i><span><b>Доставка 1–3 дні</b> по всій Україні, відправка в день замовлення</span></li>

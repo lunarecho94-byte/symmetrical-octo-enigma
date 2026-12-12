@@ -4,6 +4,7 @@ import html, json, re, sys, os, datetime
 sys.path.insert(0, os.path.dirname(__file__))
 from catalog import P, CATS
 from layout import header, FONT
+import brands as BR
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VER = sys.argv[1] if len(sys.argv) > 1 else 'hn20261017-v88'
@@ -70,7 +71,8 @@ def use_cases(p):
             ['tent-tree', 'Вихідні', 'Прогулянки, поїздки за місто, свята.']]
 
 def specs(p):
-    return [['Артикул', p['sku']], ['Категорія', CATS[p['cat']][0]], ['Розміри в наявності', ', '.join(p['sizes'])],
+    extra = [['Бренд', BR.name(p['brand'])], ['Походження', 'Оригінал, підтверджено постачальником']] if p.get('brand') and p.get('origin') == 'original' else []
+    return extra + [['Артикул', p['sku']], ['Категорія', CATS[p['cat']][0]], ['Розміри в наявності', ', '.join(p['sizes'])],
             ['Розмірна сітка', p['fit']], ['Матеріал', p['material']], ['Утеплювач', p['fill']],
             ['Підкладка', p['lining']], ['Сезон', p['season']], ['Країна виробництва', p['made']]]
 
@@ -239,7 +241,8 @@ def products_js():
     items = []
     for p in P:
         items.append({'slug': p['slug'], 'sku': p['sku'], 'name': p['name'], 'short': short(p), 'price': p['price'], 'oldPrice': None,
-                      'badge': p['badge'], 'cat': p['cat'], 'sizes': p['sizes'], 'image': img(p), 'image2': img(p, 2) if NIMG.get(p['id'], 1) > 1 else None, 'url': f'/products/{p["slug"]}/'})
+                      'badge': p['badge'], 'cat': p['cat'], 'sizes': p['sizes'], 'image': img(p), 'image2': img(p, 2) if NIMG.get(p['id'], 1) > 1 else None, 'url': f'/products/{p["slug"]}/',
+                      'brand': p.get('brand'), 'brandName': BR.name(p.get('brand')), 'origin': p.get('origin')})
     head = '''/* ==========================================================
    КАТАЛОГ ТОВАРІВ URBAN (зимовий одяг)
    Один блок = один товар. З цього списку автоматично будуються
@@ -259,6 +262,7 @@ def products_js():
    ========================================================== */
 '''
     cats = {k: v[1] for k, v in CATS.items()}
+    head += 'window.BRANDS = ' + json.dumps({k: v[0] for k, v in BR.BRANDS.items()}, ensure_ascii=False) + ';\n'
     return head + 'window.CATEGORIES = ' + json.dumps(cats, ensure_ascii=False, indent=2) + ';\n\nwindow.PRODUCTS = ' + json.dumps(items, ensure_ascii=False, indent=2) + ';\n'
 
 def sitemap():
@@ -285,7 +289,7 @@ def feed():
 {''.join(f'      <g:additional_image_link>https://urbangrid.com.ua{img(p, i)}</g:additional_image_link>' + chr(10) for i in range(2, NIMG.get(p['id'], 1) + 1))}      <g:availability>in stock</g:availability>
       <g:price>{p['price']}.00 UAH</g:price>
       <g:condition>new</g:condition>
-      <g:brand>URBAN</g:brand>
+      <g:brand>{e(BR.name(p['brand'])) if p.get('brand') else 'URBAN'}</g:brand>
       <g:mpn>{e(p['sku'])}</g:mpn>
       <g:product_type>{e(CATS[p['cat']][0])}</g:product_type>
       <g:google_product_category>1604</g:google_product_category>

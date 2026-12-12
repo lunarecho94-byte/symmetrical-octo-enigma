@@ -1,10 +1,11 @@
-easydrop_export.xml
-*.xml
-!sitemap.xml
 !feed.xml
+!sitemap.xml
 *.log
-scripts/*.log
-scratch/
 *.pyc
-__pycache__/
+*.xml
 .DS_Store
+__pycache__/
+easydrop_export.xml
+scratch/
+scripts/*.log
+tools/__pycache__/

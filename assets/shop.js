@@ -15,6 +15,7 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
           ${p.badge ? `<span class="u-card-badge">${esc(p.badge)}</span>` : ''}
           ${discount ? `<span class="u-card-sale">-${discount}%</span>` : ''}
         </span>
+        ${p.brand ? `<span class="u-card-brand">${esc(p.brandName)}${p.origin === 'original' ? ' · оригінал' : ''}</span>` : ''}
         <span class="u-card-name">${esc(p.name)}</span>
         <span class="u-card-price">${fmt(p.price)} ₴${discount ? ` <s>${fmt(p.oldPrice)} ₴</s>` : ''}</span>
         ${(p.sizes && p.sizes.length) ? `<span class="u-card-sizes">${p.sizes.map(esc).join(' · ')}</span>` : ''}
@@ -22,9 +23,9 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
   }
 
   // Вивести картки в контейнер; повертає кількість показаних товарів
-  window.renderProducts = function (container, { exclude = null, limit = 0, cat = '' } = {}) {
+  window.renderProducts = function (container, { exclude = null, limit = 0, cat = '', brand = '' } = {}) {
     if (!container) return 0;
-    let list = (window.PRODUCTS || []).filter(p => p.slug !== exclude && (!cat || p.cat === cat));
+    let list = (window.PRODUCTS || []).filter(p => p.slug !== exclude && (!cat || p.cat === cat) && (!brand || (brand === 'none' ? !p.brand : p.brand === brand)));
     if (exclude && !cat) {
       // «Дивіться також»: спершу товари з тієї ж категорії
       const cur = (window.PRODUCTS || []).find(p => p.slug === exclude);

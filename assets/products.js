@@ -15,6 +15,7 @@
    image    — головне фото
    url      — адреса сторінки товару
    ========================================================== */
+window.BRANDS = {"nike": "Nike", "adidas": "Adidas", "puma": "Puma", "new-balance": "New Balance", "the-north-face": "The North Face", "columbia": "Columbia", "tommy-hilfiger": "Tommy Hilfiger", "calvin-klein": "Calvin Klein", "lacoste": "Lacoste", "hugo-boss": "Hugo Boss", "jordan": "Jordan", "reebok": "Reebok", "champion": "Champion", "ea7": "EA7"};
 window.CATEGORIES = {
   "men-jackets": "Чоловічі куртки",
   "leather": "Шкіра й дублянки",
@@ -45,7 +46,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5675597-1.webp",
     "image2": "/assets/img/w-5675597-2.webp",
-    "url": "/products/zymova-cholovicha-kurtka-z-khutrom-na-kaptiushoni-chorna/"
+    "url": "/products/zymova-cholovicha-kurtka-z-khutrom-na-kaptiushoni-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zymova-kurtka-cholovicha-prime-chorna",
@@ -63,7 +67,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5628994-1.webp",
     "image2": "/assets/img/w-5628994-2.webp",
-    "url": "/products/zymova-kurtka-cholovicha-prime-chorna/"
+    "url": "/products/zymova-kurtka-cholovicha-prime-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zymova-kurtka-cholovicha-prime-sira",
@@ -82,7 +89,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5628991-1.webp",
     "image2": "/assets/img/w-5628991-2.webp",
-    "url": "/products/zymova-kurtka-cholovicha-prime-sira/"
+    "url": "/products/zymova-kurtka-cholovicha-prime-sira/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zymova-podovzhena-parka-cholovicha-batal-chorna",
@@ -100,7 +110,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5629000-1.webp",
     "image2": "/assets/img/w-5629000-2.webp",
-    "url": "/products/zymova-podovzhena-parka-cholovicha-batal-chorna/"
+    "url": "/products/zymova-podovzhena-parka-cholovicha-batal-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zymova-cholovicha-kurtka-stobana-chorna",
@@ -117,7 +130,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4782301-1.webp",
     "image2": "/assets/img/w-4782301-2.webp",
-    "url": "/products/zymova-cholovicha-kurtka-stobana-chorna/"
+    "url": "/products/zymova-cholovicha-kurtka-stobana-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zymova-cholovicha-kurtka-wp-z-kaptiushonom-chorna",
@@ -138,7 +154,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-320136-1.webp",
     "image2": "/assets/img/w-320136-2.webp",
-    "url": "/products/zymova-cholovicha-kurtka-wp-z-kaptiushonom-chorna/"
+    "url": "/products/zymova-cholovicha-kurtka-wp-z-kaptiushonom-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zymova-cholovicha-kurtka-wp-z-kaptiushonom-khaki",
@@ -156,7 +175,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-3801840-1.webp",
     "image2": "/assets/img/w-3801840-2.webp",
-    "url": "/products/zymova-cholovicha-kurtka-wp-z-kaptiushonom-khaki/"
+    "url": "/products/zymova-cholovicha-kurtka-wp-z-kaptiushonom-khaki/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-kurtka-batal-uteplena-na-flisi-chorna",
@@ -176,7 +198,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5585265-1.webp",
     "image2": "/assets/img/w-5585265-2.webp",
-    "url": "/products/cholovicha-kurtka-batal-uteplena-na-flisi-chorna/"
+    "url": "/products/cholovicha-kurtka-batal-uteplena-na-flisi-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-kurtka-batal-uteplena-sira",
@@ -196,7 +221,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5602067-1.webp",
     "image2": "/assets/img/w-5602067-2.webp",
-    "url": "/products/cholovicha-kurtka-batal-uteplena-sira/"
+    "url": "/products/cholovicha-kurtka-batal-uteplena-sira/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-stobana-kurtka-batal-z-kaptiushonom-chorna",
@@ -213,7 +241,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-2003850-1.webp",
     "image2": "/assets/img/w-2003850-2.webp",
-    "url": "/products/cholovicha-stobana-kurtka-batal-z-kaptiushonom-chorna/"
+    "url": "/products/cholovicha-stobana-kurtka-batal-z-kaptiushonom-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "dublianka-cholovicha-chorna-na-khutri",
@@ -233,7 +264,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5602089-1.webp",
     "image2": "/assets/img/w-5602089-2.webp",
-    "url": "/products/dublianka-cholovicha-chorna-na-khutri/"
+    "url": "/products/dublianka-cholovicha-chorna-na-khutri/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "dublianka-cholovicha-klasychna-na-khutri",
@@ -253,7 +287,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5602094-1.webp",
     "image2": "/assets/img/w-5602094-2.webp",
-    "url": "/products/dublianka-cholovicha-klasychna-na-khutri/"
+    "url": "/products/dublianka-cholovicha-klasychna-na-khutri/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-shkiriana-kurtka-kosukha-na-khutri-chorna",
@@ -274,7 +311,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4811763-1.webp",
     "image2": "/assets/img/w-4811763-2.webp",
-    "url": "/products/cholovicha-shkiriana-kurtka-kosukha-na-khutri-chorna/"
+    "url": "/products/cholovicha-shkiriana-kurtka-kosukha-na-khutri-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "chorna-shkiriana-kurtka-na-khutri-z-kysheniamy-na-grudiakh",
@@ -295,7 +335,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5132295-1.webp",
     "image2": "/assets/img/w-5132295-2.webp",
-    "url": "/products/chorna-shkiriana-kurtka-na-khutri-z-kysheniamy-na-grudiakh/"
+    "url": "/products/chorna-shkiriana-kurtka-na-khutri-z-kysheniamy-na-grudiakh/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shkiriana-kurtka-klasychna-na-khutri",
@@ -316,7 +359,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5132296-1.webp",
     "image2": "/assets/img/w-5132296-2.webp",
-    "url": "/products/shkiriana-kurtka-klasychna-na-khutri/"
+    "url": "/products/shkiriana-kurtka-klasychna-na-khutri/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-kurtka-kosukha-na-khutri",
@@ -334,7 +380,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4811786-1.webp",
     "image2": "/assets/img/w-4811786-2.webp",
-    "url": "/products/zhinocha-kurtka-kosukha-na-khutri/"
+    "url": "/products/zhinocha-kurtka-kosukha-na-khutri/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-kurtka-na-biopukhu-svitlo-sira",
@@ -352,7 +401,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5508389-1.webp",
     "image2": "/assets/img/w-5508389-2.webp",
-    "url": "/products/zhinocha-kurtka-na-biopukhu-svitlo-sira/"
+    "url": "/products/zhinocha-kurtka-na-biopukhu-svitlo-sira/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-kurtka-na-biopukhu-synia",
@@ -370,7 +422,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5508385-1.webp",
     "image2": "/assets/img/w-5508385-2.webp",
-    "url": "/products/zhinocha-kurtka-na-biopukhu-synia/"
+    "url": "/products/zhinocha-kurtka-na-biopukhu-synia/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-podovzhena-uteplena-kurtka-bezheva",
@@ -390,7 +445,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5563089-1.webp",
     "image2": "/assets/img/w-5563089-2.webp",
-    "url": "/products/zhinocha-podovzhena-uteplena-kurtka-bezheva/"
+    "url": "/products/zhinocha-podovzhena-uteplena-kurtka-bezheva/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-korotka-uteplena-kurtka-chorna",
@@ -408,7 +466,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5563080-1.webp",
     "image2": "/assets/img/w-5563080-2.webp",
-    "url": "/products/zhinocha-korotka-uteplena-kurtka-chorna/"
+    "url": "/products/zhinocha-korotka-uteplena-kurtka-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-korotka-uteplena-kurtka-korychneva",
@@ -426,7 +487,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5563084-1.webp",
     "image2": "/assets/img/w-5563084-2.webp",
-    "url": "/products/zhinocha-korotka-uteplena-kurtka-korychneva/"
+    "url": "/products/zhinocha-korotka-uteplena-kurtka-korychneva/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-uteplenyi-kostium-taen-chornyi",
@@ -445,7 +509,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5508379-1.webp",
     "image2": "/assets/img/w-5508379-2.webp",
-    "url": "/products/zhinochyi-uteplenyi-kostium-taen-chornyi/"
+    "url": "/products/zhinochyi-uteplenyi-kostium-taen-chornyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-uteplenyi-kostium-taen-molochnyi",
@@ -464,7 +531,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5508381-1.webp",
     "image2": "/assets/img/w-5508381-2.webp",
-    "url": "/products/zhinochyi-uteplenyi-kostium-taen-molochnyi/"
+    "url": "/products/zhinochyi-uteplenyi-kostium-taen-molochnyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-uteplena-zhyletka-chorna",
@@ -484,7 +554,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5179418-1.webp",
     "image2": "/assets/img/w-5179418-2.webp",
-    "url": "/products/zhinocha-uteplena-zhyletka-chorna/"
+    "url": "/products/zhinocha-uteplena-zhyletka-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-uteplena-zhyletka-sira",
@@ -504,7 +577,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5179416-1.webp",
     "image2": "/assets/img/w-5179416-2.webp",
-    "url": "/products/zhinocha-uteplena-zhyletka-sira/"
+    "url": "/products/zhinocha-uteplena-zhyletka-sira/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-uteplenyi-zhylet-batal-chornyi",
@@ -523,7 +599,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4449966-1.webp",
     "image2": "/assets/img/w-4449966-2.webp",
-    "url": "/products/cholovichyi-uteplenyi-zhylet-batal-chornyi/"
+    "url": "/products/cholovichyi-uteplenyi-zhylet-batal-chornyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-zhyletka-rq-chorna",
@@ -543,7 +622,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5011573-1.webp",
     "image2": "/assets/img/w-5011573-2.webp",
-    "url": "/products/cholovicha-zhyletka-rq-chorna/"
+    "url": "/products/cholovicha-zhyletka-rq-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-uteplenyi-sportyvnyi-kostium-batal-fm-chornyi",
@@ -561,7 +643,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5644923-1.webp",
     "image2": "/assets/img/w-5644923-2.webp",
-    "url": "/products/cholovichyi-uteplenyi-sportyvnyi-kostium-batal-fm-chornyi/"
+    "url": "/products/cholovichyi-uteplenyi-sportyvnyi-kostium-batal-fm-chornyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-uteplenyi-kostium-hood-na-flisi-chornyi",
@@ -579,7 +664,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5486167-1.webp",
     "image2": "/assets/img/w-5486167-2.webp",
-    "url": "/products/cholovichyi-uteplenyi-kostium-hood-na-flisi-chornyi/"
+    "url": "/products/cholovichyi-uteplenyi-kostium-hood-na-flisi-chornyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "kofta-cholovicha-flisova-fm-chorna",
@@ -599,7 +687,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5442845-1.webp",
     "image2": "/assets/img/w-5442845-2.webp",
-    "url": "/products/kofta-cholovicha-flisova-fm-chorna/"
+    "url": "/products/kofta-cholovicha-flisova-fm-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "kofta-cholovicha-flisova-oversize-chorna",
@@ -619,7 +710,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5224556-1.webp",
     "image2": "/assets/img/w-5224556-2.webp",
-    "url": "/products/kofta-cholovicha-flisova-oversize-chorna/"
+    "url": "/products/kofta-cholovicha-flisova-oversize-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichi-utepleni-dzhynsy-temno-siri-z-nakladnymy-kyshenamy",
@@ -642,7 +736,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4884322-1.webp",
     "image2": "/assets/img/w-4884322-2.webp",
-    "url": "/products/cholovichi-utepleni-dzhynsy-temno-siri-z-nakladnymy-kyshenamy/"
+    "url": "/products/cholovichi-utepleni-dzhynsy-temno-siri-z-nakladnymy-kyshenamy/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichi-utepleni-dzhynsy-kargo-vv-chorni",
@@ -662,7 +759,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5634771-1.webp",
     "image2": "/assets/img/w-5634771-2.webp",
-    "url": "/products/cholovichi-utepleni-dzhynsy-kargo-vv-chorni/"
+    "url": "/products/cholovichi-utepleni-dzhynsy-kargo-vv-chorni/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichi-utepleni-briuky-ls-na-flisi-khaki",
@@ -684,7 +784,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4884329-1.webp",
     "image2": "/assets/img/w-4884329-2.webp",
-    "url": "/products/cholovichi-utepleni-briuky-ls-na-flisi-khaki/"
+    "url": "/products/cholovichi-utepleni-briuky-ls-na-flisi-khaki/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shapka-cholovicha-doker-svitlo-korychneva",
@@ -700,7 +803,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5468508-1.webp",
     "image2": "/assets/img/w-5468508-2.webp",
-    "url": "/products/shapka-cholovicha-doker-svitlo-korychneva/"
+    "url": "/products/shapka-cholovicha-doker-svitlo-korychneva/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinoche-kashemirove-palto-sire",
@@ -717,7 +823,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4232474-1.webp",
     "image2": "/assets/img/w-4232474-2.webp",
-    "url": "/products/zhinoche-kashemirove-palto-sire/"
+    "url": "/products/zhinoche-kashemirove-palto-sire/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinoche-kashemirove-palto-bezheve",
@@ -734,7 +843,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4232475-1.webp",
     "image2": "/assets/img/w-4232475-2.webp",
-    "url": "/products/zhinoche-kashemirove-palto-bezheve/"
+    "url": "/products/zhinoche-kashemirove-palto-bezheve/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "khudi-na-flisi-bazove-chorne",
@@ -755,7 +867,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4053244-1.webp",
     "image2": null,
-    "url": "/products/khudi-na-flisi-bazove-chorne/"
+    "url": "/products/khudi-na-flisi-bazove-chorne/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "khudi-na-flisi-bazove-khaki",
@@ -775,7 +890,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4053253-1.webp",
     "image2": "/assets/img/w-4053253-2.webp",
-    "url": "/products/khudi-na-flisi-bazove-khaki/"
+    "url": "/products/khudi-na-flisi-bazove-khaki/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "khudi-na-flisi-bazove-koiot",
@@ -795,7 +913,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4053256-1.webp",
     "image2": null,
-    "url": "/products/khudi-na-flisi-bazove-koiot/"
+    "url": "/products/khudi-na-flisi-bazove-koiot/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-bazove-chorne",
@@ -815,7 +936,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4121928-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-bazove-chorne/"
+    "url": "/products/zip-khudi-na-flisi-bazove-chorne/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-bazove-khaki",
@@ -835,7 +959,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4121930-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-bazove-khaki/"
+    "url": "/products/zip-khudi-na-flisi-bazove-khaki/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-bazove-sire",
@@ -855,7 +982,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4121931-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-bazove-sire/"
+    "url": "/products/zip-khudi-na-flisi-bazove-sire/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-bazove-koiot",
@@ -875,7 +1005,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4121932-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-bazove-koiot/"
+    "url": "/products/zip-khudi-na-flisi-bazove-koiot/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "svitshot-na-flisi-z-gerbom-ukrainy-siryi",
@@ -896,7 +1029,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-3256038-1.webp",
     "image2": "/assets/img/w-3256038-2.webp",
-    "url": "/products/svitshot-na-flisi-z-gerbom-ukrainy-siryi/"
+    "url": "/products/svitshot-na-flisi-z-gerbom-ukrainy-siryi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "svitshot-na-flisi-z-gerbom-ukrainy-khaki",
@@ -917,7 +1053,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-3276646-1.webp",
     "image2": "/assets/img/w-3276646-2.webp",
-    "url": "/products/svitshot-na-flisi-z-gerbom-ukrainy-khaki/"
+    "url": "/products/svitshot-na-flisi-z-gerbom-ukrainy-khaki/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-kyiv",
@@ -938,7 +1077,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5662455-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-kyiv/"
+    "url": "/products/zip-khudi-na-flisi-kyiv/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-lviv",
@@ -959,7 +1101,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5662318-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-lviv/"
+    "url": "/products/zip-khudi-na-flisi-lviv/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-odesa",
@@ -980,7 +1125,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5662300-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-odesa/"
+    "url": "/products/zip-khudi-na-flisi-odesa/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-kharkiv",
@@ -1001,7 +1149,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5662285-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-kharkiv/"
+    "url": "/products/zip-khudi-na-flisi-kharkiv/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-dnipro",
@@ -1022,7 +1173,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5662554-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-dnipro/"
+    "url": "/products/zip-khudi-na-flisi-dnipro/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-zaporizhzhia",
@@ -1043,7 +1197,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5662226-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-zaporizhzhia/"
+    "url": "/products/zip-khudi-na-flisi-zaporizhzhia/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-chernivtsi",
@@ -1064,7 +1221,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5662240-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-chernivtsi/"
+    "url": "/products/zip-khudi-na-flisi-chernivtsi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-ivano-frankivsk",
@@ -1085,7 +1245,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5662269-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-ivano-frankivsk/"
+    "url": "/products/zip-khudi-na-flisi-ivano-frankivsk/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-kherson",
@@ -1106,7 +1269,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5662338-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-kherson/"
+    "url": "/products/zip-khudi-na-flisi-kherson/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-mariupol",
@@ -1127,7 +1293,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5662364-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-mariupol/"
+    "url": "/products/zip-khudi-na-flisi-mariupol/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-avdiivka",
@@ -1148,7 +1317,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5662467-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-avdiivka/"
+    "url": "/products/zip-khudi-na-flisi-avdiivka/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-kramatorsk",
@@ -1169,7 +1341,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5662545-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-kramatorsk/"
+    "url": "/products/zip-khudi-na-flisi-kramatorsk/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-na-flisi-melitopol",
@@ -1190,7 +1365,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5662550-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-na-flisi-melitopol/"
+    "url": "/products/zip-khudi-na-flisi-melitopol/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-kurtka-softshell-na-flisi-chorna",
@@ -1210,7 +1388,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5575168-1.webp",
     "image2": "/assets/img/w-5575168-2.webp",
-    "url": "/products/cholovicha-kurtka-softshell-na-flisi-chorna/"
+    "url": "/products/cholovicha-kurtka-softshell-na-flisi-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-stobana-kurtka-orange",
@@ -1226,7 +1407,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-1932216-1.webp",
     "image2": "/assets/img/w-1932216-2.webp",
-    "url": "/products/cholovicha-stobana-kurtka-orange/"
+    "url": "/products/cholovicha-stobana-kurtka-orange/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-kostium-na-flisi-polu-zip-bordo",
@@ -1243,7 +1427,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5556900-1.webp",
     "image2": "/assets/img/w-5556900-2.webp",
-    "url": "/products/zhinochyi-kostium-na-flisi-polu-zip-bordo/"
+    "url": "/products/zhinochyi-kostium-na-flisi-polu-zip-bordo/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-kostium-na-flisi-polu-zip-temno-synii",
@@ -1260,7 +1447,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5556903-1.webp",
     "image2": "/assets/img/w-5556903-2.webp",
-    "url": "/products/zhinochyi-kostium-na-flisi-polu-zip-temno-synii/"
+    "url": "/products/zhinochyi-kostium-na-flisi-polu-zip-temno-synii/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-kostium-na-flisi-polu-zip-shoko",
@@ -1276,7 +1466,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5556905-1.webp",
     "image2": "/assets/img/w-5556905-2.webp",
-    "url": "/products/zhinochyi-kostium-na-flisi-polu-zip-shoko/"
+    "url": "/products/zhinochyi-kostium-na-flisi-polu-zip-shoko/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-kostium-na-flisi-zip-melanzh",
@@ -1292,7 +1485,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5560252-1.webp",
     "image2": "/assets/img/w-5560252-2.webp",
-    "url": "/products/zhinochyi-kostium-na-flisi-zip-melanzh/"
+    "url": "/products/zhinochyi-kostium-na-flisi-zip-melanzh/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-kostium-na-flisi-zip-temno-synii",
@@ -1309,7 +1505,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5560256-1.webp",
     "image2": "/assets/img/w-5560256-2.webp",
-    "url": "/products/zhinochyi-kostium-na-flisi-zip-temno-synii/"
+    "url": "/products/zhinochyi-kostium-na-flisi-zip-temno-synii/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "kurtka-dvostoronnia-militari-melanzh",
@@ -1326,7 +1525,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5510748-1.webp",
     "image2": null,
-    "url": "/products/kurtka-dvostoronnia-militari-melanzh/"
+    "url": "/products/kurtka-dvostoronnia-militari-melanzh/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-korotka-kurtka-rozheva",
@@ -1342,7 +1544,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5512326-1.webp",
     "image2": null,
-    "url": "/products/zhinocha-korotka-kurtka-rozheva/"
+    "url": "/products/zhinocha-korotka-kurtka-rozheva/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "utepleny-zhylet-khaki",
@@ -1359,7 +1564,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5512332-1.webp",
     "image2": null,
-    "url": "/products/utepleny-zhylet-khaki/"
+    "url": "/products/utepleny-zhylet-khaki/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "bomber-militari-fashion",
@@ -1375,7 +1583,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5512359-1.webp",
     "image2": "/assets/img/w-5512359-2.webp",
-    "url": "/products/bomber-militari-fashion/"
+    "url": "/products/bomber-militari-fashion/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "briuky-klosh-chorni-na-flisi",
@@ -1392,7 +1603,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5512386-1.webp",
     "image2": null,
-    "url": "/products/briuky-klosh-chorni-na-flisi/"
+    "url": "/products/briuky-klosh-chorni-na-flisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "kurtka-tepla-bilo-chorno-chervona-enjoy-life",
@@ -1408,7 +1622,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5512393-1.webp",
     "image2": "/assets/img/w-5512393-2.webp",
-    "url": "/products/kurtka-tepla-bilo-chorno-chervona-enjoy-life/"
+    "url": "/products/kurtka-tepla-bilo-chorno-chervona-enjoy-life/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "kurtka-tepla-synio-chervona-enjoy-life",
@@ -1424,7 +1641,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5512396-1.webp",
     "image2": "/assets/img/w-5512396-2.webp",
-    "url": "/products/kurtka-tepla-synio-chervona-enjoy-life/"
+    "url": "/products/kurtka-tepla-synio-chervona-enjoy-life/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "bomber-demisezon-decency-concept",
@@ -1440,7 +1660,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5512445-1.webp",
     "image2": null,
-    "url": "/products/bomber-demisezon-decency-concept/"
+    "url": "/products/bomber-demisezon-decency-concept/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "palto-ukorochene-korychneve-milko",
@@ -1457,7 +1680,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5512539-1.webp",
     "image2": null,
-    "url": "/products/palto-ukorochene-korychneve-milko/"
+    "url": "/products/palto-ukorochene-korychneve-milko/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zymova-podovzhena-parka-cholovicha-temno-synia-batal",
@@ -1473,7 +1699,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5628999-1.webp",
     "image2": "/assets/img/w-5628999-2.webp",
-    "url": "/products/zymova-podovzhena-parka-cholovicha-temno-synia-batal/"
+    "url": "/products/zymova-podovzhena-parka-cholovicha-temno-synia-batal/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "chorna-zymova-kurtka-bahato-kyshen",
@@ -1490,7 +1719,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4876205-1.webp",
     "image2": "/assets/img/w-4876205-2.webp",
-    "url": "/products/chorna-zymova-kurtka-bahato-kyshen/"
+    "url": "/products/chorna-zymova-kurtka-bahato-kyshen/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-stobana-zymova-kurtka-es-synia",
@@ -1506,7 +1738,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-3874048-1.webp",
     "image2": "/assets/img/w-3874048-2.webp",
-    "url": "/products/cholovicha-stobana-zymova-kurtka-es-synia/"
+    "url": "/products/cholovicha-stobana-zymova-kurtka-es-synia/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-stobana-zymova-kurtka-es-chorna",
@@ -1522,7 +1757,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-3856461-1.webp",
     "image2": "/assets/img/w-3856461-2.webp",
-    "url": "/products/cholovicha-stobana-zymova-kurtka-es-chorna/"
+    "url": "/products/cholovicha-stobana-zymova-kurtka-es-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zymova-kurtka-casual-chorna-cholovicha",
@@ -1540,7 +1778,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-260383-1.webp",
     "image2": "/assets/img/w-260383-2.webp",
-    "url": "/products/zymova-kurtka-casual-chorna-cholovicha/"
+    "url": "/products/zymova-kurtka-casual-chorna-cholovicha/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zymova-kurtka-casual-temno-synia-cholovicha",
@@ -1556,7 +1797,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-241062-1.webp",
     "image2": "/assets/img/w-241062-2.webp",
-    "url": "/products/zymova-kurtka-casual-temno-synia-cholovicha/"
+    "url": "/products/zymova-kurtka-casual-temno-synia-cholovicha/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "dublianka-cholovicha-chorna-na-khutri-klasychna-poias-na-rezyntsi",
@@ -1573,7 +1817,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5602093-1.webp",
     "image2": "/assets/img/w-5602093-2.webp",
-    "url": "/products/dublianka-cholovicha-chorna-na-khutri-klasychna-poias-na-rezyntsi/"
+    "url": "/products/dublianka-cholovicha-chorna-na-khutri-klasychna-poias-na-rezyntsi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "dublianka-kosukha-cholovicha-chorna-na-khutri",
@@ -1589,7 +1836,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5602092-1.webp",
     "image2": "/assets/img/w-5602092-2.webp",
-    "url": "/products/dublianka-kosukha-cholovicha-chorna-na-khutri/"
+    "url": "/products/dublianka-kosukha-cholovicha-chorna-na-khutri/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-kurtka-z-eko-shkiry-chorna-vidkladnyi-komir",
@@ -1607,7 +1857,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5442863-1.webp",
     "image2": "/assets/img/w-5442863-2.webp",
-    "url": "/products/cholovicha-kurtka-z-eko-shkiry-chorna-vidkladnyi-komir/"
+    "url": "/products/cholovicha-kurtka-z-eko-shkiry-chorna-vidkladnyi-komir/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-kurtka-z-eko-shkiry-chorna-uteplena",
@@ -1626,7 +1879,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5442862-1.webp",
     "image2": "/assets/img/w-5442862-2.webp",
-    "url": "/products/cholovicha-kurtka-z-eko-shkiry-chorna-uteplena/"
+    "url": "/products/cholovicha-kurtka-z-eko-shkiry-chorna-uteplena/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-kurtka-z-eko-shkiry-z-zastibkamy-chorna-uteplena",
@@ -1644,7 +1900,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5442860-1.webp",
     "image2": "/assets/img/w-5442860-2.webp",
-    "url": "/products/cholovicha-kurtka-z-eko-shkiry-z-zastibkamy-chorna-uteplena/"
+    "url": "/products/cholovicha-kurtka-z-eko-shkiry-z-zastibkamy-chorna-uteplena/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-kurtka-bomber-z-eko-shkiry-chorna-uteplena",
@@ -1664,7 +1923,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5442859-1.webp",
     "image2": "/assets/img/w-5442859-2.webp",
-    "url": "/products/cholovicha-kurtka-bomber-z-eko-shkiry-chorna-uteplena/"
+    "url": "/products/cholovicha-kurtka-bomber-z-eko-shkiry-chorna-uteplena/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-kurtka-bomber-z-eko-shkiry-chorna-uteplena-kysheni-na-hrudi",
@@ -1682,7 +1944,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5442853-1.webp",
     "image2": "/assets/img/w-5442853-2.webp",
-    "url": "/products/cholovicha-kurtka-bomber-z-eko-shkiry-chorna-uteplena-kysheni-na-hrudi/"
+    "url": "/products/cholovicha-kurtka-bomber-z-eko-shkiry-chorna-uteplena-kysheni-na-hrudi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-kurtka-chorna-komir-knopka-z-eko-shkiry",
@@ -1699,7 +1964,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5263534-1.webp",
     "image2": "/assets/img/w-5263534-2.webp",
-    "url": "/products/cholovicha-kurtka-chorna-komir-knopka-z-eko-shkiry/"
+    "url": "/products/cholovicha-kurtka-chorna-komir-knopka-z-eko-shkiry/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-kurtka-z-eko-shkiry-korychneva",
@@ -1716,7 +1984,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5224538-1.webp",
     "image2": "/assets/img/w-5224538-2.webp",
-    "url": "/products/cholovicha-kurtka-z-eko-shkiry-korychneva/"
+    "url": "/products/cholovicha-kurtka-z-eko-shkiry-korychneva/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-kurtka-chorna-z-eko-shkiry-slim-fit",
@@ -1734,7 +2005,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5224534-1.webp",
     "image2": "/assets/img/w-5224534-2.webp",
-    "url": "/products/cholovicha-kurtka-chorna-z-eko-shkiry-slim-fit/"
+    "url": "/products/cholovicha-kurtka-chorna-z-eko-shkiry-slim-fit/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "chorna-cholovicha-kurtka-z-eko-shkiry-kysheni-na-hrudiakh",
@@ -1753,7 +2027,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5224532-1.webp",
     "image2": "/assets/img/w-5224532-2.webp",
-    "url": "/products/chorna-cholovicha-kurtka-z-eko-shkiry-kysheni-na-hrudiakh/"
+    "url": "/products/chorna-cholovicha-kurtka-z-eko-shkiry-kysheni-na-hrudiakh/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-shkiriana-kurtka-chorna-prime-matova",
@@ -1769,7 +2046,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5214101-1.webp",
     "image2": "/assets/img/w-5214101-2.webp",
-    "url": "/products/cholovicha-shkiriana-kurtka-chorna-prime-matova/"
+    "url": "/products/cholovicha-shkiriana-kurtka-chorna-prime-matova/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "kosukha-korychneva-cholovicha-miaka-eko-shkira",
@@ -1787,7 +2067,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5212463-1.webp",
     "image2": "/assets/img/w-5212463-2.webp",
-    "url": "/products/kosukha-korychneva-cholovicha-miaka-eko-shkira/"
+    "url": "/products/kosukha-korychneva-cholovicha-miaka-eko-shkira/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "kosukha-hrafit-cholovicha-miaka-eko-shkira",
@@ -1803,7 +2086,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5212461-1.webp",
     "image2": "/assets/img/w-5212461-2.webp",
-    "url": "/products/kosukha-hrafit-cholovicha-miaka-eko-shkira/"
+    "url": "/products/kosukha-hrafit-cholovicha-miaka-eko-shkira/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-kurtka-chorna-batal-shtuchna-shkira",
@@ -1820,7 +2106,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-3056182-1.webp",
     "image2": "/assets/img/w-3056182-2.webp",
-    "url": "/products/cholovicha-kurtka-chorna-batal-shtuchna-shkira/"
+    "url": "/products/cholovicha-kurtka-chorna-batal-shtuchna-shkira/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-kurtka-chorna-batal-shtuchna-shkira-poias-na-rezyntsi",
@@ -1837,7 +2126,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-3056181-1.webp",
     "image2": "/assets/img/w-3056181-2.webp",
-    "url": "/products/cholovicha-kurtka-chorna-batal-shtuchna-shkira-poias-na-rezyntsi/"
+    "url": "/products/cholovicha-kurtka-chorna-batal-shtuchna-shkira-poias-na-rezyntsi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-zymova-shkiriana-kurtka-na-khutri-kysheni-na-hrudiakh",
@@ -1853,7 +2145,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-3970709-1.webp",
     "image2": "/assets/img/w-3970709-2.webp",
-    "url": "/products/cholovicha-zymova-shkiriana-kurtka-na-khutri-kysheni-na-hrudiakh/"
+    "url": "/products/cholovicha-zymova-shkiriana-kurtka-na-khutri-kysheni-na-hrudiakh/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-shkiriana-kurtka-chorna",
@@ -1869,7 +2164,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4290401-1.webp",
     "image2": "/assets/img/w-4290401-2.webp",
-    "url": "/products/cholovicha-shkiriana-kurtka-chorna/"
+    "url": "/products/cholovicha-shkiriana-kurtka-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-shkiriana-kurtka-bomber-chorna",
@@ -1889,7 +2187,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-3855603-1.webp",
     "image2": "/assets/img/w-3855603-2.webp",
-    "url": "/products/cholovicha-shkiriana-kurtka-bomber-chorna/"
+    "url": "/products/cholovicha-shkiriana-kurtka-bomber-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shkiriana-kurtka-demisezon-bez-kapiushona-na-zastibtsi",
@@ -1906,7 +2207,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4089425-1.webp",
     "image2": "/assets/img/w-4089425-2.webp",
-    "url": "/products/shkiriana-kurtka-demisezon-bez-kapiushona-na-zastibtsi/"
+    "url": "/products/shkiriana-kurtka-demisezon-bez-kapiushona-na-zastibtsi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-shkiriana-kurtka-uteplena-bez-kapiushona",
@@ -1925,7 +2229,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-3849688-1.webp",
     "image2": "/assets/img/w-3849688-2.webp",
-    "url": "/products/cholovicha-shkiriana-kurtka-uteplena-bez-kapiushona/"
+    "url": "/products/cholovicha-shkiriana-kurtka-uteplena-bez-kapiushona/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "chorna-cholovicha-shkiriana-kurtka-lehka",
@@ -1944,7 +2251,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-3754466-1.webp",
     "image2": "/assets/img/w-3754466-2.webp",
-    "url": "/products/chorna-cholovicha-shkiriana-kurtka-lehka/"
+    "url": "/products/chorna-cholovicha-shkiriana-kurtka-lehka/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-uteplenyi-sportyvnyi-kostium-batal-fm-temno-synii",
@@ -1962,7 +2272,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5644925-1.webp",
     "image2": "/assets/img/w-5644925-2.webp",
-    "url": "/products/cholovichyi-uteplenyi-sportyvnyi-kostium-batal-fm-temno-synii/"
+    "url": "/products/cholovichyi-uteplenyi-sportyvnyi-kostium-batal-fm-temno-synii/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-sportyvnyi-uteplenyi-kostium-cycle-siryi-na-flisi",
@@ -1979,7 +2292,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5515454-1.webp",
     "image2": "/assets/img/w-5515454-2.webp",
-    "url": "/products/cholovichyi-sportyvnyi-uteplenyi-kostium-cycle-siryi-na-flisi/"
+    "url": "/products/cholovichyi-sportyvnyi-uteplenyi-kostium-cycle-siryi-na-flisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-sportyvnyi-uteplenyi-kostium-cycle-chornyi-na-flisi",
@@ -1996,7 +2312,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5515453-1.webp",
     "image2": "/assets/img/w-5515453-2.webp",
-    "url": "/products/cholovichyi-sportyvnyi-uteplenyi-kostium-cycle-chornyi-na-flisi/"
+    "url": "/products/cholovichyi-sportyvnyi-uteplenyi-kostium-cycle-chornyi-na-flisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-sportyvnyi-uteplenyi-kostium-hood-siryi-na-flisi",
@@ -2014,7 +2333,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5515450-1.webp",
     "image2": "/assets/img/w-5515450-2.webp",
-    "url": "/products/cholovichyi-sportyvnyi-uteplenyi-kostium-hood-siryi-na-flisi/"
+    "url": "/products/cholovichyi-sportyvnyi-uteplenyi-kostium-hood-siryi-na-flisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-sportyvnyi-kostium-synii-uteplenyi-velyki-rozmiry-casual",
@@ -2031,7 +2353,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4844074-1.webp",
     "image2": "/assets/img/w-4844074-2.webp",
-    "url": "/products/cholovichyi-sportyvnyi-kostium-synii-uteplenyi-velyki-rozmiry-casual/"
+    "url": "/products/cholovichyi-sportyvnyi-kostium-synii-uteplenyi-velyki-rozmiry-casual/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "uteplenyi-chornyi-kostium-high-road",
@@ -2048,7 +2373,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4716062-1.webp",
     "image2": "/assets/img/w-4716062-2.webp",
-    "url": "/products/uteplenyi-chornyi-kostium-high-road/"
+    "url": "/products/uteplenyi-chornyi-kostium-high-road/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-sportyvnyi-kostium-chornyi-uteplenyi-velyki-rozmiry-casual",
@@ -2065,7 +2393,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4450972-1.webp",
     "image2": "/assets/img/w-4450972-2.webp",
-    "url": "/products/cholovichyi-sportyvnyi-kostium-chornyi-uteplenyi-velyki-rozmiry-casual/"
+    "url": "/products/cholovichyi-sportyvnyi-kostium-chornyi-uteplenyi-velyki-rozmiry-casual/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-uteplenyi-kostium-softshell-chornyi-kurtka-shtany",
@@ -2081,7 +2412,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4098044-1.webp",
     "image2": "/assets/img/w-4098044-2.webp",
-    "url": "/products/cholovichyi-uteplenyi-kostium-softshell-chornyi-kurtka-shtany/"
+    "url": "/products/cholovichyi-uteplenyi-kostium-softshell-chornyi-kurtka-shtany/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "termo-bilyzna-cholovicha-chorna-na-mikroflisi-batal",
@@ -2100,7 +2434,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5561912-1.webp",
     "image2": "/assets/img/w-5561912-2.webp",
-    "url": "/products/termo-bilyzna-cholovicha-chorna-na-mikroflisi-batal/"
+    "url": "/products/termo-bilyzna-cholovicha-chorna-na-mikroflisi-batal/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "termo-bilyzna-cholovicha-chorna-na-mikroflisi",
@@ -2118,7 +2455,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4857037-1.webp",
     "image2": "/assets/img/w-4857037-2.webp",
-    "url": "/products/termo-bilyzna-cholovicha-chorna-na-mikroflisi/"
+    "url": "/products/termo-bilyzna-cholovicha-chorna-na-mikroflisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "termo-bilyzna-cholovicha-chorna-na-mikroflisi-2109",
@@ -2136,7 +2476,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-291684-1.webp",
     "image2": "/assets/img/w-291684-2.webp",
-    "url": "/products/termo-bilyzna-cholovicha-chorna-na-mikroflisi-2109/"
+    "url": "/products/termo-bilyzna-cholovicha-chorna-na-mikroflisi-2109/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichi-shtany-softshell-khaki-na-flisi",
@@ -2152,7 +2495,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4015763-1.webp",
     "image2": "/assets/img/w-4015763-2.webp",
-    "url": "/products/cholovichi-shtany-softshell-khaki-na-flisi/"
+    "url": "/products/cholovichi-shtany-softshell-khaki-na-flisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichi-shtany-softshell-chorni-na-flisi",
@@ -2170,7 +2516,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4015761-1.webp",
     "image2": "/assets/img/w-4015761-2.webp",
-    "url": "/products/cholovichi-shtany-softshell-chorni-na-flisi/"
+    "url": "/products/cholovichi-shtany-softshell-chorni-na-flisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "svitshot-cholovichyi-temno-synii-casual-na-flisi",
@@ -2189,7 +2538,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5529337-1.webp",
     "image2": "/assets/img/w-5529337-2.webp",
-    "url": "/products/svitshot-cholovichyi-temno-synii-casual-na-flisi/"
+    "url": "/products/svitshot-cholovichyi-temno-synii-casual-na-flisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "svitshot-cholovichyi-chervonyi-casual-na-flisi",
@@ -2205,7 +2557,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5529335-1.webp",
     "image2": "/assets/img/w-5529335-2.webp",
-    "url": "/products/svitshot-cholovichyi-chervonyi-casual-na-flisi/"
+    "url": "/products/svitshot-cholovichyi-chervonyi-casual-na-flisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "svitshot-cholovichyi-blakytnyi-casual-na-flisi",
@@ -2224,7 +2579,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5529334-1.webp",
     "image2": "/assets/img/w-5529334-2.webp",
-    "url": "/products/svitshot-cholovichyi-blakytnyi-casual-na-flisi/"
+    "url": "/products/svitshot-cholovichyi-blakytnyi-casual-na-flisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "svitshot-cholovichyi-synii-casual-na-flisi",
@@ -2240,7 +2598,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5523293-1.webp",
     "image2": "/assets/img/w-5523293-2.webp",
-    "url": "/products/svitshot-cholovichyi-synii-casual-na-flisi/"
+    "url": "/products/svitshot-cholovichyi-synii-casual-na-flisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "kofta-cholovicha-flisova-oversize-sira-z-kysheneiu-na-rukavi",
@@ -2257,7 +2618,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5516529-1.webp",
     "image2": "/assets/img/w-5516529-2.webp",
-    "url": "/products/kofta-cholovicha-flisova-oversize-sira-z-kysheneiu-na-rukavi/"
+    "url": "/products/kofta-cholovicha-flisova-oversize-sira-z-kysheneiu-na-rukavi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "antratsyt-cholovicha-kofta-tb-na-flisi-oversize",
@@ -2275,7 +2639,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5516111-1.webp",
     "image2": "/assets/img/w-5516111-2.webp",
-    "url": "/products/antratsyt-cholovicha-kofta-tb-na-flisi-oversize/"
+    "url": "/products/antratsyt-cholovicha-kofta-tb-na-flisi-oversize/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "sira-cholovicha-kofta-tb-na-flisi",
@@ -2294,7 +2661,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5516107-1.webp",
     "image2": "/assets/img/w-5516107-2.webp",
-    "url": "/products/sira-cholovicha-kofta-tb-na-flisi/"
+    "url": "/products/sira-cholovicha-kofta-tb-na-flisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "sira-cholovicha-kofta-bc-na-flisi",
@@ -2314,7 +2684,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5516105-1.webp",
     "image2": "/assets/img/w-5516105-2.webp",
-    "url": "/products/sira-cholovicha-kofta-bc-na-flisi/"
+    "url": "/products/sira-cholovicha-kofta-bc-na-flisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "temno-sira-cholovicha-kofta-bc-na-flisi",
@@ -2334,7 +2707,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5516104-1.webp",
     "image2": "/assets/img/w-5516104-2.webp",
-    "url": "/products/temno-sira-cholovicha-kofta-bc-na-flisi/"
+    "url": "/products/temno-sira-cholovicha-kofta-bc-na-flisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "kofta-cholovicha-flisova-chorna-z-pisochnym",
@@ -2353,7 +2729,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5516103-1.webp",
     "image2": "/assets/img/w-5516103-2.webp",
-    "url": "/products/kofta-cholovicha-flisova-chorna-z-pisochnym/"
+    "url": "/products/kofta-cholovicha-flisova-chorna-z-pisochnym/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "svitshot-cholovichyi-chornyi-casual-na-flisi",
@@ -2370,7 +2749,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5515461-1.webp",
     "image2": "/assets/img/w-5515461-2.webp",
-    "url": "/products/svitshot-cholovichyi-chornyi-casual-na-flisi/"
+    "url": "/products/svitshot-cholovichyi-chornyi-casual-na-flisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "svitshot-cholovichyi-siryi-na-flisi-prime",
@@ -2386,7 +2768,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5503498-1.webp",
     "image2": "/assets/img/w-5503498-2.webp",
-    "url": "/products/svitshot-cholovichyi-siryi-na-flisi-prime/"
+    "url": "/products/svitshot-cholovichyi-siryi-na-flisi-prime/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "svitshot-cholovichyi-chornyi-na-flisi-prime",
@@ -2405,7 +2790,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5503497-1.webp",
     "image2": "/assets/img/w-5503497-2.webp",
-    "url": "/products/svitshot-cholovichyi-chornyi-na-flisi-prime/"
+    "url": "/products/svitshot-cholovichyi-chornyi-na-flisi-prime/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "kofta-cholovicha-flisova-temno-synia-fm",
@@ -2425,7 +2813,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5442846-1.webp",
     "image2": "/assets/img/w-5442846-2.webp",
-    "url": "/products/kofta-cholovicha-flisova-temno-synia-fm/"
+    "url": "/products/kofta-cholovicha-flisova-temno-synia-fm/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "kofta-cholovicha-flisova-chorna-z-bordovym",
@@ -2444,7 +2835,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5424120-1.webp",
     "image2": "/assets/img/w-5424120-2.webp",
-    "url": "/products/kofta-cholovicha-flisova-chorna-z-bordovym/"
+    "url": "/products/kofta-cholovicha-flisova-chorna-z-bordovym/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "kofta-cholovicha-flisova-temno-synia-z-synim",
@@ -2461,7 +2855,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5424117-1.webp",
     "image2": "/assets/img/w-5424117-2.webp",
-    "url": "/products/kofta-cholovicha-flisova-temno-synia-z-synim/"
+    "url": "/products/kofta-cholovicha-flisova-temno-synia-z-synim/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "kofta-cholovicha-flisova-z-kysheneiu-na-hrudiakh-khaki",
@@ -2479,7 +2876,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5424115-1.webp",
     "image2": "/assets/img/w-5424115-2.webp",
-    "url": "/products/kofta-cholovicha-flisova-z-kysheneiu-na-hrudiakh-khaki/"
+    "url": "/products/kofta-cholovicha-flisova-z-kysheneiu-na-hrudiakh-khaki/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "chornyi-uteplenyi-cholovichyi-khudi-na-flisi",
@@ -2497,7 +2897,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4876265-1.webp",
     "image2": "/assets/img/w-4876265-2.webp",
-    "url": "/products/chornyi-uteplenyi-cholovichyi-khudi-na-flisi/"
+    "url": "/products/chornyi-uteplenyi-cholovichyi-khudi-na-flisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-bila-kofta-na-flisi-legend",
@@ -2516,7 +2919,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4857030-1.webp",
     "image2": "/assets/img/w-4857030-2.webp",
-    "url": "/products/cholovicha-bila-kofta-na-flisi-legend/"
+    "url": "/products/cholovicha-bila-kofta-na-flisi-legend/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-khudi-na-flisi-lost-minds-bilyi",
@@ -2534,7 +2940,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4811784-1.webp",
     "image2": "/assets/img/w-4811784-2.webp",
-    "url": "/products/cholovichyi-khudi-na-flisi-lost-minds-bilyi/"
+    "url": "/products/cholovichyi-khudi-na-flisi-lost-minds-bilyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-khudi-na-flisi-lost-minds-chornyi",
@@ -2551,7 +2960,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4811783-1.webp",
     "image2": "/assets/img/w-4811783-2.webp",
-    "url": "/products/cholovichyi-khudi-na-flisi-lost-minds-chornyi/"
+    "url": "/products/cholovichyi-khudi-na-flisi-lost-minds-chornyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "uteplena-cholovicha-chorna-tolstovka-khudi",
@@ -2568,7 +2980,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-293910-1.webp",
     "image2": "/assets/img/w-293910-2.webp",
-    "url": "/products/uteplena-cholovicha-chorna-tolstovka-khudi/"
+    "url": "/products/uteplena-cholovicha-chorna-tolstovka-khudi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-holf-viazka-synii",
@@ -2586,7 +3001,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5646278-1.webp",
     "image2": "/assets/img/w-5646278-2.webp",
-    "url": "/products/cholovichyi-holf-viazka-synii/"
+    "url": "/products/cholovichyi-holf-viazka-synii/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-holf-viazka-blakytnyi",
@@ -2604,7 +3022,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5629020-1.webp",
     "image2": "/assets/img/w-5629020-2.webp",
-    "url": "/products/cholovichyi-holf-viazka-blakytnyi/"
+    "url": "/products/cholovichyi-holf-viazka-blakytnyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-holf-viazka-molochnyi",
@@ -2622,7 +3043,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5629018-1.webp",
     "image2": "/assets/img/w-5629018-2.webp",
-    "url": "/products/cholovichyi-holf-viazka-molochnyi/"
+    "url": "/products/cholovichyi-holf-viazka-molochnyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-holf-viazka-bezhevyi",
@@ -2640,7 +3064,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5629017-1.webp",
     "image2": "/assets/img/w-5629017-2.webp",
-    "url": "/products/cholovichyi-holf-viazka-bezhevyi/"
+    "url": "/products/cholovichyi-holf-viazka-bezhevyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-holf-viazka-chornyi",
@@ -2658,7 +3085,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5629014-1.webp",
     "image2": "/assets/img/w-5629014-2.webp",
-    "url": "/products/cholovichyi-holf-viazka-chornyi/"
+    "url": "/products/cholovichyi-holf-viazka-chornyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-holf-vovna-siryi",
@@ -2677,7 +3107,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5629021-1.webp",
     "image2": "/assets/img/w-5629021-2.webp",
-    "url": "/products/cholovichyi-holf-vovna-siryi/"
+    "url": "/products/cholovichyi-holf-vovna-siryi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-holf-vovna-mokko",
@@ -2696,7 +3129,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5629022-1.webp",
     "image2": "/assets/img/w-5629022-2.webp",
-    "url": "/products/cholovichyi-holf-vovna-mokko/"
+    "url": "/products/cholovichyi-holf-vovna-mokko/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-holf-vovna-synii",
@@ -2715,7 +3151,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5561179-1.webp",
     "image2": "/assets/img/w-5561179-2.webp",
-    "url": "/products/cholovichyi-holf-vovna-synii/"
+    "url": "/products/cholovichyi-holf-vovna-synii/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-holf-vovna-chornyi",
@@ -2733,7 +3172,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5561178-1.webp",
     "image2": "/assets/img/w-5561178-2.webp",
-    "url": "/products/cholovichyi-holf-vovna-chornyi/"
+    "url": "/products/cholovichyi-holf-vovna-chornyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-holf-vovna-temno-synii",
@@ -2751,7 +3193,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5561177-1.webp",
     "image2": "/assets/img/w-5561177-2.webp",
-    "url": "/products/cholovichyi-holf-vovna-temno-synii/"
+    "url": "/products/cholovichyi-holf-vovna-temno-synii/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-holf-vovna-hrafit",
@@ -2768,7 +3213,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5561176-1.webp",
     "image2": "/assets/img/w-5561176-2.webp",
-    "url": "/products/cholovichyi-holf-vovna-hrafit/"
+    "url": "/products/cholovichyi-holf-vovna-hrafit/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-svetr-holf-komir-pid-horlo-svitlo-korychnevyi",
@@ -2784,7 +3232,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5561175-1.webp",
     "image2": "/assets/img/w-5561175-2.webp",
-    "url": "/products/cholovichyi-svetr-holf-komir-pid-horlo-svitlo-korychnevyi/"
+    "url": "/products/cholovichyi-svetr-holf-komir-pid-horlo-svitlo-korychnevyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "bilyi-cholovichyi-svetr-slim-fit",
@@ -2801,7 +3252,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4983052-1.webp",
     "image2": "/assets/img/w-4983052-2.webp",
-    "url": "/products/bilyi-cholovichyi-svetr-slim-fit/"
+    "url": "/products/bilyi-cholovichyi-svetr-slim-fit/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "siryi-cholovichyi-svetr-slim-fit",
@@ -2817,7 +3271,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4983046-1.webp",
     "image2": "/assets/img/w-4983046-2.webp",
-    "url": "/products/siryi-cholovichyi-svetr-slim-fit/"
+    "url": "/products/siryi-cholovichyi-svetr-slim-fit/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "chornyi-cholovichyi-svetr-slim-fit",
@@ -2833,7 +3290,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4982825-1.webp",
     "image2": "/assets/img/w-4982825-2.webp",
-    "url": "/products/chornyi-cholovichyi-svetr-slim-fit/"
+    "url": "/products/chornyi-cholovichyi-svetr-slim-fit/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-chornyi-svetr",
@@ -2849,7 +3309,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4780142-1.webp",
     "image2": "/assets/img/w-4780142-2.webp",
-    "url": "/products/cholovichyi-chornyi-svetr/"
+    "url": "/products/cholovichyi-chornyi-svetr/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "blakytnyi-cholovichyi-svetr-fine-mesh",
@@ -2865,7 +3328,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-3839250-1.webp",
     "image2": "/assets/img/w-3839250-2.webp",
-    "url": "/products/blakytnyi-cholovichyi-svetr-fine-mesh/"
+    "url": "/products/blakytnyi-cholovichyi-svetr-fine-mesh/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-uteplenyi-zhylet-zelenyi-batal",
@@ -2885,7 +3351,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5585264-1.webp",
     "image2": "/assets/img/w-5585264-2.webp",
-    "url": "/products/cholovichyi-uteplenyi-zhylet-zelenyi-batal/"
+    "url": "/products/cholovichyi-uteplenyi-zhylet-zelenyi-batal/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-uteplenyi-zhylet-siryi-batal",
@@ -2905,7 +3374,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5585263-1.webp",
     "image2": "/assets/img/w-5585263-2.webp",
-    "url": "/products/cholovichyi-uteplenyi-zhylet-siryi-batal/"
+    "url": "/products/cholovichyi-uteplenyi-zhylet-siryi-batal/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-uteplenyi-zhylet-chornyi-kyshenia-na-hrudiakh-batal",
@@ -2924,7 +3396,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5442866-1.webp",
     "image2": "/assets/img/w-5442866-2.webp",
-    "url": "/products/cholovichyi-uteplenyi-zhylet-chornyi-kyshenia-na-hrudiakh-batal/"
+    "url": "/products/cholovichyi-uteplenyi-zhylet-chornyi-kyshenia-na-hrudiakh-batal/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "synia-zhyletka-znimnyi-kapiushon",
@@ -2943,7 +3418,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5268725-1.webp",
     "image2": "/assets/img/w-5268725-2.webp",
-    "url": "/products/synia-zhyletka-znimnyi-kapiushon/"
+    "url": "/products/synia-zhyletka-znimnyi-kapiushon/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "sira-zhyletka-znimnyi-kapiushon",
@@ -2963,7 +3441,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5268723-1.webp",
     "image2": "/assets/img/w-5268723-2.webp",
-    "url": "/products/sira-zhyletka-znimnyi-kapiushon/"
+    "url": "/products/sira-zhyletka-znimnyi-kapiushon/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "synia-cholovicha-uteplena-zhyletka-wp-znimnyi-kapiushon",
@@ -2979,7 +3460,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5177382-1.webp",
     "image2": "/assets/img/w-5177382-2.webp",
-    "url": "/products/synia-cholovicha-uteplena-zhyletka-wp-znimnyi-kapiushon/"
+    "url": "/products/synia-cholovicha-uteplena-zhyletka-wp-znimnyi-kapiushon/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "chorna-cholovicha-uteplena-zhyletka-wp-znimnyi-kapiushon",
@@ -2996,7 +3480,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5177381-1.webp",
     "image2": "/assets/img/w-5177381-2.webp",
-    "url": "/products/chorna-cholovicha-uteplena-zhyletka-wp-znimnyi-kapiushon/"
+    "url": "/products/chorna-cholovicha-uteplena-zhyletka-wp-znimnyi-kapiushon/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-zelena-zhyletka-r-q",
@@ -3015,7 +3502,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5011575-1.webp",
     "image2": "/assets/img/w-5011575-2.webp",
-    "url": "/products/cholovicha-zelena-zhyletka-r-q/"
+    "url": "/products/cholovicha-zelena-zhyletka-r-q/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovicha-synia-zhyletka-r-q",
@@ -3035,7 +3525,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5011574-1.webp",
     "image2": "/assets/img/w-5011574-2.webp",
-    "url": "/products/cholovicha-synia-zhyletka-r-q/"
+    "url": "/products/cholovicha-synia-zhyletka-r-q/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "khaki-cholovicha-zhyletka-uteplena",
@@ -3051,7 +3544,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4815918-1.webp",
     "image2": null,
-    "url": "/products/khaki-cholovicha-zhyletka-uteplena/"
+    "url": "/products/khaki-cholovicha-zhyletka-uteplena/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "chorna-cholovicha-zhyletka-uteplena",
@@ -3068,7 +3564,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4142341-1.webp",
     "image2": "/assets/img/w-4142341-2.webp",
-    "url": "/products/chorna-cholovicha-zhyletka-uteplena/"
+    "url": "/products/chorna-cholovicha-zhyletka-uteplena/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-uteplenyi-zhylet-chornyi-batal",
@@ -3084,7 +3583,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-2003853-1.webp",
     "image2": "/assets/img/w-2003853-2.webp",
-    "url": "/products/cholovichyi-uteplenyi-zhylet-chornyi-batal/"
+    "url": "/products/cholovichyi-uteplenyi-zhylet-chornyi-batal/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-uteplenyi-zhylet-synii-batal",
@@ -3101,7 +3603,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-2003854-1.webp",
     "image2": "/assets/img/w-2003854-2.webp",
-    "url": "/products/cholovichyi-uteplenyi-zhylet-synii-batal/"
+    "url": "/products/cholovichyi-uteplenyi-zhylet-synii-batal/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shapka-cholovicha-beanies-temno-zelena",
@@ -3117,7 +3622,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5573866-1.webp",
     "image2": "/assets/img/w-5573866-2.webp",
-    "url": "/products/shapka-cholovicha-beanies-temno-zelena/"
+    "url": "/products/shapka-cholovicha-beanies-temno-zelena/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shapka-cholovicha-beanies-zelena",
@@ -3133,7 +3641,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5573865-1.webp",
     "image2": "/assets/img/w-5573865-2.webp",
-    "url": "/products/shapka-cholovicha-beanies-zelena/"
+    "url": "/products/shapka-cholovicha-beanies-zelena/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shapka-cholovicha-beanies-temno-synia",
@@ -3149,7 +3660,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5573863-1.webp",
     "image2": "/assets/img/w-5573863-2.webp",
-    "url": "/products/shapka-cholovicha-beanies-temno-synia/"
+    "url": "/products/shapka-cholovicha-beanies-temno-synia/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shapka-cholovicha-beanies-melanzh",
@@ -3165,7 +3679,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5573862-1.webp",
     "image2": "/assets/img/w-5573862-2.webp",
-    "url": "/products/shapka-cholovicha-beanies-melanzh/"
+    "url": "/products/shapka-cholovicha-beanies-melanzh/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shapka-cholovicha-beanies-svitlo-sira",
@@ -3181,7 +3698,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5573861-1.webp",
     "image2": "/assets/img/w-5573861-2.webp",
-    "url": "/products/shapka-cholovicha-beanies-svitlo-sira/"
+    "url": "/products/shapka-cholovicha-beanies-svitlo-sira/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shapka-cholovicha-beanies-indiho",
@@ -3197,7 +3717,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5573858-1.webp",
     "image2": "/assets/img/w-5573858-2.webp",
-    "url": "/products/shapka-cholovicha-beanies-indiho/"
+    "url": "/products/shapka-cholovicha-beanies-indiho/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shapka-cholovicha-beanies-rozheva",
@@ -3213,7 +3736,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5573857-1.webp",
     "image2": "/assets/img/w-5573857-2.webp",
-    "url": "/products/shapka-cholovicha-beanies-rozheva/"
+    "url": "/products/shapka-cholovicha-beanies-rozheva/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shapka-cholovicha-beanies-chorna",
@@ -3229,7 +3755,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5561260-1.webp",
     "image2": "/assets/img/w-5561260-2.webp",
-    "url": "/products/shapka-cholovicha-beanies-chorna/"
+    "url": "/products/shapka-cholovicha-beanies-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shapka-cholovicha-indiho",
@@ -3245,7 +3774,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5468504-1.webp",
     "image2": "/assets/img/w-5468504-2.webp",
-    "url": "/products/shapka-cholovicha-indiho/"
+    "url": "/products/shapka-cholovicha-indiho/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shapka-cholovicha-baklazhan",
@@ -3261,7 +3793,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5468501-1.webp",
     "image2": "/assets/img/w-5468501-2.webp",
-    "url": "/products/shapka-cholovicha-baklazhan/"
+    "url": "/products/shapka-cholovicha-baklazhan/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shapka-cholovicha",
@@ -3277,7 +3812,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4782882-1.webp",
     "image2": "/assets/img/w-4782882-2.webp",
-    "url": "/products/shapka-cholovicha/"
+    "url": "/products/shapka-cholovicha/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shapka-cholovicha-zelena",
@@ -3293,7 +3831,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4782872-1.webp",
     "image2": "/assets/img/w-4782872-2.webp",
-    "url": "/products/shapka-cholovicha-zelena/"
+    "url": "/products/shapka-cholovicha-zelena/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shapka-cholovicha-bezheva",
@@ -3309,7 +3850,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4782870-1.webp",
     "image2": "/assets/img/w-4782870-2.webp",
-    "url": "/products/shapka-cholovicha-bezheva/"
+    "url": "/products/shapka-cholovicha-bezheva/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-uteplena-kurtka-podovzhena-chorna",
@@ -3326,7 +3870,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5563088-1.webp",
     "image2": "/assets/img/w-5563088-2.webp",
-    "url": "/products/zhinocha-uteplena-kurtka-podovzhena-chorna/"
+    "url": "/products/zhinocha-uteplena-kurtka-podovzhena-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-uteplena-kurtka-rozheva-korotka",
@@ -3344,7 +3891,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5582634-1.webp",
     "image2": "/assets/img/w-5582634-2.webp",
-    "url": "/products/zhinocha-uteplena-kurtka-rozheva-korotka/"
+    "url": "/products/zhinocha-uteplena-kurtka-rozheva-korotka/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-uteplena-kurtka-svitlo-sira-korotka",
@@ -3362,7 +3912,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5563086-1.webp",
     "image2": "/assets/img/w-5563086-2.webp",
-    "url": "/products/zhinocha-uteplena-kurtka-svitlo-sira-korotka/"
+    "url": "/products/zhinocha-uteplena-kurtka-svitlo-sira-korotka/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-uteplena-kurtka-chorna-na-pukhu",
@@ -3380,7 +3933,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5508388-1.webp",
     "image2": "/assets/img/w-5508388-2.webp",
-    "url": "/products/zhinocha-uteplena-kurtka-chorna-na-pukhu/"
+    "url": "/products/zhinocha-uteplena-kurtka-chorna-na-pukhu/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-kurtka-kosukha-chorna",
@@ -3399,7 +3955,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5243038-1.webp",
     "image2": null,
-    "url": "/products/zhinocha-kurtka-kosukha-chorna/"
+    "url": "/products/zhinocha-kurtka-kosukha-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-kurtka-kosukha-hrafit",
@@ -3418,7 +3977,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5243036-1.webp",
     "image2": "/assets/img/w-5243036-2.webp",
-    "url": "/products/zhinocha-kurtka-kosukha-hrafit/"
+    "url": "/products/zhinocha-kurtka-kosukha-hrafit/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "uteplena-zhinocha-chorna-kurtka-korotka-z-kapiushonom",
@@ -3435,7 +3997,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4443535-1.webp",
     "image2": "/assets/img/w-4443535-2.webp",
-    "url": "/products/uteplena-zhinocha-chorna-kurtka-korotka-z-kapiushonom/"
+    "url": "/products/uteplena-zhinocha-chorna-kurtka-korotka-z-kapiushonom/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "uteplena-zhinocha-kurtka-demisezon-chorna-poias-rezynka",
@@ -3451,7 +4016,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4443531-1.webp",
     "image2": "/assets/img/w-4443531-2.webp",
-    "url": "/products/uteplena-zhinocha-kurtka-demisezon-chorna-poias-rezynka/"
+    "url": "/products/uteplena-zhinocha-kurtka-demisezon-chorna-poias-rezynka/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "uteplena-zhinocha-kurtka-demisezon-svitlo-lavandova",
@@ -3469,7 +4037,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4443530-1.webp",
     "image2": "/assets/img/w-4443530-2.webp",
-    "url": "/products/uteplena-zhinocha-kurtka-demisezon-svitlo-lavandova/"
+    "url": "/products/uteplena-zhinocha-kurtka-demisezon-svitlo-lavandova/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-uteplenyi-kostium-taen-moko",
@@ -3488,7 +4059,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5508380-1.webp",
     "image2": "/assets/img/w-5508380-2.webp",
-    "url": "/products/zhinochyi-uteplenyi-kostium-taen-moko/"
+    "url": "/products/zhinochyi-uteplenyi-kostium-taen-moko/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-holf-melanzh-teplyi",
@@ -3504,7 +4078,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5582656-1.webp",
     "image2": "/assets/img/w-5582656-2.webp",
-    "url": "/products/zhinochyi-holf-melanzh-teplyi/"
+    "url": "/products/zhinochyi-holf-melanzh-teplyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-holf-indiho-teplyi",
@@ -3520,7 +4097,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5582654-1.webp",
     "image2": "/assets/img/w-5582654-2.webp",
-    "url": "/products/zhinochyi-holf-indiho-teplyi/"
+    "url": "/products/zhinochyi-holf-indiho-teplyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-holf-madzhenta-teplyi",
@@ -3536,7 +4116,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5582644-1.webp",
     "image2": "/assets/img/w-5582644-2.webp",
-    "url": "/products/zhinochyi-holf-madzhenta-teplyi/"
+    "url": "/products/zhinochyi-holf-madzhenta-teplyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-holf-rozhevyi-teplyi",
@@ -3552,7 +4135,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5582642-1.webp",
     "image2": "/assets/img/w-5582642-2.webp",
-    "url": "/products/zhinochyi-holf-rozhevyi-teplyi/"
+    "url": "/products/zhinochyi-holf-rozhevyi-teplyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-holf-fioletovyi-teplyi",
@@ -3568,7 +4154,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5582641-1.webp",
     "image2": "/assets/img/w-5582641-2.webp",
-    "url": "/products/zhinochyi-holf-fioletovyi-teplyi/"
+    "url": "/products/zhinochyi-holf-fioletovyi-teplyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-holf-bezhevyi-teplyi",
@@ -3584,7 +4173,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5582638-1.webp",
     "image2": "/assets/img/w-5582638-2.webp",
-    "url": "/products/zhinochyi-holf-bezhevyi-teplyi/"
+    "url": "/products/zhinochyi-holf-bezhevyi-teplyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-holf-svitlo-siryi-teplyi",
@@ -3600,7 +4192,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5582637-1.webp",
     "image2": "/assets/img/w-5582637-2.webp",
-    "url": "/products/zhinochyi-holf-svitlo-siryi-teplyi/"
+    "url": "/products/zhinochyi-holf-svitlo-siryi-teplyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-holf-siryi-teplyi",
@@ -3616,7 +4211,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5582636-1.webp",
     "image2": "/assets/img/w-5582636-2.webp",
-    "url": "/products/zhinochyi-holf-siryi-teplyi/"
+    "url": "/products/zhinochyi-holf-siryi-teplyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-holf-zelenyi-teplyi",
@@ -3632,7 +4230,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5561937-1.webp",
     "image2": "/assets/img/w-5561937-2.webp",
-    "url": "/products/zhinochyi-holf-zelenyi-teplyi/"
+    "url": "/products/zhinochyi-holf-zelenyi-teplyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochyi-holf-chervonyi-teplyi",
@@ -3648,7 +4249,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5561936-1.webp",
     "image2": "/assets/img/w-5561936-2.webp",
-    "url": "/products/zhinochyi-holf-chervonyi-teplyi/"
+    "url": "/products/zhinochyi-holf-chervonyi-teplyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-uteplena-kofta-khudi-chorna-ynt",
@@ -3666,7 +4270,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4940921-1.webp",
     "image2": "/assets/img/w-4940921-2.webp",
-    "url": "/products/zhinocha-uteplena-kofta-khudi-chorna-ynt/"
+    "url": "/products/zhinocha-uteplena-kofta-khudi-chorna-ynt/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-uteplena-kofta-khudi-chorna-ynt-6013-chor",
@@ -3684,7 +4291,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4940920-1.webp",
     "image2": "/assets/img/w-4940920-2.webp",
-    "url": "/products/zhinocha-uteplena-kofta-khudi-chorna-ynt-6013-chor/"
+    "url": "/products/zhinocha-uteplena-kofta-khudi-chorna-ynt-6013-chor/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-uteplena-kofta-khudi-bila-ynt",
@@ -3702,7 +4312,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4940913-1.webp",
     "image2": "/assets/img/w-4940913-2.webp",
-    "url": "/products/zhinocha-uteplena-kofta-khudi-bila-ynt/"
+    "url": "/products/zhinocha-uteplena-kofta-khudi-bila-ynt/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-uteplena-kofta-khudi-bila-ynt-6013-bil",
@@ -3720,7 +4333,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4940908-1.webp",
     "image2": "/assets/img/w-4940908-2.webp",
-    "url": "/products/zhinocha-uteplena-kofta-khudi-bila-ynt-6013-bil/"
+    "url": "/products/zhinocha-uteplena-kofta-khudi-bila-ynt-6013-bil/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-uteplena-kofta-khudi-bezheva",
@@ -3738,7 +4354,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4940906-1.webp",
     "image2": "/assets/img/w-4940906-2.webp",
-    "url": "/products/zhinocha-uteplena-kofta-khudi-bezheva/"
+    "url": "/products/zhinocha-uteplena-kofta-khudi-bezheva/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-uteplena-kofta-khudi-chorna",
@@ -3756,7 +4375,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4940897-1.webp",
     "image2": "/assets/img/w-4940897-2.webp",
-    "url": "/products/zhinocha-uteplena-kofta-khudi-chorna/"
+    "url": "/products/zhinocha-uteplena-kofta-khudi-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinocha-bila-uteplena-zhyletka-bez-kapiushona",
@@ -3776,7 +4398,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5179417-1.webp",
     "image2": "/assets/img/w-5179417-2.webp",
-    "url": "/products/zhinocha-bila-uteplena-zhyletka-bez-kapiushona/"
+    "url": "/products/zhinocha-bila-uteplena-zhyletka-bez-kapiushona/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-siri",
@@ -3792,7 +4417,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5661487-1.webp",
     "image2": "/assets/img/w-5661487-2.webp",
-    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-siri/"
+    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-siri/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-temno-siri",
@@ -3808,7 +4436,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5661484-1.webp",
     "image2": "/assets/img/w-5661484-2.webp",
-    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-temno-siri/"
+    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-temno-siri/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-rozhevi",
@@ -3824,7 +4455,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5661483-1.webp",
     "image2": "/assets/img/w-5661483-2.webp",
-    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-rozhevi/"
+    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-rozhevi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-bili",
@@ -3840,7 +4474,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5661482-1.webp",
     "image2": "/assets/img/w-5661482-2.webp",
-    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-bili/"
+    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-bili/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-molochni",
@@ -3856,7 +4493,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5661480-1.webp",
     "image2": "/assets/img/w-5661480-2.webp",
-    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-molochni/"
+    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-molochni/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-chorni",
@@ -3872,7 +4512,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5661479-1.webp",
     "image2": "/assets/img/w-5661479-2.webp",
-    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-chorni/"
+    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-chorni/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-korychnevi",
@@ -3888,7 +4531,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5661478-1.webp",
     "image2": "/assets/img/w-5661478-2.webp",
-    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-korychnevi/"
+    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-korychnevi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-svitlo-korychnevi",
@@ -3904,7 +4550,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5661477-1.webp",
     "image2": "/assets/img/w-5661477-2.webp",
-    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-svitlo-korychnevi/"
+    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-svitlo-korychnevi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochi-utepleni-dzhynsy-siri-poias-rezynka",
@@ -3923,7 +4572,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4815914-1.webp",
     "image2": null,
-    "url": "/products/zhinochi-utepleni-dzhynsy-siri-poias-rezynka/"
+    "url": "/products/zhinochi-utepleni-dzhynsy-siri-poias-rezynka/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochi-utepleni-dzhynsy-syni-dcl",
@@ -3943,7 +4595,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4815913-1.webp",
     "image2": "/assets/img/w-4815913-2.webp",
-    "url": "/products/zhinochi-utepleni-dzhynsy-syni-dcl/"
+    "url": "/products/zhinochi-utepleni-dzhynsy-syni-dcl/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zhinochi-utepleni-dzhynsy-siri-dcl",
@@ -3960,7 +4615,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4815912-1.webp",
     "image2": "/assets/img/w-4815912-2.webp",
-    "url": "/products/zhinochi-utepleni-dzhynsy-siri-dcl/"
+    "url": "/products/zhinochi-utepleni-dzhynsy-siri-dcl/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "teple-chorne-oversaiz-khudi",
@@ -3979,7 +4637,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4689285-1.webp",
     "image2": "/assets/img/w-4689285-2.webp",
-    "url": "/products/teple-chorne-oversaiz-khudi/"
+    "url": "/products/teple-chorne-oversaiz-khudi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "tepli-chorni-karho-shtany-chorni",
@@ -3999,7 +4660,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5215916-1.webp",
     "image2": "/assets/img/w-5215916-2.webp",
-    "url": "/products/tepli-chorni-karho-shtany-chorni/"
+    "url": "/products/tepli-chorni-karho-shtany-chorni/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "tepli-chorni-oversaiz-shtany-koiot",
@@ -4019,7 +4683,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5215905-1.webp",
     "image2": "/assets/img/w-5215905-2.webp",
-    "url": "/products/tepli-chorni-oversaiz-shtany-koiot/"
+    "url": "/products/tepli-chorni-oversaiz-shtany-koiot/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "tepli-chorni-oversaiz-shtany-chorni",
@@ -4039,7 +4706,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4689290-1.webp",
     "image2": "/assets/img/w-4689290-2.webp",
-    "url": "/products/tepli-chorni-oversaiz-shtany-chorni/"
+    "url": "/products/tepli-chorni-oversaiz-shtany-chorni/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichi-tepli-koiot-shtany",
@@ -4059,7 +4729,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4068929-1.webp",
     "image2": "/assets/img/w-4068929-2.webp",
-    "url": "/products/cholovichi-tepli-koiot-shtany/"
+    "url": "/products/cholovichi-tepli-koiot-shtany/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichi-tepli-khaki-shtany",
@@ -4079,7 +4752,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4068927-1.webp",
     "image2": "/assets/img/w-4068927-2.webp",
-    "url": "/products/cholovichi-tepli-khaki-shtany/"
+    "url": "/products/cholovichi-tepli-khaki-shtany/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichi-tepli-chorni-shtany",
@@ -4099,7 +4775,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4068926-1.webp",
     "image2": "/assets/img/w-4068926-2.webp",
-    "url": "/products/cholovichi-tepli-chorni-shtany/"
+    "url": "/products/cholovichi-tepli-chorni-shtany/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "bazovyi-oversai-kostium",
@@ -4118,7 +4797,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-4689078-1.webp",
     "image2": "/assets/img/w-4689078-2.webp",
-    "url": "/products/bazovyi-oversai-kostium/"
+    "url": "/products/bazovyi-oversai-kostium/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-yarm-crop-hot-black-oversize-fleece",
@@ -4139,7 +4821,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5529166-1.webp",
     "image2": "/assets/img/w-5529166-2.webp",
-    "url": "/products/zip-khudi-yarm-crop-hot-black-oversize-fleece/"
+    "url": "/products/zip-khudi-yarm-crop-hot-black-oversize-fleece/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-yarm-base-gray-fleece",
@@ -4160,7 +4845,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5506660-1.webp",
     "image2": "/assets/img/w-5506660-2.webp",
-    "url": "/products/zip-khudi-yarm-base-gray-fleece/"
+    "url": "/products/zip-khudi-yarm-base-gray-fleece/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-yarm-base-black-fleece",
@@ -4181,7 +4869,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5506656-1.webp",
     "image2": "/assets/img/w-5506656-2.webp",
-    "url": "/products/zip-khudi-yarm-base-black-fleece/"
+    "url": "/products/zip-khudi-yarm-base-black-fleece/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-yarm-underlay-flis-chorna",
@@ -4197,7 +4888,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5506651-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-yarm-underlay-flis-chorna/"
+    "url": "/products/zip-khudi-yarm-underlay-flis-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-yarm-gothic-flis-chorna",
@@ -4215,7 +4909,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5506646-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-yarm-gothic-flis-chorna/"
+    "url": "/products/zip-khudi-yarm-gothic-flis-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-yarm-gothic-flis-sira",
@@ -4233,7 +4930,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5506644-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-yarm-gothic-flis-sira/"
+    "url": "/products/zip-khudi-yarm-gothic-flis-sira/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "zip-khudi-scripture-flis-chorna",
@@ -4252,7 +4952,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5506630-1.webp",
     "image2": null,
-    "url": "/products/zip-khudi-scripture-flis-chorna/"
+    "url": "/products/zip-khudi-scripture-flis-chorna/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shtany-yarm-flared-sport-black-fleece",
@@ -4273,7 +4976,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5529208-1.webp",
     "image2": "/assets/img/w-5529208-2.webp",
-    "url": "/products/shtany-yarm-flared-sport-black-fleece/"
+    "url": "/products/shtany-yarm-flared-sport-black-fleece/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shtany-yarm-harem-black-fleece",
@@ -4294,7 +5000,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5522747-1.webp",
     "image2": "/assets/img/w-5522747-2.webp",
-    "url": "/products/shtany-yarm-harem-black-fleece/"
+    "url": "/products/shtany-yarm-harem-black-fleece/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shtany-yarm-reverse-flis-siri",
@@ -4315,7 +5024,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5506642-1.webp",
     "image2": null,
-    "url": "/products/shtany-yarm-reverse-flis-siri/"
+    "url": "/products/shtany-yarm-reverse-flis-siri/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shtany-yarm-reverse-flis-chorni",
@@ -4336,7 +5048,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5506641-1.webp",
     "image2": null,
-    "url": "/products/shtany-yarm-reverse-flis-chorni/"
+    "url": "/products/shtany-yarm-reverse-flis-chorni/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shtany-yarm-flis-siri",
@@ -4357,7 +5072,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5506640-1.webp",
     "image2": null,
-    "url": "/products/shtany-yarm-flis-siri/"
+    "url": "/products/shtany-yarm-flis-siri/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shtany-yarm-flis-chorni",
@@ -4378,7 +5096,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5506639-1.webp",
     "image2": null,
-    "url": "/products/shtany-yarm-flis-chorni/"
+    "url": "/products/shtany-yarm-flis-chorni/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shtany-yarm-underlay-flis-chorni",
@@ -4394,7 +5115,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5506634-1.webp",
     "image2": null,
-    "url": "/products/shtany-yarm-underlay-flis-chorni/"
+    "url": "/products/shtany-yarm-underlay-flis-chorni/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shtany-yarm-gothic-flis-chorni",
@@ -4411,7 +5135,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5506633-1.webp",
     "image2": null,
-    "url": "/products/shtany-yarm-gothic-flis-chorni/"
+    "url": "/products/shtany-yarm-gothic-flis-chorni/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shtany-yarm-gothic-flis-siri",
@@ -4429,7 +5156,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5506632-1.webp",
     "image2": null,
-    "url": "/products/shtany-yarm-gothic-flis-siri/"
+    "url": "/products/shtany-yarm-gothic-flis-siri/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "shtany-scripture-flis-chorni",
@@ -4446,7 +5176,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5506628-1.webp",
     "image2": null,
-    "url": "/products/shtany-scripture-flis-chorni/"
+    "url": "/products/shtany-scripture-flis-chorni/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "kardyhan-alpaka-bilyi",
@@ -4462,7 +5195,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5573756-1.webp",
     "image2": null,
-    "url": "/products/kardyhan-alpaka-bilyi/"
+    "url": "/products/kardyhan-alpaka-bilyi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "kardyhan-alpaka-shoko",
@@ -4478,7 +5214,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5556664-1.webp",
     "image2": "/assets/img/w-5556664-2.webp",
-    "url": "/products/kardyhan-alpaka-shoko/"
+    "url": "/products/kardyhan-alpaka-shoko/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "2-storonnii-flis",
@@ -4496,7 +5235,10 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-5556656-1.webp",
     "image2": "/assets/img/w-5556656-2.webp",
-    "url": "/products/2-storonnii-flis/"
+    "url": "/products/2-storonnii-flis/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   },
   {
     "slug": "cholovichyi-holf-bordo",
@@ -4512,6 +5254,9 @@ window.PRODUCTS = [
     ],
     "image": "/assets/img/w-2003059-1.webp",
     "image2": "/assets/img/w-2003059-2.webp",
-    "url": "/products/cholovichyi-holf-bordo/"
+    "url": "/products/cholovichyi-holf-bordo/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   }
 ];
