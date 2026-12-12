@@ -3,6 +3,7 @@
 import html, json, re, sys, os, datetime
 sys.path.insert(0, os.path.dirname(__file__))
 from catalog import P, CATS
+from layout import header, FONT
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VER = sys.argv[1] if len(sys.argv) > 1 else 'hn20261017-v88'
@@ -155,8 +156,10 @@ def page(p):
     s = re.sub(r'hn20261017-v\d+', VER, s)
     # корінь помилки шаблону: другий аргумент $() має бути елементом, а не рядком — інакше скрипт сторінки падає і форма замовлення не працює
     s = s.replace("$('input[name=\"rating\"]', '#reviewForm')", "$('input[name=\"rating\"]', $('#reviewForm'))")
-    # Логотип у шапці
-    s = re.sub(r'<a href="/" class="inline-flex items-center gap-2 sm:gap-2.5[^>]*aria-label="HomeNest UA">.*?</a>', LOGO_HDR, s, count=1, flags=re.S)
+    # Шапка в стилі URBAN (спільна з головною)
+    s = re.sub(r'(<!-- =+ БЛОК 1: HEADER =+ -->\s*)<header.*?</header>', lambda m: m.group(1) + header(), s, count=1, flags=re.S)
+    s = s.replace('<body class="bg-white text-slate-800 font-sans antialiased">', '<body class="u-theme bg-white text-slate-800 font-sans antialiased">')
+    s = s.replace('<link rel="stylesheet" href="/assets/tw.css', FONT + '\n  <link rel="stylesheet" href="/assets/tw.css', 1)
     # Hero
     s = re.sub(r'<section class="bg-gradient-to-b from-orange-50 to-white">.*?</section>', hero(p), s, count=1, flags=re.S)
     # Заголовки секцій
@@ -236,7 +239,7 @@ def products_js():
     items = []
     for p in P:
         items.append({'slug': p['slug'], 'sku': p['sku'], 'name': p['name'], 'short': short(p), 'price': p['price'], 'oldPrice': None,
-                      'badge': p['badge'], 'cat': p['cat'], 'sizes': p['sizes'], 'image': img(p), 'url': f'/products/{p["slug"]}/'})
+                      'badge': p['badge'], 'cat': p['cat'], 'sizes': p['sizes'], 'image': img(p), 'image2': img(p, 2) if NIMG.get(p['id'], 1) > 1 else None, 'url': f'/products/{p["slug"]}/'})
     head = '''/* ==========================================================
    КАТАЛОГ ТОВАРІВ URBAN (зимовий одяг)
    Один блок = один товар. З цього списку автоматично будуються

@@ -44,6 +44,7 @@ window.PRODUCTS = [
       "3XL"
     ],
     "image": "/assets/img/w-5675597-1.webp",
+    "image2": "/assets/img/w-5675597-2.webp",
     "url": "/products/zymova-cholovicha-kurtka-z-khutrom-na-kaptiushoni-chorna/"
   },
   {
@@ -61,6 +62,7 @@ window.PRODUCTS = [
       "4XL"
     ],
     "image": "/assets/img/w-5628994-1.webp",
+    "image2": "/assets/img/w-5628994-2.webp",
     "url": "/products/zymova-kurtka-cholovicha-prime-chorna/"
   },
   {
@@ -79,6 +81,7 @@ window.PRODUCTS = [
       "4XL"
     ],
     "image": "/assets/img/w-5628991-1.webp",
+    "image2": "/assets/img/w-5628991-2.webp",
     "url": "/products/zymova-kurtka-cholovicha-prime-sira/"
   },
   {
@@ -96,6 +99,7 @@ window.PRODUCTS = [
       "7XL"
     ],
     "image": "/assets/img/w-5629000-1.webp",
+    "image2": "/assets/img/w-5629000-2.webp",
     "url": "/products/zymova-podovzhena-parka-cholovicha-batal-chorna/"
   },
   {
@@ -112,6 +116,7 @@ window.PRODUCTS = [
       "3XL"
     ],
     "image": "/assets/img/w-4782301-1.webp",
+    "image2": "/assets/img/w-4782301-2.webp",
     "url": "/products/zymova-cholovicha-kurtka-stobana-chorna/"
   },
   {
@@ -132,6 +137,7 @@ window.PRODUCTS = [
       "3XL"
     ],
     "image": "/assets/img/w-320136-1.webp",
+    "image2": "/assets/img/w-320136-2.webp",
     "url": "/products/zymova-cholovicha-kurtka-wp-z-kaptiushonom-chorna/"
   },
   {
@@ -149,6 +155,7 @@ window.PRODUCTS = [
       "3XL"
     ],
     "image": "/assets/img/w-3801840-1.webp",
+    "image2": "/assets/img/w-3801840-2.webp",
     "url": "/products/zymova-cholovicha-kurtka-wp-z-kaptiushonom-khaki/"
   },
   {
@@ -168,6 +175,7 @@ window.PRODUCTS = [
       "72"
     ],
     "image": "/assets/img/w-5585265-1.webp",
+    "image2": "/assets/img/w-5585265-2.webp",
     "url": "/products/cholovicha-kurtka-batal-uteplena-na-flisi-chorna/"
   },
   {
@@ -187,6 +195,7 @@ window.PRODUCTS = [
       "72"
     ],
     "image": "/assets/img/w-5602067-1.webp",
+    "image2": "/assets/img/w-5602067-2.webp",
     "url": "/products/cholovicha-kurtka-batal-uteplena-sira/"
   },
   {
@@ -203,6 +212,7 @@ window.PRODUCTS = [
       "5XL"
     ],
     "image": "/assets/img/w-2003850-1.webp",
+    "image2": "/assets/img/w-2003850-2.webp",
     "url": "/products/cholovicha-stobana-kurtka-batal-z-kaptiushonom-chorna/"
   },
   {
@@ -222,6 +232,7 @@ window.PRODUCTS = [
       "58"
     ],
     "image": "/assets/img/w-5602089-1.webp",
+    "image2": "/assets/img/w-5602089-2.webp",
     "url": "/products/dublianka-cholovicha-chorna-na-khutri/"
   },
   {
@@ -241,6 +252,7 @@ window.PRODUCTS = [
       "58"
     ],
     "image": "/assets/img/w-5602094-1.webp",
+    "image2": "/assets/img/w-5602094-2.webp",
     "url": "/products/dublianka-cholovicha-klasychna-na-khutri/"
   },
   {
@@ -261,6 +273,7 @@ window.PRODUCTS = [
       "60"
     ],
     "image": "/assets/img/w-4811763-1.webp",
+    "image2": "/assets/img/w-4811763-2.webp",
     "url": "/products/cholovicha-shkiriana-kurtka-kosukha-na-khutri-chorna/"
   },
   {
@@ -281,6 +294,7 @@ window.PRODUCTS = [
       "58"
     ],
     "image": "/assets/img/w-5132295-1.webp",
+    "image2": "/assets/img/w-5132295-2.webp",
     "url": "/products/chorna-shkiriana-kurtka-na-khutri-z-kysheniamy-na-grudiakh/"
   },
   {
@@ -301,6 +315,7 @@ window.PRODUCTS = [
       "58"
     ],
     "image": "/assets/img/w-5132296-1.webp",
+    "image2": "/assets/img/w-5132296-2.webp",
     "url": "/products/shkiriana-kurtka-klasychna-na-khutri/"
   },
   {
@@ -318,6 +333,7 @@ window.PRODUCTS = [
       "L"
     ],
     "image": "/assets/img/w-4811786-1.webp",
+    "image2": "/assets/img/w-4811786-2.webp",
     "url": "/products/zhinocha-kurtka-kosukha-na-khutri/"
   },
   {
@@ -335,6 +351,7 @@ window.PRODUCTS = [
       "XL"
     ],
     "image": "/assets/img/w-5508389-1.webp",
+    "image2": "/assets/img/w-5508389-2.webp",
     "url": "/products/zhinocha-kurtka-na-biopukhu-svitlo-sira/"
   },
   {
@@ -352,6 +369,7 @@ window.PRODUCTS = [
       "XL"
     ],
     "image": "/assets/img/w-5508385-1.webp",
+    "image2": "/assets/img/w-5508385-2.webp",
     "url": "/products/zhinocha-kurtka-na-biopukhu-synia/"
   },
   {
@@ -371,6 +389,7 @@ window.PRODUCTS = [
       "2XL"
     ],
     "image": "/assets/img/w-5563089-1.webp",
+    "image2": "/assets/img/w-5563089-2.webp",
     "url": "/products/zhinocha-podovzhena-uteplena-kurtka-bezheva/"
   },
   {
@@ -388,6 +407,7 @@ window.PRODUCTS = [
       "L"
     ],
     "image": "/assets/img/w-5563080-1.webp",
+    "image2": "/assets/img/w-5563080-2.webp",
     "url": "/products/zhinocha-korotka-uteplena-kurtka-chorna/"
   },
   {
@@ -405,6 +425,7 @@ window.PRODUCTS = [
       "L"
     ],
     "image": "/assets/img/w-5563084-1.webp",
+    "image2": "/assets/img/w-5563084-2.webp",
     "url": "/products/zhinocha-korotka-uteplena-kurtka-korychneva/"
   },
   {
@@ -423,6 +444,7 @@ window.PRODUCTS = [
       "2XL"
     ],
     "image": "/assets/img/w-5508379-1.webp",
+    "image2": "/assets/img/w-5508379-2.webp",
     "url": "/products/zhinochyi-uteplenyi-kostium-taen-chornyi/"
   },
   {
@@ -441,6 +463,7 @@ window.PRODUCTS = [
       "2XL"
     ],
     "image": "/assets/img/w-5508381-1.webp",
+    "image2": "/assets/img/w-5508381-2.webp",
     "url": "/products/zhinochyi-uteplenyi-kostium-taen-molochnyi/"
   },
   {
@@ -460,6 +483,7 @@ window.PRODUCTS = [
       "50"
     ],
     "image": "/assets/img/w-5179418-1.webp",
+    "image2": "/assets/img/w-5179418-2.webp",
     "url": "/products/zhinocha-uteplena-zhyletka-chorna/"
   },
   {
@@ -479,6 +503,7 @@ window.PRODUCTS = [
       "50"
     ],
     "image": "/assets/img/w-5179416-1.webp",
+    "image2": "/assets/img/w-5179416-2.webp",
     "url": "/products/zhinocha-uteplena-zhyletka-sira/"
   },
   {
@@ -497,6 +522,7 @@ window.PRODUCTS = [
       "70"
     ],
     "image": "/assets/img/w-4449966-1.webp",
+    "image2": "/assets/img/w-4449966-2.webp",
     "url": "/products/cholovichyi-uteplenyi-zhylet-batal-chornyi/"
   },
   {
@@ -516,6 +542,7 @@ window.PRODUCTS = [
       "4XL"
     ],
     "image": "/assets/img/w-5011573-1.webp",
+    "image2": "/assets/img/w-5011573-2.webp",
     "url": "/products/cholovicha-zhyletka-rq-chorna/"
   },
   {
@@ -533,6 +560,7 @@ window.PRODUCTS = [
       "5XL"
     ],
     "image": "/assets/img/w-5644923-1.webp",
+    "image2": "/assets/img/w-5644923-2.webp",
     "url": "/products/cholovichyi-uteplenyi-sportyvnyi-kostium-batal-fm-chornyi/"
   },
   {
@@ -550,6 +578,7 @@ window.PRODUCTS = [
       "XL"
     ],
     "image": "/assets/img/w-5486167-1.webp",
+    "image2": "/assets/img/w-5486167-2.webp",
     "url": "/products/cholovichyi-uteplenyi-kostium-hood-na-flisi-chornyi/"
   },
   {
@@ -569,6 +598,7 @@ window.PRODUCTS = [
       "3XL"
     ],
     "image": "/assets/img/w-5442845-1.webp",
+    "image2": "/assets/img/w-5442845-2.webp",
     "url": "/products/kofta-cholovicha-flisova-fm-chorna/"
   },
   {
@@ -588,6 +618,7 @@ window.PRODUCTS = [
       "2XL"
     ],
     "image": "/assets/img/w-5224556-1.webp",
+    "image2": "/assets/img/w-5224556-2.webp",
     "url": "/products/kofta-cholovicha-flisova-oversize-chorna/"
   },
   {
@@ -610,6 +641,7 @@ window.PRODUCTS = [
       "38"
     ],
     "image": "/assets/img/w-4884322-1.webp",
+    "image2": "/assets/img/w-4884322-2.webp",
     "url": "/products/cholovichi-utepleni-dzhynsy-temno-siri-z-nakladnymy-kyshenamy/"
   },
   {
@@ -629,6 +661,7 @@ window.PRODUCTS = [
       "42"
     ],
     "image": "/assets/img/w-5634771-1.webp",
+    "image2": "/assets/img/w-5634771-2.webp",
     "url": "/products/cholovichi-utepleni-dzhynsy-kargo-vv-chorni/"
   },
   {
@@ -650,6 +683,7 @@ window.PRODUCTS = [
       "38"
     ],
     "image": "/assets/img/w-4884329-1.webp",
+    "image2": "/assets/img/w-4884329-2.webp",
     "url": "/products/cholovichi-utepleni-briuky-ls-na-flisi-khaki/"
   },
   {
@@ -665,6 +699,7 @@ window.PRODUCTS = [
       "56–58"
     ],
     "image": "/assets/img/w-5468508-1.webp",
+    "image2": "/assets/img/w-5468508-2.webp",
     "url": "/products/shapka-cholovicha-doker-svitlo-korychneva/"
   },
   {
@@ -681,6 +716,7 @@ window.PRODUCTS = [
       "L/XL"
     ],
     "image": "/assets/img/w-4232474-1.webp",
+    "image2": "/assets/img/w-4232474-2.webp",
     "url": "/products/zhinoche-kashemirove-palto-sire/"
   },
   {
@@ -697,6 +733,7 @@ window.PRODUCTS = [
       "L/XL"
     ],
     "image": "/assets/img/w-4232475-1.webp",
+    "image2": "/assets/img/w-4232475-2.webp",
     "url": "/products/zhinoche-kashemirove-palto-bezheve/"
   },
   {
@@ -717,6 +754,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-4053244-1.webp",
+    "image2": null,
     "url": "/products/khudi-na-flisi-bazove-chorne/"
   },
   {
@@ -736,6 +774,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-4053253-1.webp",
+    "image2": "/assets/img/w-4053253-2.webp",
     "url": "/products/khudi-na-flisi-bazove-khaki/"
   },
   {
@@ -755,6 +794,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-4053256-1.webp",
+    "image2": null,
     "url": "/products/khudi-na-flisi-bazove-koiot/"
   },
   {
@@ -774,6 +814,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-4121928-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-bazove-chorne/"
   },
   {
@@ -793,6 +834,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-4121930-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-bazove-khaki/"
   },
   {
@@ -812,6 +854,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-4121931-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-bazove-sire/"
   },
   {
@@ -831,6 +874,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-4121932-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-bazove-koiot/"
   },
   {
@@ -851,6 +895,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-3256038-1.webp",
+    "image2": "/assets/img/w-3256038-2.webp",
     "url": "/products/svitshot-na-flisi-z-gerbom-ukrainy-siryi/"
   },
   {
@@ -871,6 +916,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-3276646-1.webp",
+    "image2": "/assets/img/w-3276646-2.webp",
     "url": "/products/svitshot-na-flisi-z-gerbom-ukrainy-khaki/"
   },
   {
@@ -891,6 +937,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-5662455-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-kyiv/"
   },
   {
@@ -911,6 +958,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-5662318-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-lviv/"
   },
   {
@@ -931,6 +979,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-5662300-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-odesa/"
   },
   {
@@ -951,6 +1000,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-5662285-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-kharkiv/"
   },
   {
@@ -971,6 +1021,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-5662554-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-dnipro/"
   },
   {
@@ -991,6 +1042,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-5662226-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-zaporizhzhia/"
   },
   {
@@ -1011,6 +1063,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-5662240-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-chernivtsi/"
   },
   {
@@ -1031,6 +1084,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-5662269-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-ivano-frankivsk/"
   },
   {
@@ -1051,6 +1105,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-5662338-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-kherson/"
   },
   {
@@ -1071,6 +1126,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-5662364-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-mariupol/"
   },
   {
@@ -1091,6 +1147,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-5662467-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-avdiivka/"
   },
   {
@@ -1111,6 +1168,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-5662545-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-kramatorsk/"
   },
   {
@@ -1131,6 +1189,7 @@ window.PRODUCTS = [
       "XXL"
     ],
     "image": "/assets/img/w-5662550-1.webp",
+    "image2": null,
     "url": "/products/zip-khudi-na-flisi-melitopol/"
   },
   {
@@ -1150,6 +1209,7 @@ window.PRODUCTS = [
       "3XL"
     ],
     "image": "/assets/img/w-5575168-1.webp",
+    "image2": "/assets/img/w-5575168-2.webp",
     "url": "/products/cholovicha-kurtka-softshell-na-flisi-chorna/"
   },
   {
@@ -1165,6 +1225,7 @@ window.PRODUCTS = [
       "S"
     ],
     "image": "/assets/img/w-1932216-1.webp",
+    "image2": "/assets/img/w-1932216-2.webp",
     "url": "/products/cholovicha-stobana-kurtka-orange/"
   },
   {
@@ -1181,6 +1242,7 @@ window.PRODUCTS = [
       "46-48"
     ],
     "image": "/assets/img/w-5556900-1.webp",
+    "image2": "/assets/img/w-5556900-2.webp",
     "url": "/products/zhinochyi-kostium-na-flisi-polu-zip-bordo/"
   },
   {
@@ -1197,6 +1259,7 @@ window.PRODUCTS = [
       "46-48"
     ],
     "image": "/assets/img/w-5556903-1.webp",
+    "image2": "/assets/img/w-5556903-2.webp",
     "url": "/products/zhinochyi-kostium-na-flisi-polu-zip-temno-synii/"
   },
   {
@@ -1212,6 +1275,7 @@ window.PRODUCTS = [
       "46-48"
     ],
     "image": "/assets/img/w-5556905-1.webp",
+    "image2": "/assets/img/w-5556905-2.webp",
     "url": "/products/zhinochyi-kostium-na-flisi-polu-zip-shoko/"
   },
   {
@@ -1227,6 +1291,7 @@ window.PRODUCTS = [
       "46-48"
     ],
     "image": "/assets/img/w-5560252-1.webp",
+    "image2": "/assets/img/w-5560252-2.webp",
     "url": "/products/zhinochyi-kostium-na-flisi-zip-melanzh/"
   },
   {
@@ -1243,6 +1308,7 @@ window.PRODUCTS = [
       "46-48"
     ],
     "image": "/assets/img/w-5560256-1.webp",
+    "image2": "/assets/img/w-5560256-2.webp",
     "url": "/products/zhinochyi-kostium-na-flisi-zip-temno-synii/"
   },
   {
@@ -1259,6 +1325,7 @@ window.PRODUCTS = [
       "M"
     ],
     "image": "/assets/img/w-5510748-1.webp",
+    "image2": null,
     "url": "/products/kurtka-dvostoronnia-militari-melanzh/"
   },
   {
@@ -1274,6 +1341,7 @@ window.PRODUCTS = [
       "S"
     ],
     "image": "/assets/img/w-5512326-1.webp",
+    "image2": null,
     "url": "/products/zhinocha-korotka-kurtka-rozheva/"
   },
   {
@@ -1290,6 +1358,7 @@ window.PRODUCTS = [
       "L"
     ],
     "image": "/assets/img/w-5512332-1.webp",
+    "image2": null,
     "url": "/products/utepleny-zhylet-khaki/"
   },
   {
@@ -1305,6 +1374,7 @@ window.PRODUCTS = [
       "L"
     ],
     "image": "/assets/img/w-5512359-1.webp",
+    "image2": "/assets/img/w-5512359-2.webp",
     "url": "/products/bomber-militari-fashion/"
   },
   {
@@ -1321,6 +1391,7 @@ window.PRODUCTS = [
       "M"
     ],
     "image": "/assets/img/w-5512386-1.webp",
+    "image2": null,
     "url": "/products/briuky-klosh-chorni-na-flisi/"
   },
   {
@@ -1336,6 +1407,7 @@ window.PRODUCTS = [
       "XL"
     ],
     "image": "/assets/img/w-5512393-1.webp",
+    "image2": "/assets/img/w-5512393-2.webp",
     "url": "/products/kurtka-tepla-bilo-chorno-chervona-enjoy-life/"
   },
   {
@@ -1351,6 +1423,7 @@ window.PRODUCTS = [
       "XL"
     ],
     "image": "/assets/img/w-5512396-1.webp",
+    "image2": "/assets/img/w-5512396-2.webp",
     "url": "/products/kurtka-tepla-synio-chervona-enjoy-life/"
   },
   {
@@ -1366,6 +1439,7 @@ window.PRODUCTS = [
       "M"
     ],
     "image": "/assets/img/w-5512445-1.webp",
+    "image2": null,
     "url": "/products/bomber-demisezon-decency-concept/"
   },
   {
@@ -1382,6 +1456,7 @@ window.PRODUCTS = [
       "L"
     ],
     "image": "/assets/img/w-5512539-1.webp",
+    "image2": null,
     "url": "/products/palto-ukorochene-korychneve-milko/"
   }
 ];

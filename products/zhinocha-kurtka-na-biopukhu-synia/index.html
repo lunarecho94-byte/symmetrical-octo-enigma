@@ -57,129 +57,37 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
 
   <!-- Стилі та скрипти -->
-  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v90">
-  <script src="/assets/products.js?v=hn20261017-v90"></script>
-  <script src="/assets/shop.js?v=hn20261017-v90"></script>
-  <script src="/assets/icons.js?v=hn20261017-v90" defer></script>
-  <script src="/assets/cart.js?v=hn20261017-v90" defer></script>
-  <script src="/assets/size.js?v=hn20261017-v90" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v92">
+  <script src="/assets/products.js?v=hn20261017-v92"></script>
+  <script src="/assets/shop.js?v=hn20261017-v92"></script>
+  <script src="/assets/icons.js?v=hn20261017-v92" defer></script>
+  <script src="/assets/cart.js?v=hn20261017-v92" defer></script>
+  <script src="/assets/size.js?v=hn20261017-v92" defer></script>
 
-  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v90">
+  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v92">
   <link rel="icon" type="image/png" href="/assets/img/favicon.png">
   <link rel="apple-touch-icon" href="/assets/img/favicon.png">
 </head>
 
-<body class="bg-white text-slate-800 font-sans antialiased">
+<body class="u-theme bg-white text-slate-800 font-sans antialiased">
 
   <!-- ===================== БЛОК 1: HEADER ===================== -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-100">
-    <div class="max-w-7xl mx-auto px-4 h-14 md:h-16 flex items-center justify-between gap-3 sm:gap-4">
-      <a href="/" class="inline-flex items-center gap-2 sm:gap-2.5 font-display font-extrabold text-graphite whitespace-nowrap group shrink-0" aria-label="URBAN — зимовий одяг">
-        <span class="homenest-logo-badge urban-mark w-9 h-9 shrink-0" aria-hidden="true">U</span>
-        <span class="inline-flex items-center text-lg sm:text-xl font-extrabold tracking-[0.18em] leading-none">URBAN<span class="text-fire-600">.</span></span>
-      </a>
-      <nav class="hidden md:flex items-center gap-3 lg:gap-5 text-sm font-medium text-slate-600 shrink-0">
-        <a href="/" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 font-semibold text-graphite hover:text-fire-600 hover:border-fire-500 transition whitespace-nowrap"><i data-lucide="layout-grid" class="w-4 h-4"></i>Каталог</a>
-        <a href="#benefits" class="hidden lg:inline hover:text-fire-600 transition whitespace-nowrap">Переваги</a>
-        <a href="#specs" class="hidden lg:inline hover:text-fire-600 transition whitespace-nowrap">Характеристики</a>
-        <a href="#reviews" class="hidden lg:inline hover:text-fire-600 transition js-reviews-link whitespace-nowrap">Відгуки</a>
-        <a href="#delivery" class="hidden lg:inline hover:text-fire-600 transition whitespace-nowrap">Доставка</a>
-      </nav>
-      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
-        <a href="tel:+380974524435" class="hidden xl:inline-flex items-center gap-1.5 mr-2 font-semibold text-sm xl:text-base text-graphite hover:text-fire-600 whitespace-nowrap shrink-0" aria-label="Зателефонувати: +38 (097) 452-44-35"><i data-lucide="phone" class="w-4 h-4 text-fire-600 shrink-0"></i><span class="whitespace-nowrap font-semibold">+38 (097) 452-44-35</span></a>
-        <button type="button" class="js-cart-open relative grid place-items-center w-10 h-10 rounded-lg border border-slate-200 text-graphite hover:text-fire-600 hover:border-fire-500" aria-label="Кошик" title="Кошик"><i data-lucide="shopping-cart" class="w-5 h-5"></i><span class="js-cart-count hidden absolute -top-1.5 -right-1.5 min-w-[20px] h-5 px-1 rounded-full bg-fire-600 text-white text-[11px] font-bold leading-5 text-center">0</span></button>
-        <div class="theme-switch flex items-center p-0.5 rounded-xl border border-slate-200" role="group" aria-label="Перемикач теми">
-          <button type="button" class="js-theme-btn grid place-items-center w-8 h-8 rounded-lg transition" data-theme="light" aria-label="Увімкнути світлу тему" title="Світла тема">
-            <i data-lucide="sun" class="w-4 h-4"></i>
-          </button>
-          <button type="button" class="js-theme-btn grid place-items-center w-8 h-8 rounded-lg transition" data-theme="dark" aria-label="Увімкнути синю тему" title="Синя тема">
-            <i data-lucide="moon" class="w-4 h-4"></i>
-          </button>
-        </div>
-        <a href="#orderForm" class="hidden sm:inline-flex items-center min-h-[40px] bg-buy-600 hover:bg-buy-700 text-white text-sm font-bold px-3 sm:px-4 rounded-lg transition">Замовити</a>
-        <button id="menuBtn" class="lg:hidden p-2 -mr-2 text-graphite" aria-label="Меню" aria-expanded="false">
-          <i data-lucide="menu" class="w-6 h-6"></i>
-        </button>
+  <div class="u-topbar"><div class="u-topbar-track"><span>Примірка перед оплатою</span><span>Доставка Новою Поштою 1–3 дні</span><span>Обмін і повернення 14 днів</span></div></div>
+  <header class="u-header sticky top-0 z-40">
+    <div class="u-header-row">
+      <button id="menuBtn" class="u-icon-btn lg:hidden" aria-label="Меню" aria-expanded="false"><i data-lucide="menu" class="w-6 h-6"></i></button>
+      <a href="/" class="u-logo" aria-label="URBAN — зимовий одяг">URBAN<span>.</span></a>
+      <nav class="u-nav hidden lg:flex"><a href="/?cat=men-jackets#catalog" class="u-nav-link">Куртки</a><a href="/?cat=leather#catalog" class="u-nav-link">Шкіра й дублянки</a><a href="/?cat=women#catalog" class="u-nav-link">Жінкам</a><a href="/?cat=hoodies#catalog" class="u-nav-link">Худі</a><a href="/?cat=pants#catalog" class="u-nav-link">Штани</a><a href="/#catalog" class="u-nav-link">Усі товари</a></nav>
+      <div class="u-header-icons">
+        <a href="tel:+380974524435" class="u-icon-btn" aria-label="Зателефонувати: +38 (097) 452-44-35" title="+38 (097) 452-44-35"><i data-lucide="phone" class="w-5 h-5"></i></a>
+        <button type="button" class="js-cart-open u-icon-btn relative" aria-label="Кошик" title="Кошик"><i data-lucide="shopping-cart" class="w-5 h-5"></i><span class="js-cart-count u-cart-count hidden">0</span></button>
       </div>
     </div>
-    <!-- Мобільне меню -->
-    <nav id="mobileMenu" class="hidden lg:hidden border-t border-b border-slate-200/80 bg-white/98 shadow-2xl backdrop-blur-md">
-      <div class="px-4 py-3 flex flex-col space-y-1.5 text-base font-medium">
-        <a href="/" class="mobile-nav-link flex items-center gap-3 px-3 py-2 rounded-xl transition text-slate-800 font-semibold">
-          <span class="w-8 h-8 rounded-lg bg-orange-50 text-fire-600 flex items-center justify-center shrink-0">
-            <i data-lucide="layout-grid" class="w-4 h-4"></i>
-          </span>
-          <span>Каталог товарів</span>
-        </a>
-        <a href="#benefits" class="mobile-nav-link flex items-center gap-3 px-3 py-2 rounded-xl transition text-slate-700 font-medium">
-          <span class="w-8 h-8 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
-            <i data-lucide="sparkles" class="w-4 h-4"></i>
-          </span>
-          <span>Переваги</span>
-        </a>
-        <a href="#specs" class="mobile-nav-link flex items-center gap-3 px-3 py-2 rounded-xl transition text-slate-700 font-medium">
-          <span class="w-8 h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center shrink-0">
-            <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
-          </span>
-          <span>Характеристики</span>
-        </a>
-        <a href="#reviews" class="mobile-nav-link js-reviews-link flex items-center gap-3 px-3 py-2 rounded-xl transition text-slate-700 font-medium">
-          <span class="w-8 h-8 rounded-lg bg-yellow-50 text-yellow-600 flex items-center justify-center shrink-0">
-            <i data-lucide="star" class="w-4 h-4"></i>
-          </span>
-          <span>Відгуки покупців</span>
-        </a>
-        <a href="#delivery" class="mobile-nav-link flex items-center gap-3 px-3 py-2 rounded-xl transition text-slate-700 font-medium">
-          <span class="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
-            <i data-lucide="truck" class="w-4 h-4"></i>
-          </span>
-          <span>Доставка та оплата</span>
-        </a>
-
-        <!-- Телефон як акуратна інтерактивна картка -->
-        <a href="tel:+380974524435" class="mobile-phone-card flex items-center justify-between px-3 py-2.5 rounded-xl bg-slate-50 transition border border-slate-200/80 group mt-1" aria-label="Зателефонувати: +38 (097) 452-44-35">
-          <div class="flex items-center gap-3">
-            <span class="w-8 h-8 rounded-lg bg-fire-100 text-fire-600 flex items-center justify-center shrink-0">
-              <i data-lucide="phone" class="w-4 h-4"></i>
-            </span>
-            <div class="text-left">
-              <div class="text-[11px] text-slate-500 font-normal leading-tight">Щодня 09:00–21:00</div>
-              <div class="text-sm font-bold text-slate-900 leading-tight">+38 (097) 452-44-35</div>
-            </div>
-          </div>
-          <span class="mobile-phone-pill text-xs font-semibold px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-slate-700 shadow-xs">Дзвінок</span>
-        </a>
-
-        <!-- Перемикач теми в меню -->
-        <div class="mobile-theme-row flex items-center justify-between px-3 py-2 rounded-xl bg-slate-50 border border-slate-200/80">
-          <div class="flex items-center gap-3 text-xs font-semibold text-slate-700">
-            <span class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">
-              <i data-lucide="sun" class="w-4 h-4"></i>
-            </span>
-            <span>Тема сайту:</span>
-          </div>
-          <div class="theme-switch flex items-center p-0.5 rounded-xl border border-slate-200" role="group" aria-label="Перемикач теми">
-            <button type="button" class="js-theme-btn grid place-items-center w-8 h-8 rounded-lg transition" data-theme="light" aria-label="Увімкнути світлу тему" title="Світла тема">
-              <i data-lucide="sun" class="w-4 h-4"></i>
-            </button>
-            <button type="button" class="js-theme-btn grid place-items-center w-8 h-8 rounded-lg transition" data-theme="dark" aria-label="Увімкнути синю тему" title="Синя тема">
-              <i data-lucide="moon" class="w-4 h-4"></i>
-            </button>
-          </div>
-        </div>
-
-        <!-- Месенджери Telegram / Viber -->
-        <div class="pt-1.5 pb-1 grid grid-cols-2 gap-2">
-          <a href="https://t.me/+380974524435" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 h-11 px-3 rounded-xl bg-[#229ED9] hover:bg-[#1e8ec4] text-white text-sm font-semibold shadow-xs transition active:scale-98">
-            <i data-lucide="send" class="w-4 h-4"></i>
-            <span>Telegram</span>
-          </a>
-          <a href="viber://chat?number=%2B380974524435" class="flex items-center justify-center gap-2 h-11 px-3 rounded-xl bg-[#7360F2] hover:bg-[#6250db] text-white text-sm font-semibold shadow-xs transition active:scale-98">
-            <i data-lucide="message-circle" class="w-4 h-4"></i>
-            <span>Viber</span>
-          </a>
-        </div>
-      </div>
+    <nav id="mobileMenu" class="u-mnav hidden lg:hidden">
+      <a href="/?cat=men-jackets#catalog" class="u-mnav-link">Куртки<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/?cat=leather#catalog" class="u-mnav-link">Шкіра й дублянки<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/?cat=women#catalog" class="u-mnav-link">Жінкам<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/?cat=hoodies#catalog" class="u-mnav-link">Худі<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/?cat=pants#catalog" class="u-mnav-link">Штани<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/#catalog" class="u-mnav-link">Усі товари<i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+      <a href="tel:+380974524435" class="u-mnav-phone"><i data-lucide="phone" class="w-4 h-4"></i> +38 (097) 452-44-35 <span>щодня 09:00–21:00</span></a>
+      <div class="u-mnav-msg"><a href="https://t.me/+380974524435" target="_blank" rel="noopener">Telegram</a><a href="viber://chat?number=%2B380974524435">Viber</a></div>
     </nav>
   </header>
 
