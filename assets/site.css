@@ -1147,3 +1147,10 @@ html:not(.dark) body.u-theme main > section:first-child > div { max-width: 76rem
 .u-modal h3 { font-size: 1.15rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
 .u-modal p { font-size: .92rem; line-height: 1.6; color: #333; }
 html:not(.dark) body.u-pdp .size-btn { min-height: 46px; }
+/* Таблиця розмірів */
+.u-sizetable-wrap { overflow-x: auto; }
+.u-sizetable { width: 100%; border-collapse: collapse; font-size: .86rem; text-align: center; }
+.u-sizetable th { background: #111; color: #fff; font-weight: 700; font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; padding: .6rem .4rem; white-space: nowrap; }
+.u-sizetable td { padding: .55rem .4rem; border-bottom: 1px solid #ECECEC; white-space: nowrap; }
+.u-sizetable td:first-child { font-weight: 700; }
+.u-sizetable tbody tr:nth-child(even) td { background: #F7F7F7; }

@@ -307,7 +307,8 @@ def feed():
 def page2(p):
     import page as PG
     faq_items = [[q, a] for q, a in faq(p)]
-    return PG.head(TPL, p, VER, img, CATS, short(p)) + PG.body(p, NIMG.get(p['id'], 1), img, CATS, specs(p), faq_items)
+    import sizes as SZ
+    return PG.head(TPL, p, VER, img, CATS, short(p)) + PG.body(p, NIMG.get(p['id'], 1), img, CATS, specs(p), faq_items, SZ.chart(p))
 
 if __name__ == '__main__':
     missing = [p['id'] for p in P if p['id'] not in NIMG]

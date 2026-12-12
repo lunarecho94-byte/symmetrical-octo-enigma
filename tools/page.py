@@ -28,7 +28,7 @@ def head(tpl, p, ver, img, cats, short):
 def acc(title, body, open_=False):
     return f'<details class="u-acc"{" open" if open_ else ""}><summary>{e(title)}<i data-lucide="plus" class="w-4 h-4"></i></summary><div class="u-acc-body">{body}</div></details>'
 
-def body(p, n_img, img, cats, specs, faq):
+def body(p, n_img, img, cats, specs, faq, chart=None):
     cat_title = cats[p['cat']][0]
     slides = ''.join(f'<div class="u-g-slide"><img src="{img(p, i)}" alt="{e(p["name"])} — фото {i}" width="1000" height="1000" {"fetchpriority=\"high\"" if i == 1 else "loading=\"lazy\""}></div>' for i in range(1, n_img + 1))
     thumbs = ''.join(f'<button type="button" class="u-g-thumb{" on" if i == 1 else ""}" data-thumb="{i-1}" aria-label="Фото {i}"><img src="{img(p, i)}" alt="" loading="lazy"></button>' for i in range(1, n_img + 1)) if n_img > 1 else ''
@@ -36,6 +36,11 @@ def body(p, n_img, img, cats, specs, faq):
     feats = ''.join(f'<li>{e(f)}</li>' for f in p['feats'])
     spec_rows = ''.join(f'<tr><td>{e(a)}</td><td>{e(b)}</td></tr>' for a, b in specs)
     faq_html = ''.join(acc(q, f'<p>{a}</p>') for q, a in faq)
+    size_table = ''
+    if chart:
+        hd, rows, note = chart
+        size_table = ('<div class="u-sizetable-wrap"><table class="u-sizetable"><thead><tr>' + ''.join(f'<th>{e(x)}</th>' for x in hd) + '</tr></thead><tbody>'
+                      + ''.join('<tr>' + ''.join(f'<td>{e(c)}</td>' for c in r) + '</tr>' for r in rows) + f'</tbody></table></div><p class="u-muted">{e(note)}</p>')
     return f'''<body class="u-theme u-pdp bg-white text-slate-800 font-sans antialiased">
 
   {header()}
@@ -63,7 +68,7 @@ def body(p, n_img, img, cats, specs, faq):
         <p class="u-buy-price">{fmt(p['price'])} грн</p>
 
         <div id="sizes" class="u-sizes scroll-mt-24">
-          <div class="u-sizes-head"><span>Розмір</span><a href="#sizeInfo" class="u-link" onclick="document.getElementById('sizeInfo').open=true">Як підібрати розмір?</a></div>
+          <div class="u-sizes-head"><span>Розмір</span><a href="#sizeInfo" class="u-link" onclick="document.getElementById('sizeInfo').open=true">Таблиця розмірів</a></div>
           <div class="size-grid" role="radiogroup" aria-label="Розмір">{sizes}</div>
           <p class="js-size-error hidden u-err">Будь ласка, оберіть розмір</p>
         </div>
@@ -82,7 +87,7 @@ def body(p, n_img, img, cats, specs, faq):
         <div class="u-accs">
           {acc('Опис', f'<ul class="u-list">{feats}</ul><p>{e(p["material"])}. Сезон: {e(p["season"])}.</p>', True)}
           {acc('Характеристики', f'<table class="u-specs"><tbody id="specsTable">{spec_rows}</tbody></table>')}
-          <details class="u-acc" id="sizeInfo"><summary>Розмір і посадка<i data-lucide="plus" class="w-4 h-4"></i></summary><div class="u-acc-body"><p>{e(p['fit'])}.</p><p>Не впевнені — напишіть свій зріст і вагу в <a class="u-link" href="https://t.me/+380974524435" target="_blank" rel="noopener">Telegram</a> або <a class="u-link" href="viber://chat?number=%2B380974524435">Viber</a>, підкажемо за кілька хвилин.</p></div></details>
+          <details class="u-acc" id="sizeInfo"><summary>Таблиця розмірів<i data-lucide="plus" class="w-4 h-4"></i></summary><div class="u-acc-body">{size_table}{'' if p['fit'] == 'Стандартна розмірна сітка' else '<p><b>Посадка цієї моделі:</b> ' + e(p['fit']) + '.</p>'}<p>Не впевнені — напишіть свій зріст і вагу в <a class="u-link" href="https://t.me/+380974524435" target="_blank" rel="noopener">Telegram</a> або <a class="u-link" href="viber://chat?number=%2B380974524435">Viber</a>, підкажемо за кілька хвилин.</p></div></details>
           {acc('Доставка та оплата', '<p>Відправляємо Новою Поштою в день замовлення або наступного дня, доставка 1–3 дні.</p><p>Оплата при отриманні: спершу приміряєте, потім платите. Без передоплати.</p>')}
           {acc('Обмін і повернення', '<p>Протягом 14 днів згідно із Законом «Про захист прав споживачів», якщо річ не була у вжитку і збережено бирки. Детальніше — <a href="#returnModal" class="js-open-modal u-link">умови повернення</a>.</p>')}
         </div>
