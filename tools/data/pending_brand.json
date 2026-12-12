@@ -1,1 +1,287 @@
-{"_опис": "Брендові товари постачальників без підтвердження оригінальності. На сайті НЕ публікуються. Щоб опублікувати товар — додайте підтвердження в brand_proofs.json і запустіть імпорт.", "items": []}
+{
+ "_опис": "Брендові товари постачальників MyDrop без підтвердження оригінальності. На сайті НЕ публікуються. Щоб опублікувати товар — отримайте від постачальника підтвердження, внесіть його в brand_proofs.json і запустіть імпорт (див. CLAUDE.md, розділ «Бренди та імпорт»). Повний список з id формує import_mydrop.py з файлу вивантаження.",
+ "scan": {
+  "date": "2026-12-13",
+  "source": "усі 7 постачальників MyDrop, 14 брендів, лише в наявності",
+  "total": 1748,
+  "clothing": 1544,
+  "shoes": 144,
+  "confirmed_original": 0,
+  "notes": [
+   "Жоден постачальник не надає документів про оригінальність у картках товарів.",
+   "Brand4Men у описах прямо вказує, що це копії («всі деталі як в оригіналі», «тканина ідентична оригінальній») — не оригінал.",
+   "Найбільші пропозиції: Ro&Go (худі/світшоти/футболки з логотипами), She_dropShop (Hugo Boss, Calvin Klein, Lacoste, Tommy), Friday drop (Nike, Adidas, New Balance — переважно кросівки)."
+  ],
+  "by_brand_supplier": {
+   "adidas": {
+    "Friday drop": {
+     "clothing": 21,
+     "shoes": 39,
+     "accessories": 4
+    },
+    "She_dropShop": {
+     "clothing": 1,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "Ro&Go Drop": {
+     "clothing": 43,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "R.A drop": {
+     "clothing": 7,
+     "shoes": 0,
+     "accessories": 2
+    },
+    "General Clothes": {
+     "clothing": 10,
+     "shoes": 0,
+     "accessories": 1
+    }
+   },
+   "nike": {
+    "Friday drop": {
+     "clothing": 45,
+     "shoes": 42,
+     "accessories": 2
+    },
+    "She_dropShop": {
+     "clothing": 1,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "Ro&Go Drop": {
+     "clothing": 198,
+     "shoes": 0,
+     "accessories": 3
+    },
+    "R.A drop": {
+     "clothing": 40,
+     "shoes": 0,
+     "accessories": 1
+    },
+    "DuoMarket": {
+     "clothing": 16,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "Brand4Men": {
+     "clothing": 5,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "General Clothes": {
+     "clothing": 46,
+     "shoes": 0,
+     "accessories": 20
+    }
+   },
+   "puma": {
+    "Friday drop": {
+     "clothing": 12,
+     "shoes": 2,
+     "accessories": 1
+    },
+    "Ro&Go Drop": {
+     "clothing": 24,
+     "shoes": 0,
+     "accessories": 4
+    },
+    "R.A drop": {
+     "clothing": 1,
+     "shoes": 0,
+     "accessories": 0
+    }
+   },
+   "lacoste": {
+    "Friday drop": {
+     "clothing": 2,
+     "shoes": 1,
+     "accessories": 0
+    },
+    "Ro&Go Drop": {
+     "clothing": 17,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "She_dropShop": {
+     "clothing": 19,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "DuoMarket": {
+     "clothing": 1,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "General Clothes": {
+     "clothing": 6,
+     "shoes": 0,
+     "accessories": 0
+    }
+   },
+   "the-north-face": {
+    "Friday drop": {
+     "clothing": 12,
+     "shoes": 1,
+     "accessories": 1
+    },
+    "Ro&Go Drop": {
+     "clothing": 186,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "R.A drop": {
+     "clothing": 19,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "She_dropShop": {
+     "clothing": 1,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "Brand4Men": {
+     "clothing": 1,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "General Clothes": {
+     "clothing": 4,
+     "shoes": 0,
+     "accessories": 0
+    }
+   },
+   "reebok": {
+    "Friday drop": {
+     "clothing": 0,
+     "shoes": 5,
+     "accessories": 0
+    },
+    "Ro&Go Drop": {
+     "clothing": 4,
+     "shoes": 0,
+     "accessories": 0
+    }
+   },
+   "calvin-klein": {
+    "She_dropShop": {
+     "clothing": 30,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "Ro&Go Drop": {
+     "clothing": 179,
+     "shoes": 0,
+     "accessories": 2
+    },
+    "General Clothes": {
+     "clothing": 4,
+     "shoes": 0,
+     "accessories": 0
+    }
+   },
+   "hugo-boss": {
+    "She_dropShop": {
+     "clothing": 69,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "Ro&Go Drop": {
+     "clothing": 161,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "Friday drop": {
+     "clothing": 2,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "Brand4Men": {
+     "clothing": 1,
+     "shoes": 0,
+     "accessories": 0
+    }
+   },
+   "new-balance": {
+    "Friday drop": {
+     "clothing": 0,
+     "shoes": 46,
+     "accessories": 0
+    },
+    "Ro&Go Drop": {
+     "clothing": 67,
+     "shoes": 0,
+     "accessories": 0
+    }
+   },
+   "jordan": {
+    "Ro&Go Drop": {
+     "clothing": 103,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "Brand4Men": {
+     "clothing": 6,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "R.A drop": {
+     "clothing": 0,
+     "shoes": 0,
+     "accessories": 1
+    },
+    "General Clothes": {
+     "clothing": 7,
+     "shoes": 0,
+     "accessories": 18
+    },
+    "DuoMarket": {
+     "clothing": 4,
+     "shoes": 0,
+     "accessories": 0
+    }
+   },
+   "tommy-hilfiger": {
+    "Ro&Go Drop": {
+     "clothing": 124,
+     "shoes": 0,
+     "accessories": 0
+    },
+    "She_dropShop": {
+     "clothing": 25,
+     "shoes": 0,
+     "accessories": 0
+    }
+   },
+   "champion": {
+    "Ro&Go Drop": {
+     "clothing": 15,
+     "shoes": 0,
+     "accessories": 0
+    }
+   },
+   "columbia": {
+    "Friday drop": {
+     "clothing": 1,
+     "shoes": 8,
+     "accessories": 0
+    },
+    "R.A drop": {
+     "clothing": 2,
+     "shoes": 0,
+     "accessories": 0
+    }
+   },
+   "ea7": {
+    "She_dropShop": {
+     "clothing": 2,
+     "shoes": 0,
+     "accessories": 0
+    }
+   }
+  }
+ },
+ "items": []
+}
