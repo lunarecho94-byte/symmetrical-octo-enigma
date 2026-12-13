@@ -73,17 +73,17 @@
 
   <!-- Стилі та скрипти з оновленою версією кешування -->
   <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v104">
+  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v105">
 
   <!-- Іконки Lucide -->
   <script>window.URBAN_BRAND = "puma";
   window.URBAN_BRAND_EMPTY = function (total) { var b = document.getElementById('brandSoon'); if (!b || total) return; b.classList.remove('hidden'); document.getElementById('catalog').classList.add('hidden'); if (window.renderProducts) renderProducts(document.getElementById('brandSoonGrid'), { brand: 'none', limit: 12 }); };</script>
-  <script src="/assets/products.js?v=hn20261017-v104"></script>
-  <script src="/assets/shop.js?v=hn20261017-v104"></script>
-  <script src="/assets/icons.js?v=hn20261017-v104" defer></script>
-  <script src="/assets/cart.js?v=hn20261017-v104" defer></script>
+  <script src="/assets/products.js?v=hn20261017-v105"></script>
+  <script src="/assets/shop.js?v=hn20261017-v105"></script>
+  <script src="/assets/icons.js?v=hn20261017-v105" defer></script>
+  <script src="/assets/cart.js?v=hn20261017-v105" defer></script>
 
-  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v104">
+  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v105">
   <link rel="icon" type="image/png" href="/assets/img/favicon.png">
   <link rel="apple-touch-icon" href="/assets/img/favicon.png">
 </head>
@@ -129,7 +129,6 @@
           <p id="catalogCount" class="text-slate-500 text-sm font-medium"></p>
         </div>
         <div id="catFilter" class="cat-filter -mx-4 px-4 mb-5 sm:mb-6" role="tablist" aria-label="Категорії"></div>
-        <div class="u-brandbar"><label for="brandSelect">Бренд</label><select id="brandSelect" class="u-select"></select></div>
         <div id="catalogGrid" class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-6"></div>
         <p id="catalogEmpty" class="hidden mt-10 text-center text-slate-500">Товари скоро зʼявляться.</p>
         <div class="text-center mt-8"><button type="button" id="catalogMore" class="u-btn u-btn-dark hidden">Показати ще</button></div>
@@ -287,9 +286,9 @@
     const brands = window.BRANDS || {}, all = window.PRODUCTS || [];
     const cnt = (k) => all.filter(p => p.brand === k).length;
     const none = all.filter(p => !p.brand).length;
-    $('#brandSelect').innerHTML = `<option value="">Усі бренди</option><option value="none">Без бренду (${none})</option>` +
+    if ($('#brandSelect')) $('#brandSelect').innerHTML = `<option value="">Усі бренди</option><option value="none">Без бренду (${none})</option>` +
       Object.keys(brands).map(k => `<option value="${k}"${cnt(k) ? '' : ' disabled'}>${brands[k]}${cnt(k) ? ` (${cnt(k)})` : ' — скоро'}</option>`).join('');
-    $('#brandSelect').addEventListener('change', e => showBrand(e.target.value));
+    if ($('#brandSelect')) $('#brandSelect').addEventListener('change', e => showBrand(e.target.value));
     if ($('#brandTiles')) $('#brandTiles').innerHTML = Object.keys(brands).map(k => {
       const n = cnt(k);
       return `<a href="/brands/${k}/" class="u-brand${n ? '' : ' is-soon'}${k === window.URBAN_BRAND ? ' is-active' : ''}" data-brand="${k}"><span class="u-brand-name">${brands[k]}</span><span class="u-brand-n">${n ? n + ' ' + word(n) : 'Скоро'}</span></a>`;
