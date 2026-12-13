@@ -10,7 +10,7 @@ def header():
     return f'''<header class="u-header sticky top-0 z-40">
     <div class="u-header-row">
       <button id="menuBtn" class="u-icon-btn lg:hidden" aria-label="Меню" aria-expanded="false"><i data-lucide="menu" class="w-6 h-6"></i></button>
-      <a href="/" class="u-logo" aria-label="URBAN — зимовий одяг">URBAN<span>.</span></a>
+      <a href="/" class="u-logo" aria-label="URBAN — зимовий одяг">URBAN</a>
       <nav class="u-nav hidden lg:flex">{desk}</nav>
       <div class="u-header-icons">
         <a href="tel:+380974524435" class="u-icon-btn" aria-label="Зателефонувати: +38 (097) 452-44-35" title="+38 (097) 452-44-35"><i data-lucide="phone" class="w-5 h-5"></i></a>

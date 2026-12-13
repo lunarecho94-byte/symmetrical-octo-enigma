@@ -24,7 +24,7 @@ J = lambda o: json.dumps(o, ensure_ascii=False, indent=2)
 
 LOGO_HDR = '''<a href="/" class="inline-flex items-center gap-2 sm:gap-2.5 font-display font-extrabold text-graphite whitespace-nowrap group shrink-0" aria-label="URBAN — зимовий одяг">
         <span class="homenest-logo-badge urban-mark w-9 h-9 shrink-0" aria-hidden="true">U</span>
-        <span class="inline-flex items-center text-lg sm:text-xl font-extrabold tracking-[0.18em] leading-none">URBAN<span class="text-fire-600">.</span></span>
+        <span class="inline-flex items-center text-lg sm:text-xl font-extrabold tracking-[0.18em] leading-none">URBAN</span>
       </a>'''
 
 def img(p, n=1):
@@ -211,7 +211,7 @@ def page(p):
                   '<span class="font-display font-extrabold text-[28vw] md:text-[22vw] tracking-tighter text-white">URBAN</span>')
     s = re.sub(r'<span class="homenest-logo-badge w-10 h-10 p-1 shrink-0">.*?</span>', '<span class="homenest-logo-badge urban-mark w-10 h-10 shrink-0" aria-hidden="true">U</span>', s, count=1, flags=re.S)
     s = s.replace('<div class="font-display font-extrabold text-xl text-white">HomeNest <span class="text-fire-600">UA</span></div>',
-                  '<div class="font-display font-extrabold text-xl text-white tracking-[0.18em]">URBAN<span class="text-fire-600">.</span></div>')
+                  '<div class="font-display font-extrabold text-xl text-white tracking-[0.18em]">URBAN</div>')
     s = s.replace('Товари для затишку та комфорту вашої оселі', 'Теплий одяг для міста та зими')
     s = s.replace('© 2026 HomeNest UA. Всі права захищені.', '© 2026 URBAN. Всі права захищені.')
     s = s.replace('Товар не був у вжитку і не має слідів використання (подряпин, потертостей, сколів).', 'Річ не була у вжитку, не має слідів носіння, збережено бирки.')

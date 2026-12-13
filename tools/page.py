@@ -162,7 +162,7 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
 
   <footer class="u-footer">
     <div class="u-footer-in">
-      <div><a href="/" class="u-logo">URBAN<span>.</span></a><p>Теплий одяг для міста та зими.</p></div>
+      <div><a href="/" class="u-logo">URBAN</a><p>Теплий одяг для міста та зими.</p></div>
       <div><p class="u-f-h">Контакти</p><a href="tel:+380974524435">+38 (097) 452-44-35</a><p>Щодня 09:00–21:00</p><p><a href="https://t.me/+380974524435" target="_blank" rel="noopener">Telegram</a> · <a href="viber://chat?number=%2B380974524435">Viber</a></p></div>
       <div><p class="u-f-h">Покупцям</p><a href="/#catalog">Каталог</a><a href="#privacyModal" class="js-open-modal">Політика конфіденційності</a><a href="#returnModal" class="js-open-modal">Обмін і повернення 14 днів</a></div>
     </div>
