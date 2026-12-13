@@ -1182,7 +1182,7 @@ html:not(.dark) body.u-pdp .size-btn { min-height: 46px; }
 /* ===== СТОРІНКИ БРЕНДІВ і «ПОКАЗАТИ ЩЕ» (13.12.2026) ===== */
 html:not(.dark) body.u-theme .u-btn-dark, .u-btn-dark { display: inline-flex; align-items: center; justify-content: center; background: #111; color: #fff; border: 1px solid #111; padding: .9rem 2rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: .85rem; border-radius: 0; cursor: pointer; }
 html:not(.dark) body.u-theme .u-btn-dark:hover, .u-btn-dark:hover { background: #FFD400; color: #111; border-color: #FFD400; }
-.u-btn-dark.hidden { display: none; }
+.u-btn-dark.hidden, html body #catalogMore.hidden { display: none !important; }
 .u-brand.is-soon { cursor: pointer; }
 .u-brand.is-active { background: #111; color: #fff; border-color: #111; }
 .u-bhero { background: #111; color: #fff; padding: 2.5rem 1rem 2rem; }

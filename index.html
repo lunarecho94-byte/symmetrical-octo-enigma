@@ -75,15 +75,15 @@
 
   <!-- Стилі та скрипти з оновленою версією кешування -->
   <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v116">
+  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v117">
 
   <!-- Іконки Lucide -->
-  <script src="/assets/products.js?v=hn20261017-v116"></script>
-  <script src="/assets/shop.js?v=hn20261017-v116"></script>
-  <script src="/assets/icons.js?v=hn20261017-v116" defer></script>
-  <script src="/assets/cart.js?v=hn20261017-v116" defer></script>
+  <script src="/assets/products.js?v=hn20261017-v117"></script>
+  <script src="/assets/shop.js?v=hn20261017-v117"></script>
+  <script src="/assets/icons.js?v=hn20261017-v117" defer></script>
+  <script src="/assets/cart.js?v=hn20261017-v117" defer></script>
 
-  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v116">
+  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v117">
   <link rel="icon" type="image/png" href="/assets/img/favicon.png">
   <link rel="apple-touch-icon" href="/assets/img/favicon.png">
 </head>
@@ -286,8 +286,9 @@
     if (window.renderProducts) renderProducts($('#catalogGrid'), { cat: state.cat, brand: state.brand, limit: state.shown });
     $('#catalogEmpty').classList.toggle('hidden', !!total);
     $('#catalogCount').textContent = total ? total + ' ' + word(total) : '';
-    $('#catalogMore').classList.toggle('hidden', total <= state.shown);
-    $('#catalogMore').textContent = 'Показати ще (' + Math.min(PAGE, total - state.shown) + ' з ' + (total - state.shown) + ')';
+    const left = Math.max(0, total - state.shown);
+    $('#catalogMore').classList.toggle('hidden', left === 0);
+    $('#catalogMore').textContent = 'Показати ще (' + Math.min(PAGE, left) + ' з ' + left + ')';
     $$('#catFilter .cat-chip').forEach(b => { const on = b.dataset.cat === state.cat; b.classList.toggle('is-active', on); b.setAttribute('aria-selected', String(on)); });
     if ($('#brandSelect')) $('#brandSelect').value = state.brand;
     if (window.URBAN_BRAND) { if (window.URBAN_BRAND_EMPTY) window.URBAN_BRAND_EMPTY(total); return; }
