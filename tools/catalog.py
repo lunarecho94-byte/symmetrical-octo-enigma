@@ -579,6 +579,10 @@ _over = _json.load(open(_OV, encoding='utf-8'))['items'] if _os.path.exists(_OV)
 # Націнка (грн до дроп-ціни) — tools/data/settings.json, змінюється з панелі керування; за замовчуванням 500.
 _SET = _os.path.join(_os.path.dirname(__file__), 'data', 'settings.json')
 MARKUP = int(_json.load(open(_SET, encoding='utf-8')).get('markup', 500)) if _os.path.exists(_SET) else 500
+# Мінімум розмірів у наявності (рішення власника 13.12.2026): товар, у якого менше — ховається.
+# Речі одного розміру (шапки, шарфи, рукавиці, «універсальний») правило не зачіпає.
+MIN_SIZES = int(_json.load(open(_SET, encoding='utf-8')).get('min_sizes', 3)) if _os.path.exists(_SET) else 3
+_ONE = {'УНІВЕРСАЛЬНИЙ', 'ONE SIZE', 'ONESIZE', 'ЄДИНИЙ'}
 # Підтвердження оригінальності: брендовий товар без чинного запису в brand_proofs.json не показується.
 _PF = _os.path.join(_os.path.dirname(__file__), 'data', 'brand_proofs.json')
 _proofs = {x['mydrop_id']: x for x in _json.load(open(_PF, encoding='utf-8'))['proofs']} if _os.path.exists(_PF) else {}
@@ -593,6 +597,9 @@ for _p in P:
                 _p['sizes'] = _s['sizes']
             if _s.get('drop'):
                 _p['price'] = int(round(_s['drop'])) + MARKUP
+    if not _p['hidden'] and _p.get('cat') != 'acc' and not all(str(x).upper() in _ONE for x in _p['sizes']) \
+            and len(_p['sizes']) < MIN_SIZES:
+        _p['hidden'] = f'менше {MIN_SIZES} розмірів у наявності'
     if _o.get('price'):
         _p['price'] = _o['price']
     if _o.get('hidden'):
