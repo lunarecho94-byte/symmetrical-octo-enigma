@@ -300,6 +300,7 @@ window.PRODUCTS = [
     "badge": "🖤 Косуха",
     "cat": "leather",
     "sizes": [
+      "48",
       "50",
       "52",
       "54",
@@ -1830,7 +1831,8 @@ window.PRODUCTS = [
     "badge": "🧥 На хутрі",
     "cat": "leather",
     "sizes": [
-      "50"
+      "50",
+      "56"
     ],
     "image": "/assets/img/w-5602092-1.webp",
     "image2": "/assets/img/w-5602092-2.webp",
@@ -2425,7 +2427,6 @@ window.PRODUCTS = [
     "badge": "📏 Великі розміри",
     "cat": "knit",
     "sizes": [
-      "3XL",
       "4XL",
       "5XL",
       "6XL"
@@ -2447,7 +2448,6 @@ window.PRODUCTS = [
     "badge": "🔥 На флісі",
     "cat": "knit",
     "sizes": [
-      "M",
       "XL",
       "2XL"
     ],
@@ -2652,7 +2652,6 @@ window.PRODUCTS = [
     "badge": "🔥 На флісі",
     "cat": "knit",
     "sizes": [
-      "S",
       "M",
       "L",
       "XL"
@@ -6036,6 +6035,7 @@ window.PRODUCTS = [
       "9XL",
       "10XL",
       "11XL",
+      "12XL",
       "13XL"
     ],
     "image": "/assets/img/w-5451229-1.webp",
@@ -9768,25 +9768,6 @@ window.PRODUCTS = [
     "image": "/assets/img/w-5512397-1.webp",
     "image2": null,
     "url": "/products/vitrivka-chorno-bila-oldtube-5512397/",
-    "brand": null,
-    "brandName": "",
-    "origin": null
-  },
-  {
-    "slug": "cholovicha-kurtka-sw-uteplena-chorna-5424123",
-    "sku": "2550 чор",
-    "name": "Чоловіча куртка SW утеплена чорна",
-    "short": "Якісне пошиття • Зручна посадка",
-    "price": 1400,
-    "oldPrice": null,
-    "badge": "❄️ Зима",
-    "cat": "men-jackets",
-    "sizes": [
-      "3XL"
-    ],
-    "image": "/assets/img/w-5424123-1.webp",
-    "image2": "/assets/img/w-5424123-2.webp",
-    "url": "/products/cholovicha-kurtka-sw-uteplena-chorna-5424123/",
     "brand": null,
     "brandName": "",
     "origin": null
