@@ -185,8 +185,41 @@ def git(*a, check=True):
     return subprocess.run(['git', *a], cwd=ROOT, capture_output=True, text=True, check=check)
 
 
+def sync_with_github(log):
+    """Перед збіркою підтягує зміни, зроблені з інших місць (інший компʼютер/агент), інакше пуш буде відхилено.
+    Незакомічені локальні правки зберігаються (autostash)."""
+    if git('fetch', '-q', 'urbangrid_ua', 'main', check=False).returncode:
+        log.append('GitHub недоступний для перевірки — продовжую з локальною версією'); return True
+    behind = git('rev-list', '--count', 'HEAD..urbangrid_ua/main', check=False).stdout.strip()
+    if behind in ('', '0'):
+        return True
+    # Нові файли, які вже лежать тут незакоміченими (скопійовані іншим агентом) і є в GitHub з ТИМ САМИМ вмістом,
+    # заважають git pull («untracked files would be overwritten»). Однакові — прибираємо (їх поверне pull), різні — зупинка.
+    incoming = set(git('diff', '--name-only', '--diff-filter=A', 'HEAD', 'urbangrid_ua/main', check=False).stdout.split())
+    untracked = set(git('ls-files', '--others', '--exclude-standard', check=False).stdout.split())
+    for f in sorted(incoming & untracked):
+        local = open(os.path.join(ROOT, f), 'rb').read()
+        remote = subprocess.run(['git', 'show', f'urbangrid_ua/main:{f}'], cwd=ROOT, capture_output=True).stdout
+        if local != remote:
+            log.append(f'Файл {f} є і тут, і в GitHub, але з різним вмістом — потрібна ручна перевірка'); return False
+        os.remove(os.path.join(ROOT, f))
+    res = git('pull', '-q', '--rebase', '--autostash', 'urbangrid_ua', 'main', check=False)
+    if res.returncode:
+        git('rebase', '--abort', check=False)
+        log.append('Не вдалося підтягнути свіжу версію з GitHub: ' + (res.stderr.strip()[-300:] or res.stdout.strip()[-300:]))
+        return False
+    conflicts = git('diff', '--name-only', '--diff-filter=U', check=False).stdout.split()
+    if conflicts:
+        log.append('Свіжа версія з GitHub конфліктує з локальними правками (вони збережені в git stash): ' + ', '.join(conflicts))
+        return False
+    log.append(f'Підтягнуто з GitHub нових змін: {behind}')
+    return True
+
+
 def cmd_deploy(message):
     log = []
+    if not sync_with_github(log):
+        return {'ok': False, 'log': log + ['Сайт не змінено — потрібна ручна перевірка репозиторію']}
     v = current_ver() + 1
     ver = f'hn20261017-v{v}'
     for f in ('index.html', '404.html'):
@@ -206,6 +239,12 @@ def cmd_deploy(message):
         log.append(f'{r}: ' + ('відправлено' if res.returncode == 0 else 'ПОМИЛКА ' + res.stderr.strip()[-200:]))
     ok = wait_live(ver)
     log.append('Живий сайт оновився' if ok else 'Живий сайт ще не оновився за 6 хв — перевірте пізніше')
+    if ok:  # новинки — у Telegram-канал @urbangrid_ua, лише коли сторінки вже живі
+        try:
+            import tg_post
+            log += tg_post.run()  # tools/data/tg_posted.json — лише на цьому компʼютері (у .gitignore)
+        except Exception as ex:
+            log.append(f'Telegram: помилка автопостингу — {ex}')
     return {'ok': ok, 'log': log, 'version': ver}
 
 

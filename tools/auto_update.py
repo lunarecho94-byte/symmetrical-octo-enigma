@@ -1,13 +1,16 @@
 # -*- coding: utf-8 -*-
 """Автооновлення каталогу URBAN (запускає launchd кожні 2 години, див. tools/com.urban.catalog-auto.plist).
 
-1. Шукає новий файл бази MyDrop: ~/Downloads/mydrop-base*.json (вивантаження URBAN_BASE() з кабінету MyDrop).
+1. Шукає новий файл бази MyDrop: ~/urbangrid-site/scratch/mydrop-base*.json або ~/Downloads/mydrop-base*.json
+   (вивантаження URBAN_BASE() з кабінету MyDrop). Папка scratch — основна: macOS не дає фоновим програмам
+   читати «Завантаження» без окремого дозволу, тому звідти файл може бути не видно (13.12.2026).
 2. Якщо файл новіший за оброблений раніше → python3 tools/urban.py base <файл>:
    наявність, розміри й закупівельні ціни; ціна на сайті = закупівля + націнка (tools/data/settings.json);
    товару немає у постачальника → ховається з каталогу (сторінка лишається), розмір закінчився → зникає з вибору.
 3. Відправляє зміни на сайт (site_sync.py deploy) — ЛИШЕ якщо змінилися тільки залишки й ціни.
    Якщо в панелі є інші невідправлені зміни власника, автооновлення сайт не чіпає і пише про це в журнал панелі.
 Нові товари автоматично НЕ публікуються — це робить власник у панелі. Брендові без підтвердження не публікуються ніколи.
+0. Telegram (з 13.12.2026): раз на день між 10:00 і 21:00 — 10 постів товарів сайту в канал @urbangrid_ua (tools/tg_post.py daily).
 """
 import glob, json, os, shutil, subprocess, sys, time
 
@@ -17,7 +20,8 @@ STATE = os.path.expanduser('~/.urban-auto-state.json')
 LOCK = os.path.join(ROOT, '.catalog.lock')
 LOG = os.path.join(DATA, 'panel_log.jsonl')
 BASES = os.path.expanduser('~/urban-backups/mydrop-bases')
-AUTO_FILES = {'tools/data/stock.json', 'tools/data/mydrop_db.json', 'tools/reports/brands_items.csv',
+INBOXES = [os.path.join(ROOT, 'scratch'), os.path.expanduser('~/Downloads')]
+AUTO_FILES = {'tools/auto_update.py', 'tools/data/tg_posted.json', 'tools/data/stock.json', 'tools/data/mydrop_db.json', 'tools/reports/brands_items.csv',
               'tools/reports/brands_summary.csv', 'tools/data/panel_log.jsonl'}
 
 
@@ -32,10 +36,32 @@ def changed():
     return {l[3:] for l in out.splitlines() if l.strip()}
 
 
+def telegram_daily():
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import tg_post
+        out = tg_post.daily()
+        if out:
+            log(note='; '.join(out)[-400:])
+    except Exception as e:
+        log(note=f'Telegram: помилка щоденних постів — {e}')
+
+
 def main():
-    files = sorted(glob.glob(os.path.expanduser('~/Downloads/mydrop-base*.json')), key=os.path.getmtime)
+    telegram_daily()
+    files = []
+    for d in INBOXES:
+        try:
+            os.listdir(d)
+        except PermissionError:
+            print('Немає доступу до папки', d, '(macOS не дозволяє фоновій програмі її читати)')
+            continue
+        except FileNotFoundError:
+            continue
+        files += glob.glob(os.path.join(d, 'mydrop-base*.json'))
+    files.sort(key=os.path.getmtime)
     if not files:
-        return print('Немає файлу mydrop-base*.json у Завантаженнях')
+        return print('Немає файлу mydrop-base*.json ні в scratch, ні в Завантаженнях')
     f = files[-1]
     st = json.load(open(STATE)) if os.path.exists(STATE) else {}
     if os.path.getmtime(f) <= st.get('mtime', 0):

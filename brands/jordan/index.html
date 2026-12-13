@@ -76,17 +76,17 @@
 
   <!-- Стилі та скрипти з оновленою версією кешування -->
   <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v109">
+  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v110">
 
   <!-- Іконки Lucide -->
   <script>window.URBAN_BRAND = "jordan";
   window.URBAN_BRAND_EMPTY = function (total) { var b = document.getElementById('brandSoon'); if (!b || total) return; b.classList.remove('hidden'); document.getElementById('catalog').classList.add('hidden'); if (window.renderProducts) renderProducts(document.getElementById('brandSoonGrid'), { brand: 'none', limit: 12 }); };</script>
-  <script src="/assets/products.js?v=hn20261017-v109"></script>
-  <script src="/assets/shop.js?v=hn20261017-v109"></script>
-  <script src="/assets/icons.js?v=hn20261017-v109" defer></script>
-  <script src="/assets/cart.js?v=hn20261017-v109" defer></script>
+  <script src="/assets/products.js?v=hn20261017-v110"></script>
+  <script src="/assets/shop.js?v=hn20261017-v110"></script>
+  <script src="/assets/icons.js?v=hn20261017-v110" defer></script>
+  <script src="/assets/cart.js?v=hn20261017-v110" defer></script>
 
-  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v109">
+  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v110">
   <link rel="icon" type="image/png" href="/assets/img/favicon.png">
   <link rel="apple-touch-icon" href="/assets/img/favicon.png">
 </head>
@@ -107,6 +107,7 @@
       <a href="/?cat=men-jackets#catalog" class="u-mnav-link">Куртки<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/?cat=leather#catalog" class="u-mnav-link">Шкіра й дублянки<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/?cat=women#catalog" class="u-mnav-link">Жінкам<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/?cat=hoodies#catalog" class="u-mnav-link">Худі<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/?cat=pants#catalog" class="u-mnav-link">Штани<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/#catalog" class="u-mnav-link">Усі товари<i data-lucide="chevron-right" class="w-4 h-4"></i></a>
       <a href="tel:+380974524435" class="u-mnav-phone"><i data-lucide="phone" class="w-4 h-4"></i> +38 (097) 452-44-35 <span>щодня 09:00–21:00</span></a>
       <div class="u-mnav-msg"><a href="https://t.me/+380974524435" target="_blank" rel="noopener">Telegram</a><a href="viber://chat?number=%2B380974524435">Viber</a></div>
+      <a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener" class="u-mnav-tg"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Наш Telegram-канал<small>новинки й знижки першими</small></span></a>
     </nav>
   </header>
 
@@ -180,6 +181,18 @@
         <div id="faqList" class="mt-10 space-y-3"></div>
       </div>
     </section>
+    <!-- Telegram-канал URBAN (стилі — assets/tg.css) -->
+    <link rel="stylesheet" href="/assets/tg.css?t=20261213">
+    <section id="tg-channel" class="u-tg-cta" aria-label="Telegram-канал URBAN">
+      <div class="u-tg-in">
+        <div class="u-tg-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></div>
+        <div class="u-tg-txt">
+          <p class="u-tg-h">Новинки — першими в Telegram</p>
+          <p class="u-tg-p">Нові моделі з фото, цінами й розмірами в наявності щодня. Підписуйтесь, щоб не проґавити свій розмір.</p>
+        </div>
+        <a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener" class="u-tg-btn">Підписатися на канал</a>
+      </div>
+    </section>
   </main>
 
   <!-- ===================== БЛОК 11: ФУТЕР ===================== -->
@@ -205,6 +218,7 @@
           <a href="https://t.me/+380974524435" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#229ED9] hover:bg-[#1B8BC0] text-white text-xs font-semibold transition"><i data-lucide="send" class="w-3.5 h-3.5"></i>Telegram</a>
           <a href="viber://chat?number=%2B380974524435" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#7360F2] hover:bg-[#5E4BD8] text-white text-xs font-semibold transition"><i data-lucide="message-circle" class="w-3.5 h-3.5"></i>Viber</a>
         </div>
+        <a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener" class="u-f-tg"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Telegram-канал @urbangrid_ua</a>
         <p class="mt-3 font-semibold text-white">Графік роботи</p>
         <p class="mt-1">Пн–Нд: 09:00 – 21:00</p>
         <p>Заявки на сайті — цілодобово</p>
