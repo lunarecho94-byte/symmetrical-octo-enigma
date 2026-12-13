@@ -6557,7 +6557,6 @@ window.PRODUCTS = [
     "sizes": [
       "29",
       "30",
-      "32",
       "36"
     ],
     "image": "/assets/img/w-5452729-1.webp",
@@ -9761,7 +9760,7 @@ window.PRODUCTS = [
       "M",
       "L",
       "XL",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-4835062-1.webp",
     "image2": null,
@@ -9784,7 +9783,7 @@ window.PRODUCTS = [
       "M",
       "L",
       "XL",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-4835068-1.webp",
     "image2": null,
@@ -9807,7 +9806,7 @@ window.PRODUCTS = [
       "M",
       "L",
       "XL",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-4835066-1.webp",
     "image2": null,
@@ -9830,7 +9829,7 @@ window.PRODUCTS = [
       "M",
       "L",
       "XL",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-4835063-1.webp",
     "image2": null,
@@ -9853,7 +9852,7 @@ window.PRODUCTS = [
       "M",
       "L",
       "XL",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-4835064-1.webp",
     "image2": null,
@@ -9877,7 +9876,7 @@ window.PRODUCTS = [
       "M",
       "L",
       "XL",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-4346454-1.webp",
     "image2": "/assets/img/w-4346454-2.webp",
@@ -10134,9 +10133,9 @@ window.PRODUCTS = [
     "badge": "❄️ Пуховик",
     "cat": "men-jackets",
     "sizes": [
-      "Хс",
-      "С",
-      "Хл"
+      "XS",
+      "S",
+      "XL"
     ],
     "image": "/assets/img/w-5403053-1.webp",
     "image2": "/assets/img/w-5403053-2.webp",
@@ -10177,7 +10176,7 @@ window.PRODUCTS = [
     "badge": "❄️ Пуховик",
     "cat": "men-jackets",
     "sizes": [
-      "ХS",
+      "XS",
       "S",
       "L",
       "XL"
@@ -10286,9 +10285,9 @@ window.PRODUCTS = [
     "badge": "❄️ Пуховик",
     "cat": "men-jackets",
     "sizes": [
-      "L (факт. M)",
-      "XL (факт. L)",
-      "XXL (факт. XL)"
+      "L",
+      "XL",
+      "2XL"
     ],
     "image": "/assets/img/w-5634060-1.webp",
     "image2": "/assets/img/w-5634060-2.webp",
@@ -10307,9 +10306,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "Сірий",
-      "Зелений",
-      "Рожевий"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5634020-1.webp",
     "image2": "/assets/img/w-5634020-2.webp",
@@ -10328,9 +10325,9 @@ window.PRODUCTS = [
     "badge": "❄️ Пуховик",
     "cat": "men-jackets",
     "sizes": [
-      "M (факт. S)",
-      "L (факт. M)",
-      "XL (факт. L)"
+      "M",
+      "L",
+      "XL"
     ],
     "image": "/assets/img/w-5601359-1.webp",
     "image2": "/assets/img/w-5601359-2.webp",
@@ -10349,10 +10346,10 @@ window.PRODUCTS = [
     "badge": "❄️ Пуховик",
     "cat": "men-jackets",
     "sizes": [
-      "M (факт. S)",
-      "L (факт. M)",
-      "XL (факт. L)",
-      "XXL (факт. XL)"
+      "M",
+      "L",
+      "XL",
+      "2XL"
     ],
     "image": "/assets/img/w-5601358-1.webp",
     "image2": "/assets/img/w-5601358-2.webp",
@@ -10459,8 +10456,8 @@ window.PRODUCTS = [
     "cat": "acc",
     "sizes": [
       "Чорна",
-      "Сіра",
-      "Синя"
+      "Sіра",
+      "Sиня"
     ],
     "image": "/assets/img/w-5565954-1.webp",
     "image2": "/assets/img/w-5565954-2.webp",
@@ -10500,7 +10497,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "Чорний"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5510429-1.webp",
     "image2": "/assets/img/w-5510429-2.webp",
@@ -10563,7 +10560,7 @@ window.PRODUCTS = [
     "sizes": [
       "L",
       "XL",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-5510014-1.webp",
     "image2": "/assets/img/w-5510014-2.webp",
@@ -10629,8 +10626,8 @@ window.PRODUCTS = [
       "S",
       "M",
       "L",
-      "Xl",
-      "XXl"
+      "XL",
+      "2XL"
     ],
     "image": "/assets/img/w-5482008-1.webp",
     "image2": "/assets/img/w-5482008-2.webp",
@@ -10651,8 +10648,8 @@ window.PRODUCTS = [
     "sizes": [
       "S",
       "L",
-      "Xl",
-      "XXl"
+      "XL",
+      "2XL"
     ],
     "image": "/assets/img/w-5476822-1.webp",
     "image2": "/assets/img/w-5476822-2.webp",
@@ -10674,7 +10671,7 @@ window.PRODUCTS = [
       "S",
       "L",
       "XL",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-5228954-1.webp",
     "image2": "/assets/img/w-5228954-2.webp",
@@ -10695,7 +10692,7 @@ window.PRODUCTS = [
     "sizes": [
       "S",
       "L",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-5221962-1.webp",
     "image2": "/assets/img/w-5221962-2.webp",
@@ -10735,7 +10732,7 @@ window.PRODUCTS = [
     "sizes": [
       "S",
       "M",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-4871044-1.webp",
     "image2": "/assets/img/w-4871044-2.webp",
@@ -10814,8 +10811,8 @@ window.PRODUCTS = [
       "S",
       "M",
       "L",
-      "Xl",
-      "XXL"
+      "XL",
+      "2XL"
     ],
     "image": "/assets/img/w-4779488-1.webp",
     "image2": "/assets/img/w-4779488-2.webp",
@@ -10837,8 +10834,8 @@ window.PRODUCTS = [
       "S",
       "M",
       "L",
-      "Xl",
-      "XXL"
+      "XL",
+      "2XL"
     ],
     "image": "/assets/img/w-4451919-1.webp",
     "image2": "/assets/img/w-4451919-2.webp",
@@ -10916,7 +10913,7 @@ window.PRODUCTS = [
     "sizes": [
       "S",
       "L",
-      "Xl"
+      "XL"
     ],
     "image": "/assets/img/w-857908-1.webp",
     "image2": "/assets/img/w-857908-2.webp",
@@ -10982,8 +10979,7 @@ window.PRODUCTS = [
       "M",
       "L",
       "XL",
-      "S",
-      "Xl"
+      "S"
     ],
     "image": "/assets/img/w-5692700-1.webp",
     "image2": "/assets/img/w-5692700-2.webp",
@@ -11092,7 +11088,7 @@ window.PRODUCTS = [
       "S",
       "L",
       "XL",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-5647501-1.webp",
     "image2": "/assets/img/w-5647501-2.webp",
@@ -11113,7 +11109,7 @@ window.PRODUCTS = [
     "sizes": [
       "L",
       "XL",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-5637360-1.webp",
     "image2": "/assets/img/w-5637360-2.webp",
@@ -11155,7 +11151,7 @@ window.PRODUCTS = [
     "sizes": [
       "S",
       "XL",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-5541562-1.webp",
     "image2": "/assets/img/w-5541562-2.webp",
@@ -11261,7 +11257,7 @@ window.PRODUCTS = [
     "sizes": [
       "L",
       "XL",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-5503599-1.webp",
     "image2": "/assets/img/w-5503599-2.webp",
@@ -11303,7 +11299,7 @@ window.PRODUCTS = [
     "sizes": [
       "S",
       "M",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-5503594-1.webp",
     "image2": "/assets/img/w-5503594-2.webp",
@@ -11324,7 +11320,7 @@ window.PRODUCTS = [
     "sizes": [
       "S",
       "XL",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-5503584-1.webp",
     "image2": "/assets/img/w-5503584-2.webp",
@@ -11343,8 +11339,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "Чорний",
-      "Бежевий"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5503561-1.webp",
     "image2": "/assets/img/w-5503561-2.webp",
@@ -11363,9 +11358,8 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "Сірий",
-      "Помаранчевий",
-      "Синій"
+      "Універсальний",
+      "Помаранчевий"
     ],
     "image": "/assets/img/w-5503559-1.webp",
     "image2": "/assets/img/w-5503559-2.webp",
@@ -11384,9 +11378,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "Чорний",
-      "Сірий",
-      "Синій"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5503555-1.webp",
     "image2": "/assets/img/w-5503555-2.webp",
@@ -11405,7 +11397,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "Молочний"
+      "Mолочний"
     ],
     "image": "/assets/img/w-5503531-1.webp",
     "image2": "/assets/img/w-5503531-2.webp",
@@ -11762,7 +11754,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "L-2XL3"
+      "L–2XL3"
     ],
     "image": "/assets/img/w-4934126-1.webp",
     "image2": "/assets/img/w-4934126-2.webp",
@@ -11781,11 +11773,11 @@ window.PRODUCTS = [
     "badge": "🔥 На флісі",
     "cat": "knit",
     "sizes": [
-      "M (48)",
-      "L (50)",
-      "XL (52)",
-      "2XL (54)",
-      "3XL (56)"
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
     ],
     "image": "/assets/img/w-4857035-1.webp",
     "image2": "/assets/img/w-4857035-2.webp",
@@ -11804,10 +11796,10 @@ window.PRODUCTS = [
     "badge": "🔥 На флісі",
     "cat": "knit",
     "sizes": [
-      "M (48)",
-      "L (50)",
-      "XL (52)",
-      "2XL (54)"
+      "M",
+      "L",
+      "XL",
+      "2XL"
     ],
     "image": "/assets/img/w-4857034-1.webp",
     "image2": "/assets/img/w-4857034-2.webp",
@@ -12033,7 +12025,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "56 - 58"
+      "56–58"
     ],
     "image": "/assets/img/w-4782881-1.webp",
     "image2": "/assets/img/w-4782881-2.webp",
@@ -12052,7 +12044,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "56 - 58"
+      "56–58"
     ],
     "image": "/assets/img/w-4782880-1.webp",
     "image2": "/assets/img/w-4782880-2.webp",
@@ -12071,7 +12063,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "56 - 58"
+      "56–58"
     ],
     "image": "/assets/img/w-4782878-1.webp",
     "image2": "/assets/img/w-4782878-2.webp",
@@ -12090,7 +12082,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "56 - 58"
+      "56–58"
     ],
     "image": "/assets/img/w-4782873-1.webp",
     "image2": "/assets/img/w-4782873-2.webp",
@@ -12156,7 +12148,7 @@ window.PRODUCTS = [
       "S",
       "M",
       "XL",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-4831112-1.webp",
     "image2": "/assets/img/w-4831112-2.webp",
@@ -12200,7 +12192,7 @@ window.PRODUCTS = [
       "S",
       "M",
       "XL",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-3884157-1.webp",
     "image2": "/assets/img/w-3884157-2.webp",
@@ -12243,7 +12235,7 @@ window.PRODUCTS = [
       "S",
       "M",
       "XL",
-      "XXL"
+      "2XL"
     ],
     "image": "/assets/img/w-3884155-1.webp",
     "image2": null,
@@ -12328,7 +12320,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "standart"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5584873-1.webp",
     "image2": null,
@@ -12347,7 +12339,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "standart"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5584872-1.webp",
     "image2": null,
@@ -12366,7 +12358,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "standart"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5584871-1.webp",
     "image2": null,
@@ -12404,7 +12396,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "standart"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5584864-1.webp",
     "image2": null,
@@ -12423,7 +12415,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "standart"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5584863-1.webp",
     "image2": null,
@@ -12442,8 +12434,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "сірий",
-      "чорний"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5584862-1.webp",
     "image2": "/assets/img/w-5584862-2.webp",
@@ -12462,7 +12453,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "standart"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5584852-1.webp",
     "image2": null,
@@ -12481,7 +12472,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "standart"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5584851-1.webp",
     "image2": null,
@@ -12500,8 +12491,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "синій",
-      "чорний"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5584848-1.webp",
     "image2": "/assets/img/w-5584848-2.webp",
@@ -12520,7 +12510,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "standart"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5584792-1.webp",
     "image2": null,
@@ -12539,7 +12529,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "standart"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5584789-1.webp",
     "image2": null,
@@ -12558,7 +12548,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "standart"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5584788-1.webp",
     "image2": null,
@@ -12577,7 +12567,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "standart"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5584785-1.webp",
     "image2": null,
@@ -12596,7 +12586,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "standart"
+      "Універсальний"
     ],
     "image": "/assets/img/w-5584767-1.webp",
     "image2": null,
@@ -12615,7 +12605,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "standart (чорний)"
+      "Універсальний"
     ],
     "image": "/assets/img/w-4831524-1.webp",
     "image2": "/assets/img/w-4831524-2.webp",
@@ -12634,7 +12624,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "standart (бєж)"
+      "Універсальний"
     ],
     "image": "/assets/img/w-4831521-1.webp",
     "image2": null,
@@ -12653,7 +12643,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "standart"
+      "Універсальний"
     ],
     "image": "/assets/img/w-4831507-1.webp",
     "image2": null,
@@ -12672,7 +12662,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "standart (чорний)"
+      "Універсальний"
     ],
     "image": "/assets/img/w-4831477-1.webp",
     "image2": null,
@@ -12755,7 +12745,7 @@ window.PRODUCTS = [
     "badge": "🧣 Зима",
     "cat": "acc",
     "sizes": [
-      "Standart (пісочний)"
+      "Універсальний"
     ],
     "image": "/assets/img/w-2051145-1.webp",
     "image2": null,

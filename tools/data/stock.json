@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 19:27",
+ "updated": "2026-12-13 18:33",
  "items": {
   "5675597": {
    "in_stock": true,
@@ -3669,7 +3669,6 @@
    "sizes": [
     "29",
     "30",
-    "32",
     "36"
    ],
    "drop": 1000.0
@@ -5707,6 +5706,1298 @@
     "XS"
    ],
    "drop": 1030.0
+  },
+  "171668": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 350.0
+  },
+  "857908": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "L",
+    "XL"
+   ],
+   "drop": 1090.0
+  },
+  "2051145": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 600.0
+  },
+  "2095464": {
+   "in_stock": true,
+   "sizes": [
+    "наявність"
+   ],
+   "drop": 210.0
+  },
+  "2157387": {
+   "in_stock": true,
+   "sizes": [
+    "з чорним"
+   ],
+   "drop": 210.0
+  },
+  "2160768": {
+   "in_stock": true,
+   "sizes": [
+    "наявність"
+   ],
+   "drop": 250.0
+  },
+  "3884155": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL",
+    "2XL"
+   ],
+   "drop": 600.0
+  },
+  "3884157": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL",
+    "2XL"
+   ],
+   "drop": 600.0
+  },
+  "4019432": {
+   "in_stock": true,
+   "sizes": [
+    "92",
+    "104",
+    "116",
+    "128"
+   ],
+   "drop": 1250.0
+  },
+  "4019434": {
+   "in_stock": true,
+   "sizes": [
+    "92",
+    "104",
+    "116"
+   ],
+   "drop": 1250.0
+  },
+  "4019455": {
+   "in_stock": true,
+   "sizes": [
+    "92",
+    "104",
+    "116"
+   ],
+   "drop": 1250.0
+  },
+  "4346454": {
+   "in_stock": true,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 1150.0
+  },
+  "4451919": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 1420.0
+  },
+  "4452902": {
+   "in_stock": true,
+   "sizes": [
+    "64",
+    "66",
+    "68"
+   ],
+   "drop": 930.0
+  },
+  "4716060": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 1600.0
+  },
+  "4779488": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 1390.0
+  },
+  "4782873": {
+   "in_stock": true,
+   "sizes": [
+    "56–58"
+   ],
+   "drop": 200.0
+  },
+  "4782878": {
+   "in_stock": true,
+   "sizes": [
+    "56–58"
+   ],
+   "drop": 200.0
+  },
+  "4782880": {
+   "in_stock": true,
+   "sizes": [
+    "56–58"
+   ],
+   "drop": 200.0
+  },
+  "4782881": {
+   "in_stock": true,
+   "sizes": [
+    "56–58"
+   ],
+   "drop": 200.0
+  },
+  "4815922": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 900.0
+  },
+  "4815923": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 900.0
+  },
+  "4815924": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 900.0
+  },
+  "4815925": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 900.0
+  },
+  "4831112": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL",
+    "2XL"
+   ],
+   "drop": 600.0
+  },
+  "4831477": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 600.0
+  },
+  "4831507": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 600.0
+  },
+  "4831521": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 650.0
+  },
+  "4831524": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 650.0
+  },
+  "4835062": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 1959.0
+  },
+  "4835063": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 1959.0
+  },
+  "4835064": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 1959.0
+  },
+  "4835066": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 1959.0
+  },
+  "4835068": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 1959.0
+  },
+  "4840040": {
+   "in_stock": true,
+   "sizes": [
+    "Наявність"
+   ],
+   "drop": 290.0
+  },
+  "4840049": {
+   "in_stock": true,
+   "sizes": [
+    "Наявність"
+   ],
+   "drop": 290.0
+  },
+  "4841272": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 1900.0
+  },
+  "4841541": {
+   "in_stock": true,
+   "sizes": [
+    "Наявність"
+   ],
+   "drop": 290.0
+  },
+  "4841555": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 600.0
+  },
+  "4841557": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 600.0
+  },
+  "4849613": {
+   "in_stock": true,
+   "sizes": [
+    "56",
+    "58",
+    "60",
+    "62"
+   ],
+   "drop": 650.0
+  },
+  "4849614": {
+   "in_stock": true,
+   "sizes": [
+    "56",
+    "58",
+    "60",
+    "62",
+    "64"
+   ],
+   "drop": 650.0
+  },
+  "4857034": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 830.0
+  },
+  "4857035": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 830.0
+  },
+  "4871044": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "2XL"
+   ],
+   "drop": 1440.0
+  },
+  "4872577": {
+   "in_stock": true,
+   "sizes": [
+    "Наявність"
+   ],
+   "drop": 199.0
+  },
+  "4934126": {
+   "in_stock": true,
+   "sizes": [
+    "L–2XL3"
+   ],
+   "drop": 250.0
+  },
+  "4934130": {
+   "in_stock": true,
+   "sizes": [
+    "L-2XL"
+   ],
+   "drop": 250.0
+  },
+  "4934131": {
+   "in_stock": true,
+   "sizes": [
+    "L-2XL"
+   ],
+   "drop": 300.0
+  },
+  "4937249": {
+   "in_stock": true,
+   "sizes": [
+    "56",
+    "58",
+    "60",
+    "62"
+   ],
+   "drop": 800.0
+  },
+  "4940872": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 900.0
+  },
+  "4940873": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 900.0
+  },
+  "4940885": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 900.0
+  },
+  "4940888": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 900.0
+  },
+  "5221962": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "L",
+    "2XL"
+   ],
+   "drop": 650.0
+  },
+  "5224523": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "3XL"
+   ],
+   "drop": 600.0
+  },
+  "5228954": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 650.0
+  },
+  "5403053": {
+   "in_stock": true,
+   "sizes": [
+    "XS",
+    "S",
+    "XL"
+   ],
+   "drop": 2800.0
+  },
+  "5404847": {
+   "in_stock": true,
+   "sizes": [
+    "XS",
+    "S",
+    "M"
+   ],
+   "drop": 2800.0
+  },
+  "5427686": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL"
+   ],
+   "drop": 2600.0
+  },
+  "5449688": {
+   "in_stock": true,
+   "sizes": [
+    "XS",
+    "S",
+    "L",
+    "XL"
+   ],
+   "drop": 2600.0
+  },
+  "5456176": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL"
+   ],
+   "drop": 1450.0
+  },
+  "5456184": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 1450.0
+  },
+  "5456187": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 1450.0
+  },
+  "5476822": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 1250.0
+  },
+  "5482008": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 1250.0
+  },
+  "5486930": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 2850.0
+  },
+  "5503531": {
+   "in_stock": true,
+   "sizes": [
+    "Mолочний"
+   ],
+   "drop": 420.0
+  },
+  "5503555": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 420.0
+  },
+  "5503559": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний",
+    "Помаранчевий"
+   ],
+   "drop": 420.0
+  },
+  "5503560": {
+   "in_stock": true,
+   "sizes": [
+    "Рожева"
+   ],
+   "drop": 450.0
+  },
+  "5503561": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 550.0
+  },
+  "5503584": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "XL",
+    "2XL"
+   ],
+   "drop": 2500.0
+  },
+  "5503594": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "2XL"
+   ],
+   "drop": 1990.0
+  },
+  "5503595": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL"
+   ],
+   "drop": 1990.0
+  },
+  "5503599": {
+   "in_stock": true,
+   "sizes": [
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 1990.0
+  },
+  "5504425": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 1500.0
+  },
+  "5505516": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 2750.0
+  },
+  "5505517": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 2750.0
+  },
+  "5506295": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 2500.0
+  },
+  "5508920": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "L",
+    "XL"
+   ],
+   "drop": 2500.0
+  },
+  "5510014": {
+   "in_stock": true,
+   "sizes": [
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 2500.0
+  },
+  "5510166": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "drop": 2500.0
+  },
+  "5510168": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "drop": 2400.0
+  },
+  "5510429": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 800.0
+  },
+  "5513003": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 3000.0
+  },
+  "5515455": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "3XL"
+   ],
+   "drop": 480.0
+  },
+  "5515456": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "L",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 480.0
+  },
+  "5515458": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 480.0
+  },
+  "5541562": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "XL",
+    "2XL"
+   ],
+   "drop": 3000.0
+  },
+  "5543976": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL"
+   ],
+   "drop": 1200.0
+  },
+  "5543979": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 1200.0
+  },
+  "5550369": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 2600.0
+  },
+  "5554396": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "L",
+    "XL"
+   ],
+   "drop": 1300.0
+  },
+  "5554397": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL"
+   ],
+   "drop": 1300.0
+  },
+  "5555177": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 1650.0
+  },
+  "5555939": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "2XL",
+    "3XL"
+   ],
+   "drop": 2100.0
+  },
+  "5561299": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 1200.0
+  },
+  "5561301": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 1200.0
+  },
+  "5565954": {
+   "in_stock": true,
+   "sizes": [
+    "Чорна",
+    "Sіра",
+    "Sиня"
+   ],
+   "drop": 500.0
+  },
+  "5584767": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 800.0
+  },
+  "5584785": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 800.0
+  },
+  "5584788": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 800.0
+  },
+  "5584789": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 800.0
+  },
+  "5584792": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 900.0
+  },
+  "5584848": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 650.0
+  },
+  "5584851": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 650.0
+  },
+  "5584852": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 650.0
+  },
+  "5584862": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 650.0
+  },
+  "5584863": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 650.0
+  },
+  "5584864": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 650.0
+  },
+  "5584870": {
+   "in_stock": true,
+   "sizes": [
+    "сіра"
+   ],
+   "drop": 650.0
+  },
+  "5584871": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 650.0
+  },
+  "5584872": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 650.0
+  },
+  "5584873": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 650.0
+  },
+  "5585392": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 1600.0
+  },
+  "5601307": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 1400.0
+  },
+  "5601308": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 1400.0
+  },
+  "5601322": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 1400.0
+  },
+  "5601323": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 1400.0
+  },
+  "5601358": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 2400.0
+  },
+  "5601359": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 2400.0
+  },
+  "5624665": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 2850.0
+  },
+  "5628995": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "3XL"
+   ],
+   "drop": 1750.0
+  },
+  "5629002": {
+   "in_stock": true,
+   "sizes": [
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "drop": 2200.0
+  },
+  "5629004": {
+   "in_stock": true,
+   "sizes": [
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "drop": 2200.0
+  },
+  "5634020": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 300.0
+  },
+  "5634060": {
+   "in_stock": true,
+   "sizes": [
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 2800.0
+  },
+  "5634718": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 260.0
+  },
+  "5634729": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 260.0
+  },
+  "5634731": {
+   "in_stock": true,
+   "sizes": [
+    "Універсальний"
+   ],
+   "drop": 260.0
+  },
+  "5637282": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "drop": 3000.0
+  },
+  "5637360": {
+   "in_stock": true,
+   "sizes": [
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 3500.0
+  },
+  "5643826": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 1400.0
+  },
+  "5647501": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "drop": 3900.0
+  },
+  "5647532": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 2500.0
+  },
+  "5650702": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "drop": 2800.0
+  },
+  "5692536": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL"
+   ],
+   "drop": 1900.0
+  },
+  "5692537": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 1900.0
+  },
+  "5692697": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 3050.0
+  },
+  "5692700": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "S"
+   ],
+   "drop": 3050.0
+  },
+  "5692706": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 3050.0
+  },
+  "5692707": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 3050.0
   }
  }
 }
