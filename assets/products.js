@@ -106,7 +106,8 @@ window.PRODUCTS = [
     "sizes": [
       "5XL",
       "6XL",
-      "7XL"
+      "7XL",
+      "8XL"
     ],
     "image": "/assets/img/w-5629000-1.webp",
     "image2": "/assets/img/w-5629000-2.webp",
