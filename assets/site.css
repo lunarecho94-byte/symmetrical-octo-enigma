@@ -1201,3 +1201,18 @@ html body .u-hero-text { max-width: 80rem !important; }
 @media (min-width: 768px) { html body .u-hero-text { padding: 3rem 1rem; } }
 .u-circles { justify-content: safe center; }
 @media (min-width: 1024px) { html body .u-nav { margin-left: auto; margin-right: auto; } html body .u-header-icons { margin-left: 0; } }
+
+/* ===== ПЕРШИЙ ЕКРАН НА ТЕЛЕФОНІ: 3 фото змінюються самі (13.12.2026) ===== */
+@media (max-width: 767.98px) {
+  html body .u-hero-media { position: relative; display: block; }
+  html body .u-hero-img { position: absolute; inset: 0; display: block !important; opacity: 0; animation: uHeroFade 15s infinite; }
+  html body .u-hero-img-1 { animation-name: uHeroFirst; animation-delay: 0s; }
+  html body .u-hero-img-2 { animation-delay: 5s; }
+  html body .u-hero-img-3 { animation-delay: 10s; }
+}
+@keyframes uHeroFirst { 0% { opacity: 1; } 39% { opacity: 1; } 43% { opacity: 0; } 94% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes uHeroFade { 0% { opacity: 0; } 6% { opacity: 1; } 39% { opacity: 1; } 43% { opacity: 0; } 100% { opacity: 0; } }
+@media (max-width: 767.98px) and (prefers-reduced-motion: reduce) {
+  html body .u-hero-img { animation: none; }
+  html body .u-hero-img-1 { opacity: 1; }
+}
