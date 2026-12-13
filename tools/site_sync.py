@@ -112,6 +112,11 @@ def square(data):
     """Фото → 1000×1000 WebP тим самим способом, що й URBAN_PHOTOS: розмитий фон + фото цілком, без обрізання."""
     from PIL import Image, ImageEnhance, ImageFilter
     im = Image.open(io.BytesIO(data)).convert('RGB')
+    try:
+        from photo_fix import trim_bars
+        im = trim_bars(im)  # прибрати білі смуги, якими постачальник «доробив» фото до квадрата
+    except Exception:
+        pass
     W, H = im.size
     sc = max(1000 / W, 1000 / H)
     bg = im.resize((max(1, round(W * sc)), max(1, round(H * sc))), Image.LANCZOS)
