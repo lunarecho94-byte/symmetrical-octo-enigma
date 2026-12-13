@@ -1194,3 +1194,10 @@ html:not(.dark) body.u-theme .u-btn-dark:hover, .u-btn-dark:hover { background: 
 .u-bhero-note { margin-top: 1.2rem; display: inline-block; background: #FFD400; color: #111; padding: .55rem .9rem; font-weight: 700; font-size: .85rem; }
 .u-bsoon { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1rem 0; }
 .u-bsoon h2 { font-size: 1.25rem; font-weight: 700; text-transform: uppercase; margin-bottom: 1rem; }
+
+/* ===== ЦЕНТРУВАННЯ НА ШИРОКИХ ЕКРАНАХ (13.12.2026) ===== */
+html body .u-hero-media { max-width: none !important; width: 100% !important; }
+html body .u-hero-text { max-width: 80rem !important; }
+@media (min-width: 768px) { html body .u-hero-text { padding: 3rem 1rem; } }
+.u-circles { justify-content: safe center; }
+@media (min-width: 1024px) { html body .u-nav { margin-left: auto; margin-right: auto; } html body .u-header-icons { margin-left: 0; } }
