@@ -1009,7 +1009,8 @@ html:not(.dark) body.u-theme .size-btn.is-active { background: #111; border-colo
 html:not(.dark) body.u-theme #sizes { border: 0 !important; padding-left: 0; padding-right: 0; background: transparent !important; }
 html:not(.dark) body.u-theme main > section:first-child .text-4xl.text-fire-600 { color: #111 !important; }
 html:not(.dark) body.u-theme footer { background: #111 !important; }
-html:not(.dark) body.u-theme #toTop { background: #111 !important; }
+html:not(.dark) body.u-theme #toTop, html body .u-totop { background: #111 !important; color: #fff !important; border: 1px solid rgba(255,255,255,.25); }
+html:not(.dark) body.u-theme #toTop:hover, html body .u-totop:hover { background: #FFD400 !important; color: #111 !important; }
 html:not(.dark) body.u-theme .bg-buy-600.text-white.rounded-full, html:not(.dark) body.u-theme .bg-fire-600.text-white.rounded-full { background: #fff !important; color: #111 !important; border-radius: 0 !important; text-transform: uppercase; letter-spacing: .04em; }
 html:not(.dark) body.u-theme #stickyBar { border-top: 1px solid #111 !important; }
 
