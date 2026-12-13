@@ -5808,28 +5808,6 @@ window.PRODUCTS = [
     "origin": null
   },
   {
-    "slug": "ne-brend-na-flisi-4814526",
-    "sku": "1.12",
-    "name": "Не бренд на флісі",
-    "short": "Якісне пошиття • Зручна посадка",
-    "price": 900,
-    "oldPrice": null,
-    "badge": "🔥 На флісі",
-    "cat": "women",
-    "sizes": [
-      "S",
-      "M",
-      "L",
-      "XL"
-    ],
-    "image": "/assets/img/w-4814526-1.webp",
-    "image2": null,
-    "url": "/products/ne-brend-na-flisi-4814526/",
-    "brand": null,
-    "brandName": "",
-    "origin": null
-  },
-  {
     "slug": "temno-synia-zamsheva-kurtka-woody-komir-stiika-5218857",
     "sku": "2490 син",
     "name": "Темно-синя замшева куртка \"Woody\" комір стійка",
