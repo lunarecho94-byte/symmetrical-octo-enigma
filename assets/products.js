@@ -126,7 +126,6 @@ window.PRODUCTS = [
     "cat": "men-jackets",
     "sizes": [
       "S",
-      "L",
       "2XL",
       "3XL"
     ],
@@ -10391,7 +10390,6 @@ window.PRODUCTS = [
     "sizes": [
       "S",
       "M",
-      "L",
       "XL"
     ],
     "image": "/assets/img/w-5601322-1.webp",
@@ -10413,7 +10411,6 @@ window.PRODUCTS = [
     "sizes": [
       "S",
       "M",
-      "L",
       "XL"
     ],
     "image": "/assets/img/w-5601308-1.webp",
