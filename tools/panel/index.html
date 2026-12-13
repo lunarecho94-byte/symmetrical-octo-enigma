@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>URBAN — керування каталогом</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f4f5,#111);--card:light-dark(#fff,#1b1b1b);--ink:light-dark(#111,#f2f2f2);--soft:light-dark(#5d5d66,#a8a8b0);--line:light-dark(#dcdce0,#333);--y:#ffd400;--ok:light-dark(#0f7a4a,#4fd39a);--no:light-dark(#b3261e,#ff8a80);--wait:light-dark(#8a5a00,#ffc65c)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Ubuntu,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.15}h1{font-size:clamp(22px,3vw,32px);letter-spacing:.04em}h2{font-size:20px;margin:26px 0 12px}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--line);background:var(--card);padding:9px 14px;min-height:40px}
+button.p{background:var(--ink);color:var(--bg);border-color:var(--ink);text-transform:uppercase;font-weight:700;letter-spacing:.04em}
+button.y{background:var(--y);color:#111;border-color:var(--y);font-weight:700;text-transform:uppercase}
+button:disabled{opacity:.4;cursor:not-allowed}
+select,input{background:var(--card);border:1px solid var(--line);padding:9px 10px;font-size:16px;min-height:42px}
+:focus-visible{outline:2px solid var(--y);outline-offset:2px}
+header{background:#111;color:#fff;padding:18px clamp(14px,3vw,36px) 0}
+header .top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+header p{margin:6px 0 12px;color:#bbb;max-width:90ch;font-size:14px}
+.chg{background:var(--y);color:#111;padding:6px 12px;font-weight:700;cursor:pointer;border:0}
+nav{display:flex;gap:2px;flex-wrap:wrap}nav button{background:none;border:0;color:#ccc}nav button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+main{padding:18px clamp(14px,3vw,36px) 80px;max-width:1640px;margin:0 auto}
+.kpis{display:flex;flex-wrap:wrap;gap:10px}.kpi{background:var(--card);border:1px solid var(--line);padding:12px 16px;flex:1 1 150px}
+.kpi b{display:block;font-size:28px}.kpi span{color:var(--soft);font-size:13px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--card)}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap;font-variant-numeric:tabular-nums}
+th{font-size:13px;color:var(--soft);font-weight:500}td.n,th.n{text-align:right}tr.click{cursor:pointer}tr.click:hover td{background:light-dark(#fffbe0,#262200)}
+.bar{height:8px;background:var(--ink);min-width:2px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}.filters input[type=search]{flex:1 1 220px}
+.bulk{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.c{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;position:relative}.c.sel{outline:3px solid var(--y)}
+.c .ph{aspect-ratio:1;background:light-dark(#eee,#222);cursor:zoom-in;position:relative}.c .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.c .np{position:absolute;right:6px;bottom:6px;background:rgba(0,0,0,.75);color:#fff;font-size:12px;padding:1px 6px}
+.c label.ck{position:absolute;left:6px;top:6px;z-index:2;background:var(--card);width:36px;height:36px;display:grid;place-items:center;cursor:pointer}
+.c label.ck input{width:20px;height:20px;min-height:0;margin:0;accent-color:#111}
+.c .b{padding:10px;display:flex;flex-direction:column;gap:5px;flex:1}.c .t{font-weight:500;line-height:1.3;cursor:pointer}
+.m{color:var(--soft);font-size:13px}.pr b{font-size:18px}
+.sz{display:flex;flex-wrap:wrap;gap:3px}.sz span{font-size:12px;border:1px solid var(--line);padding:0 5px}
+.fl{display:flex;flex-wrap:wrap;gap:3px}.fl span{font-size:12px;background:light-dark(#fff1d6,#3a2c08);color:var(--wait);padding:0 5px}.fl span.e{background:light-dark(#ffe1e0,#3d1210);color:var(--no)}
+.st{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;margin:0 4px 2px 0}
+.st.pending{background:light-dark(#fff1d6,#3a2c08);color:var(--wait)}.st.confirmed,.st.live{background:light-dark(#d9f5e6,#0d3a26);color:var(--ok)}.st.rejected,.st.hid{background:light-dark(#ffe1e0,#3d1210);color:var(--no)}.st.off{background:light-dark(#eee,#2a2a2a);color:var(--soft)}
+.pager{display:flex;gap:8px;align-items:center;justify-content:center;margin:18px 0;flex-wrap:wrap}
+dialog{border:0;padding:0;background:var(--card);color:var(--ink);width:min(1100px,96vw);max-height:92vh}dialog::backdrop{background:rgba(0,0,0,.6)}
+.dl{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:18px;padding:18px}@media(max-width:800px){.dl{grid-template-columns:minmax(0,1fr)}}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:6px}.gal img{flex:none;width:100%;aspect-ratio:1;object-fit:contain;scroll-snap-align:center;background:light-dark(#eee,#222)}
+.thumbs{display:flex;gap:5px;overflow-x:auto;margin-top:6px}.thumbs img{width:54px;height:54px;object-fit:cover;cursor:pointer;flex:none}
+.kv{display:grid;grid-template-columns:10em minmax(0,1fr);gap:4px 10px;font-size:14px}.kv dt{color:var(--soft)}.kv dd{margin:0}
+.box{border:1px solid var(--line);padding:12px;margin-top:12px}.chk li{margin:2px 0}.chk .y{color:var(--ok)}.chk .x{color:var(--wait)}.chk .e{color:var(--no)}
+.prev{border:1px solid var(--line);background:light-dark(#fff,#151515)}.prev .bn{font-size:13px;font-weight:700;padding:7px 10px}.prev .bn.d{background:var(--wait);color:#fff}.prev .bn.o{background:var(--ok);color:#fff}
+.prev .in{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;padding:10px}.prev img{width:110px;height:110px;object-fit:cover}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.close{position:sticky;top:0;float:right;margin:8px;z-index:3}
+form.ev{display:grid;gap:10px;padding:18px;width:min(520px,94vw)}
+pre.log{background:#111;color:#e8e8e8;padding:12px;white-space:pre-wrap;max-height:420px;overflow:auto;font-size:13px}
+#toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#111;color:#fff;padding:12px 18px;max-width:90vw;display:none;z-index:50}#toast.err{background:var(--no)}
+.note{font-size:13px;color:var(--soft);max-width:85ch}
+@media(max-width:600px){.kv{grid-template-columns:7.5em minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><h1>URBAN · КАТАЛОГ</h1><button class="chg" id="chg" hidden></button></div>
+  <p id="sub">Завантаження…</p>
+  <nav role="tablist">
+    <button role="tab" data-v="stats" aria-selected="true">Статистика</button>
+    <button role="tab" data-v="items" aria-selected="false">Товари</button>
+    <button role="tab" data-v="site" aria-selected="false">Оновлення сайту</button>
+    <button role="tab" data-v="set" aria-selected="false">Ціни й постачальники</button>
+    <button role="tab" data-v="log" aria-selected="false">Журнал</button>
+  </nav>
+</header>
+<main>
+  <section id="v-stats"></section>
+  <section id="v-items" hidden>
+    <div class="filters">
+      <input type="search" id="q" placeholder="Пошук: назва, артикул, id">
+      <select id="fGroup"><option value="brand">Брендові товари</option><option value="site">Товари на сайті</option><option value="ready">Нові без бренду (готові)</option><option value="">Усі</option></select>
+      <select id="fBrand"></select><select id="fSup"></select>
+      <select id="fSt"><option value="">Будь-який статус</option><option value="pending">Очікує перевірки</option><option value="confirmed">Підтверджено</option><option value="rejected">Відхилено</option><option value="live">Показано на сайті</option><option value="hid">Сховано на сайті</option><option value="off">Немає на сайті</option></select>
+      <select id="fFlag"></select>
+      <select id="fSort"><option value="">Без сортування</option><option value="pa">Ціна ↑</option><option value="pd">Ціна ↓</option><option value="sd">Залишок ↓</option><option value="fd">Більше зауважень</option></select>
+      <select id="fPer"><option>60</option><option>120</option><option>240</option><option value="99999">Усі</option></select>
+      <button id="reset">Скинути</button>
+    </div>
+    <div class="bulk">
+      <b id="selCnt">Вибрано 0</b>
+      <button id="selPage">Сторінка</button><button id="selAll">Усі знайдені</button><button id="selNone">Зняти</button>
+      <span style="flex:1"></span>
+      <button data-b="pending">Очікує перевірки</button><button data-b="confirmed">Підтвердити походження…</button><button data-b="rejected">Відхилити</button>
+      <button class="y" data-b="publish">Додати на сайт</button><button data-b="hide">Сховати</button><button data-b="show">Показати</button><button data-b="price">Ціна…</button>
+    </div>
+    <p class="note" id="found"></p>
+    <div class="grid" id="grid"></div>
+    <div class="pager" id="pager"></div>
+  </section>
+  <section id="v-site" hidden></section>
+  <section id="v-set" hidden></section>
+  <section id="v-log" hidden></section>
+</main>
+<dialog id="dlg"><button class="close" id="dlgX">Закрити</button><div id="dlgB"></div></dialog>
+<dialog id="evd"><form class="ev" id="evf" method="dialog">
+  <h3>Підтвердити походження</h3><p class="note" id="evInfo"></p>
+  <label>Документ<br><select id="evType"></select></label>
+  <label>Номер, дата, від кого<br><input id="evRef" placeholder="напр. накладна №123 від 10.12.2026, дистриб'ютор …"></label>
+  <label>Примітка<br><input id="evNote" placeholder="необовʼязково"></label>
+  <p class="note">Підтверджуйте лише маючи документ, що товар оригінальний. Без нього товар лишається «Очікує перевірки» і на сайт не потрапляє.</p>
+  <div class="row"><button class="p" value="ok">Підтвердити</button><button value="cancel" formnovalidate>Скасувати</button></div>
+</form></dialog>
+<dialog id="prd"><form class="ev" id="prf" method="dialog">
+  <h3>Ціна на сайті</h3><p class="note" id="prInfo"></p>
+  <label>Власна ціна, грн<br><input id="prVal" type="number" min="50" step="10" inputmode="numeric"></label>
+  <div class="row"><button class="p" value="ok">Зберегти</button><button value="auto">Повернути авто (закупівля + націнка)</button><button value="cancel" formnovalidate>Скасувати</button></div>
+</form></dialog>
+<div id="toast" role="status"></div>
+<script>
+{
+const $=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>n==null?'—':Number(n).toLocaleString('uk-UA'),uah=n=>n==null?'—':fmt(n)+' ₴';
+const MD='https://backend.mydrop.com.ua/vendor/products/uploads/';
+const RV={pending:'Очікує перевірки',confirmed:'Підтверджено',rejected:'Відхилено'};
+const COLOR=/чорн|біл|сір|син|блакит|червон|бордо|зелен|хакі|олив|беж|крем|коричн|жовт|помаранч|рожев|фіолет|бузков|молочн|графіт|мокко|black|white|grey|gray|navy|blue|red|green|khaki|olive|beige|brown|pink/i;
+let D,items=[],byId=new Map(),sel=new Set(),page=1,view='stats',ask=null,poll=null;
+const toast=(m,e)=>{const t=$('#toast');t.textContent=m;t.className=e?'err':'';t.style.display='block';clearTimeout(t._t);t._t=setTimeout(()=>t.style.display='none',e?8000:3500)};
+async function api(p,b){const r=await fetch(p,b!==undefined?{method:'POST',headers:{'Content-Type':'application/json'},body:typeof b==='string'?b:JSON.stringify(b)}:{});const j=await r.json();if(!r.ok)throw new Error(j.error||r.status);return j}
+const photos=i=>i.siteImgs?Array.from({length:i.siteImgs},(_,k)=>`/img/w-${i.id}-${k+1}.webp`):i.photos.map(p=>MD+encodeURIComponent(p));
+const siteSt=i=>!i.onSite?'off':i.hidden?'hid':'live';
+function flags(i){const e=[],w=[];
+  if(i.replica)e.push('Постачальник пише, що це копія');
+  if(i.group==='brand'&&i.review!=='confirmed')e.push('Походження не підтверджено');
+  if(!i.photos.length&&!i.siteImgs)e.push('Немає фото');
+  if(!i.drop&&i.dbStatus!=='manual')e.push(i.dbStatus==='gone'?'Немає в наявності у постачальника':'Немає закупівельної ціни');
+  if(!i.sizes.length)e.push('Немає розмірів у наявності');
+  if(!i.fits)e.push('Не наш асортимент');
+  if(i.ownPrice&&i.drop&&i.ownPrice<=i.drop)e.push('Ціна нижча за закупівлю');
+  if(i.drop&&i.drop<200&&!/шкарпет|носк|набір/i.test(i.title))w.push('Підозріло низька ціна');
+  if(i.always)w.push('Залишок не підтверджено');else if(i.sizes.length&&i.stock>=95*i.sizes.length)w.push('Залишок умовний (≈100)');
+  if(i.skuDup)w.push('Артикул повторюється');
+  if(!COLOR.test(i.title))w.push('Колір не вказано');
+  return {e,w}}
+async function load(){
+  D=await api('/api/data');items=D.items;items.forEach(i=>i.f=flags(i));byId=new Map(items.map(i=>[i.id,i]));
+  const site=items.filter(i=>i.onSite);
+  $('#sub').textContent=`База MyDrop від ${D.updated}. На сайті ${site.length} тов. (показано ${site.filter(i=>!i.hidden).length}). Брендових у базі ${items.filter(i=>i.group==='brand'&&i.dbStatus!=='manual').length}. Ціна = закупівля + ${D.markup} ₴.`;
+  const c=D.pending.length;$('#chg').hidden=!c;$('#chg').textContent=`Є зміни, ще не відправлені на сайт (${c}) →`;
+  const cnt=(k,f=()=>1)=>{const m=new Map();items.filter(f).forEach(i=>{if(i[k])m.set(i[k],(m.get(i[k])||0)+1)});return[...m].sort((a,b)=>b[1]-a[1])};
+  const keep=['fBrand','fSup','fFlag'].map(id=>$('#'+id).value);
+  $('#fBrand').innerHTML='<option value="">Усі бренди</option>'+cnt('brand').map(([v,n])=>`<option value="${esc(v)}">${esc(items.find(i=>i.brand===v).brandName)} (${n})</option>`).join('');
+  $('#fSup').innerHTML='<option value="">Усі постачальники</option>'+cnt('supplier').map(([v,n])=>`<option value="${esc(v)}">${esc(v)} (${n})</option>`).join('');
+  const fm=new Map();items.forEach(i=>[...i.f.e,...i.f.w].forEach(f=>fm.set(f,(fm.get(f)||0)+1)));
+  $('#fFlag').innerHTML=`<option value="">Усі перевірки</option><option value="__ok">Без зауважень</option><option value="__ready">Можна публікувати</option>`+[...fm].sort((a,b)=>b[1]-a[1]).map(([f,n])=>`<option value="${esc(f)}">${esc(f)} (${n})</option>`).join('');
+  ['fBrand','fSup','fFlag'].forEach((id,k)=>$('#'+id).value=keep[k]);
+  $('#evType').innerHTML=Object.entries(D.evidence).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join('');
+  if(D.job.running)watchJob();render()}
+const reload=()=>load().then(()=>{if($('#dlg').open)openItem(+$('#dlgB').dataset.id)});
+
+function table(key,label,list){
+  const g=new Map();list.forEach(i=>{const k=i[key];if(!k)return;if(!g.has(k))g.set(k,[]);g.get(k).push(i)});
+  const rows=[...g].map(([k,l])=>{const p=l.map(i=>i.drop).filter(Boolean);return{k,name:key==='brand'?l[0].brandName:k,n:l.length,min:Math.min(...p),avg:Math.round(p.reduce((a,b)=>a+b,0)/(p.length||1)),max:Math.max(...p),
+    pend:l.filter(i=>i.review==='pending').length,conf:l.filter(i=>i.review==='confirmed').length,rej:l.filter(i=>i.review==='rejected').length,live:l.filter(i=>siteSt(i)==='live').length,ok:l.filter(i=>!i.f.e.length).length,rep:l.filter(i=>i.replica).length,photos:l.reduce((a,i)=>a+i.photos.length,0)}}).sort((a,b)=>b.n-a.n);
+  const mx=rows[0]?.n||1;
+  return `<h2>${label}</h2><div class="scroll"><table><thead><tr><th>${key==='brand'?'Бренд':'Постачальник'}</th><th class="n">Позицій</th><th style="width:16%"></th><th class="n">Фото</th><th class="n">Закупівля від</th><th class="n">середня</th><th class="n">до</th><th class="n">Очікує</th><th class="n">Підтв.</th><th class="n">Відхил.</th><th class="n">Копії</th><th class="n">На сайті</th><th class="n">Готові до публікації</th></tr></thead><tbody>`+
+  rows.map(r=>`<tr class="click" data-f="${key==='brand'?'fBrand':'fSup'}" data-v="${esc(r.k)}"><td><b>${esc(r.name)}</b></td><td class="n">${r.n}</td><td><div class="bar" style="width:${r.n/mx*100}%"></div></td><td class="n">${fmt(r.photos)}</td><td class="n">${uah(r.min)}</td><td class="n">${uah(r.avg)}</td><td class="n">${uah(r.max)}</td><td class="n">${r.pend}</td><td class="n">${r.conf}</td><td class="n">${r.rej}</td><td class="n">${r.rep}</td><td class="n">${r.live}</td><td class="n">${r.ok}</td></tr>`).join('')+'</tbody></table></div>'}
+function renderStats(){
+  const br=items.filter(i=>i.group==='brand'&&i.dbStatus!=='manual'),site=items.filter(i=>i.onSite);
+  $('#v-stats').innerHTML=`<div class="kpis"><div class="kpi"><b>${fmt(br.length)}</b><span>брендових позицій у постачальників</span></div><div class="kpi"><b>${br.filter(i=>i.review==='confirmed').length}</b><span>походження підтверджено</span></div><div class="kpi"><b>${br.filter(i=>i.review==='pending').length}</b><span>очікують перевірки</span></div><div class="kpi"><b>${br.filter(i=>i.replica).length}</b><span>постачальник пише «копія»</span></div><div class="kpi"><b>${site.filter(i=>!i.hidden).length}</b><span>показано на сайті</span></div><div class="kpi"><b>${site.filter(i=>i.hidden).length}</b><span>сховано на сайті</span></div></div>
+  ${table('brand','Брендові товари за брендами',br)}${table('supplier','Брендові товари за постачальниками',br)}${table('supplier','Товари на сайті за постачальниками',site)}
+  <p class="note">Рядок відкриває товари цього бренду чи постачальника. «Готові до публікації» — без жодної блокувальної помилки. Колір береться з назви: окремого поля кольору MyDrop не дає.</p>`}
+function filtered(){
+  const q=$('#q').value.trim().toLowerCase(),g=$('#fGroup').value,b=$('#fBrand').value,s=$('#fSup').value,st=$('#fSt').value,f=$('#fFlag').value,so=$('#fSort').value;
+  let r=items.filter(i=>(!g||(g==='site'?i.onSite:g==='ready'?i.group==='unbranded'&&!i.onSite:i.group==='brand'))&&(!b||i.brand===b)&&(!s||i.supplier===s)&&
+    (!st||(['live','hid','off'].includes(st)?siteSt(i)===st:i.review===st))&&(!f||(f==='__ok'?!i.f.e.length&&!i.f.w.length:f==='__ready'?!i.f.e.length&&!i.onSite:i.f.e.includes(f)||i.f.w.includes(f)))&&
+    (!q||(i.title+' '+i.sku+' '+i.id).toLowerCase().includes(q)));
+  const c={pa:(a,b)=>a.price-b.price,pd:(a,b)=>b.price-a.price,sd:(a,b)=>(b.stock||0)-(a.stock||0),fd:(a,b)=>(b.f.e.length+b.f.w.length)-(a.f.e.length+a.f.w.length)}[so];return c?[...r].sort(c):r}
+function pills(i){const s=siteSt(i);return(i.review?`<span class="st ${i.review}">${RV[i.review]}</span>`:'')+`<span class="st ${s}">${{live:'На сайті',hid:'Сховано',off:'Не на сайті'}[s]}</span>`}
+function card(i){const ph=photos(i)[0];
+  const fl=i.f.e.slice(0,2).map(x=>`<span class="e">${esc(x)}</span>`).join('')+i.f.w.slice(0,2).map(x=>`<span>${esc(x)}</span>`).join('')+((i.f.e.length+i.f.w.length>4)?`<span>+${i.f.e.length+i.f.w.length-4}</span>`:'');
+  return `<article class="c${sel.has(i.id)?' sel':''}" data-id="${i.id}"><label class="ck"><input type="checkbox" ${sel.has(i.id)?'checked':''} aria-label="Вибрати"></label>
+  <div class="ph" data-open>${ph?`<img loading="lazy" src="${ph}" alt="">`:''}<span class="np">${i.siteImgs||i.photos.length} фото</span></div>
+  <div class="b"><div>${pills(i)}</div><div class="t" data-open>${esc(i.title)}</div>
+  <div class="m">${esc(i.brandName||'без бренду')} · ${esc(i.supplier)} · арт. ${esc(i.sku||'—')}</div>
+  <div class="pr"><b>${uah(i.ownPrice||i.price)}</b> <span class="m">${i.ownPrice?'власна ціна · ':''}закупівля ${uah(i.drop)}</span></div>
+  <div class="sz">${i.sizes.map(s=>`<span>${esc(s)}</span>`).join('')||'<span>немає розмірів</span>'}</div>
+  <div class="m">Залишок: ${i.always?'«завжди в наявності»':fmt(i.stock)}</div>${fl?`<div class="fl">${fl}</div>`:''}</div></article>`}
+function renderItems(){const r=filtered(),per=+$('#fPer').value,pages=Math.max(1,Math.ceil(r.length/per));page=Math.min(page,pages);const sl=r.slice((page-1)*per,page*per);
+  $('#found').textContent=`Знайдено ${fmt(r.length)}. Показано ${sl.length}.`;$('#grid').innerHTML=sl.map(card).join('')||'<p>Нічого не знайдено.</p>';
+  $('#pager').innerHTML=pages>1?`<button ${page<2?'disabled':''} data-pg="${page-1}">← Назад</button><span>Сторінка ${page} з ${pages}</span><button ${page>=pages?'disabled':''} data-pg="${page+1}">Далі →</button>`:'';$('#selCnt').textContent=`Вибрано ${sel.size}`}
+async function renderSite(){const j=await api('/api/job');
+  $('#v-site').innerHTML=`<div class="box"><h3>Відправити зміни на urbangrid.com.ua</h3>
+   <p class="note">Збирає сторінки товарів, каталог, фід і карту сайту, відправляє у всі 5 репозиторіїв, чекає, поки живий сайт оновиться, і перевіряє нові товари на ньому. Замовлення, кошик і покупців це не зачіпає.</p>
+   <p>${D.pending.length?`Незастосованих змін: <b>${D.pending.length}</b> (${esc(D.pending.slice(0,6).join(', '))}${D.pending.length>6?'…':''})`:'Усі зміни вже на сайті.'}</p>
+   <div class="row"><input id="dMsg" placeholder="Що змінено (для журналу)" style="flex:1"><button class="y" id="deploy" ${j.running?'disabled':''}>Оновити сайт</button></div></div>
+   <div class="box"><h3>${j.running?'Виконується: ':'Остання операція: '}${esc(j.title||'—')}</h3><pre class="log" id="jlog">${esc(j.log.join('\n')||'—')}</pre></div>`}
+function renderSet(){$('#v-set').innerHTML=`<div class="box"><h3>Націнка</h3><p class="note">Ціна на сайті = закупівельна ціна постачальника + націнка. Після зміни всі ціни перераховуються під час «Оновити сайт». Товари з власною ціною не змінюються.</p>
+  <div class="row"><input id="mk" type="number" min="0" max="10000" step="50" value="${D.markup}" inputmode="numeric"> <span>₴</span><button class="p" id="mkSave">Зберегти націнку</button></div></div>
+  <div class="box"><h3>Оновити залишки й ціни від постачальників</h3><p class="note">Виберіть свіжий файл mydrop-base.json (вивантаження з кабінету MyDrop). Панель оновить наявність, розміри й закупівельні ціни; ціни на сайті перерахуються автоматично, товари, яких немає у постачальника, буде сховано (сторінки лишаються). Автоматичне оновлення також підхоплює такий файл із папки «Завантаження» кожні 2 години.</p>
+  <input type="file" id="baseF" accept=".json,application/json"> <button class="p" id="baseUp">Оновити з файлу</button></div>`}
+async function renderLog(){const l=await api('/api/log');const nm={review:'Перевірка',hide:'Сховано',show:'Показано',price:'Ціна',markup:'Націнка',prepare:'Додано до каталогу',deploy:'Сайт оновлено',base:'Оновлено базу',auto:'Автооновлення'};
+  $('#v-log').innerHTML=l.length?`<div class="scroll"><table><thead><tr><th>Час</th><th>Дія</th><th class="n">Товарів</th><th>Деталі</th></tr></thead><tbody>${l.map(e=>`<tr><td>${esc(e.at)}</td><td>${esc(nm[e.action]||e.action)}</td><td class="n">${e.ids?.length||''}</td><td>${esc([e.status&&RV[e.status],e.evidence&&(D.evidence[e.evidence.type]+': '+e.evidence.ref),e.price!==undefined&&(e.price?e.price+' ₴':'авто'),e.markup!==undefined&&('+'+e.markup+' ₴'),e.version,e.reason,e.note,e.file,e.refused&&Object.keys(e.refused).length&&('відмовлено: '+Object.keys(e.refused).length)].filter(Boolean).join(' · '))}</td></tr>`).join('')}</tbody></table></div>`:'<p class="note">Змін ще не було.</p>'}
+function render(){({stats:renderStats,items:renderItems,site:renderSite,set:renderSet,log:renderLog})[view]()}
+function go(v){view=v;document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));['stats','items','site','set','log'].forEach(k=>$('#v-'+k).hidden=k!==v);history.replaceState(null,'','#'+v);render()}
+
+function openItem(id){const i=byId.get(id),ph=photos(i),conf=i.review==='confirmed'||i.group!=='brand';
+  const ck=[['Фото є',!!ph.length],['Закупівельна ціна є і правдоподібна',!!i.drop&&!i.f.w.includes('Підозріло низька ціна')],['Є розміри в наявності (без браку)',i.sizes.length>0],['Залишок підтверджено постачальником',!i.f.w.some(f=>f.startsWith('Залишок'))],['Артикул унікальний',!i.skuDup],['Колір указано',!i.f.w.includes('Колір не вказано')],['Підходить асортименту магазину',i.fits],['Походження',i.group!=='brand'?'не брендовий':i.review==='confirmed']];
+  $('#dlgB').innerHTML=`<div class="dl"><div><div class="gal" id="gal">${ph.map((p,k)=>`<img src="${p}" alt="Фото ${k+1}" loading="${k?'lazy':'eager'}">`).join('')||'<p>Немає фото</p>'}</div>
+   <div class="thumbs">${ph.map((p,k)=>`<img src="${p}" data-k="${k}" alt="" loading="lazy">`).join('')}</div><p class="note">${ph.length} фото ${i.siteImgs?'на сайті (1000×1000)':'з MyDrop'}.</p></div>
+  <div><div>${pills(i)}</div><h3 style="margin:8px 0">${esc(i.title)}</h3>
+   <dl class="kv"><dt>Бренд</dt><dd>${esc(i.brandName||'без бренду')}</dd><dt>Постачальник</dt><dd>${esc(i.supplier)}</dd><dt>Артикул / id</dt><dd>${esc(i.sku||'—')} / ${i.id}</dd>
+   <dt>Закупівля</dt><dd>${uah(i.drop)}${i.rrp?' · РРЦ '+uah(i.rrp):''}</dd><dt>На сайті</dt><dd><b>${uah(i.ownPrice||i.price)}</b>${i.ownPrice?' (власна)':' (закупівля + '+D.markup+')'}</dd>
+   <dt>Розміри</dt><dd>${esc(i.sizes.join(', ')||'—')}</dd><dt>Залишок</dt><dd>${i.always?'«завжди в наявності» — не підтверджено':fmt(i.stock)}</dd>
+   ${i.cat.length?`<dt>Категорія MyDrop</dt><dd>${esc(i.cat.join(' › '))}</dd>`:''}${i.proof?`<dt>Документ</dt><dd>${esc(i.proof.proof)} (${esc(i.proof.checked)})</dd>`:''}${i.hidden?`<dt>Чому сховано</dt><dd>${esc(i.hidden)}</dd>`:''}${i.slug?`<dt>Сторінка</dt><dd><a href="https://urbangrid.com.ua/products/${esc(i.slug)}/">відкрити на сайті</a></dd>`:''}</dl>
+   <div class="box"><h3>Перевірка</h3><ul class="chk">${ck.map(([t,v])=>`<li class="${v===true||typeof v==='string'?'y':t==='Походження'||t.startsWith('Фото')||t.startsWith('Є розм')||t.startsWith('Підход')?'e':'x'}">${v===true?'✓':typeof v==='string'?'–':'!'} ${t}${typeof v==='string'?': '+v:''}</li>`).join('')}</ul></div>
+   <div class="box"><h3 style="margin-bottom:8px">Як виглядатиме картка</h3><div class="prev">${conf?(i.group==='brand'?`<div class="bn o">Оригінал · ${esc(i.proof?.proof||'')}</div>`:''):`<div class="bn d">Чернетка: походження не підтверджено — на сайт не потрапить і не подається як оригінал</div>`}
+    <div class="in">${ph[0]?`<img src="${ph[0]}" alt="">`:'<div></div>'}<div><div class="m">${esc(i.brandName)}</div><b>${esc(i.title)}</b><div class="m">Артикул: ${esc(i.sku||'—')}</div><div class="pr"><b>${uah(i.ownPrice||i.price)}</b></div><div class="m">Розміри: ${esc(i.sizes.join(', ')||'—')}</div></div></div></div></div>
+   <div class="row" style="margin-top:12px">${i.group==='brand'&&i.dbStatus!=='manual'?`<button data-o="pending">Очікує перевірки</button><button data-o="confirmed" ${i.replica?'disabled':''}>Підтвердити…</button><button data-o="rejected">Відхилити</button>`:''}
+    ${i.onSite?(i.hidden?'<button data-o="show">Показати</button>':'<button data-o="hide">Сховати</button>'):`<button class="y" data-o="publish" ${i.f.e.length?'disabled title="Спершу виправте помилки"':''}>Додати на сайт</button>`}<button data-o="price">Ціна…</button></div>
+   ${i.f.e.length?`<p class="note" style="color:var(--no)">Блокує публікацію: ${esc(i.f.e.join('; '))}</p>`:''}</div></div>`;
+  $('#dlgB').dataset.id=id;if(!$('#dlg').open)$('#dlg').showModal()}
+
+function dialog(id){return new Promise(res=>{const d=$(id);d.showModal();d.addEventListener('close',()=>res(d.returnValue),{once:true})})}
+async function act(ids,k){if(!ids.length)return toast('Спершу виберіть товари',1);
+  try{
+    if(k==='confirmed'){$('#evInfo').textContent=`Товарів: ${ids.length}. Один документ можна застосувати до всієї партії.`;$('#evRef').value='';$('#evNote').value='';
+      if(await dialog('#evd')!=='ok')return;const r=await api('/api/review',{ids,status:'confirmed',evidence:{type:$('#evType').value,ref:$('#evRef').value},note:$('#evNote').value});toast('Підтверджено: '+r.changed)}
+    else if(k==='pending'||k==='rejected'){const r=await api('/api/review',{ids,status:k});toast(RV[k]+': '+r.changed)}
+    else if(k==='hide'||k==='show'){const on=ids.filter(i=>byId.get(i)?.onSite);if(!on.length)return toast('Ці товари ще не на сайті',1);const r=await api('/api/hide',{ids:on,hidden:k==='hide'});toast((k==='hide'?'Сховано: ':'Показано: ')+r.changed+'. Натисніть «Оновити сайт».')}
+    else if(k==='price'){const one=byId.get(ids[0]);$('#prInfo').textContent=ids.length>1?`Товарів: ${ids.length}`:`${one.title}: закупівля ${uah(one.drop)}, зараз ${uah(one.ownPrice||one.price)}`;$('#prVal').value=ids.length===1?(one.ownPrice||one.price):'';
+      const v=await dialog('#prd');if(v==='cancel'||!v)return;const r=await api('/api/price',{ids,price:v==='auto'?null:+$('#prVal').value});toast('Ціну змінено: '+r.changed+'. Натисніть «Оновити сайт».')}
+    else if(k==='publish'){const ok=ids.filter(i=>!byId.get(i).f.e.length&&!byId.get(i).onSite),bad=ids.length-ok.length;
+      if(!ok.length)return toast('Жоден з вибраних товарів не можна публікувати: див. червоні позначки',1);
+      await api('/api/publish',{ids:ok});toast(`Готую ${ok.length} тов.${bad?`, ${bad} пропущено через помилки`:''}`);watchJob();go('site')}
+    await reload()}catch(e){toast(e.message,1)}}
+function watchJob(){clearInterval(poll);poll=setInterval(async()=>{const j=await api('/api/job');if(view==='site'){const l=$('#jlog');if(l)l.textContent=j.log.join('\n')||'…'}
+  if(!j.running){clearInterval(poll);await load();if(view==='site')renderSite();toast('Готово: '+j.title)}},2500)}
+
+document.querySelector('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(b.dataset.v)});
+$('#chg').addEventListener('click',()=>go('site'));
+$('#v-stats').addEventListener('click',e=>{const tr=e.target.closest('tr[data-f]');if(!tr)return;['fBrand','fSup','fSt','fFlag','q'].forEach(id=>$('#'+id).value='');$('#fGroup').value=tr.closest('table')===document.querySelectorAll('#v-stats table')[2]?'site':'brand';$('#'+tr.dataset.f).value=tr.dataset.v;page=1;go('items')});
+['q','fGroup','fBrand','fSup','fSt','fFlag','fSort','fPer'].forEach(id=>$('#'+id).addEventListener('input',()=>{page=1;renderItems()}));
+$('#reset').addEventListener('click',()=>{['q','fBrand','fSup','fSt','fFlag','fSort'].forEach(id=>$('#'+id).value='');page=1;renderItems()});
+$('#pager').addEventListener('click',e=>{const b=e.target.closest('[data-pg]');if(b){page=+b.dataset.pg;renderItems();scrollTo(0,0)}});
+$('#grid').addEventListener('change',e=>{const c=e.target.closest('.c');const id=+c.dataset.id;e.target.checked?sel.add(id):sel.delete(id);c.classList.toggle('sel',e.target.checked);$('#selCnt').textContent=`Вибрано ${sel.size}`});
+$('#grid').addEventListener('click',e=>{if(e.target.closest('[data-open]'))openItem(+e.target.closest('.c').dataset.id)});
+$('#grid').addEventListener('error',e=>{if(e.target.tagName==='IMG')e.target.replaceWith(Object.assign(document.createElement('p'),{className:'note',textContent:'Фото не завантажилось',style:'padding:16px'}))},true);
+$('#selPage').addEventListener('click',()=>{document.querySelectorAll('#grid .c').forEach(c=>sel.add(+c.dataset.id));renderItems()});
+$('#selAll').addEventListener('click',()=>{filtered().forEach(i=>sel.add(i.id));renderItems()});
+$('#selNone').addEventListener('click',()=>{sel.clear();renderItems()});
+document.querySelector('.bulk').addEventListener('click',e=>{const b=e.target.closest('[data-b]');if(b)act([...sel],b.dataset.b)});
+$('#dlgB').addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(b)return act([+$('#dlgB').dataset.id],b.dataset.o);const t=e.target.closest('.thumbs img');if(t)$('#gal').children[+t.dataset.k].scrollIntoView({block:'nearest',inline:'center'})});
+$('#dlgX').addEventListener('click',()=>$('#dlg').close());
+$('#v-site').addEventListener('click',async e=>{if(e.target.id!=='deploy')return;try{await api('/api/deploy',{message:$('#dMsg').value});toast('Оновлюю сайт…');renderSite();watchJob()}catch(err){toast(err.message,1)}});
+$('#v-set').addEventListener('click',async e=>{try{
+  if(e.target.id==='mkSave'){const r=await api('/api/markup',{markup:+$('#mk').value});toast(`Націнка ${r.markup} ₴. Натисніть «Оновити сайт», щоб перерахувати ціни.`);await load()}
+  if(e.target.id==='baseUp'){const f=$('#baseF').files[0];if(!f)return toast('Виберіть файл',1);await api('/api/base',await f.text());toast('Оновлюю базу…');go('site');watchJob()}}catch(err){toast(err.message,1)}});
+addEventListener('keydown',e=>{const g=$('#gal');if(!$('#dlg').open||!g)return;if(e.key==='ArrowRight')g.scrollBy({left:g.clientWidth});if(e.key==='ArrowLeft')g.scrollBy({left:-g.clientWidth})});
+load().then(()=>{const v=location.hash.slice(1);if(['items','site','set','log'].includes(v))go(v)}).catch(e=>$('#sub').textContent='Помилка: '+e.message);
+}
+</script>
+</body>
+</html>

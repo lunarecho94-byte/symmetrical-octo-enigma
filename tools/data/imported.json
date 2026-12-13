@@ -10547,6 +10547,103 @@
    "origin": null,
    "supplier": "Ro&Go",
    "imported": "2026-12-13"
+  },
+  {
+   "id": 4035076,
+   "sku": "MSVZ001KH50",
+   "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-varangian-way-shchyt-khaki-4035076",
+   "cat": "hoodies",
+   "name": "Чоловічий світшот на флісі з принтом Varangian way щит, Хакі",
+   "price": 1430,
+   "badge": "🔥 На флісі",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "material": "Уточнюйте в менеджера",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "—",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "Ro&Go",
+   "imported": "2026-12-13"
+  },
+  {
+   "id": 4035081,
+   "sku": "MSVZ002GR50",
+   "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-pereat-mundus-et-fiat-justitia-spravedly-4035081",
+   "cat": "hoodies",
+   "name": "Чоловічий світшот на флісі з принтом Pereat mundus et fiat justitia Справедливість, Сірий",
+   "price": 1430,
+   "badge": "🔥 На флісі",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "material": "Уточнюйте в менеджера",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "—",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "Ro&Go",
+   "imported": "2026-12-13"
+  },
+  {
+   "id": 4843474,
+   "sku": "SGHUDI1993",
+   "slug": "khudi-cholovichyi-na-flisi-z-pryntom-doverny-antenu-viiskovyi-drony-fpv-khaki-4843474",
+   "cat": "hoodies",
+   "name": "Худі чоловічий на флісі з принтом Доверни антену військовий дрони FPV, Хакі",
+   "price": 1530,
+   "badge": "🔥 На флісі",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "XS"
+   ],
+   "material": "Уточнюйте в менеджера",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "—",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "Ro&Go",
+   "imported": "2026-12-13"
   }
  ]
 }

@@ -19,7 +19,8 @@ import brands
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'tools', 'data')
 IMG = os.path.join(ROOT, 'assets', 'img')
-MARKUP = 500
+_SET = os.path.join(DATA, 'settings.json')
+MARKUP = int(json.load(open(_SET, encoding='utf-8')).get('markup', 500)) if os.path.exists(_SET) else 500  # націнка, грн
 
 def load(name, default):
     p = os.path.join(DATA, name)
@@ -65,6 +66,7 @@ JUNK = re.compile(r'дроп|drop|ціна|цена|грн|опт|поповне
 WARM = re.compile(r'утепл|зим|фліс|флис|пух|хутр|синтепон|холлоф|хутро|термо', re.I)
 SUMMER = re.compile(r'літн|на літо|\bлітo\b|\bлето\b|летн|\bліто\b|весну або літо|весну или лето', re.I)
 RU = re.compile(r'[ыэъё]', re.I)
+DEFECT = re.compile(r'брак|нюанс|уцін|дефект|пляма', re.I)  # розмір з приміткою про брак — не продається
 
 def badge(title, desc, cat):
     t = title + ' ' + desc
@@ -77,7 +79,7 @@ def badge(title, desc, cat):
 def build_item(x, brand=None, proof=None):
     title = clean(x['title']); title = title[:1].upper() + title[1:]
     cat = category(title, x.get('category', []))
-    sizes = [s['title'] for s in x['sizes'] if s['count'] > 0 or x.get('alwaysInStock')] or (['Єдиний'] if x.get('alwaysInStock') else [])
+    sizes = [s['title'] for s in x['sizes'] if (s['count'] > 0 or x.get('alwaysInStock')) and not DEFECT.search(s['title'])] or (['Єдиний'] if x.get('alwaysInStock') else [])
     desc = x.get('description', '')
     lines = [clean(l) for l in desc.split('\n')]
     tnorm = clean(x['title']).lower()

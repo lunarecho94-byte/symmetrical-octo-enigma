@@ -12753,5 +12753,75 @@ window.PRODUCTS = [
     "brand": null,
     "brandName": "",
     "origin": null
+  },
+  {
+    "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-varangian-way-shchyt-khaki-4035076",
+    "sku": "MSVZ001KH50",
+    "name": "Чоловічий світшот на флісі з принтом Varangian way щит, Хакі",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1430,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-4035076-1.webp",
+    "image2": null,
+    "url": "/products/cholovichyi-svitshot-na-flisi-z-pryntom-varangian-way-shchyt-khaki-4035076/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-pereat-mundus-et-fiat-justitia-spravedly-4035081",
+    "sku": "MSVZ002GR50",
+    "name": "Чоловічий світшот на флісі з принтом Pereat mundus et fiat justitia Справедливість, Сірий",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1430,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-4035081-1.webp",
+    "image2": null,
+    "url": "/products/cholovichyi-svitshot-na-flisi-z-pryntom-pereat-mundus-et-fiat-justitia-spravedly-4035081/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "khudi-cholovichyi-na-flisi-z-pryntom-doverny-antenu-viiskovyi-drony-fpv-khaki-4843474",
+    "sku": "SGHUDI1993",
+    "name": "Худі чоловічий на флісі з принтом Доверни антену військовий дрони FPV, Хакі",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1530,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "XS"
+    ],
+    "image": "/assets/img/w-4843474-1.webp",
+    "image2": null,
+    "url": "/products/khudi-cholovichyi-na-flisi-z-pryntom-doverny-antenu-viiskovyi-drony-fpv-khaki-4843474/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   }
 ];

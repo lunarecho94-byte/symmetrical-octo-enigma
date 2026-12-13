@@ -10,3 +10,4 @@ scratch
 __pycache__
 .DS_Store
 tools
+.catalog.lock

@@ -73,6 +73,7 @@ def sizes_of(x):
     out = []
     for t, n in x.get('s', []):
         c = clean_size(t)
+        if IM.DEFECT.search(t or ''): continue  # розмір з приміткою «брак / нюанс / уцінка» не продаємо як звичайний
         if c and c not in out and ((n or 0) > 0 or x.get('aw')): out.append(c)
     return out
 

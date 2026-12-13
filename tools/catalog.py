@@ -576,6 +576,12 @@ _ST = _os.path.join(_os.path.dirname(__file__), 'data', 'stock.json')
 _OV = _os.path.join(_os.path.dirname(__file__), 'data', 'overrides.json')
 _stock = _json.load(open(_ST, encoding='utf-8'))['items'] if _os.path.exists(_ST) else {}
 _over = _json.load(open(_OV, encoding='utf-8'))['items'] if _os.path.exists(_OV) else {}
+# Націнка (грн до дроп-ціни) — tools/data/settings.json, змінюється з панелі керування; за замовчуванням 500.
+_SET = _os.path.join(_os.path.dirname(__file__), 'data', 'settings.json')
+MARKUP = int(_json.load(open(_SET, encoding='utf-8')).get('markup', 500)) if _os.path.exists(_SET) else 500
+# Підтвердження оригінальності: брендовий товар без чинного запису в brand_proofs.json не показується.
+_PF = _os.path.join(_os.path.dirname(__file__), 'data', 'brand_proofs.json')
+_proofs = {x['mydrop_id']: x for x in _json.load(open(_PF, encoding='utf-8'))['proofs']} if _os.path.exists(_PF) else {}
 for _p in P:
     _s, _o = _stock.get(str(_p['id'])), _over.get(str(_p['id']), {})
     _p['hidden'] = None
@@ -586,10 +592,15 @@ for _p in P:
             if _s['sizes']:
                 _p['sizes'] = _s['sizes']
             if _s.get('drop'):
-                _p['price'] = int(round(_s['drop'])) + 500
+                _p['price'] = int(round(_s['drop'])) + MARKUP
     if _o.get('price'):
         _p['price'] = _o['price']
     if _o.get('hidden'):
         _p['hidden'] = _o['hidden']
-    if _o.get('force_show'):
-        _p['hidden'] = None
+    if _o.get('force_show') and not (_s and not _s['in_stock']):
+        _p['hidden'] = None  # «показати» не повертає товар, якого немає в наявності у постачальника
+    # остаточна перевірка: бренд без чинного підтвердження ніколи не показується як оригінал
+    if _p.get('brand'):
+        _pr = _proofs.get(_p['id'])
+        if not (_pr and _pr.get('brand') == _p['brand']):
+            _p['hidden'] = 'бренд без чинного підтвердження оригінальності'

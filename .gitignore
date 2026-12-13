@@ -9,3 +9,4 @@ easydrop_export.xml
 scratch/
 scripts/*.log
 tools/__pycache__/
+.catalog.lock
