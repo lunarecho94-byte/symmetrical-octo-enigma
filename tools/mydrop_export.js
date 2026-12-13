@@ -86,6 +86,28 @@
   };
 
   // Фото 1000×1000 WebP + details.json для списку [[id, vendorId], ...] (паралельно, workers потоків).
+
+  // Залишки й ціни товарів сайту: URBAN_STOCK([[id, vendorId], ...]) → текст «id:A?:дроп:розміри в наявності» (для tools/stock_sync.py apply).
+  window.URBAN_STOCK = async function (pairs, { workers = 8 } = {}) {
+    const out = {}, q = pairs.slice();
+    await Promise.all([...Array(workers)].map(async () => {
+      while (q.length) {
+        const [id, vid] = q.shift();
+        for (let t = 0; t < 3; t++) {
+          try {
+            const r = await fetch(`/dropshipper/vendors/${vid}/products/${id}`, { credentials: 'include' });
+            if (r.status === 404) { out[id] = `${id}::GONE:GONE`; break; }
+            if (!r.ok) throw new Error(r.status);
+            const d = await r.json(), aw = d.alwaysInStock ? 'A' : '';
+            const s = (d.sizes || []).filter(x => aw || x.realCountDropshipper > 0).map(x => (x.title || '').trim().replace(/[,:]/g, ' ')).join(',');
+            out[id] = `${id}:${aw}:${d.dropPrice}:${s}`; break;
+          } catch (e) { await sleep(500); }
+        }
+      }
+    }));
+    return Object.values(out).join('\n');
+  };
+
   window.URBAN_PHOTOS = async function (ids, { perProduct = 4, name = 'urban-photos.zip', workers = 6, download = true } = {}) {
     const crcT = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
     const crc = (u) => { let c = 0xFFFFFFFF; for (let i = 0; i < u.length; i++) c = crcT[(c ^ u[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
