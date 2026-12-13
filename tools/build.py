@@ -351,7 +351,7 @@ def brand_pages():
         note = (f'{n} ' + ('товар' if n % 10 == 1 and n % 100 != 11 else 'товари' if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else 'товарів') + ' в наявності — оригінал, походження підтверджено постачальником') if n else \
                'Скоро: товари зʼявляться, щойно постачальник підтвердить їхню оригінальність документами'
         hero = f'''<section class="u-bhero"><div class="u-bhero-in">
-      <div class="u-bhero-crumbs"><a href="/">Головна</a> / <a href="/#brands">Бренди</a> / {e(name)}</div>
+      <div class="u-bhero-crumbs"><a href="/">Головна</a> / {e(name)}</div>
       <h1>{e(name)}</h1>
       <p>{e(BRAND_ABOUT.get(slug, ''))} У URBAN брендові речі продаються лише з підтвердженим походженням: ми не видаємо копії за оригінал.</p>
       <span class="u-bhero-note">{e(note)}</span>

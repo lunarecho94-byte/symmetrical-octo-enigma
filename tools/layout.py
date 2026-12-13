@@ -2,7 +2,7 @@
 """Спільна шапка URBAN (стиль: чорна шапка, великі літери, мінімалізм)."""
 
 NAV = [('/?cat=men-jackets#catalog', 'Куртки'), ('/?cat=leather#catalog', 'Шкіра й дублянки'), ('/?cat=women#catalog', 'Жінкам'),
-       ('/?cat=hoodies#catalog', 'Худі'), ('/?cat=pants#catalog', 'Штани'), ('/#brands', 'Бренди'), ('/#catalog', 'Усі товари')]
+       ('/?cat=hoodies#catalog', 'Худі'), ('/?cat=pants#catalog', 'Штани'), ('/#catalog', 'Усі товари')]
 
 def header():
     desk = ''.join(f'<a href="{h}" class="u-nav-link">{t}</a>' for h, t in NAV)
