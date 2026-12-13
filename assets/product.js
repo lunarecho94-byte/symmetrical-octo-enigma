@@ -12,7 +12,10 @@
 
   /* Відправка заявки в той самий сервіс, що й кошик: {text, page, fields}. Відповідь перевіряємо —
      якщо сервіс не прийняв заявку, покупець бачить помилку, а не фальшиве «Дякуємо». */
+  /* Копія заявки в Telegram власнику: через сервер сайту (/api/tg), ключ бота лише на сервері. Не блокує оформлення. */
+  const toTelegram = (text) => { try { fetch('/api/tg', { method: 'POST', keepalive: true, body: new URLSearchParams({ text: String(text).slice(0, 4000) }) }).catch(() => {}); } catch (e) {} };
   async function sendLead(text, fields) {
+    toTelegram(text);
     const r = await fetch(LEADS_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ text, page: location.href, fields }) });
     const j = await r.json().catch(() => ({}));
     if (!r.ok || !j.ok) throw new Error(j.error || 'send');

@@ -7,6 +7,8 @@
    - оформлення надсилається в Google-таблицю + Telegram (той самий LEADS_URL)
    ========================================================== */
 (function () {
+  /* Копія заявки в Telegram власнику: через сервер сайту (/api/tg), ключ бота лише на сервері. Не блокує оформлення. */
+  const toTelegram = (text) => { try { fetch('/api/tg', { method: 'POST', keepalive: true, body: new URLSearchParams({ text: String(text).slice(0, 4000) }) }).catch(() => {}); } catch (e) {} };
   const LEADS_URL = 'https://script.google.com/macros/s/AKfycbxV8jAtsjSV5_v5c-Ut88A3b4ymgJSWugq5SjGMv-I1SX_I65oECgysxCKZsab6ERq4/exec';
   const NP_API_KEY = '';
   const CODES = ['050','066','095','099','075','067','068','096','097','098','077','063','073','093','091','092','094'];
@@ -265,6 +267,7 @@
     busy = true; const btn = $('#cartSubmit'), lbl = $('.c-btn', btn), orig = lbl.innerHTML;
     btn.disabled = true; lbl.textContent = 'Відправляємо...'; $('.c-form-err', form).classList.add('hidden');
     try {
+      toTelegram(text);
       const r = await fetch(LEADS_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ text, page: location.href, fields: { type: 'Замовлення (кошик)', name, phone, city, warehouse: wh, message: list + (noCall ? '\nНе телефонувати — відправити без дзвінка' : ''), product: ls.map(i => `${i.p.name}${i.size ? ` (розмір ${i.size})` : ''} × ${i.qty}`).join('; '), price: sum, utm } }) });
       const j = await r.json().catch(() => ({})); if (!r.ok || !j.ok) throw new Error(j.error || 'send');
       const eid = 'cart_' + Date.now();

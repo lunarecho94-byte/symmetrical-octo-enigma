@@ -13,6 +13,25 @@
 	header @not_assets_js_css Cache-Control "public, max-age=0, must-revalidate"
 
 	route {
+		# Замовлення в Telegram: сайт шле текст на /api/tg, сервер додає ключ бота і чат
+		# зі змінних Railway TG_BOT_TOKEN і TG_CHAT_ID (у коді їх немає — репозиторій публічний).
+		@tg {
+			path /api/tg
+			method POST
+		}
+		handle @tg {
+			request_body {
+				max_size 8KB
+			}
+			rewrite * /bot{$TG_BOT_TOKEN}/sendMessage?chat_id={$TG_CHAT_ID}&parse_mode=HTML&disable_web_page_preview=true
+			reverse_proxy https://api.telegram.org {
+				header_up Host api.telegram.org
+				header_up -Origin
+				header_up -Referer
+				header_up -Cookie
+			}
+		}
+
 		# Keep ad/UTM parameters on redirects
 		vars qs ""
 		@has_query expression {query} != ""
