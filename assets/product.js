@@ -181,7 +181,13 @@
     try {
       await sendLead(text, { type: 'Замовлення (1 клік)', name, phone: '+' + digits, city, warehouse: wh, message: line + (comment ? '\nКоментар: ' + comment : ''),
         product: `${PRODUCT.name} (розмір ${size}) × 1`, price: PRODUCT.price, utm });
-      if (typeof fbq === 'function') fbq('track', 'Lead', { content_name: PRODUCT.name, content_ids: [PRODUCT.sku], value: PRODUCT.price, currency: 'UAH' });
+      if (typeof fbq === 'function') {
+        const eid = 'oneclick_' + Date.now();
+        const data = { content_name: PRODUCT.name, content_ids: [PRODUCT.sku], content_type: 'product', value: PRODUCT.price, currency: 'UAH', num_items: 1 };
+        fbq('track', 'Lead', data, { eventID: 'lead_' + eid });
+        // Замовлення в 1 клік — справжнє замовлення, як і з кошика: рахуємо його покупкою для реклами.
+        fbq('track', 'Purchase', data, { eventID: 'purchase_' + eid });
+      }
       form.reset(); cityRef = ''; npWh.disabled = true; npWh.placeholder = 'Спершу оберіть місто';
       openModal('#successModal');
     } catch (err) { console.error(err); alert('Не вдалося надіслати замовлення. Спробуйте ще раз або зателефонуйте нам: +38 (097) 452-44-35'); }
