@@ -116,14 +116,20 @@ def api(method, fields, files=None):
         req = urllib.request.Request(url, data=body.getvalue(), headers={'Content-Type': f'multipart/form-data; boundary={b}'})
     else:
         req = urllib.request.Request(url, data=urllib.parse.urlencode(fields).encode())
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as ex:
+    last = None
+    for attempt in range(4):  # короткі обриви звʼязку (Connection reset, тайм-аут) — повторюємо
         try:
-            return json.loads(ex.read().decode())
-        except Exception:
-            return {'ok': False, 'description': f'HTTP {ex.code}'}
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as ex:
+            try:
+                return json.loads(ex.read().decode())
+            except Exception:
+                return {'ok': False, 'description': f'HTTP {ex.code}'}
+        except (urllib.error.URLError, ConnectionError, TimeoutError, OSError) as ex:
+            last = ex
+            time.sleep(10 * (attempt + 1))
+    return {'ok': False, 'description': f'немає звʼязку з Telegram ({last})'}
 
 
 def post(p, cats):
@@ -151,7 +157,10 @@ def run(max_n=MAX_PER_RUN):
         return ['Telegram: нових товарів для каналу немає']
     sent = 0
     for p in fresh[:max_n]:
-        res = post(p, data['CATS'])
+        try:
+            res = post(p, data['CATS'])
+        except Exception as ex:
+            res = {'ok': False, 'description': str(ex)}
         if res.get('ok'):
             st['posted'][str(p['id'])] = {'date': time.strftime('%Y-%m-%d %H:%M'), 'msg': res['result']['message_id']}
             save_state(st); sent += 1
@@ -180,6 +189,11 @@ def daily(n=DAILY_N, force=False):
             return []
     if not token():
         return ['Telegram: немає токена бота — щоденні пости пропущено']
+    done_today = sum(1 for v in st['posted'].values() if v.get('daily') and str(v.get('date', '')).startswith(today))
+    n = n - done_today  # якщо порцію перервав збій — добираємо лише решту
+    if n <= 0:
+        st['daily_last'] = today; save_state(st)
+        return []
     data = catalog()
     queue = [p for p in data['P'] if not p.get('hidden') and (st['posted'].get(str(p['id'])) or {}).get('date') == 'seed'
              and os.path.exists(os.path.join(ROOT, 'assets', 'img', f"w-{p['id']}-1.webp"))]
@@ -196,7 +210,10 @@ def daily(n=DAILY_N, force=False):
                 pick.append(by_cat[c].pop(0))
     sent, errs = 0, []
     for p in pick:
-        res = post(p, data['CATS'])
+        try:
+            res = post(p, data['CATS'])
+        except Exception as ex:
+            res = {'ok': False, 'description': str(ex)}
         if res.get('ok'):
             st['posted'][str(p['id'])] = {'date': time.strftime('%Y-%m-%d %H:%M'), 'msg': res['result']['message_id'], 'daily': True}
             sent += 1
@@ -206,7 +223,7 @@ def daily(n=DAILY_N, force=False):
                 break
         save_state(st)
         time.sleep(PAUSE)
-    if sent:
+    if sent + done_today >= DAILY_N or sent == len(pick):
         st['daily_last'] = today; save_state(st)
     return [f'Telegram: щоденні пости — {sent} з {len(pick)}, у черзі ще {len(queue) - sent}'] + [f'Telegram: помилка {e}' for e in errs]
 
