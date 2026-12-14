@@ -284,7 +284,6 @@ window.PRODUCTS = [
     "badge": "🧥 Хутро всередині",
     "cat": "leather",
     "sizes": [
-      "48",
       "50",
       "52",
       "54",
@@ -309,7 +308,6 @@ window.PRODUCTS = [
     "cat": "leather",
     "sizes": [
       "48",
-      "50",
       "52",
       "54",
       "56",
@@ -10539,27 +10537,6 @@ window.PRODUCTS = [
     "image": "/assets/img/w-5510166-1.webp",
     "image2": null,
     "url": "/products/polo-pukhovyk-chornyi-mat-5510166/",
-    "brand": null,
-    "brandName": "",
-    "origin": null
-  },
-  {
-    "slug": "corteiz-pukhovyk-5510014",
-    "sku": "PF008",
-    "name": "Corteiz Пуховик",
-    "short": "Зимова утеплена модель • Якісне пошиття та зручна посадка",
-    "price": 3000,
-    "oldPrice": null,
-    "badge": "❄️ Пуховик",
-    "cat": "men-jackets",
-    "sizes": [
-      "L",
-      "XL",
-      "2XL"
-    ],
-    "image": "/assets/img/w-5510014-1.webp",
-    "image2": "/assets/img/w-5510014-2.webp",
-    "url": "/products/corteiz-pukhovyk-5510014/",
     "brand": null,
     "brandName": "",
     "origin": null
