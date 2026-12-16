@@ -3038,6 +3038,224 @@
    "supplier": "EasyDrop",
    "source": "easydrop",
    "imported": "2026-12-16"
+  },
+  {
+   "id": 9800131796,
+   "sku": "S2015",
+   "slug": "svitshot-na-flisi-s2015-9800131796",
+   "cat": "hoodies",
+   "name": "Світшот на флісі S2015",
+   "price": 1450,
+   "badge": "🔥 На флісі",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "material": "Фліс",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Туреччина",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9800131712,
+   "sku": "S2002",
+   "slug": "svitshot-na-flisi-s2002-9800131712",
+   "cat": "hoodies",
+   "name": "Світшот на флісі S2002",
+   "price": 1050,
+   "badge": "🔥 На флісі",
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "material": "Фліс",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Туреччина",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9800131716,
+   "sku": "S2003",
+   "slug": "kofta-na-flisi-s2003-9800131716",
+   "cat": "hoodies",
+   "name": "Кофта на флісі S2003",
+   "price": 1050,
+   "badge": "🔥 На флісі",
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "material": "Рубчик, фліс",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Туреччина",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9800131720,
+   "sku": "S2004",
+   "slug": "kofta-na-flisi-s2004-9800131720",
+   "cat": "hoodies",
+   "name": "Кофта на флісі S2004",
+   "price": 1050,
+   "badge": "🔥 На флісі",
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "material": "Рубчик, фліс",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Туреччина",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9800131748,
+   "sku": "S2011",
+   "slug": "kofta-na-flisi-s2011-9800131748",
+   "cat": "hoodies",
+   "name": "Кофта на флісі S2011",
+   "price": 1050,
+   "badge": "🔥 На флісі",
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "material": "Фліс",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Туреччина",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9800131793,
+   "sku": "S2013",
+   "slug": "svitshot-na-flisi-s2013-9800131793",
+   "cat": "hoodies",
+   "name": "Світшот на флісі S2013",
+   "price": 1450,
+   "badge": "🔥 На флісі",
+   "sizes": [
+    "S",
+    "M",
+    "XL"
+   ],
+   "material": "Фліс",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Туреччина",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9800131795,
+   "sku": "S2014",
+   "slug": "svitshot-na-flisi-s2014-9800131795",
+   "cat": "hoodies",
+   "name": "Світшот на флісі S2014",
+   "price": 1450,
+   "badge": "🔥 На флісі",
+   "sizes": [
+    "S",
+    "M",
+    "XL"
+   ],
+   "material": "Фліс",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Туреччина",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
   }
  ]
 }

@@ -2106,5 +2106,153 @@ window.PRODUCTS = [
     "brand": null,
     "brandName": "",
     "origin": null
+  },
+  {
+    "slug": "svitshot-na-flisi-s2015-9800131796",
+    "sku": "S2015",
+    "name": "Світшот на флісі S2015",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1450,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-9800131796-1.webp",
+    "image2": null,
+    "url": "/products/svitshot-na-flisi-s2015-9800131796/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "svitshot-na-flisi-s2002-9800131712",
+    "sku": "S2002",
+    "name": "Світшот на флісі S2002",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1050,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-9800131712-1.webp",
+    "image2": null,
+    "url": "/products/svitshot-na-flisi-s2002-9800131712/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "kofta-na-flisi-s2003-9800131716",
+    "sku": "S2003",
+    "name": "Кофта на флісі S2003",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1050,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-9800131716-1.webp",
+    "image2": null,
+    "url": "/products/kofta-na-flisi-s2003-9800131716/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "kofta-na-flisi-s2004-9800131720",
+    "sku": "S2004",
+    "name": "Кофта на флісі S2004",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1050,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-9800131720-1.webp",
+    "image2": null,
+    "url": "/products/kofta-na-flisi-s2004-9800131720/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "kofta-na-flisi-s2011-9800131748",
+    "sku": "S2011",
+    "name": "Кофта на флісі S2011",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1050,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-9800131748-1.webp",
+    "image2": null,
+    "url": "/products/kofta-na-flisi-s2011-9800131748/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "svitshot-na-flisi-s2013-9800131793",
+    "sku": "S2013",
+    "name": "Світшот на флісі S2013",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1450,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "XL"
+    ],
+    "image": "/assets/img/w-9800131793-1.webp",
+    "image2": null,
+    "url": "/products/svitshot-na-flisi-s2013-9800131793/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "svitshot-na-flisi-s2014-9800131795",
+    "sku": "S2014",
+    "name": "Світшот на флісі S2014",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1450,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "XL"
+    ],
+    "image": "/assets/img/w-9800131795-1.webp",
+    "image2": null,
+    "url": "/products/svitshot-na-flisi-s2014-9800131795/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   }
 ];
