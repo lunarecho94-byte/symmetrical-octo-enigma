@@ -239,7 +239,6 @@ window.PRODUCTS = [
     "badge": "🖤 Косуха",
     "cat": "leather",
     "sizes": [
-      "48",
       "50",
       "52",
       "54",
@@ -4584,8 +4583,7 @@ window.PRODUCTS = [
       "9XL",
       "10XL",
       "11XL",
-      "12XL",
-      "13XL"
+      "12XL"
     ],
     "image": "/assets/img/w-5451229-1.webp",
     "image2": "/assets/img/w-5451229-2.webp",
