@@ -190,7 +190,9 @@
     $$('.js-error').forEach(el => el.classList.add('hidden'));
     const size = window.getSelectedSize ? window.getSelectedSize() : '';
     if (!size) showErr('size');
-    const name = $('#fName').value.trim(); if (!name) showErr('name');
+    const firstName = $('#fFirstName').value.trim(); if (firstName.length < 2) showErr('firstName');
+    const lastName = $('#fLastName').value.trim(); if (lastName.length < 2) showErr('lastName');
+    const name = `${firstName} ${lastName}`;
     const digits = $('#fPhone').value.replace(/\D/g, '');
     if (digits.length !== 12 || !digits.startsWith('380') || !CODES.includes(digits.slice(2, 5))) showErr('phone');
     const city = npCity.value.trim(), wh = npWh.value.trim();
