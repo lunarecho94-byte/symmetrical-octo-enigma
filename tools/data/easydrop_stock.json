@@ -440,6 +440,72 @@
     "XXL"
    ],
    "drop": 900
+  },
+  "9100084105": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 539
+  },
+  "9100084109": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 539
+  },
+  "9100084112": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 539
+  },
+  "9100084018": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1199
+  },
+  "9100084022": {
+   "in_stock": true,
+   "sizes": [
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1199
+  },
+  "9100084103": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 539
+  },
+  "9100084108": {
+   "in_stock": true,
+   "sizes": [
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 539
   }
  }
 }

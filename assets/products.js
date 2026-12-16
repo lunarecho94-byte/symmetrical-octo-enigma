@@ -1007,5 +1007,155 @@ window.PRODUCTS = [
     "brand": null,
     "brandName": "",
     "origin": null
+  },
+  {
+    "slug": "uteplena-kofta-2666-9100084105",
+    "sku": "2666",
+    "name": "Утеплена кофта 2666",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1039,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "hoodies",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-9100084105-1.webp",
+    "image2": null,
+    "url": "/products/uteplena-kofta-2666-9100084105/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "uteplena-kofta-3557-9100084109",
+    "sku": "3557",
+    "name": "Утеплена кофта 3557",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1039,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "hoodies",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-9100084109-1.webp",
+    "image2": null,
+    "url": "/products/uteplena-kofta-3557-9100084109/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "uteplena-kofta-3884-9100084112",
+    "sku": "3884",
+    "name": "Утеплена кофта 3884",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1039,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "hoodies",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-9100084112-1.webp",
+    "image2": null,
+    "url": "/products/uteplena-kofta-3884-9100084112/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "vitrovka-7078-9100084018",
+    "sku": "7078",
+    "name": "Вітровка 7078",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1699,
+    "oldPrice": null,
+    "badge": "🍂 Демісезон",
+    "cat": "men-jackets",
+    "sizes": [
+      "S",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-9100084018-1.webp",
+    "image2": null,
+    "url": "/products/vitrovka-7078-9100084018/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "vitrovka-2882-9100084022",
+    "sku": "2882",
+    "name": "Вітровка 2882",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1699,
+    "oldPrice": null,
+    "badge": "🍂 Демісезон",
+    "cat": "men-jackets",
+    "sizes": [
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-9100084022-1.webp",
+    "image2": null,
+    "url": "/products/vitrovka-2882-9100084022/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "uteplena-kofta-2137-9100084103",
+    "sku": "2137",
+    "name": "Утеплена кофта 2137",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1039,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "hoodies",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-9100084103-1.webp",
+    "image2": null,
+    "url": "/products/uteplena-kofta-2137-9100084103/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "uteplena-kofta-1205-9100084108",
+    "sku": "1205",
+    "name": "Утеплена кофта 1205",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1039,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "hoodies",
+    "sizes": [
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-9100084108-1.webp",
+    "image2": null,
+    "url": "/products/uteplena-kofta-1205-9100084108/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   }
 ];
