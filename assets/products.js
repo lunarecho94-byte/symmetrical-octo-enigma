@@ -2062,5 +2062,49 @@ window.PRODUCTS = [
     "brand": null,
     "brandName": "",
     "origin": null
+  },
+  {
+    "slug": "zymova-kurtka-0093-9700186263",
+    "sku": "0093",
+    "name": "Зимова куртка 0093",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1499,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "S",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-9700186263-1.webp",
+    "image2": null,
+    "url": "/products/zymova-kurtka-0093-9700186263/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "uteplene-khudi-9692-9700245494",
+    "sku": "9692",
+    "name": "Утеплене худі 9692",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1070,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-9700245494-1.webp",
+    "image2": null,
+    "url": "/products/uteplene-khudi-9692-9700245494/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   }
 ];

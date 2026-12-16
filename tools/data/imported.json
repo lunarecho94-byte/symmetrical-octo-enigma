@@ -2974,6 +2974,70 @@
    "supplier": "EasyDrop",
    "source": "easydrop",
    "imported": "2026-12-16"
+  },
+  {
+   "id": 9700186263,
+   "sku": "0093",
+   "slug": "zymova-kurtka-0093-9700186263",
+   "cat": "men-jackets",
+   "name": "Зимова куртка 0093",
+   "price": 1499,
+   "badge": "❄️ Зима",
+   "sizes": [
+    "S",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "material": "100% Polyester з водовідштовхуванням. Наповнювач Hollowsoft.",
+   "fill": "—",
+   "season": "Зима",
+   "lining": "—",
+   "made": "Турція",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9700245494,
+   "sku": "9692",
+   "slug": "uteplene-khudi-9692-9700245494",
+   "cat": "hoodies",
+   "name": "Утеплене худі 9692",
+   "price": 1070,
+   "badge": "🔥 На флісі",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "material": "70% бавовна, 30% поліестер",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Україна",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
   }
  ]
 }
