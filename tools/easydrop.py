@@ -6,6 +6,7 @@
                                          зимовий одяг EasyDrop додати → локальна перевірка → деплой на сайт
   python3 tools/easydrop.py add        — додати до наявних товари додаткових фідів: 2 («Одяг»), 3 («Куртки»), 4 («SALE ОДЯГ»), нічого не видаляючи
   python3 tools/easydrop.py sync       — оновити розміри/ціни/наявність товарів EasyDrop з фіду → деплой
+                                         (код виходу 3 — змін немає, файл не змінено)
   (додайте --no-deploy, щоб зупинитись перед відправкою на сайт)
 
 Правила:
@@ -301,9 +302,16 @@ def cmd_sync(deploy=True):
     for p in imp:
         m = models.get(p['id'])
         if m and m['sizes'] and m['drop']:
-            st[str(p['id'])] = {'in_stock': usable(m), 'sizes': m['sizes'], 'drop': m['drop']}
+            d = m['drop']; d = int(d) if float(d).is_integer() else d
+            st[str(p['id'])] = {'in_stock': bool(usable(m)), 'sizes': m['sizes'], 'drop': d}
         else:
             st[str(p['id'])] = {'in_stock': False, 'sizes': [], 'drop': None}
+    stf = os.path.join(DATA, 'easydrop_stock.json')
+    prev = json.load(open(stf, encoding='utf-8')) if os.path.exists(stf) else {'items': {}}
+    changed = [k for k in set(st) | set(prev['items']) if st.get(k) != prev['items'].get(k)]
+    print(f'Змінилось товарів: {len(changed)}')
+    if not changed:
+        return 3   # змін немає — файл не чіпаємо
     save_json('easydrop_stock.json', {'updated': TODAY, 'items': st})
     shown = sum(1 for v in st.values() if v['in_stock'])
     print(f'Залишки оновлено: на сайті буде {shown} з {len(st)} товарів')
