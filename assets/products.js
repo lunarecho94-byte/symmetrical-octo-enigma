@@ -1242,5 +1242,177 @@ window.PRODUCTS = [
     "brand": null,
     "brandName": "",
     "origin": null
+  },
+  {
+    "slug": "zhyletka-s02-9300062621",
+    "sku": "С02",
+    "name": "Жилетка С02",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1700,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ],
+    "image": "/assets/img/w-9300062621-1.webp",
+    "image2": null,
+    "url": "/products/zhyletka-s02-9300062621/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "uteplene-khudi-l09-9300062662",
+    "sku": "L09",
+    "name": "Утеплене худі L09",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1250,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-9300062662-1.webp",
+    "image2": null,
+    "url": "/products/uteplene-khudi-l09-9300062662/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "flisova-kofta-f012-9300062823",
+    "sku": "F012",
+    "name": "Флісова кофта F012",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1050,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XXL"
+    ],
+    "image": "/assets/img/w-9300062823-1.webp",
+    "image2": null,
+    "url": "/products/flisova-kofta-f012-9300062823/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "flisova-kofta-f011-9300062822",
+    "sku": "F011",
+    "name": "Флісова кофта F011",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1050,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-9300062822-1.webp",
+    "image2": null,
+    "url": "/products/flisova-kofta-f011-9300062822/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "zhyletka-l019-9300063675",
+    "sku": "L019",
+    "name": "Жилетка L019",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1600,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "S",
+      "M",
+      "XXL"
+    ],
+    "image": "/assets/img/w-9300063675-1.webp",
+    "image2": null,
+    "url": "/products/zhyletka-l019-9300063675/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "zhyletka-l020-9300063676",
+    "sku": "L020",
+    "name": "Жилетка L020",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1600,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "S",
+      "M",
+      "XXL"
+    ],
+    "image": "/assets/img/w-9300063676-1.webp",
+    "image2": null,
+    "url": "/products/zhyletka-l020-9300063676/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "uteplena-kurtka-f024-9300070329",
+    "sku": "F024",
+    "name": "Утеплена куртка F024",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 2800,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "S",
+      "L",
+      "XXL"
+    ],
+    "image": "/assets/img/w-9300070329-1.webp",
+    "image2": null,
+    "url": "/products/uteplena-kurtka-f024-9300070329/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "flisova-kofta-z-kapiushonom-tnf029-9300070545",
+    "sku": "TNF029",
+    "name": "Флісова кофта з капюшоном TNF029",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "S",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-9300070545-1.webp",
+    "image2": null,
+    "url": "/products/flisova-kofta-z-kapiushonom-tnf029-9300070545/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   }
 ];

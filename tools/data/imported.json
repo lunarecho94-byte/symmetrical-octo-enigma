@@ -1774,6 +1774,258 @@
    "supplier": "EasyDrop",
    "source": "easydrop",
    "imported": "2026-12-16"
+  },
+  {
+   "id": 9300062621,
+   "sku": "С02",
+   "slug": "zhyletka-s02-9300062621",
+   "cat": "vests",
+   "name": "Жилетка С02",
+   "price": 1700,
+   "badge": "❄️ Зима",
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+   ],
+   "material": "Уточнюйте в менеджера",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Турція",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9300062662,
+   "sku": "L09",
+   "slug": "uteplene-khudi-l09-9300062662",
+   "cat": "hoodies",
+   "name": "Утеплене худі L09",
+   "price": 1250,
+   "badge": "❄️ Зима",
+   "sizes": [
+    "S",
+    "M",
+    "XL",
+    "XXL"
+   ],
+   "material": "Cotton 100%",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Турція",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9300062823,
+   "sku": "F012",
+   "slug": "flisova-kofta-f012-9300062823",
+   "cat": "hoodies",
+   "name": "Флісова кофта F012",
+   "price": 1050,
+   "badge": "🔥 На флісі",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XXL"
+   ],
+   "material": "Уточнюйте в менеджера",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Турція",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9300062822,
+   "sku": "F011",
+   "slug": "flisova-kofta-f011-9300062822",
+   "cat": "hoodies",
+   "name": "Флісова кофта F011",
+   "price": 1050,
+   "badge": "🔥 На флісі",
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "material": "Уточнюйте в менеджера",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Турція",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9300063675,
+   "sku": "L019",
+   "slug": "zhyletka-l019-9300063675",
+   "cat": "vests",
+   "name": "Жилетка L019",
+   "price": 1600,
+   "badge": "❄️ Зима",
+   "sizes": [
+    "S",
+    "M",
+    "XXL"
+   ],
+   "material": "Уточнюйте в менеджера",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Турція",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9300063676,
+   "sku": "L020",
+   "slug": "zhyletka-l020-9300063676",
+   "cat": "vests",
+   "name": "Жилетка L020",
+   "price": 1600,
+   "badge": "❄️ Зима",
+   "sizes": [
+    "S",
+    "M",
+    "XXL"
+   ],
+   "material": "Уточнюйте в менеджера",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Турція",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9300070329,
+   "sku": "F024",
+   "slug": "uteplena-kurtka-f024-9300070329",
+   "cat": "men-jackets",
+   "name": "Утеплена куртка F024",
+   "price": 2800,
+   "badge": "❄️ Зима",
+   "sizes": [
+    "S",
+    "L",
+    "XXL"
+   ],
+   "material": "Уточнюйте в менеджера",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Турція",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9300070545,
+   "sku": "TNF029",
+   "slug": "flisova-kofta-z-kapiushonom-tnf029-9300070545",
+   "cat": "hoodies",
+   "name": "Флісова кофта з капюшоном TNF029",
+   "price": 1650,
+   "badge": "🔥 На флісі",
+   "sizes": [
+    "S",
+    "XL",
+    "XXL"
+   ],
+   "material": "Уточнюйте в менеджера",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Турція",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
   }
  ]
 }
