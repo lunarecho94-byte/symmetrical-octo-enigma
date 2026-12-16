@@ -558,6 +558,8 @@ P.extend(P3)
 # Товари з системи імпорту (tools/import_mydrop.py → tools/data/imported.json)
 # Там і брендові товари з підтвердженим походженням (поля brand, origin, proof).
 # ---------------------------------------------------------------
+# EASYDROP-ONLY (16.12.2026): старий каталог MyDrop прибрано за рішенням власника; на сайті лише imported.json (EasyDrop)
+P.clear()
 import json as _json, os as _os
 _IMP = _os.path.join(_os.path.dirname(__file__), 'data', 'imported.json')
 if _os.path.exists(_IMP):
@@ -576,6 +578,8 @@ _ST = _os.path.join(_os.path.dirname(__file__), 'data', 'stock.json')
 _OV = _os.path.join(_os.path.dirname(__file__), 'data', 'overrides.json')
 _stock = _json.load(open(_ST, encoding='utf-8'))['items'] if _os.path.exists(_ST) else {}
 _over = _json.load(open(_OV, encoding='utf-8'))['items'] if _os.path.exists(_OV) else {}
+_EDS = _os.path.join(_os.path.dirname(__file__), 'data', 'easydrop_stock.json')
+_edstock = _json.load(open(_EDS, encoding='utf-8'))['items'] if _os.path.exists(_EDS) else {}
 # Націнка (грн до дроп-ціни) — tools/data/settings.json, змінюється з панелі керування; за замовчуванням 500.
 _SET = _os.path.join(_os.path.dirname(__file__), 'data', 'settings.json')
 MARKUP = int(_json.load(open(_SET, encoding='utf-8')).get('markup', 500)) if _os.path.exists(_SET) else 500
@@ -587,7 +591,7 @@ _ONE = {'УНІВЕРСАЛЬНИЙ', 'ONE SIZE', 'ONESIZE', 'ЄДИНИЙ'}
 _PF = _os.path.join(_os.path.dirname(__file__), 'data', 'brand_proofs.json')
 _proofs = {x['mydrop_id']: x for x in _json.load(open(_PF, encoding='utf-8'))['proofs']} if _os.path.exists(_PF) else {}
 for _p in P:
-    _s, _o = _stock.get(str(_p['id'])), _over.get(str(_p['id']), {})
+    _s, _o = (_edstock if _p.get('source') == 'easydrop' else _stock).get(str(_p['id'])), _over.get(str(_p['id']), {})
     _p['hidden'] = None
     if _s:
         if not _s['in_stock']:

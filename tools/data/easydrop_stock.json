@@ -1,0 +1,445 @@
+{
+ "updated": "2026-12-16",
+ "items": {
+  "9000125057": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1750
+  },
+  "9000125056": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "drop": 1750
+  },
+  "9000125076": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1700
+  },
+  "9000125077": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1700
+  },
+  "9000198868": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 2400
+  },
+  "9000198869": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 2400
+  },
+  "9000198870": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 2400
+  },
+  "9000125241": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 2700
+  },
+  "9000196926": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "XL",
+    "XXL"
+   ],
+   "drop": 2200
+  },
+  "9000125362": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1200
+  },
+  "9000125357": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1200
+  },
+  "9000125360": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XXL"
+   ],
+   "drop": 1200
+  },
+  "9000125396": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XXL"
+   ],
+   "drop": 1200
+  },
+  "9000137255": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 2300
+  },
+  "9000125814": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL",
+    "XXL"
+   ],
+   "drop": 2100
+  },
+  "9000137257": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL",
+    "XXL"
+   ],
+   "drop": 2300
+  },
+  "9000137264": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL",
+    "XXL"
+   ],
+   "drop": 2300
+  },
+  "9000125812": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XXL"
+   ],
+   "drop": 2100
+  },
+  "9000137249": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "XL",
+    "XXL"
+   ],
+   "drop": 2300
+  },
+  "9000137254": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "XL",
+    "XXL"
+   ],
+   "drop": 2300
+  },
+  "9000138054": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XXL"
+   ],
+   "drop": 2300
+  },
+  "9000125864": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1000
+  },
+  "9000125865": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1000
+  },
+  "9000125925": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1050
+  },
+  "9000125866": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1000
+  },
+  "9000125867": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1000
+  },
+  "9000125874": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1250
+  },
+  "9000125923": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XXL"
+   ],
+   "drop": 1050
+  },
+  "9000125887": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1250
+  },
+  "9000125889": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1250
+  },
+  "9000125896": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XXL"
+   ],
+   "drop": 1250
+  },
+  "9000125924": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "drop": 1050
+  },
+  "9000125927": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "drop": 1050
+  },
+  "9000125956": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL"
+   ],
+   "drop": 1000
+  },
+  "9000126043": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "L",
+    "XXL"
+   ],
+   "drop": 1050
+  },
+  "9000126044": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1050
+  },
+  "9000126179": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 900
+  },
+  "9000126194": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 900
+  },
+  "9000126198": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 900
+  },
+  "9000126209": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 900
+  },
+  "9000126131": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL",
+    "XXL"
+   ],
+   "drop": 900
+  },
+  "9000126196": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XL",
+    "XXL"
+   ],
+   "drop": 900
+  },
+  "9000126211": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 900
+  },
+  "9000126132": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "XXL"
+   ],
+   "drop": 900
+  },
+  "9000126195": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "XL",
+    "XXL"
+   ],
+   "drop": 900
+  }
+ }
+}

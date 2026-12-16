@@ -1,0 +1,252 @@
+# -*- coding: utf-8 -*-
+"""Каталог URBAN = лише зимовий одяг з фіду EasyDrop.
+
+  python3 tools/easydrop.py dry        — нічого не змінює: показує, які товари будуть додані
+  python3 tools/easydrop.py replace    — повна заміна каталогу: резервна копія → старі товари прибрати →
+                                         зимовий одяг EasyDrop додати → локальна перевірка → деплой на сайт
+  python3 tools/easydrop.py sync       — оновити розміри/ціни/наявність товарів EasyDrop з фіду → деплой
+  (додайте --no-deploy, щоб зупинитись перед відправкою на сайт)
+
+Правила:
+  • беремо лише одяг із зимових категорій фіду (куртки зима / єврозима, жилетки, спортивні костюми зима,
+    кофти-світшоти-худі зима, спортивні штани зима); взуття не беремо;
+  • модель показується, якщо в наявності щонайменше 3 розміри;
+  • ціна = ціна з фіду + націнка (tools/data/settings.json, 500 грн);
+  • нічого не вигадується: назва — тип виробу + артикул, матеріал і країна — лише з опису фіду;
+  • бренд не заявляється (бренд = None, «Оригінал» не пишемо).
+"""
+import datetime, html, json, os, re, shutil, subprocess, sys, time, urllib.request
+import xml.etree.ElementTree as ET
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import import_mydrop as IM
+import site_sync as SS
+
+ROOT = SS.ROOT
+DATA = SS.DATA
+FEED = 'https://easydrop.one/prom-export?key=12333849528094&pid=86764974149158'
+UA = {'User-Agent': 'urban-catalog/1.0'}
+ID_BASE = 9_000_000_000          # id товарів EasyDrop = ID_BASE + group_id (щоб не збігатися з MyDrop)
+MIN_SIZES = 3
+TODAY = datetime.date.today().isoformat()
+
+# категорія фіду → (категорія сайту, назва виробу, плашка)
+CATS = {
+    '1740596411058': ('men-jackets', 'Зимова куртка', '❄️ Зима'),
+    '1740596411052': ('men-jackets', 'Куртка єврозима', '❄️ Єврозима'),
+    '1740596411069': ('vests', 'Зимова жилетка', '❄️ Зима'),
+    '1740596411086': ('knit', 'Зимовий спортивний костюм', '❄️ Зима'),
+    '1740596411088': ('hoodies', 'Утеплена кофта', '❄️ Зима'),
+    '1740596411100': ('pants', 'Зимові спортивні штани', '❄️ Зима'),
+}
+SIZE_ORDER = ['XXS', 'XS', 'S', 'M', 'L', 'XL', 'XXL', '2XL', 'XXXL', '3XL', '4XL', '5XL', '6XL']
+
+
+def sizekey(s):
+    u = s.upper().replace(' ', '')
+    return (SIZE_ORDER.index(u), '') if u in SIZE_ORDER else (99, u)
+
+
+def download_feed():
+    req = urllib.request.Request(FEED, headers=UA)
+    for k in range(3):
+        try:
+            return urllib.request.urlopen(req, timeout=120).read()
+        except Exception:
+            if k == 2: raise
+            time.sleep(3)
+
+
+def field(desc, key):
+    m = re.search(key + r'\s*:\s*([^<\n]*)', desc, re.I)
+    return (m.group(1).strip() if m else '')
+
+
+def parse_feed(xml_bytes):
+    """→ список моделей (групи розмірів) зимового одягу в наявності."""
+    root = ET.fromstring(xml_bytes)
+    groups = {}
+    for it in root.find('items'):
+        cid = it.findtext('categoryId')
+        if cid not in CATS: continue
+        groups.setdefault((cid, it.get('group_id')), []).append(it)
+    models = []
+    for (cid, gid), its in groups.items():
+        avail = [i for i in its if i.get('available') == 'true' and (i.findtext('quantity_in_stock') or '1').strip() not in ('0', '')]
+        sizes = sorted({(i.find("param[@name='Розмір']").text or '').strip() for i in avail if i.find("param[@name='Розмір']") is not None} - {''}, key=sizekey)
+        first = its[0]
+        desc = html.unescape(first.findtext('description') or '')
+        sku = field(desc, 'Артикул') or re.sub(r'\s+\S+$', '', (first.findtext('name') or '').strip())
+        prices = [float(i.findtext('priceuah')) for i in its if i.findtext('priceuah')]
+        models.append({'gid': gid, 'cid': cid, 'sku': sku, 'sizes': sizes, 'drop': min(prices) if prices else None,
+                       'image': first.findtext('image'), 'material': field(desc, 'Матеріал'), 'made': field(desc, 'Виробник')})
+    return models
+
+
+def usable(m):
+    return len(m['sizes']) >= MIN_SIZES and m['drop'] and m['image']
+
+
+def to_product(m):
+    cat, kind, badge = CATS[m['cid']]
+    pid = ID_BASE + int(m['gid'])
+    name = f"{kind} {m['sku']}"
+    material = IM.clean(m['material']) or 'Уточнюйте в менеджера'
+    return {
+        'id': pid, 'sku': m['sku'], 'slug': f"{IM.slugify(name)}-{pid}", 'cat': cat, 'name': name,
+        'price': int(round(m['drop'])) + IM.MARKUP, 'badge': badge, 'sizes': m['sizes'],
+        'material': material[:120], 'fill': '—', 'season': 'Зима', 'lining': '—', 'made': m['made'] or '—',
+        'feats': ['Якісне пошиття', 'Зручна посадка', 'Тепло в холодну пору', 'Легко поєднується з іншим одягом'],
+        'fit': 'Стандартна розмірна сітка', 'brand': None, 'origin': None,
+        'supplier': 'EasyDrop', 'source': 'easydrop', 'imported': TODAY,
+    }
+
+
+def run(*cmd, **kw):
+    return subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, **kw)
+
+
+def patch_catalog():
+    """catalog.py: (1) старі товари прибрати, лишити тільки imported.json; (2) залишки EasyDrop — з easydrop_stock.json."""
+    p = os.path.join(ROOT, 'tools', 'catalog.py')
+    s = open(p, encoding='utf-8').read()
+    if 'EASYDROP-ONLY' in s: return False
+    a = "import json as _json, os as _os\n_IMP ="
+    assert a in s, 'catalog.py змінився — потрібна ручна правка'
+    s = s.replace(a, "# EASYDROP-ONLY (16.12.2026): старий каталог MyDrop прибрано за рішенням власника; на сайті лише imported.json (EasyDrop)\nP.clear()\n" + a, 1)
+    b = "    _s, _o = _stock.get(str(_p['id'])), _over.get(str(_p['id']), {})\n"
+    assert b in s, 'catalog.py змінився — потрібна ручна правка'
+    s = s.replace(b, "    _s, _o = (_edstock if _p.get('source') == 'easydrop' else _stock).get(str(_p['id'])), _over.get(str(_p['id']), {})\n", 1)
+    c = "_over = _json.load(open(_OV, encoding='utf-8'))['items'] if _os.path.exists(_OV) else {}\n"
+    assert c in s
+    s = s.replace(c, c + "_EDS = _os.path.join(_os.path.dirname(__file__), 'data', 'easydrop_stock.json')\n"
+                  "_edstock = _json.load(open(_EDS, encoding='utf-8'))['items'] if _os.path.exists(_EDS) else {}\n", 1)
+    open(p, 'w', encoding='utf-8').write(s)
+    return True
+
+
+def save_json(name, obj):
+    json.dump(obj, open(os.path.join(DATA, name), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+
+def photo(m):
+    pid = ID_BASE + int(m['gid'])
+    out = os.path.join(ROOT, 'assets', 'img', f'w-{pid}-1.webp')
+    if os.path.exists(out): return True
+    try:
+        data = urllib.request.urlopen(urllib.request.Request(m['image'], headers=UA), timeout=40).read()
+        open(out, 'wb').write(SS.square(data)); return True
+    except Exception as e:
+        print('  фото не завантажилось:', m['sku'], e); return False
+
+
+def backup():
+    bdir = os.path.expanduser(f'~/urban-backups/before-easydrop-{TODAY}')
+    os.makedirs(bdir, exist_ok=True)
+    shutil.copytree(DATA, os.path.join(bdir, 'data'), dirs_exist_ok=True)
+    for f in ('tools/catalog.py', 'assets/products.js', 'feed.xml', 'sitemap.xml'):
+        if os.path.exists(os.path.join(ROOT, f)):
+            shutil.copy(os.path.join(ROOT, f), os.path.join(bdir, os.path.basename(f)))
+    tag = f'backup-{TODAY}-before-easydrop'
+    t = run('git', 'tag', '-f', tag)
+    print('Резервна копія:', bdir, '| git-мітка:', tag, '' if t.returncode == 0 else t.stderr.strip())
+    return tag
+
+
+def local_test(expected, sample_slug):
+    """Збірка + локальний сервер: головна, products.js і сторінка товару мають відповідати."""
+    cur = f'hn20261017-v{SS.current_ver()}'
+    b = run(sys.executable, 'tools/build.py', cur)
+    print(b.stdout.strip() or b.stderr.strip())
+    if b.returncode: return False
+    port = '8799'
+    srv = subprocess.Popen([sys.executable, '-m', 'http.server', port, '--bind', '127.0.0.1'], cwd=ROOT,
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        time.sleep(1.5)
+        g = lambda path: urllib.request.urlopen(f'http://127.0.0.1:{port}{path}', timeout=20)
+        ok = g('/').status == 200
+        js = g('/assets/products.js').read().decode('utf-8')
+        n = js.count('"slug"') if '"slug"' in js else js.count('"url"')
+        page = g(f'/products/{sample_slug}/').status == 200
+        print(f'Локально: головна {"OK" if ok else "ПОМИЛКА"}, товарів у каталозі: {n} (очікувалось {expected}), сторінка товару {"OK" if page else "ПОМИЛКА"}')
+        return ok and page and n == expected
+    finally:
+        srv.terminate()
+
+
+def cmd_dry():
+    models = parse_feed(download_feed())
+    ok = [m for m in models if usable(m)]
+    print(f'Моделей зимового одягу у фіді: {len(models)}; з ≥{MIN_SIZES} розмірами в наявності: {len(ok)}')
+    for m in sorted(ok, key=lambda m: (CATS[m['cid']][1], m['sku'])):
+        p = to_product(m)
+        print(f"  {p['name']:<40} {','.join(p['sizes']):<22} {p['price']} грн")
+    return ok
+
+
+def cmd_replace(deploy=True):
+    models = parse_feed(download_feed())
+    ok = [m for m in models if usable(m)]
+    if len(ok) < 20:
+        print(f'Стоп: у фіді лише {len(ok)} придатних моделей — схоже, фід неповний. Сайт НЕ змінено.'); return 1
+    print(f'Моделей до додавання: {len(ok)}. Завантажую фото...')
+    os.makedirs(os.path.join(ROOT, 'assets', 'img'), exist_ok=True)
+    # фото — у тимчасову теку, щоб не псувати сайт, якщо щось піде не так
+    old_imgs = [f for f in os.listdir(os.path.join(ROOT, 'assets', 'img')) if re.match(r'w-\d+-\d+\.webp$', f)]
+    good = [m for m in ok if photo(m)]
+    if len(good) < len(ok) * 0.8:
+        print(f'Стоп: фото завантажились лише для {len(good)} з {len(ok)}. Сайт НЕ змінено (нові фото лишились у assets/img).'); return 1
+    backup()
+    patch_catalog()
+    products = [to_product(m) for m in good]
+    save_json('imported.json', {'products': products})
+    save_json('easydrop_stock.json', {'updated': TODAY, 'items': {str(p['id']): {'in_stock': True, 'sizes': p['sizes'], 'drop': p['price'] - IM.MARKUP} for p in products}})
+    # старі товари: сторінки й фото
+    keep = {f'w-{p["id"]}-1.webp' for p in products}
+    for f in old_imgs:
+        if f not in keep: os.remove(os.path.join(ROOT, 'assets', 'img', f))
+    pdir = os.path.join(ROOT, 'products')
+    new_slugs = {p['slug'] for p in products}
+    for d in os.listdir(pdir):
+        if d not in new_slugs and os.path.isdir(os.path.join(pdir, d)): shutil.rmtree(os.path.join(pdir, d))
+    print('Старі товари прибрано, нові записано.')
+    if not local_test(len(products), products[0]['slug']):
+        print('Локальна перевірка НЕ пройшла — на сайт нічого не відправлено. Відновити: git checkout . && git clean -fd assets products tools/data (резерв також у ~/urban-backups).')
+        return 1
+    if not deploy:
+        print('Локально все гаразд. Відправку на сайт пропущено (--no-deploy). Відправити: python3 tools/site_sync.py deploy "Каталог: зимовий одяг EasyDrop"'); return 0
+    res = SS.cmd_deploy('Каталог URBAN: лише зимовий одяг EasyDrop')
+    print('\n'.join(res['log']))
+    if res['ok']:
+        v = SS.cmd_verify([p['id'] for p in products[:3]])
+        print(json.dumps(v, ensure_ascii=False, indent=1))
+    return 0 if res['ok'] else 1
+
+
+def cmd_sync(deploy=True):
+    models = {ID_BASE + int(m['gid']): m for m in parse_feed(download_feed())}
+    imp = json.load(open(os.path.join(DATA, 'imported.json'), encoding='utf-8'))['products']
+    st = {}
+    for p in imp:
+        m = models.get(p['id'])
+        if m and m['sizes'] and m['drop']:
+            st[str(p['id'])] = {'in_stock': usable(m), 'sizes': m['sizes'], 'drop': m['drop']}
+        else:
+            st[str(p['id'])] = {'in_stock': False, 'sizes': [], 'drop': None}
+    save_json('easydrop_stock.json', {'updated': TODAY, 'items': st})
+    shown = sum(1 for v in st.values() if v['in_stock'])
+    print(f'Залишки оновлено: на сайті буде {shown} з {len(st)} товарів')
+    if deploy:
+        res = SS.cmd_deploy('Каталог URBAN: оновлення залишків EasyDrop'); print('\n'.join(res['log']))
+    return 0
+
+
+if __name__ == '__main__':
+    a = sys.argv[1:]
+    d = '--no-deploy' not in a
+    cmd = (a or [''])[0]
+    if cmd == 'dry': cmd_dry()
+    elif cmd == 'replace': sys.exit(cmd_replace(d))
+    elif cmd == 'sync': sys.exit(cmd_sync(d))
+    else: print(__doc__)
