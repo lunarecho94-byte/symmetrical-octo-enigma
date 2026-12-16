@@ -568,6 +568,10 @@ if _os.path.exists(_IMP):
 # Нові надходження — завжди на початку каталогу (рішення власника 16.12.2026):
 # сортуємо за часом додавання ('added'), найновіші першими; в межах однієї поставки порядок не змінюється.
 P.sort(key=lambda _p: _p.get('added') or ((_p.get('imported') or '') + 'T00:00:00'), reverse=True)
+# Закріплені власником товари (tools/data/settings.json → pinned, артикули) — на самому початку, у заданому порядку.
+_SETF = _os.path.join(_os.path.dirname(__file__), 'data', 'settings.json')
+_PIN = [str(x).upper() for x in (_json.load(open(_SETF, encoding='utf-8')).get('pinned', []) if _os.path.exists(_SETF) else [])]
+P.sort(key=lambda _p: _PIN.index(str(_p.get('sku', '')).upper()) if str(_p.get('sku', '')).upper() in _PIN else len(_PIN))
 for _p in P:
     _p.setdefault('brand', None)     # slug з tools/brands.py або None (без бренду / власний бренд постачальника)
     _p.setdefault('origin', None)    # 'original' — оригінальність підтверджена постачальником
