@@ -1407,3 +1407,16 @@ html body footer.u-footer .u-f-copy { border: 0 !important; margin: .9rem 0 0 !i
 .u-sugg-all:hover { background: var(--u-red, #C92B29); }
 .u-sugg-none { padding: .9rem .75rem; font-size: .78rem; color: var(--u-muted, #6f6f6f); }
 @media (min-width: 1024px) { .u-header-left .u-search { max-width: 18rem; } }
+
+/* Таблиця розмірів курток зі схемою (16.12.2026) */
+.u-szj { display: grid; grid-template-columns: 1fr; gap: 1rem; align-items: center; margin-bottom: .5rem; }
+@media (min-width: 640px) { .u-szj { grid-template-columns: 210px 1fr; } }
+.u-szj-svg { width: 100%; max-width: 260px; height: auto; margin: 0 auto; display: block; }
+html body .u-sizetable-j th { background: var(--u-black, #121212); color: #fff; text-transform: none; letter-spacing: 0; font-size: .75rem; }
+html body .u-sizetable-j td { border: 1px solid var(--u-line, #e4e4e4); padding: .55rem .35rem; font-weight: 700; font-size: .85rem; }
+html body .u-sizetable-j td:first-child { text-align: left; font-weight: 500; font-size: .72rem; white-space: normal; min-width: 8.5rem; }
+html body .u-sizetable-j .off { opacity: .35; }
+@media (min-width: 640px) { .u-szj { grid-template-columns: 150px minmax(0, 1fr); } }
+html body .u-sizetable-j { table-layout: auto; }
+html body .u-sizetable-j td, html body .u-sizetable-j th { padding: .5rem .3rem; }
+html body .u-sizetable-j td:first-child { min-width: 7.5rem; }

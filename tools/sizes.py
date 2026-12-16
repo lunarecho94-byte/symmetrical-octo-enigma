@@ -37,8 +37,20 @@ def _norm(s):
 def _is_women(p):
     return p['cat'] == 'women' or 'Жіноч' in p['name'] or p['id'] == 5512386
 
+# Заміри зимових курток (від власника, 16.12.2026): заміри виробу, см. Номери 1–4 — як на малюнку.
+JACKET_SIZES = ['S', 'M', 'L', 'XL', 'XXL']
+JACKET_ROWS = [('Від плеча до плеча', [46, 47, 48, 48, 51]), ('Ширина грудей', [55, 56, 57, 60, 62]),
+               ('Довжина рукава', [58, 59, 60, 61, 62]), ('Довжина куртки по замку', [64, 65, 66, 67, 68])]
+
+def _is_jacket(p):
+    return (p['cat'] == 'men-jackets' or 'куртк' in p['name'].lower()) and p['sizes'] and all(_norm(x) in ('S', 'M', 'L', 'XL', '2XL') for x in p['sizes'])
+
 def chart(p):
-    """Повертає (заголовки, рядки, примітка) для товару."""
+    """Повертає (заголовки, рядки, примітка[, 'jacket', розміри в наявності]) для товару."""
+    if _is_jacket(p):
+        have = {('XXL' if _norm(x) == '2XL' else _norm(x)) for x in p['sizes']}
+        return (['Розмір'] + JACKET_SIZES, [[f'{i}. {name}'] + [str(v) for v in vals] for i, (name, vals) in enumerate(JACKET_ROWS, 1)],
+                'Заміри виробу в сантиметрах, виміряні на куртці, що лежить рівно. Розміри, яких зараз немає в наявності, позначені блідим.', 'jacket', have)
     if p['id'] in EXACT:
         h, rows, note = EXACT[p['id']]
         return h, rows, note
