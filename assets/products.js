@@ -1414,5 +1414,69 @@ window.PRODUCTS = [
     "brand": null,
     "brandName": "",
     "origin": null
+  },
+  {
+    "slug": "zhyletka-028-9400213070",
+    "sku": "#028",
+    "name": "Жилетка #028",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1900,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-9400213070-1.webp",
+    "image2": null,
+    "url": "/products/zhyletka-028-9400213070/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "zhyletka-027-9400213069",
+    "sku": "#027",
+    "name": "Жилетка #027",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1900,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "XS",
+      "S",
+      "M"
+    ],
+    "image": "/assets/img/w-9400213069-1.webp",
+    "image2": null,
+    "url": "/products/zhyletka-027-9400213069/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "zhyletka-030-9400213073",
+    "sku": "#030",
+    "name": "Жилетка #030",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1900,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "S",
+      "M",
+      "XL"
+    ],
+    "image": "/assets/img/w-9400213073-1.webp",
+    "image2": null,
+    "url": "/products/zhyletka-030-9400213073/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   }
 ];

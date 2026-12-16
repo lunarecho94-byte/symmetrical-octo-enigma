@@ -1092,5 +1092,56 @@
       <g:age_group>adult</g:age_group>
       <g:size>S/XL/XXL</g:size>
     </item>
+    <item>
+      <g:id>#028</g:id>
+      <g:title>Жилетка #028</g:title>
+      <g:description>Жилетка #028. Уточнюйте в менеджера. Утеплювач: —. Сезон: Осінь / зима. Артикул: #028. Розміри: XS, S, M, L.</g:description>
+      <g:link>https://urbangrid.com.ua/products/zhyletka-028-9400213070/</g:link>
+      <g:image_link>https://urbangrid.com.ua/assets/img/w-9400213070-1.webp</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1900.00 UAH</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>URBAN</g:brand>
+      <g:mpn>#028</g:mpn>
+      <g:product_type>Чоловічі жилети</g:product_type>
+      <g:google_product_category>1604</g:google_product_category>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:size>XS/S/M/L</g:size>
+    </item>
+    <item>
+      <g:id>#027</g:id>
+      <g:title>Жилетка #027</g:title>
+      <g:description>Жилетка #027. Уточнюйте в менеджера. Утеплювач: —. Сезон: Осінь / зима. Артикул: #027. Розміри: XS, S, M.</g:description>
+      <g:link>https://urbangrid.com.ua/products/zhyletka-027-9400213069/</g:link>
+      <g:image_link>https://urbangrid.com.ua/assets/img/w-9400213069-1.webp</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1900.00 UAH</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>URBAN</g:brand>
+      <g:mpn>#027</g:mpn>
+      <g:product_type>Чоловічі жилети</g:product_type>
+      <g:google_product_category>1604</g:google_product_category>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:size>XS/S/M</g:size>
+    </item>
+    <item>
+      <g:id>#030</g:id>
+      <g:title>Жилетка #030</g:title>
+      <g:description>Жилетка #030. Уточнюйте в менеджера. Утеплювач: —. Сезон: Осінь / зима. Артикул: #030. Розміри: S, M, XL.</g:description>
+      <g:link>https://urbangrid.com.ua/products/zhyletka-030-9400213073/</g:link>
+      <g:image_link>https://urbangrid.com.ua/assets/img/w-9400213073-1.webp</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1900.00 UAH</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>URBAN</g:brand>
+      <g:mpn>#030</g:mpn>
+      <g:product_type>Чоловічі жилети</g:product_type>
+      <g:google_product_category>1604</g:google_product_category>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:size>S/M/XL</g:size>
+    </item>
   </channel>
 </rss>
