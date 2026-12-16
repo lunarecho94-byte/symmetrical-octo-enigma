@@ -2254,5 +2254,47 @@ window.PRODUCTS = [
     "brand": null,
     "brandName": "",
     "origin": null
+  },
+  {
+    "slug": "uteplena-kurtka-203ku-9900190069",
+    "sku": "203KU",
+    "name": "Утеплена куртка 203KU",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1360,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "48",
+      "50",
+      "52"
+    ],
+    "image": "/assets/img/w-9900190069-1.webp",
+    "image2": null,
+    "url": "/products/uteplena-kurtka-203ku-9900190069/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "uteplena-kurtka-204ku-9900190070",
+    "sku": "204KU",
+    "name": "Утеплена куртка 204KU",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1360,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "48",
+      "50",
+      "52"
+    ],
+    "image": "/assets/img/w-9900190070-1.webp",
+    "image2": null,
+    "url": "/products/uteplena-kurtka-204ku-9900190070/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   }
 ];

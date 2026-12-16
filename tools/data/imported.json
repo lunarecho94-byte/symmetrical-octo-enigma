@@ -3256,6 +3256,68 @@
    "supplier": "EasyDrop",
    "source": "easydrop",
    "imported": "2026-12-16"
+  },
+  {
+   "id": 9900190069,
+   "sku": "203KU",
+   "slug": "uteplena-kurtka-203ku-9900190069",
+   "cat": "men-jackets",
+   "name": "Утеплена куртка 203KU",
+   "price": 1360,
+   "badge": "❄️ Зима",
+   "sizes": [
+    "48",
+    "50",
+    "52"
+   ],
+   "material": "поліестр+силікон",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Туреччина",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9900190070,
+   "sku": "204KU",
+   "slug": "uteplena-kurtka-204ku-9900190070",
+   "cat": "men-jackets",
+   "name": "Утеплена куртка 204KU",
+   "price": 1360,
+   "badge": "❄️ Зима",
+   "sizes": [
+    "48",
+    "50",
+    "52"
+   ],
+   "material": "поліестр+силікон",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "Туреччина",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
   }
  ]
 }

@@ -1755,5 +1755,39 @@
       <g:age_group>adult</g:age_group>
       <g:size>S/M/XL</g:size>
     </item>
+    <item>
+      <g:id>203KU</g:id>
+      <g:title>Утеплена куртка 203KU</g:title>
+      <g:description>Утеплена куртка 203KU. поліестр+силікон. Утеплювач: —. Сезон: Осінь / зима. Артикул: 203KU. Розміри: 48, 50, 52.</g:description>
+      <g:link>https://urbangrid.com.ua/products/uteplena-kurtka-203ku-9900190069/</g:link>
+      <g:image_link>https://urbangrid.com.ua/assets/img/w-9900190069-1.webp</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1360.00 UAH</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>URBAN</g:brand>
+      <g:mpn>203KU</g:mpn>
+      <g:product_type>Чоловічі зимові куртки</g:product_type>
+      <g:google_product_category>1604</g:google_product_category>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:size>48/50/52</g:size>
+    </item>
+    <item>
+      <g:id>204KU</g:id>
+      <g:title>Утеплена куртка 204KU</g:title>
+      <g:description>Утеплена куртка 204KU. поліестр+силікон. Утеплювач: —. Сезон: Осінь / зима. Артикул: 204KU. Розміри: 48, 50, 52.</g:description>
+      <g:link>https://urbangrid.com.ua/products/uteplena-kurtka-204ku-9900190070/</g:link>
+      <g:image_link>https://urbangrid.com.ua/assets/img/w-9900190070-1.webp</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1360.00 UAH</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>URBAN</g:brand>
+      <g:mpn>204KU</g:mpn>
+      <g:product_type>Чоловічі зимові куртки</g:product_type>
+      <g:google_product_category>1604</g:google_product_category>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:size>48/50/52</g:size>
+    </item>
   </channel>
 </rss>
