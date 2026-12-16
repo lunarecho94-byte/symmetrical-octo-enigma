@@ -11303,25 +11303,6 @@ window.PRODUCTS = [
     "origin": null
   },
   {
-    "slug": "shapka-ami-5503560",
-    "sku": "C020",
-    "name": "Шапка Ami",
-    "short": "Зимова утеплена модель • Якісне пошиття та зручна посадка",
-    "price": 950,
-    "oldPrice": null,
-    "badge": "🧣 Зима",
-    "cat": "acc",
-    "sizes": [
-      "Рожева"
-    ],
-    "image": "/assets/img/w-5503560-1.webp",
-    "image2": "/assets/img/w-5503560-2.webp",
-    "url": "/products/shapka-ami-5503560/",
-    "brand": null,
-    "brandName": "",
-    "origin": null
-  },
-  {
     "slug": "shapka-cholovicha-nike-viazka-na-flisi-temno-synia-5634731",
     "sku": "5070 син",
     "name": "Шапка чоловіча Nike вязка на флісі темно-синя",
