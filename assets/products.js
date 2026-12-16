@@ -106,7 +106,8 @@ window.PRODUCTS = [
     "sizes": [
       "5XL",
       "6XL",
-      "7XL"
+      "7XL",
+      "8XL"
     ],
     "image": "/assets/img/w-5629000-1.webp",
     "image2": "/assets/img/w-5629000-2.webp",
@@ -125,34 +126,15 @@ window.PRODUCTS = [
     "badge": "❄️ До −20°C",
     "cat": "men-jackets",
     "sizes": [
-      "S",
+      "M",
+      "L",
+      "XL",
       "2XL",
       "3XL"
     ],
     "image": "/assets/img/w-320136-1.webp",
     "image2": "/assets/img/w-320136-2.webp",
     "url": "/products/zymova-cholovicha-kurtka-wp-z-kaptiushonom-chorna/",
-    "brand": null,
-    "brandName": "",
-    "origin": null
-  },
-  {
-    "slug": "zymova-cholovicha-kurtka-wp-z-kaptiushonom-khaki",
-    "sku": "2120 хак",
-    "name": "Зимова чоловіча куртка WP з капюшоном, хакі",
-    "short": "Прогумована блискавка + вітрозахисна планка • Бічні кишені та кишеня на рукаві на блискавках",
-    "price": 2200,
-    "oldPrice": null,
-    "badge": "❄️ До −20°C",
-    "cat": "men-jackets",
-    "sizes": [
-      "L",
-      "XL",
-      "3XL"
-    ],
-    "image": "/assets/img/w-3801840-1.webp",
-    "image2": "/assets/img/w-3801840-2.webp",
-    "url": "/products/zymova-cholovicha-kurtka-wp-z-kaptiushonom-khaki/",
     "brand": null,
     "brandName": "",
     "origin": null
@@ -213,8 +195,6 @@ window.PRODUCTS = [
     "badge": "🧥 Хутро всередині",
     "cat": "leather",
     "sizes": [
-      "50",
-      "52",
       "54",
       "56",
       "58"
@@ -284,6 +264,7 @@ window.PRODUCTS = [
     "badge": "🧥 Хутро всередині",
     "cat": "leather",
     "sizes": [
+      "48",
       "50",
       "52",
       "54",
@@ -707,6 +688,7 @@ window.PRODUCTS = [
     "badge": "🔥 На флісі",
     "cat": "pants",
     "sizes": [
+      "34",
       "38",
       "39",
       "40",
@@ -1309,6 +1291,28 @@ window.PRODUCTS = [
     "origin": null
   },
   {
+    "slug": "zymova-kurtka-casual-chorna-cholovicha",
+    "sku": "2089 чор",
+    "name": "Зимова куртка Casual чорна чоловіча",
+    "short": "Мужская зимняя куртка чёрная • Размеры: S,M,L,XL,XXL,3XL",
+    "price": 2050,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "M",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-260383-1.webp",
+    "image2": "/assets/img/w-260383-2.webp",
+    "url": "/products/zymova-kurtka-casual-chorna-cholovicha/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
     "slug": "dublianka-kosukha-cholovicha-chorna-na-khutri",
     "sku": "2589",
     "name": "Дублянка косуха чоловіча чорна на хутрі",
@@ -1319,33 +1323,13 @@ window.PRODUCTS = [
     "cat": "leather",
     "sizes": [
       "50",
+      "52",
       "54",
       "56"
     ],
     "image": "/assets/img/w-5602092-1.webp",
     "image2": "/assets/img/w-5602092-2.webp",
     "url": "/products/dublianka-kosukha-cholovicha-chorna-na-khutri/",
-    "brand": null,
-    "brandName": "",
-    "origin": null
-  },
-  {
-    "slug": "cholovicha-kurtka-z-eko-shkiry-chorna-vidkladnyi-komir",
-    "sku": "2557",
-    "name": "Чоловіча куртка з еко-шкіри чорна відкладний комір",
-    "short": "Щільна еко-шкіра • Кишені",
-    "price": 1650,
-    "oldPrice": null,
-    "badge": "🖤 Еко-шкіра",
-    "cat": "leather",
-    "sizes": [
-      "48",
-      "50",
-      "56"
-    ],
-    "image": "/assets/img/w-5442863-1.webp",
-    "image2": "/assets/img/w-5442863-2.webp",
-    "url": "/products/cholovicha-kurtka-z-eko-shkiry-chorna-vidkladnyi-komir/",
     "brand": null,
     "brandName": "",
     "origin": null
@@ -1696,6 +1680,27 @@ window.PRODUCTS = [
     "origin": null
   },
   {
+    "slug": "svitshot-cholovichyi-chervonyi-casual-na-flisi",
+    "sku": "2572 чер",
+    "name": "Світшот чоловічий червоний Casual на флісі",
+    "short": "Манжети та пояс на резинці • Тепла флісова сторона",
+    "price": 1280,
+    "oldPrice": null,
+    "badge": "🔥 На флісі",
+    "cat": "hoodies",
+    "sizes": [
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-5529335-1.webp",
+    "image2": "/assets/img/w-5529335-2.webp",
+    "url": "/products/svitshot-cholovichyi-chervonyi-casual-na-flisi/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
     "slug": "svitshot-cholovichyi-blakytnyi-casual-na-flisi",
     "sku": "2572 блак",
     "name": "Світшот чоловічий блакитний Casual на флісі",
@@ -1707,7 +1712,6 @@ window.PRODUCTS = [
     "sizes": [
       "M",
       "L",
-      "XL",
       "2XL"
     ],
     "image": "/assets/img/w-5529334-1.webp",
@@ -1837,7 +1841,6 @@ window.PRODUCTS = [
     "badge": "🔥 На флісі",
     "cat": "hoodies",
     "sizes": [
-      "M",
       "L",
       "2XL",
       "3XL"
@@ -2250,8 +2253,7 @@ window.PRODUCTS = [
     "sizes": [
       "8XL",
       "9XL",
-      "10XL",
-      "11XL"
+      "10XL"
     ],
     "image": "/assets/img/w-5442866-1.webp",
     "image2": "/assets/img/w-5442866-2.webp",
@@ -3201,25 +3203,6 @@ window.PRODUCTS = [
     "origin": null
   },
   {
-    "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-korychnevi",
-    "sku": "6029 кор",
-    "name": "Жіночі рукавички мітенки „котячі лапки“ коричневі",
-    "short": "Тепло в холод • Мʼякий матеріал",
-    "price": 780,
-    "oldPrice": null,
-    "badge": "🧶 Тепла",
-    "cat": "acc",
-    "sizes": [
-      "Універсальний"
-    ],
-    "image": "/assets/img/w-5661478-1.webp",
-    "image2": "/assets/img/w-5661478-2.webp",
-    "url": "/products/zhinochi-rukavychky-mitenky-kotiachi-lapky-korychnevi/",
-    "brand": null,
-    "brandName": "",
-    "origin": null
-  },
-  {
     "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-svitlo-korychnevi",
     "sku": "6029 скор",
     "name": "Жіночі рукавички мітенки „котячі лапки“ світло-коричневі",
@@ -3248,6 +3231,7 @@ window.PRODUCTS = [
     "badge": "❄️ Зима",
     "cat": "women",
     "sizes": [
+      "31",
       "32",
       "33",
       "36",
@@ -4267,6 +4251,27 @@ window.PRODUCTS = [
     "origin": null
   },
   {
+    "slug": "uteplena-chorna-kurtka-might-demisezon-4182887",
+    "sku": "2328 чор",
+    "name": "Утеплена чорна куртка \"Might\" демісезон",
+    "short": "Утеплена чорна чоловіча куртка \"Might\" демісезон • Зручна посадка",
+    "price": 1650,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "L",
+      "2XL",
+      "3XL"
+    ],
+    "image": "/assets/img/w-4182887-1.webp",
+    "image2": "/assets/img/w-4182887-2.webp",
+    "url": "/products/uteplena-chorna-kurtka-might-demisezon-4182887/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
     "slug": "cholovicha-uteplena-kurtka-spruce-chorna-demisezon-5212446",
     "sku": "2492 чор",
     "name": "Чоловіча утеплена куртка \"Spruce\" чорна демісезон",
@@ -4415,7 +4420,6 @@ window.PRODUCTS = [
     "cat": "pants",
     "sizes": [
       "33",
-      "34",
       "36",
       "38",
       "39",
@@ -4445,8 +4449,7 @@ window.PRODUCTS = [
       "32",
       "33",
       "34",
-      "36",
-      "38"
+      "36"
     ],
     "image": "/assets/img/w-5452723-1.webp",
     "image2": "/assets/img/w-5452723-2.webp",
@@ -4580,7 +4583,9 @@ window.PRODUCTS = [
     "sizes": [
       "9XL",
       "10XL",
-      "11XL"
+      "11XL",
+      "12XL",
+      "13XL"
     ],
     "image": "/assets/img/w-5451229-1.webp",
     "image2": "/assets/img/w-5451229-2.webp",
@@ -4626,7 +4631,6 @@ window.PRODUCTS = [
       "30",
       "31",
       "33",
-      "34",
       "36",
       "38"
     ],
@@ -4930,6 +4934,7 @@ window.PRODUCTS = [
     "sizes": [
       "29",
       "30",
+      "31",
       "33",
       "34",
       "36"
@@ -6361,6 +6366,29 @@ window.PRODUCTS = [
     "image": "/assets/img/w-5503540-1.webp",
     "image2": "/assets/img/w-5503540-2.webp",
     "url": "/products/shapka-play-5503540/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "kurtka-batal-cholovicha-temno-synia-uteplena-5602066",
+    "sku": "2585 син",
+    "name": "Куртка БАТАЛ чоловіча темно-синя , утеплена",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1930,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "64",
+      "66",
+      "68",
+      "70",
+      "72"
+    ],
+    "image": "/assets/img/w-5602066-1.webp",
+    "image2": "/assets/img/w-5602066-2.webp",
+    "url": "/products/kurtka-batal-cholovicha-temno-synia-uteplena-5602066/",
     "brand": null,
     "brandName": "",
     "origin": null
@@ -9959,33 +9987,12 @@ window.PRODUCTS = [
     "cat": "knit",
     "sizes": [
       "S",
-      "M",
+      "L",
       "XL"
     ],
     "image": "/assets/img/w-5554397-1.webp",
     "image2": "/assets/img/w-5554397-2.webp",
     "url": "/products/kardyhan-polo-ralph-synii-kosychka-5554397/",
-    "brand": null,
-    "brandName": "",
-    "origin": null
-  },
-  {
-    "slug": "kardyhan-polo-ralph-bilyi-kosychka-5554396",
-    "sku": "5554396",
-    "name": "Кардиган Polo Ralph білий(косичка)",
-    "short": "Зимова утеплена модель • Якісне пошиття та зручна посадка",
-    "price": 1800,
-    "oldPrice": null,
-    "badge": "🧶 Тепла модель",
-    "cat": "knit",
-    "sizes": [
-      "S",
-      "L",
-      "XL"
-    ],
-    "image": "/assets/img/w-5554396-1.webp",
-    "image2": "/assets/img/w-5554396-2.webp",
-    "url": "/products/kardyhan-polo-ralph-bilyi-kosychka-5554396/",
     "brand": null,
     "brandName": "",
     "origin": null
@@ -10002,7 +10009,6 @@ window.PRODUCTS = [
     "sizes": [
       "S",
       "M",
-      "L",
       "XL"
     ],
     "image": "/assets/img/w-5543979-1.webp",
@@ -10045,32 +10051,12 @@ window.PRODUCTS = [
     "sizes": [
       "S",
       "M",
+      "L",
       "XL"
     ],
     "image": "/assets/img/w-5427686-1.webp",
     "image2": "/assets/img/w-5427686-2.webp",
     "url": "/products/pukhovyk-armani-exchange-chornyi-5427686/",
-    "brand": null,
-    "brandName": "",
-    "origin": null
-  },
-  {
-    "slug": "polo-ralph-lauren-kardyhan-viazka-chornyi-5456176",
-    "sku": "5456176",
-    "name": "Polo Ralph Lauren кардиган вязка чорний",
-    "short": "Зимова утеплена модель • Якісне пошиття та зручна посадка",
-    "price": 1950,
-    "oldPrice": null,
-    "badge": "🧶 Тепла модель",
-    "cat": "knit",
-    "sizes": [
-      "S",
-      "M",
-      "XL"
-    ],
-    "image": "/assets/img/w-5456176-1.webp",
-    "image2": "/assets/img/w-5456176-2.webp",
-    "url": "/products/polo-ralph-lauren-kardyhan-viazka-chornyi-5456176/",
     "brand": null,
     "brandName": "",
     "origin": null
@@ -10108,8 +10094,7 @@ window.PRODUCTS = [
     "sizes": [
       "S",
       "M",
-      "L",
-      "XL"
+      "L"
     ],
     "image": "/assets/img/w-5456187-1.webp",
     "image2": "/assets/img/w-5456187-2.webp",
@@ -10223,27 +10208,6 @@ window.PRODUCTS = [
     "image": "/assets/img/w-5624665-1.webp",
     "image2": "/assets/img/w-5624665-2.webp",
     "url": "/products/pukhovyk-jordan-kh-psg-puffer-jacket-siryi-kolir-5624665/",
-    "brand": null,
-    "brandName": "",
-    "origin": null
-  },
-  {
-    "slug": "moncler-x-valentino-pukhovyk-5650702",
-    "sku": "PF034",
-    "name": "Moncler x Valentino Пуховик",
-    "short": "Зимова утеплена модель • Якісне пошиття та зручна посадка",
-    "price": 3300,
-    "oldPrice": null,
-    "badge": "❄️ Пуховик",
-    "cat": "men-jackets",
-    "sizes": [
-      "S",
-      "M",
-      "L"
-    ],
-    "image": "/assets/img/w-5650702-1.webp",
-    "image2": "/assets/img/w-5650702-2.webp",
-    "url": "/products/moncler-x-valentino-pukhovyk-5650702/",
     "brand": null,
     "brandName": "",
     "origin": null
@@ -10387,6 +10351,7 @@ window.PRODUCTS = [
     "sizes": [
       "S",
       "M",
+      "L",
       "XL"
     ],
     "image": "/assets/img/w-5601322-1.webp",
@@ -10408,6 +10373,7 @@ window.PRODUCTS = [
     "sizes": [
       "S",
       "M",
+      "L",
       "XL"
     ],
     "image": "/assets/img/w-5601308-1.webp",
@@ -10538,27 +10504,6 @@ window.PRODUCTS = [
     "image": "/assets/img/w-5510166-1.webp",
     "image2": null,
     "url": "/products/polo-pukhovyk-chornyi-mat-5510166/",
-    "brand": null,
-    "brandName": "",
-    "origin": null
-  },
-  {
-    "slug": "corteiz-pukhovyk-5510014",
-    "sku": "PF008",
-    "name": "Corteiz Пуховик",
-    "short": "Зимова утеплена модель • Якісне пошиття та зручна посадка",
-    "price": 3000,
-    "oldPrice": null,
-    "badge": "❄️ Пуховик",
-    "cat": "men-jackets",
-    "sizes": [
-      "L",
-      "XL",
-      "2XL"
-    ],
-    "image": "/assets/img/w-5510014-1.webp",
-    "image2": "/assets/img/w-5510014-2.webp",
-    "url": "/products/corteiz-pukhovyk-5510014/",
     "brand": null,
     "brandName": "",
     "origin": null
@@ -10803,7 +10748,6 @@ window.PRODUCTS = [
     "cat": "knit",
     "sizes": [
       "S",
-      "M",
       "L",
       "XL",
       "2XL"
@@ -11113,27 +11057,6 @@ window.PRODUCTS = [
     "origin": null
   },
   {
-    "slug": "pukhovyk-lacoste-quilted-velour-graphite-5637282",
-    "sku": "T323",
-    "name": "Пуховик Lacoste Quilted Velour Graphite",
-    "short": "Зимова утеплена модель • Якісне пошиття та зручна посадка",
-    "price": 3500,
-    "oldPrice": null,
-    "badge": "❄️ Пуховик",
-    "cat": "men-jackets",
-    "sizes": [
-      "S",
-      "M",
-      "L"
-    ],
-    "image": "/assets/img/w-5637282-1.webp",
-    "image2": "/assets/img/w-5637282-2.webp",
-    "url": "/products/pukhovyk-lacoste-quilted-velour-graphite-5637282/",
-    "brand": null,
-    "brandName": "",
-    "origin": null
-  },
-  {
     "slug": "pukhovyk-valentino-garavani-kh-moncler-puffer-malomiria-5541562",
     "sku": "T315",
     "name": "Пуховик Valentino Garavani х Moncler Puffer (Маломірять на 1 розмір)",
@@ -11172,27 +11095,6 @@ window.PRODUCTS = [
     "image": "/assets/img/w-5513003-1.webp",
     "image2": "/assets/img/w-5513003-2.webp",
     "url": "/products/pukhovyk-jordan-psg-puffer-5513003/",
-    "brand": null,
-    "brandName": "",
-    "origin": null
-  },
-  {
-    "slug": "pukhovyk-nike-storm-fit-windrunner-primaloft-gray-5508920",
-    "sku": "T309",
-    "name": "Пуховик Nike Storm-FIT Windrunner Primaloft Gray",
-    "short": "Зимова утеплена модель • Якісне пошиття та зручна посадка",
-    "price": 3000,
-    "oldPrice": null,
-    "badge": "❄️ Пуховик",
-    "cat": "men-jackets",
-    "sizes": [
-      "S",
-      "L",
-      "XL"
-    ],
-    "image": "/assets/img/w-5508920-1.webp",
-    "image2": "/assets/img/w-5508920-2.webp",
-    "url": "/products/pukhovyk-nike-storm-fit-windrunner-primaloft-gray-5508920/",
     "brand": null,
     "brandName": "",
     "origin": null
@@ -11486,7 +11388,6 @@ window.PRODUCTS = [
     "badge": "🔥 На флісі",
     "cat": "knit",
     "sizes": [
-      "M",
       "L",
       "2XL",
       "3XL"
@@ -11534,7 +11435,6 @@ window.PRODUCTS = [
     "sizes": [
       "S",
       "L",
-      "2XL",
       "3XL"
     ],
     "image": "/assets/img/w-5515456-1.webp",
@@ -12207,7 +12107,8 @@ window.PRODUCTS = [
     "sizes": [
       "2XL",
       "3XL",
-      "4XL"
+      "4XL",
+      "6XL"
     ],
     "image": "/assets/img/w-5629002-1.webp",
     "image2": "/assets/img/w-5629002-2.webp",
@@ -12256,27 +12157,6 @@ window.PRODUCTS = [
     "image": "/assets/img/w-171668-1.webp",
     "image2": "/assets/img/w-171668-2.webp",
     "url": "/products/cholovicha-stylna-vitrivka-bez-kapiushona-u-smuzhku-171668/",
-    "brand": null,
-    "brandName": "",
-    "origin": null
-  },
-  {
-    "slug": "zymova-podovzhena-parka-tnf-synia-termo-pidkladka-5628995",
-    "sku": "2592 син",
-    "name": "Зимова подовжена парка TNF синя , термо підкладка",
-    "short": "Зимова утеплена модель • Якісне пошиття та зручна посадка",
-    "price": 2250,
-    "oldPrice": null,
-    "badge": "❄️ Парка",
-    "cat": "men-jackets",
-    "sizes": [
-      "M",
-      "L",
-      "3XL"
-    ],
-    "image": "/assets/img/w-5628995-1.webp",
-    "image2": "/assets/img/w-5628995-2.webp",
-    "url": "/products/zymova-podovzhena-parka-tnf-synia-termo-pidkladka-5628995/",
     "brand": null,
     "brandName": "",
     "origin": null
