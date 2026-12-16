@@ -22,12 +22,61 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
       </a>`;
   }
 
-  // Пошук: назва, артикул, категорія (без урахування регістру)
-  window.matchProduct = function (p, q) {
-    const words = String(q || '').toLowerCase().split(/\s+/).filter(Boolean);
-    const hay = [p.name, p.sku, p.badge, (window.CATEGORIES || {})[p.cat]].join(' ').toLowerCase();
-    return words.every(w => hay.includes(w));
+  // Пошук: назва, артикул, категорія, опис. Розуміє різні форми слова (куртка/куртки/куртку, штани/штанів).
+  function norm(t) { return String(t || '').toLowerCase().replace(/ё/g, 'е').replace(/[’'`ʼ]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim(); }
+  function stem(w) { return w.length >= 5 ? w.replace(/(ами|ями|ові|еві|ах|ях|ів|їв|ом|ем|ою|ею|ий|ій|а|я|и|і|ї|у|ю|е|о)$/u, '') : w; }
+  const matchProduct = window.matchProduct = function (p, q) {
+    const hay = x => x._hay || (x._hay = ' ' + norm([x.name, x.sku, x.badge, (window.CATEGORIES || {})[x.cat], x.short, (x.sizes || []).join(' ')].join(' ')) + ' ');
+    if (matchProduct._q !== q) {
+      // Слова, яких немає в жодному товарі (наприклад, колір), не обнуляють пошук — враховуємо решту
+      let words = norm(q).split(' ').filter(Boolean).map(stem);
+      const all = window.PRODUCTS || [];
+      const known = words.filter(w => all.some(x => hay(x).includes(w)));
+      matchProduct._q = q; matchProduct._w = known.length ? known : words;
+    }
+    const words = matchProduct._w;
+    if (!words.length) return true;
+    return words.every(w => hay(p).includes(w));
   };
+
+  // Підказки під рядком пошуку: показуються одразу під час набору (на всіх сторінках)
+  function initSearch() {
+    const forms = document.querySelectorAll('.u-search');
+    if (!forms.length) return;
+    forms.forEach(form => {
+      const input = form.querySelector('input'); if (!input) return;
+      const box = document.createElement('div'); box.className = 'u-sugg hidden'; box.setAttribute('role', 'listbox');
+      form.appendChild(box);
+      let t;
+      const draw = () => {
+        const q = input.value.trim();
+        if (q.length < 2) { box.classList.add('hidden'); box.innerHTML = ''; return; }
+        const hits = (window.PRODUCTS || []).filter(p => window.matchProduct(p, q));
+        box.innerHTML = hits.length
+          ? hits.slice(0, 6).map(p => `<a href="${esc(p.url)}" class="u-sugg-item" role="option"><img src="${esc(p.image)}" alt="" width="48" height="48" loading="lazy"><span><b>${esc(p.name)}</b><small>${esc(p.sku || '')}</small></span><em>${fmt(p.price)} грн</em></a>`).join('') +
+            `<a href="/?q=${encodeURIComponent(q)}#catalog" class="u-sugg-all" data-all>Усі результати (${hits.length})</a>`
+          : `<p class="u-sugg-none">Нічого не знайдено за запитом «${esc(q)}». Спробуйте інше слово або артикул.</p>`;
+        box.classList.remove('hidden');
+      };
+      input.addEventListener('input', () => { clearTimeout(t); t = setTimeout(draw, 120); });
+      input.addEventListener('focus', draw);
+      input.addEventListener('keydown', e => { if (e.key === 'Escape') { box.classList.add('hidden'); input.blur(); } });
+      document.addEventListener('click', e => { if (!form.contains(e.target)) box.classList.add('hidden'); });
+      box.addEventListener('click', e => { if (e.target.closest('[data-all]') && form.dataset.local) { e.preventDefault(); form.requestSubmit(); } });
+      form.addEventListener('submit', () => box.classList.add('hidden'));
+      // Порожній запит не відправляємо
+      form.addEventListener('submit', e => { if (!input.value.trim()) { e.preventDefault(); e.stopImmediatePropagation(); input.focus(); } }, true);
+    });
+    // Кнопка-лупа в шапці на телефоні відкриває рядок пошуку
+    const btn = document.getElementById('searchBtn'), bar = document.getElementById('searchBar');
+    if (btn && bar) btn.addEventListener('click', () => {
+      const open = bar.classList.toggle('hidden') === false;
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) setTimeout(() => bar.querySelector('input').focus(), 30);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSearch); else initSearch();
+
 
   // Вивести картки в контейнер; повертає кількість показаних товарів
   window.renderProducts = function (container, { exclude = null, limit = 0, cat = '', brand = '', q = '' } = {}) {

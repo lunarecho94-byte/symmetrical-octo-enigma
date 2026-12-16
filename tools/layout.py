@@ -14,18 +14,20 @@ def header():
     <div class="u-header-row">
       <div class="u-header-left">
         <button id="menuBtn" class="u-icon-btn lg:hidden" aria-label="Меню" aria-expanded="false"><i data-lucide="menu" class="w-6 h-6"></i></button>
-        <form class="u-search" action="/" method="get" role="search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="search" name="q" placeholder="пошук товарів" aria-label="Пошук товарів" autocomplete="off"></form>
+        <form class="u-search" action="/" method="get" role="search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="search" name="q" placeholder="пошук товарів" aria-label="Пошук товарів" autocomplete="off" enterkeyhint="search"></form>
       </div>
       <a href="/" class="u-logo" aria-label="URBAN — зимовий одяг">URBAN</a>
       <div class="u-header-icons">
         <a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener" class="u-icon-btn u-hide-sm" aria-label="Telegram-канал URBAN" title="Telegram-канал">{TG_SVG.replace('width="22" height="22"', 'width="20" height="20"')}</a>
         <a href="tel:+380974524435" class="u-icon-btn" aria-label="Зателефонувати: +38 (097) 452-44-35" title="+38 (097) 452-44-35"><i data-lucide="phone" class="w-5 h-5"></i></a>
+        <button type="button" id="searchBtn" class="u-icon-btn lg:hidden" aria-label="Пошук" aria-expanded="false" aria-controls="searchBar"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
         <button type="button" class="js-cart-open u-icon-btn relative" aria-label="Кошик" title="Кошик"><i data-lucide="shopping-cart" class="w-5 h-5"></i><span class="js-cart-count u-cart-count hidden">0</span></button>
       </div>
     </div>
+    <div id="searchBar" class="u-searchbar hidden lg:hidden"><form class="u-search u-search-m" action="/" method="get" role="search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="search" name="q" placeholder="Пошук: назва або артикул" aria-label="Пошук товарів" autocomplete="off" enterkeyhint="search"></form></div>
     <nav class="u-nav hidden lg:flex">{desk}<span class="u-nav-time"><i data-lucide="clock" class="w-3.5 h-3.5"></i>Щодня 09:00–21:00</span></nav>
     <nav id="mobileMenu" class="u-mnav hidden lg:hidden">
-      <form class="u-search u-search-m" action="/" method="get" role="search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="search" name="q" placeholder="пошук товарів" aria-label="Пошук товарів" autocomplete="off"></form>
+      <form class="u-search u-search-m" action="/" method="get" role="search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="search" name="q" placeholder="пошук товарів" aria-label="Пошук товарів" autocomplete="off" enterkeyhint="search"></form>
       {mob}
       <a href="tel:+380974524435" class="u-mnav-phone"><i data-lucide="phone" class="w-4 h-4"></i> +38 (097) 452-44-35 <span>щодня 09:00–21:00</span></a>
       <div class="u-mnav-msg"><a href="https://t.me/+380974524435" target="_blank" rel="noopener">Telegram</a><a href="viber://chat?number=%2B380974524435">Viber</a></div>

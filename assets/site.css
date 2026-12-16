@@ -1387,3 +1387,23 @@ html:not(.dark) body.u-theme #mobileMenu .u-mnav-msg a { color: var(--u-black) !
 html:not(.dark) body.u-theme #mobileMenu .u-search input { color: var(--u-black) !important; background: transparent !important; }
 html body .u-header #menuBtn { color: var(--u-black) !important; }
 html body footer.u-footer .u-f-copy { border: 0 !important; margin: .9rem 0 0 !important; padding: 0 !important; text-align: left !important; max-width: none !important; }
+
+/* Пошук: рядок на телефоні + підказки під час набору (16.12.2026) */
+.u-search { position: relative; }
+.u-searchbar { padding: .5rem 1rem .75rem; background: #fff; border-top: 1px solid var(--u-line); }
+.u-searchbar:not(.hidden) { display: block; }
+.u-searchbar .u-search { margin: 0; }
+.u-searchbar .u-search input { font-size: 16px; }
+.u-sugg { position: absolute; top: calc(100% + 6px); left: 0; width: min(26rem, 92vw); max-height: 70vh; overflow-y: auto; background: #fff; border: 1px solid var(--u-line, #e4e4e4); box-shadow: 0 12px 32px rgba(0,0,0,.12); z-index: 60; text-align: left; }
+.u-search-m .u-sugg { width: 100%; left: -1px; right: -1px; width: calc(100% + 2px); }
+.u-sugg.hidden { display: none; }
+.u-sugg-item { display: grid; grid-template-columns: 48px 1fr auto; gap: .7rem; align-items: center; padding: .55rem .75rem; border-bottom: 1px solid var(--u-line, #e4e4e4); color: var(--u-black, #121212) !important; }
+.u-sugg-item:hover, .u-sugg-item:focus { background: var(--u-grey, #f2f2f2); }
+.u-sugg-item img { width: 48px; height: 48px; object-fit: cover; background: #f2f2f2; }
+.u-sugg-item b { display: block; font-size: .78rem; font-weight: 500; line-height: 1.3; }
+.u-sugg-item small { display: block; font-size: .66rem; color: var(--u-muted, #6f6f6f); margin-top: .15rem; }
+.u-sugg-item em { font-style: normal; font-weight: 700; font-size: .8rem; color: var(--u-red, #C92B29); white-space: nowrap; }
+.u-sugg-all { display: block; padding: .75rem; text-align: center; font-size: .78rem; font-weight: 700; background: var(--u-black, #121212); color: #fff !important; }
+.u-sugg-all:hover { background: var(--u-red, #C92B29); }
+.u-sugg-none { padding: .9rem .75rem; font-size: .78rem; color: var(--u-muted, #6f6f6f); }
+@media (min-width: 1024px) { .u-header-left .u-search { max-width: 18rem; } }
