@@ -12,6 +12,7 @@
    Свіжу версію з GitHub бере через site_sync.sync_with_github (як «Оновити сайт»), а не git pull --ff-only.
    Якщо в панелі є інші невідправлені зміни власника, автооновлення сайт не чіпає і пише про це в журнал панелі.
 Нові товари автоматично НЕ публікуються — це робить власник у панелі. Брендові без підтвердження не публікуються ніколи.
+0. Facebook + Instagram (з 14.12.2026): 5 постів на день з 9:00 до 22:00 (tools/meta_post.py tick).
 0. Telegram (з 13.12.2026): раз на день між 10:00 і 21:00 — 10 постів товарів сайту в канал @urbangrid_ua (tools/tg_post.py daily).
 """
 import glob, json, os, shutil, subprocess, sys, time
@@ -23,7 +24,7 @@ LOCK = os.path.join(ROOT, '.catalog.lock')
 LOG = os.path.join(DATA, 'panel_log.jsonl')
 BASES = os.path.expanduser('~/urban-backups/mydrop-bases')
 INBOXES = [os.path.join(ROOT, 'scratch'), os.path.expanduser('~/Downloads')]
-AUTO_FILES = {'tools/auto_update.py', 'tools/data/tg_posted.json', 'tools/data/stock.json', 'tools/data/mydrop_db.json', 'tools/reports/brands_items.csv',
+AUTO_FILES = {'tools/auto_update.py', 'tools/meta_post.py', '.gitignore', 'CLAUDE.md', 'AGENTS.md', 'GEMINI.md', 'tools/data/tg_posted.json', 'tools/data/meta_posted.json', 'tools/data/stock.json', 'tools/data/mydrop_db.json', 'tools/reports/brands_items.csv',
               'tools/reports/brands_summary.csv', 'tools/data/panel_log.jsonl'}
 
 
@@ -47,6 +48,18 @@ def telegram_daily():
             log(note='; '.join(out)[-400:])
     except Exception as e:
         log(note=f'Telegram: помилка щоденних постів — {e}')
+
+
+def meta_tick():
+    """Facebook + Instagram (з 14.12.2026): 5 постів на день рівномірно з 9:00 до 22:00 (tools/meta_post.py)."""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import meta_post
+        out = meta_post.tick()
+        if out:
+            log(note='; '.join(out)[-400:])
+    except Exception as e:
+        log(note=f'Meta: помилка автопостингу — {e}')
 
 
 def sync_github():
@@ -92,6 +105,7 @@ def retry_pending():
 
 def main():
     telegram_daily()
+    meta_tick()
     retry_pending()
     files = []
     for d in INBOXES:

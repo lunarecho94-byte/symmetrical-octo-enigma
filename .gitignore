@@ -12,3 +12,4 @@ tools/__pycache__/
 .catalog.lock
 .secrets/
 tools/data/tg_posted.json
+tools/data/meta_posted.json
