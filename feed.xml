@@ -1534,5 +1534,73 @@
       <g:age_group>adult</g:age_group>
       <g:size>S/M/L</g:size>
     </item>
+    <item>
+      <g:id>Nf08d</g:id>
+      <g:title>Жилетка Nf08d</g:title>
+      <g:description>Жилетка Nf08d. Синтепон. Утеплювач: —. Сезон: Осінь / зима. Артикул: Nf08d. Розміри: S, L, XL, XXL.</g:description>
+      <g:link>https://urbangrid.com.ua/products/zhyletka-nf08d-9600021117/</g:link>
+      <g:image_link>https://urbangrid.com.ua/assets/img/w-9600021117-1.webp</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1400.00 UAH</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>URBAN</g:brand>
+      <g:mpn>Nf08d</g:mpn>
+      <g:product_type>Чоловічі жилети</g:product_type>
+      <g:google_product_category>1604</g:google_product_category>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:size>S/L/XL/XXL</g:size>
+    </item>
+    <item>
+      <g:id>Nf01</g:id>
+      <g:title>Жилетка Nf01</g:title>
+      <g:description>Жилетка Nf01. Синтепон. Утеплювач: —. Сезон: Осінь / зима. Артикул: Nf01. Розміри: S, M, XL.</g:description>
+      <g:link>https://urbangrid.com.ua/products/zhyletka-nf01-9600019742/</g:link>
+      <g:image_link>https://urbangrid.com.ua/assets/img/w-9600019742-1.webp</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1390.00 UAH</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>URBAN</g:brand>
+      <g:mpn>Nf01</g:mpn>
+      <g:product_type>Чоловічі жилети</g:product_type>
+      <g:google_product_category>1604</g:google_product_category>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:size>S/M/XL</g:size>
+    </item>
+    <item>
+      <g:id>Nf02</g:id>
+      <g:title>Жилетка Nf02</g:title>
+      <g:description>Жилетка Nf02. Синтепон. Утеплювач: —. Сезон: Осінь / зима. Артикул: Nf02. Розміри: S, M, XL.</g:description>
+      <g:link>https://urbangrid.com.ua/products/zhyletka-nf02-9600019745/</g:link>
+      <g:image_link>https://urbangrid.com.ua/assets/img/w-9600019745-1.webp</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1390.00 UAH</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>URBAN</g:brand>
+      <g:mpn>Nf02</g:mpn>
+      <g:product_type>Чоловічі жилети</g:product_type>
+      <g:google_product_category>1604</g:google_product_category>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:size>S/M/XL</g:size>
+    </item>
+    <item>
+      <g:id>Nf11</g:id>
+      <g:title>Утеплена куртка Nf11</g:title>
+      <g:description>Утеплена куртка Nf11. Синтепон. Утеплювач: —. Сезон: Зима. Артикул: Nf11. Розміри: L, XL, XXL.</g:description>
+      <g:link>https://urbangrid.com.ua/products/uteplena-kurtka-nf11-9600022131/</g:link>
+      <g:image_link>https://urbangrid.com.ua/assets/img/w-9600022131-1.webp</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1500.00 UAH</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>URBAN</g:brand>
+      <g:mpn>Nf11</g:mpn>
+      <g:product_type>Чоловічі зимові куртки</g:product_type>
+      <g:google_product_category>1604</g:google_product_category>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:size>L/XL/XXL</g:size>
+    </item>
   </channel>
 </rss>

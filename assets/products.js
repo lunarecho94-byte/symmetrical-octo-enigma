@@ -1977,5 +1977,90 @@ window.PRODUCTS = [
     "brand": null,
     "brandName": "",
     "origin": null
+  },
+  {
+    "slug": "zhyletka-nf08d-9600021117",
+    "sku": "Nf08d",
+    "name": "Жилетка Nf08d",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1400,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "S",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-9600021117-1.webp",
+    "image2": null,
+    "url": "/products/zhyletka-nf08d-9600021117/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "zhyletka-nf01-9600019742",
+    "sku": "Nf01",
+    "name": "Жилетка Nf01",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1390,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "S",
+      "M",
+      "XL"
+    ],
+    "image": "/assets/img/w-9600019742-1.webp",
+    "image2": null,
+    "url": "/products/zhyletka-nf01-9600019742/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "zhyletka-nf02-9600019745",
+    "sku": "Nf02",
+    "name": "Жилетка Nf02",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1390,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "vests",
+    "sizes": [
+      "S",
+      "M",
+      "XL"
+    ],
+    "image": "/assets/img/w-9600019745-1.webp",
+    "image2": null,
+    "url": "/products/zhyletka-nf02-9600019745/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "uteplena-kurtka-nf11-9600022131",
+    "sku": "Nf11",
+    "name": "Утеплена куртка Nf11",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1500,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-9600022131-1.webp",
+    "image2": null,
+    "url": "/products/uteplena-kurtka-nf11-9600022131/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   }
 ];

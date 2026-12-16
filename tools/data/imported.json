@@ -2849,6 +2849,131 @@
    "supplier": "EasyDrop",
    "source": "easydrop",
    "imported": "2026-12-16"
+  },
+  {
+   "id": 9600021117,
+   "sku": "Nf08d",
+   "slug": "zhyletka-nf08d-9600021117",
+   "cat": "vests",
+   "name": "Жилетка Nf08d",
+   "price": 1400,
+   "badge": "❄️ Зима",
+   "sizes": [
+    "S",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "material": "Синтепон",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "—",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9600019742,
+   "sku": "Nf01",
+   "slug": "zhyletka-nf01-9600019742",
+   "cat": "vests",
+   "name": "Жилетка Nf01",
+   "price": 1390,
+   "badge": "❄️ Зима",
+   "sizes": [
+    "S",
+    "M",
+    "XL"
+   ],
+   "material": "Синтепон",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "—",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9600019745,
+   "sku": "Nf02",
+   "slug": "zhyletka-nf02-9600019745",
+   "cat": "vests",
+   "name": "Жилетка Nf02",
+   "price": 1390,
+   "badge": "❄️ Зима",
+   "sizes": [
+    "S",
+    "M",
+    "XL"
+   ],
+   "material": "Синтепон",
+   "fill": "—",
+   "season": "Осінь / зима",
+   "lining": "—",
+   "made": "—",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
+  },
+  {
+   "id": 9600022131,
+   "sku": "Nf11",
+   "slug": "uteplena-kurtka-nf11-9600022131",
+   "cat": "men-jackets",
+   "name": "Утеплена куртка Nf11",
+   "price": 1500,
+   "badge": "❄️ Зима",
+   "sizes": [
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "material": "Синтепон",
+   "fill": "—",
+   "season": "Зима",
+   "lining": "—",
+   "made": "—",
+   "feats": [
+    "Якісне пошиття",
+    "Зручна посадка",
+    "Тепло в холодну пору",
+    "Легко поєднується з іншим одягом"
+   ],
+   "fit": "Стандартна розмірна сітка",
+   "brand": null,
+   "origin": null,
+   "supplier": "EasyDrop",
+   "source": "easydrop",
+   "imported": "2026-12-16"
   }
  ]
 }
