@@ -22,6 +22,28 @@
   }
   const kyivTime = () => new Date().toLocaleString('uk-UA', { timeZone: 'Europe/Kyiv' });
 
+  /* Текст замовлення для Telegram — у форматі як у VEXARO */
+  const orderText = (o) => {
+    const d = String(o.phone || '').replace(/\D/g, ''); const n = d.startsWith('380') ? d : ('38' + d).replace(/^3838/, '38');
+    const op = ({ '67': 'Київстар', '68': 'Київстар', '96': 'Київстар', '97': 'Київстар', '98': 'Київстар', '77': 'Київстар', '50': 'Vodafone', '66': 'Vodafone', '95': 'Vodafone', '99': 'Vodafone', '75': 'Vodafone', '63': 'lifecell', '73': 'lifecell', '93': 'lifecell' })[n.slice(3, 5)];
+    const shown = n.length === 12 ? `+380 (${n.slice(3, 5)}) ${n.slice(5, 8)}-${n.slice(8, 10)}-${n.slice(10)}` : '+' + n;
+    const money = (v) => Number(v).toLocaleString('uk-UA') + ' ₴';
+    const items = o.items.map(i => `• ${i.url ? `<a href="${i.url}">${esc(i.name)}</a>` : `<b>${esc(i.name)}</b>`}\n  Розмір: <b>${esc(i.size || '—')}</b> | Арт: <code>${esc(i.sku)}</code> | К-сть: ${i.qty} шт. | <b>${money(i.price * i.qty)}</b>`).join('\n\n');
+    return `🔥 <b>НОВЕ ЗАМОВЛЕННЯ #${o.id}</b>\n\n` +
+      `👤 <b>Клієнт:</b> ${esc(o.name)}\n` +
+      `📞 <b>Телефон:</b> <a href="tel:+${n}">${shown}</a>${op ? ` (${op})` : ''}\n` +
+      `💬 <b>Швидкий зв'язок:</b> <a href="https://t.me/+${n}">Telegram</a> • <a href="viber://chat?number=%2B${n}">Viber</a>\n` +
+      (o.noCall ? `🔕 <b>Дзвінок:</b> <b>НЕ ТЕЛЕФОНУВАТИ</b> (відправляти без підтвердження)\n` : `🔔 <b>Дзвінок:</b> Потрібен дзвінок для підтвердження\n`) +
+      `📍 <b>Місто:</b> ${esc(o.city)}\n` +
+      `📦 <b>Нова Пошта:</b> ${esc(o.wh)}\n` +
+      (o.comment ? `💬 <b>Коментар:</b> <i>${esc(o.comment)}</i>\n` : '') +
+      `\n🛒 <b>Товари (${o.items.length}):</b>\n${items}\n\n` +
+      `💰 <b>РАЗОМ ДО СПЛАТИ:</b> <b>${money(o.sum)}</b>\n` +
+      `💳 <b>Спосіб оплати:</b> Накладений платіж (при отриманні)\n` +
+      `🕒 <b>Час:</b> ${new Date().toLocaleString('uk-UA', { timeZone: 'Europe/Kyiv' })}`;
+  };
+  const orderId = () => 'UG-' + Date.now().toString().slice(-6);
+
   /* ---------- Галерея ---------- */
   const track = $('#galleryTrack'), dots = $('#galleryDots');
   if (track) {
@@ -178,9 +200,8 @@
     const comment = $('#fComment').value.trim();
     const utm = window.getStoredUTM ? window.getStoredUTM() : '';
     const line = `• ${PRODUCT.name}, розмір ${size} (арт. ${PRODUCT.sku}) × 1 = ${PRODUCT.price} грн`;
-    const text = ['⚡ <b>Нове замовлення (купити в 1 клік)</b>', '', esc(line), '', `💰 <b>Разом:</b> ${PRODUCT.price} грн`, '', `👤 <b>Імʼя:</b> ${esc(name)}`,
-      `📞 <b>Телефон:</b> +${digits}`, `🚚 <b>НП:</b> ${esc(city)}, ${esc(wh)}`, comment ? `💬 <b>Коментар:</b> ${esc(comment)}` : '', '☎️ Потрібен дзвінок-підтвердження',
-      '', `🕒 ${kyivTime()}`, utm ? `\n📊 <b>UTM:</b>\n${esc(utm)}` : ''].filter(Boolean).join('\n');
+    const text = orderText({ id: orderId(), name, phone: digits, city, wh, comment, noCall: false, sum: PRODUCT.price,
+      items: [{ name: PRODUCT.name, size, sku: PRODUCT.sku, qty: 1, price: PRODUCT.price, url: location.origin + location.pathname }] });
     try {
       await sendLead(text, { type: 'Замовлення (1 клік)', name, phone: '+' + digits, city, warehouse: wh, message: line + (comment ? '\nКоментар: ' + comment : ''),
         product: `${PRODUCT.name} (розмір ${size}) × 1`, price: PRODUCT.price, utm });
