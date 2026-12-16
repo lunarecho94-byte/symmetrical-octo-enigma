@@ -7,25 +7,32 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
 
   function productCard(p) {
     const discount = p.oldPrice && p.oldPrice > p.price ? Math.round((1 - p.price / p.oldPrice) * 100) : 0;
+    const tags = [p.isNew ? '<span class="u-tag u-tag-new">Новинка</span>' : '', p.badge ? `<span class="u-tag u-tag-cat">${esc(String(p.badge).replace(/^[^\p{L}\p{N}]+/u, ''))}</span>` : '', discount ? `<span class="u-tag u-tag-sale">-${discount}%</span>` : ''].join('');
     return `
       <a href="${esc(p.url)}" class="u-card group">
         <span class="u-card-img">
           <img src="${esc(p.image)}" alt="${esc(p.name)}" width="600" height="600" loading="lazy" class="u-card-img1">
           ${p.image2 ? `<img src="${esc(p.image2)}" alt="" width="600" height="600" loading="lazy" class="u-card-img2" aria-hidden="true">` : ''}
-          ${p.badge ? `<span class="u-card-badge">${esc(p.badge)}</span>` : ''}
-          ${discount ? `<span class="u-card-sale">-${discount}%</span>` : ''}
+          ${tags ? `<span class="u-tags">${tags}</span>` : ''}
         </span>
         ${p.brand ? `<span class="u-card-brand">${esc(p.brandName)}${p.origin === 'original' ? ' · оригінал' : ''}</span>` : ''}
         <span class="u-card-name">${esc(p.name)}</span>
-        <span class="u-card-price">${fmt(p.price)} ₴${discount ? ` <s>${fmt(p.oldPrice)} ₴</s>` : ''}</span>
+        <span class="u-card-price">${fmt(p.price)} грн${discount ? ` <s>${fmt(p.oldPrice)} грн</s>` : ''}</span>
         ${(p.sizes && p.sizes.length) ? `<span class="u-card-sizes">${p.sizes.map(esc).join(' · ')}</span>` : ''}
       </a>`;
   }
 
+  // Пошук: назва, артикул, категорія (без урахування регістру)
+  window.matchProduct = function (p, q) {
+    const words = String(q || '').toLowerCase().split(/\s+/).filter(Boolean);
+    const hay = [p.name, p.sku, p.badge, (window.CATEGORIES || {})[p.cat]].join(' ').toLowerCase();
+    return words.every(w => hay.includes(w));
+  };
+
   // Вивести картки в контейнер; повертає кількість показаних товарів
-  window.renderProducts = function (container, { exclude = null, limit = 0, cat = '', brand = '' } = {}) {
+  window.renderProducts = function (container, { exclude = null, limit = 0, cat = '', brand = '', q = '' } = {}) {
     if (!container) return 0;
-    let list = (window.PRODUCTS || []).filter(p => p.slug !== exclude && (!cat || p.cat === cat) && (!brand || (brand === 'none' ? !p.brand : p.brand === brand)));
+    let list = (window.PRODUCTS || []).filter(p => p.slug !== exclude && (!cat || p.cat === cat) && (!brand || (brand === 'none' ? !p.brand : p.brand === brand)) && (!q || window.matchProduct(p, q)));
     if (exclude && !cat) {
       // «Дивіться також»: спершу товари з тієї ж категорії
       const cur = (window.PRODUCTS || []).find(p => p.slug === exclude);

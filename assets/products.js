@@ -47,7 +47,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kurtka-203ku-9900190069/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kurtka-204ku-9900190070",
@@ -68,7 +69,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kurtka-204ku-9900190070/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "svitshot-na-flisi-s2015-9800131796",
@@ -90,7 +92,8 @@ window.PRODUCTS = [
     "url": "/products/svitshot-na-flisi-s2015-9800131796/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "svitshot-na-flisi-s2002-9800131712",
@@ -111,7 +114,8 @@ window.PRODUCTS = [
     "url": "/products/svitshot-na-flisi-s2002-9800131712/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "kofta-na-flisi-s2003-9800131716",
@@ -132,7 +136,8 @@ window.PRODUCTS = [
     "url": "/products/kofta-na-flisi-s2003-9800131716/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "kofta-na-flisi-s2004-9800131720",
@@ -153,7 +158,8 @@ window.PRODUCTS = [
     "url": "/products/kofta-na-flisi-s2004-9800131720/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "kofta-na-flisi-s2011-9800131748",
@@ -174,7 +180,8 @@ window.PRODUCTS = [
     "url": "/products/kofta-na-flisi-s2011-9800131748/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "svitshot-na-flisi-s2013-9800131793",
@@ -195,7 +202,8 @@ window.PRODUCTS = [
     "url": "/products/svitshot-na-flisi-s2013-9800131793/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "svitshot-na-flisi-s2014-9800131795",
@@ -216,7 +224,8 @@ window.PRODUCTS = [
     "url": "/products/svitshot-na-flisi-s2014-9800131795/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymova-kurtka-0093-9700186263",
@@ -238,7 +247,8 @@ window.PRODUCTS = [
     "url": "/products/zymova-kurtka-0093-9700186263/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplene-khudi-9692-9700245494",
@@ -260,7 +270,8 @@ window.PRODUCTS = [
     "url": "/products/uteplene-khudi-9692-9700245494/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zhyletka-nf08d-9600021117",
@@ -282,7 +293,8 @@ window.PRODUCTS = [
     "url": "/products/zhyletka-nf08d-9600021117/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zhyletka-nf01-9600019742",
@@ -303,7 +315,8 @@ window.PRODUCTS = [
     "url": "/products/zhyletka-nf01-9600019742/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zhyletka-nf02-9600019745",
@@ -324,7 +337,8 @@ window.PRODUCTS = [
     "url": "/products/zhyletka-nf02-9600019745/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kurtka-nf11-9600022131",
@@ -345,7 +359,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kurtka-nf11-9600022131/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-7202-9500023465",
@@ -367,7 +382,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-7202-9500023465/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-7203-9500023466",
@@ -389,7 +405,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-7203-9500023466/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-7215-9500024887",
@@ -411,7 +428,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-7215-9500024887/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-7307-9500077015",
@@ -433,7 +451,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-7307-9500077015/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-7308-9500077016",
@@ -455,7 +474,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-7308-9500077016/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-7205-9500023468",
@@ -476,7 +496,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-7205-9500023468/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-7208-9500023613",
@@ -497,7 +518,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-7208-9500023613/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-7217-9500024889",
@@ -518,7 +540,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-7217-9500024889/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-7309-9500077017",
@@ -539,7 +562,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-7309-9500077017/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zhyletka-7248-9500039215",
@@ -562,7 +586,8 @@ window.PRODUCTS = [
     "url": "/products/zhyletka-7248-9500039215/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zhyletka-7362-9500213920",
@@ -584,7 +609,8 @@ window.PRODUCTS = [
     "url": "/products/zhyletka-7362-9500213920/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zhyletka-7363-9500213921",
@@ -606,7 +632,8 @@ window.PRODUCTS = [
     "url": "/products/zhyletka-7363-9500213921/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zhyletka-7246-9500039212",
@@ -627,7 +654,8 @@ window.PRODUCTS = [
     "url": "/products/zhyletka-7246-9500039212/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zhyletka-7247-9500039213",
@@ -648,7 +676,8 @@ window.PRODUCTS = [
     "url": "/products/zhyletka-7247-9500039213/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplene-khudi-7292-9500069526",
@@ -670,7 +699,8 @@ window.PRODUCTS = [
     "url": "/products/uteplene-khudi-7292-9500069526/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "svetr-7298-9500069773",
@@ -692,7 +722,8 @@ window.PRODUCTS = [
     "url": "/products/svetr-7298-9500069773/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "svetr-7299-9500069774",
@@ -714,7 +745,8 @@ window.PRODUCTS = [
     "url": "/products/svetr-7299-9500069774/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "svetr-7300-9500069776",
@@ -736,7 +768,8 @@ window.PRODUCTS = [
     "url": "/products/svetr-7300-9500069776/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "svetr-7301-9500069786",
@@ -758,7 +791,8 @@ window.PRODUCTS = [
     "url": "/products/svetr-7301-9500069786/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kurtka-7295-9500069614",
@@ -780,7 +814,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kurtka-7295-9500069614/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kurtka-7296-9500069619",
@@ -802,7 +837,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kurtka-7296-9500069619/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kurtka-7294-9500069610",
@@ -823,7 +859,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kurtka-7294-9500069610/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kurtka-7302-9500071944",
@@ -844,7 +881,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kurtka-7302-9500071944/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zhyletka-028-9400213070",
@@ -866,7 +904,8 @@ window.PRODUCTS = [
     "url": "/products/zhyletka-028-9400213070/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zhyletka-027-9400213069",
@@ -887,7 +926,8 @@ window.PRODUCTS = [
     "url": "/products/zhyletka-027-9400213069/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zhyletka-030-9400213073",
@@ -908,7 +948,8 @@ window.PRODUCTS = [
     "url": "/products/zhyletka-030-9400213073/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zhyletka-s02-9300062621",
@@ -931,7 +972,8 @@ window.PRODUCTS = [
     "url": "/products/zhyletka-s02-9300062621/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplene-khudi-l09-9300062662",
@@ -953,7 +995,8 @@ window.PRODUCTS = [
     "url": "/products/uteplene-khudi-l09-9300062662/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "flisova-kofta-f012-9300062823",
@@ -975,7 +1018,8 @@ window.PRODUCTS = [
     "url": "/products/flisova-kofta-f012-9300062823/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "flisova-kofta-f011-9300062822",
@@ -996,7 +1040,8 @@ window.PRODUCTS = [
     "url": "/products/flisova-kofta-f011-9300062822/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zhyletka-l019-9300063675",
@@ -1017,7 +1062,8 @@ window.PRODUCTS = [
     "url": "/products/zhyletka-l019-9300063675/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zhyletka-l020-9300063676",
@@ -1038,7 +1084,8 @@ window.PRODUCTS = [
     "url": "/products/zhyletka-l020-9300063676/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kurtka-f024-9300070329",
@@ -1059,7 +1106,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kurtka-f024-9300070329/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "flisova-kofta-z-kapiushonom-tnf029-9300070545",
@@ -1080,7 +1128,8 @@ window.PRODUCTS = [
     "url": "/products/flisova-kofta-z-kapiushonom-tnf029-9300070545/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kurtka-1866-9200194863",
@@ -1102,7 +1151,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kurtka-1866-9200194863/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kurtka-1861-9200194647",
@@ -1123,7 +1173,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kurtka-1861-9200194647/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kurtka-1862-9200194653",
@@ -1144,7 +1195,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kurtka-1862-9200194653/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kurtka-1869-9200194901",
@@ -1165,7 +1217,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kurtka-1869-9200194901/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-2666-9100084105",
@@ -1187,7 +1240,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-2666-9100084105/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-3557-9100084109",
@@ -1209,7 +1263,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-3557-9100084109/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-3884-9100084112",
@@ -1231,7 +1286,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-3884-9100084112/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "vitrovka-7078-9100084018",
@@ -1252,7 +1308,8 @@ window.PRODUCTS = [
     "url": "/products/vitrovka-7078-9100084018/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "vitrovka-2882-9100084022",
@@ -1273,7 +1330,8 @@ window.PRODUCTS = [
     "url": "/products/vitrovka-2882-9100084022/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-2137-9100084103",
@@ -1294,7 +1352,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-2137-9100084103/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-1205-9100084108",
@@ -1315,7 +1374,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-1205-9100084108/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "kurtka-ievrozyma-wj79-9000125057",
@@ -1337,7 +1397,8 @@ window.PRODUCTS = [
     "url": "/products/kurtka-ievrozyma-wj79-9000125057/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "kurtka-ievrozyma-wj78-9000125056",
@@ -1358,7 +1419,8 @@ window.PRODUCTS = [
     "url": "/products/kurtka-ievrozyma-wj78-9000125056/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "kurtka-ievrozyma-wj67-9000125076",
@@ -1379,7 +1441,8 @@ window.PRODUCTS = [
     "url": "/products/kurtka-ievrozyma-wj67-9000125076/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "kurtka-ievrozyma-wj68-9000125077",
@@ -1400,7 +1463,8 @@ window.PRODUCTS = [
     "url": "/products/kurtka-ievrozyma-wj68-9000125077/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymova-kurtka-wj150-9000198868",
@@ -1423,7 +1487,8 @@ window.PRODUCTS = [
     "url": "/products/zymova-kurtka-wj150-9000198868/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymova-kurtka-wj151-9000198869",
@@ -1446,7 +1511,8 @@ window.PRODUCTS = [
     "url": "/products/zymova-kurtka-wj151-9000198869/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymova-kurtka-wj152-9000198870",
@@ -1469,7 +1535,8 @@ window.PRODUCTS = [
     "url": "/products/zymova-kurtka-wj152-9000198870/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymova-kurtka-wj74-9000125241",
@@ -1491,7 +1558,8 @@ window.PRODUCTS = [
     "url": "/products/zymova-kurtka-wj74-9000125241/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymova-kurtka-wj143-9000196926",
@@ -1512,7 +1580,8 @@ window.PRODUCTS = [
     "url": "/products/zymova-kurtka-wj143-9000196926/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymova-zhyletka-j10-9000125362",
@@ -1534,7 +1603,8 @@ window.PRODUCTS = [
     "url": "/products/zymova-zhyletka-j10-9000125362/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymova-zhyletka-j33-9000125357",
@@ -1555,7 +1625,8 @@ window.PRODUCTS = [
     "url": "/products/zymova-zhyletka-j33-9000125357/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymova-zhyletka-j09-9000125360",
@@ -1576,7 +1647,8 @@ window.PRODUCTS = [
     "url": "/products/zymova-zhyletka-j09-9000125360/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymova-zhyletka-j13-9000125396",
@@ -1597,7 +1669,8 @@ window.PRODUCTS = [
     "url": "/products/zymova-zhyletka-j13-9000125396/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-ss76-9000137255",
@@ -1620,7 +1693,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-ss76-9000137255/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-ss69-9000125814",
@@ -1642,7 +1716,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-ss69-9000125814/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-ss77-9000137257",
@@ -1664,7 +1739,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-ss77-9000137257/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-ss81-9000137264",
@@ -1686,7 +1762,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-ss81-9000137264/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-ss68-9000125812",
@@ -1707,7 +1784,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-ss68-9000125812/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-ss74-9000137249",
@@ -1728,7 +1806,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-ss74-9000137249/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-ss75-9000137254",
@@ -1749,7 +1828,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-ss75-9000137254/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovyi-sportyvnyi-kostium-ss70-9000138054",
@@ -1770,7 +1850,8 @@ window.PRODUCTS = [
     "url": "/products/zymovyi-sportyvnyi-kostium-ss70-9000138054/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-f105-9000125864",
@@ -1793,7 +1874,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-f105-9000125864/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-f106-9000125865",
@@ -1816,7 +1898,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-f106-9000125865/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-f99-9000125925",
@@ -1839,7 +1922,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-f99-9000125925/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-f107-9000125866",
@@ -1861,7 +1945,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-f107-9000125866/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-f108-9000125867",
@@ -1883,7 +1968,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-f108-9000125867/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-f75-9000125874",
@@ -1905,7 +1991,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-f75-9000125874/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-f97-9000125923",
@@ -1927,7 +2014,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-f97-9000125923/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-f81-9000125887",
@@ -1948,7 +2036,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-f81-9000125887/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-f83-9000125889",
@@ -1969,7 +2058,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-f83-9000125889/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-f87-9000125896",
@@ -1990,7 +2080,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-f87-9000125896/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-f98-9000125924",
@@ -2011,7 +2102,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-f98-9000125924/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-f100-9000125927",
@@ -2032,7 +2124,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-f100-9000125927/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-f34-9000125956",
@@ -2053,7 +2146,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-f34-9000125956/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-f36-9000126043",
@@ -2074,7 +2168,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-f36-9000126043/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "uteplena-kofta-f37-9000126044",
@@ -2095,7 +2190,8 @@ window.PRODUCTS = [
     "url": "/products/uteplena-kofta-f37-9000126044/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovi-sportyvni-shtany-sp28-9000126179",
@@ -2118,7 +2214,8 @@ window.PRODUCTS = [
     "url": "/products/zymovi-sportyvni-shtany-sp28-9000126179/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovi-sportyvni-shtany-sp26-9000126194",
@@ -2141,7 +2238,8 @@ window.PRODUCTS = [
     "url": "/products/zymovi-sportyvni-shtany-sp26-9000126194/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovi-sportyvni-shtany-sp44-9000126198",
@@ -2164,7 +2262,8 @@ window.PRODUCTS = [
     "url": "/products/zymovi-sportyvni-shtany-sp44-9000126198/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovi-sportyvni-shtany-sp45-9000126209",
@@ -2187,7 +2286,8 @@ window.PRODUCTS = [
     "url": "/products/zymovi-sportyvni-shtany-sp45-9000126209/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovi-sportyvni-shtany-sp06-9000126131",
@@ -2209,7 +2309,8 @@ window.PRODUCTS = [
     "url": "/products/zymovi-sportyvni-shtany-sp06-9000126131/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovi-sportyvni-shtany-sp48-9000126196",
@@ -2231,7 +2332,8 @@ window.PRODUCTS = [
     "url": "/products/zymovi-sportyvni-shtany-sp48-9000126196/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovi-sportyvni-shtany-sp46-9000126211",
@@ -2253,7 +2355,8 @@ window.PRODUCTS = [
     "url": "/products/zymovi-sportyvni-shtany-sp46-9000126211/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovi-sportyvni-shtany-sp07-9000126132",
@@ -2274,7 +2377,8 @@ window.PRODUCTS = [
     "url": "/products/zymovi-sportyvni-shtany-sp07-9000126132/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   },
   {
     "slug": "zymovi-sportyvni-shtany-sp27-9000126195",
@@ -2295,6 +2399,7 @@ window.PRODUCTS = [
     "url": "/products/zymovi-sportyvni-shtany-sp27-9000126195/",
     "brand": null,
     "brandName": "",
-    "origin": null
+    "origin": null,
+    "isNew": true
   }
 ];

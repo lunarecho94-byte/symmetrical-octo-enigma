@@ -238,12 +238,21 @@ def page(p):
     assert 'Перевірена покупка' in s  # шаблон відгуків лишається, але REVIEWS порожній
     return s
 
+def is_new(p):
+    """Позначка «Новинка»: товар додано на сайт за останні 7 днів (поле added / imported)."""
+    d = (p.get('added') or p.get('imported') or '')[:10]
+    try:
+        return (datetime.date.today() - datetime.date.fromisoformat(d)).days <= 7
+    except ValueError:
+        return False
+
 def products_js():
     items = []
     for p in SHOWN:
         items.append({'slug': p['slug'], 'sku': p['sku'], 'name': p['name'], 'short': short(p), 'price': p['price'], 'oldPrice': None,
                       'badge': p['badge'], 'cat': p['cat'], 'sizes': p['sizes'], 'image': img(p), 'image2': img(p, 2) if NIMG.get(p['id'], 1) > 1 else None, 'url': f'/products/{p["slug"]}/',
-                      'brand': p.get('brand'), 'brandName': BR.name(p.get('brand')), 'origin': p.get('origin')})
+                      'brand': p.get('brand'), 'brandName': BR.name(p.get('brand')), 'origin': p.get('origin'),
+                      'isNew': is_new(p)})
     head = '''/* ==========================================================
    КАТАЛОГ ТОВАРІВ URBAN (зимовий одяг)
    Один блок = один товар. З цього списку автоматично будуються
@@ -356,7 +365,7 @@ def brand_pages():
       <p>{e(BRAND_ABOUT.get(slug, ''))} У URBAN брендові речі продаються лише з підтвердженим походженням: ми не видаємо копії за оригінал.</p>
       <span class="u-bhero-note">{e(note)}</span>
     </div></section>'''
-        s = s[:s.index('<section class="u-hero">')] + hero + s[s.index('<!-- КАТЕГОРІЇ-КРУЖЕЧКИ -->'):]
+        s = s[:s.index('<!-- БАНЕР КОЛЕКЦІЇ')] + hero + '\n\n    ' + s[s.index('<!-- КАТАЛОГ -->'):]
         s = s.replace('<h2 class="u-section-title">Бренди</h2>', '<h2 class="u-section-title">Інші бренди</h2>', 1)
         soon = f'''<section id="brandSoon" class="u-bsoon hidden"><h2>Поки товари {e(name)} на перевірці — подивіться наш одяг</h2><div id="brandSoonGrid" class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-6"></div></section>'''
         s = s.replace('<!-- КАТАЛОГ -->', soon + '\n\n    <!-- КАТАЛОГ -->', 1)
@@ -367,7 +376,20 @@ def brand_pages():
         d = os.path.join(ROOT, 'brands', slug); os.makedirs(d, exist_ok=True)
         open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(s)
 
+def sync_nav():
+    """Меню шапки й футера = категорії, у яких зараз є товари (оновлюється при кожній збірці),
+    плюс та сама шапка/футер на головній (index.html)."""
+    import layout
+    used = [k for k in CATS if any(p['cat'] == k for p in SHOWN)]
+    if used:
+        layout.NAV[:] = [(f'/?cat={k}#catalog', CATS[k][1]) for k in used] + [('/#catalog', 'Усі товари')]
+    f = os.path.join(ROOT, 'index.html'); s = open(f, encoding='utf-8').read()
+    s = re.sub(r'<header class="u-header.*?</header>', lambda m: layout.header(), s, count=1, flags=re.S)
+    s = re.sub(r'<footer class="u-footer">.*?</footer>', lambda m: layout.footer(), s, count=1, flags=re.S)
+    open(f, 'w', encoding='utf-8').write(s)
+
 if __name__ == '__main__':
+    sync_nav()
     missing = [p['id'] for p in P if p['id'] not in NIMG]
     if missing:
         print('НЕМАЄ ФОТО:', missing); sys.exit(1)

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Сторінка товару URBAN у стилі fashion-магазину: галерея зліва, покупка справа, акордеони."""
 import html, json, re
-from layout import header, FONT
+from layout import header, footer, FONT
 import brands as BR
 
 e = lambda s: html.escape(str(s), quote=True)
@@ -160,14 +160,7 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
     </section>
   </main>
 
-  <footer class="u-footer">
-    <div class="u-footer-in">
-      <div><a href="/" class="u-logo">URBAN</a><p>Теплий одяг для міста та зими.</p></div>
-      <div><p class="u-f-h">Контакти</p><a href="tel:+380974524435">+38 (097) 452-44-35</a><p>Щодня 09:00–21:00</p><p><a href="https://t.me/+380974524435" target="_blank" rel="noopener">Telegram</a> · <a href="viber://chat?number=%2B380974524435">Viber</a></p><a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener" class="u-f-tg"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Telegram-канал @urbangrid_ua</a></div>
-      <div><p class="u-f-h">Покупцям</p><a href="/#catalog">Каталог</a><a href="#privacyModal" class="js-open-modal">Політика конфіденційності</a><a href="#returnModal" class="js-open-modal">Обмін і повернення 14 днів</a></div>
-    </div>
-    <p class="u-f-copy">© 2026 URBAN. Колір на фото може трохи відрізнятися від реального.</p>
-  </footer>
+  {footer()}
 
   <div id="stickyBar" class="u-sticky md:hidden translate-y-full">
     <div><span class="js-size-label-sticky">Розмір не обрано</span><b>{fmt(p['price'])} грн</b></div>
