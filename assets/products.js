@@ -4631,6 +4631,7 @@ window.PRODUCTS = [
       "30",
       "31",
       "33",
+      "34",
       "36",
       "38"
     ],
@@ -4774,7 +4775,6 @@ window.PRODUCTS = [
       "31",
       "32",
       "33",
-      "34",
       "36",
       "38"
     ],
@@ -4934,7 +4934,6 @@ window.PRODUCTS = [
     "sizes": [
       "29",
       "30",
-      "31",
       "33",
       "34",
       "36"
@@ -11400,27 +11399,6 @@ window.PRODUCTS = [
     "image": "/assets/img/w-5515458-1.webp",
     "image2": "/assets/img/w-5515458-2.webp",
     "url": "/products/cholovichi-shtany-flisovi-nike-mokko-5515458/",
-    "brand": null,
-    "brandName": "",
-    "origin": null
-  },
-  {
-    "slug": "cholovichi-shtany-flisovi-nike-siri-5515456",
-    "sku": "2571 сір",
-    "name": "Чоловічі штани флісові Nike сірі",
-    "short": "Зимова утеплена модель • Якісне пошиття та зручна посадка",
-    "price": 980,
-    "oldPrice": null,
-    "badge": "🔥 На флісі",
-    "cat": "pants",
-    "sizes": [
-      "S",
-      "L",
-      "3XL"
-    ],
-    "image": "/assets/img/w-5515456-1.webp",
-    "image2": "/assets/img/w-5515456-2.webp",
-    "url": "/products/cholovichi-shtany-flisovi-nike-siri-5515456/",
     "brand": null,
     "brandName": "",
     "origin": null
