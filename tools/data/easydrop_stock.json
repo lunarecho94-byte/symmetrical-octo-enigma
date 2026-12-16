@@ -506,6 +506,43 @@
     "XXL"
    ],
    "drop": 539
+  },
+  "9200194863": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "drop": 1500
+  },
+  "9200194647": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "drop": 1700
+  },
+  "9200194653": {
+   "in_stock": true,
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "drop": 1700
+  },
+  "9200194901": {
+   "in_stock": true,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "drop": 1800
   }
  }
 }

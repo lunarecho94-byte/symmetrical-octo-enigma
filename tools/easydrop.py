@@ -4,7 +4,7 @@
   python3 tools/easydrop.py dry        — нічого не змінює: показує, які товари будуть додані
   python3 tools/easydrop.py replace    — повна заміна каталогу: резервна копія → старі товари прибрати →
                                          зимовий одяг EasyDrop додати → локальна перевірка → деплой на сайт
-  python3 tools/easydrop.py add        — додати до наявних товари другого фіду (одяг «Одяг»), нічого не видаляючи
+  python3 tools/easydrop.py add        — додати до наявних товари другого («Одяг») і третього («Куртки») фідів, нічого не видаляючи
   python3 tools/easydrop.py sync       — оновити розміри/ціни/наявність товарів EasyDrop з фіду → деплой
   (додайте --no-deploy, щоб зупинитись перед відправкою на сайт)
 
@@ -27,9 +27,11 @@ ROOT = SS.ROOT
 DATA = SS.DATA
 FEED = 'https://easydrop.one/prom-export?key=12333849528094&pid=86764974149158'
 FEED2 = 'https://easydrop.one/prom-export?key=00520101781761&pid=86764974149158'  # другий фід: одяг із категорії «Одяг»
+FEED3 = 'https://easydrop.one/prom-export?key=25162466829867&pid=86764974149158'  # третій фід: категорія «Куртки»
 UA = {'User-Agent': 'urban-catalog/1.0'}
 ID_BASE = 9_000_000_000          # id товарів EasyDrop = ID_BASE + group_id (щоб не збігатися з MyDrop)
 ID_BASE2 = 9_100_000_000         # id товарів другого фіду
+ID_BASE3 = 9_200_000_000         # id товарів третього фіду
 MIN_SIZES = 3
 TODAY = datetime.date.today().isoformat()
 
@@ -42,6 +44,7 @@ CATS = {
     '1740596411088': ('hoodies', 'Утеплена кофта', '❄️ Зима'),
     '1740596411100': ('pants', 'Зимові спортивні штани', '❄️ Зима'),
 }
+CATS3 = {'1740596415395'}   # третій фід: «Куртки» (усі з холлофайбером)
 CATS2 = {'174059648115'}   # другий фід: «Одяг»; вид виробу — за назвою (кофта-світшот / вітровка), інше пропускаємо
 SIZE_ORDER = ['XXS', 'XS', 'S', 'M', 'L', 'XL', 'XXL', '2XL', 'XXXL', '3XL', '4XL', '5XL', '6XL']
 
@@ -66,13 +69,13 @@ def field(desc, key):
     return (m[-1].strip() if m else '')
 
 
-def parse_feed(xml_bytes, second=False):
+def parse_feed(xml_bytes, second=0):   # second: 0 — перший фід, 2 — другий, 3 — третій
     """→ список моделей (групи розмірів) зимового одягу в наявності."""
     root = ET.fromstring(xml_bytes)
     groups = {}
     for it in root.find('items'):
         cid = it.findtext('categoryId')
-        if cid not in (CATS2 if second else CATS): continue
+        if cid not in {0: CATS, 2: CATS2, 3: CATS3}[second]: continue
         groups.setdefault((cid, it.get('group_id')), []).append(it)
     models = []
     for (cid, gid), its in groups.items():
@@ -82,14 +85,16 @@ def parse_feed(xml_bytes, second=False):
         desc = html.unescape(first.findtext('description') or '')
         sku = field(desc, 'Артикул') or re.sub(r'\s+\S+$', '', (first.findtext('name') or '').strip())
         prices = [float(i.findtext('priceuah')) for i in its if i.findtext('priceuah')]
-        if second:
+        if second == 3:
+            kind = ('men-jackets', 'Утеплена куртка', '❄️ Зима', 'Осінь / зима')
+        elif second:
             nm = (first.findtext('name') or '').strip()
             if nm.startswith('Вітровка'): kind = ('men-jackets', 'Вітровка', '🍂 Демісезон', 'Демісезон')
             elif nm.startswith('Кофта'): kind = ('hoodies', 'Утеплена кофта', '❄️ Зима', 'Осінь / зима')
             else: continue    # інші назви (бренд у назві без опису виробу) не беремо
         else:
             kind = CATS[cid][:3] + ('Зима',)
-        models.append({'gid': gid, 'cid': cid, 'kind': kind, 'base': ID_BASE2 if second else ID_BASE, 'sku': sku, 'sizes': sizes, 'drop': min(prices) if prices else None,
+        models.append({'gid': gid, 'cid': cid, 'kind': kind, 'base': {0: ID_BASE, 2: ID_BASE2, 3: ID_BASE3}[second], 'sku': sku, 'sizes': sizes, 'drop': min(prices) if prices else None,
                        'image': first.findtext('image'), 'material': field(desc, 'Матеріал'), 'made': field(desc, 'Виробник')})
     return models
 
@@ -106,7 +111,7 @@ def to_product(m):
     return {
         'id': pid, 'sku': m['sku'], 'slug': f"{IM.slugify(name)}-{pid}", 'cat': cat, 'name': name,
         'price': int(round(m['drop'])) + IM.MARKUP, 'badge': badge, 'sizes': m['sizes'],
-        'material': material[:120], 'fill': '—', 'season': season, 'lining': '—', 'made': (m['made'] if m['made'] not in ('', '-', '–') else '—'),
+        'material': material[:120], 'fill': '—', 'season': season, 'lining': '—', 'made': (IM.clean(m['made']) if IM.clean(m['made']) not in ('', '-', '–') else '—'),
         'feats': ['Якісне пошиття', 'Зручна посадка', 'Тепло в холодну пору', 'Легко поєднується з іншим одягом'],
         'fit': 'Стандартна розмірна сітка', 'brand': None, 'origin': None,
         'supplier': 'EasyDrop', 'source': 'easydrop', 'imported': TODAY,
@@ -187,7 +192,7 @@ def local_test(expected, sample_slug):
 
 
 def all_models():
-    return parse_feed(download_feed()) + parse_feed(download_feed(FEED2), second=True)
+    return parse_feed(download_feed()) + parse_feed(download_feed(FEED2), second=2) + parse_feed(download_feed(FEED3), second=3)
 
 
 def cmd_dry():
@@ -244,8 +249,9 @@ def cmd_add(deploy=True):
     impf = os.path.join(DATA, 'imported.json')
     imp = json.load(open(impf, encoding='utf-8'))['products']
     have = {p['id'] for p in imp}
-    new = [m for m in parse_feed(download_feed(FEED2), second=True) if usable(m) and m['base'] + int(m['gid']) not in have]
-    print(f'Нових моделей з другого фіду: {len(new)}')
+    cand = parse_feed(download_feed(FEED2), second=2) + parse_feed(download_feed(FEED3), second=3)
+    new = [m for m in cand if usable(m) and m['base'] + int(m['gid']) not in have]
+    print(f'Нових моделей з другого і третього фідів: {len(new)}')
     if not new: return 0
     good = [m for m in new if photo(m)]
     if len(good) < len(new): print('Деякі фото не завантажились — ці моделі пропущено.')
@@ -263,7 +269,7 @@ def cmd_add(deploy=True):
         print('Локальна перевірка НЕ пройшла — на сайт нічого не відправлено.'); return 1
     if not deploy:
         print('Локально все гаразд (--no-deploy).'); return 0
-    res = SS.cmd_deploy('Каталог URBAN: додано одяг з другого фіду EasyDrop')
+    res = SS.cmd_deploy('Каталог URBAN: додано одяг з других фідів EasyDrop')
     print('\n'.join(res['log']))
     return 0 if res['ok'] else 1
 

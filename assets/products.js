@@ -1157,5 +1157,90 @@ window.PRODUCTS = [
     "brand": null,
     "brandName": "",
     "origin": null
+  },
+  {
+    "slug": "uteplena-kurtka-1866-9200194863",
+    "sku": "1866",
+    "name": "Утеплена куртка 1866",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 2000,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "S",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "/assets/img/w-9200194863-1.webp",
+    "image2": null,
+    "url": "/products/uteplena-kurtka-1866-9200194863/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "uteplena-kurtka-1861-9200194647",
+    "sku": "1861",
+    "name": "Утеплена куртка 1861",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 2200,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-9200194647-1.webp",
+    "image2": null,
+    "url": "/products/uteplena-kurtka-1861-9200194647/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "uteplena-kurtka-1862-9200194653",
+    "sku": "1862",
+    "name": "Утеплена куртка 1862",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 2200,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-9200194653-1.webp",
+    "image2": null,
+    "url": "/products/uteplena-kurtka-1862-9200194653/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
+  },
+  {
+    "slug": "uteplena-kurtka-1869-9200194901",
+    "sku": "1869",
+    "name": "Утеплена куртка 1869",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 2300,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "men-jackets",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-9200194901-1.webp",
+    "image2": null,
+    "url": "/products/uteplena-kurtka-1869-9200194901/",
+    "brand": null,
+    "brandName": "",
+    "origin": null
   }
 ];
