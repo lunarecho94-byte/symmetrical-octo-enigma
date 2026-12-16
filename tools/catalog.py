@@ -565,6 +565,9 @@ _IMP = _os.path.join(_os.path.dirname(__file__), 'data', 'imported.json')
 if _os.path.exists(_IMP):
     _ids = {p['id'] for p in P}
     P.extend(x for x in _json.load(open(_IMP, encoding='utf-8'))['products'] if x['id'] not in _ids)
+# Нові надходження — завжди на початку каталогу (рішення власника 16.12.2026):
+# сортуємо за часом додавання ('added'), найновіші першими; в межах однієї поставки порядок не змінюється.
+P.sort(key=lambda _p: _p.get('added') or ((_p.get('imported') or '') + 'T00:00:00'), reverse=True)
 for _p in P:
     _p.setdefault('brand', None)     # slug з tools/brands.py або None (без бренду / власний бренд постачальника)
     _p.setdefault('origin', None)    # 'original' — оригінальність підтверджена постачальником

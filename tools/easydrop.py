@@ -184,7 +184,7 @@ def to_product(m):
         'material': material[:120], 'fill': '—', 'season': season, 'lining': '—', 'made': (IM.clean(m['made']) if IM.clean(m['made']) not in ('', '-', '–') else '—'),
         'feats': ['Якісне пошиття', 'Зручна посадка', 'Тепло в холодну пору', 'Легко поєднується з іншим одягом'],
         'fit': 'Стандартна розмірна сітка', 'brand': None, 'origin': None,
-        'supplier': 'EasyDrop', 'source': 'easydrop', 'imported': TODAY,
+        'supplier': 'EasyDrop', 'source': 'easydrop', 'imported': TODAY, 'added': datetime.datetime.now().isoformat(timespec='seconds'),
     }
 
 

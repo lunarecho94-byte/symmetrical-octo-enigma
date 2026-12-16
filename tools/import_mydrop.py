@@ -98,7 +98,7 @@ def build_item(x, brand=None, proof=None):
         'made': field(desc, 'виробник', 'країна') or '—', 'feats': feats,
         'fit': (lambda f: f if f and not re.search(r'дроп|грн|ціна|фото|опт', f, re.I) else 'Стандартна розмірна сітка')(field(desc, 'посадка')),
         'brand': brand, 'origin': 'original' if brand else None,
-        'supplier': x.get('vendor'), 'imported': datetime.date.today().isoformat(),
+        'supplier': x.get('vendor'), 'imported': datetime.date.today().isoformat(), 'added': datetime.datetime.now().isoformat(timespec='seconds'),
     }
     if proof: item['proof'] = {k: proof.get(k) for k in ('supplier', 'proof', 'checked')}
     return item
