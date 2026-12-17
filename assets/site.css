@@ -1429,3 +1429,11 @@ html body .u-sizetable-j td:first-child { min-width: 7.5rem; }
 .cat-reset { grid-column: 1 / -1; min-height: 44px; padding: 0 1rem; font-size: .8rem; text-decoration: underline; color: var(--u-red, #C92B29); }
 .cat-reset.hidden { display: none !important; }
 @media (min-width: 768px) { .cat-tools { grid-template-columns: repeat(4, minmax(0, 12rem)) auto; } .cat-tools select { font-size: .85rem; } .cat-reset { grid-column: auto; } }
+
+/* Меню шапки: багато категорій — переносяться по центру, години роботи не налазять (17.12.2026) */
+html body .u-nav { flex-wrap: wrap; column-gap: 1.6rem; row-gap: .5rem; padding-left: 1rem; padding-right: 1rem; }
+html body .u-nav-link { white-space: nowrap; }
+html body .u-nav .u-nav-time { display: none; }
+@media (min-width: 1024px) and (max-width: 1279px) { html body .u-nav { column-gap: 1.1rem; } html body .u-nav-link { font-size: .74rem; } }
+@media (min-width: 1024px) and (max-width: 1279px) { html body .u-nav { column-gap: .85rem; } html body .u-nav-link { font-size: .7rem; } }
+@media (min-width: 1024px) { html body .u-header #searchBtn { display: none !important; } }
