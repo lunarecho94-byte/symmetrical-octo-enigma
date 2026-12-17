@@ -17,6 +17,11 @@ def header():
         <form class="u-search" action="/" method="get" role="search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="search" name="q" placeholder="пошук товарів" aria-label="Пошук товарів" autocomplete="off" enterkeyhint="search"></form>
       </div>
       <a href="/" class="u-logo" aria-label="URBAN — зимовий одяг">URBAN</a>
+<<<<<<< Updated upstream
+=======
+      <nav class="u-nav hidden lg:flex">{desk}</nav>
+      <form class="u-hsearch" action="/" method="get" role="search"><input type="search" name="q" placeholder="Пошук або артикул" aria-label="Пошук за назвою або артикулом" autocomplete="off"><button type="submit" aria-label="Знайти"><i data-lucide="search" class="w-5 h-5"></i></button></form>
+>>>>>>> Stashed changes
       <div class="u-header-icons">
         <a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener" class="u-icon-btn u-hide-sm" aria-label="Telegram-канал URBAN" title="Telegram-канал">{TG_SVG.replace('width="22" height="22"', 'width="20" height="20"')}</a>
         <a href="tel:+380974524435" class="u-icon-btn" aria-label="Зателефонувати: +38 (097) 452-44-35" title="+38 (097) 452-44-35"><i data-lucide="phone" class="w-5 h-5"></i></a>
