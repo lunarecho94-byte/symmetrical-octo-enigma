@@ -622,8 +622,3 @@ for _p in P:
         _pr = _proofs.get(_p['id'])
         if not (_pr and _pr.get('brand') == _p['brand']):
             _p['hidden'] = 'бренд без чинного підтвердження оригінальності'
-
-# Каталог вимкнено власником (tools/data/settings.json → catalog_off): усі товари сховані, нічого не видалено.
-if (_json.load(open(_SETF, encoding='utf-8')).get('catalog_off') if _os.path.exists(_SETF) else False):
-    for _p in P:
-        _p['hidden'] = 'каталог вимкнено власником'
