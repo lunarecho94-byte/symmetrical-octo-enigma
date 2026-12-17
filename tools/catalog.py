@@ -632,3 +632,19 @@ def _age(_s):
 for _p in P:
     if _KIDS.search(_p.get('name', '')) or (_p.get('sizes') and sum(_age(_x) for _x in _p['sizes']) >= max(1, len(_p['sizes']) / 2)):
         _p['hidden'] = 'дитячий товар — на сайті не продаємо'
+
+# Унікальний артикул для кожного товару (17.12.2026): постачальники інколи дають один артикул різним товарам
+# (кольори одного костюма тощо) — тоді реклама Meta/Google і замовлення плутають товари.
+# Якщо артикул порожній або повторюється — до нього додається номер товару в MyDrop: «look2057-5626246».
+# Артикул постачальника зберігається в vsku.
+_cnt = {}
+for _p in P:
+    _k = str(_p.get('sku') or '').strip().lower()
+    _cnt[_k] = _cnt.get(_k, 0) + 1
+for _p in P:
+    _s = str(_p.get('sku') or '').strip()
+    _p['vsku'] = _s
+    if not _s:
+        _p['sku'] = str(_p['id'])
+    elif _cnt[_s.lower()] > 1 and _s != str(_p['id']):
+        _p['sku'] = f"{_s}-{_p['id']}"

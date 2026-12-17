@@ -1011,7 +1011,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "cholovichyi-teplyi-kostium-z-khutrom-siryi-5626246",
-    "sku": "look2057",
+    "sku": "look2057-5626246",
     "name": "Чоловічий теплий костюм з хутром Сірий",
     "short": "Штани по низу на манжетах • Кармани на кофті на блискавках",
     "price": 2250,
@@ -1041,7 +1041,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "cholovichyi-teplyi-kostium-z-khutrom-hrafit-5626274",
-    "sku": "look2057",
+    "sku": "look2057-5626274",
     "name": "Чоловічий теплий костюм з хутром Графіт",
     "short": "Штани по низу на манжетах • Кармани на кофті на блискавках",
     "price": 2250,
@@ -1071,7 +1071,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "cholovichyi-teplyi-kostium-z-khutrom-khaki-5626243",
-    "sku": "look2057",
+    "sku": "look2057-5626243",
     "name": "Чоловічий теплий костюм з хутром Хакі",
     "short": "Штани по низу на манжетах • Кармани на кофті на блискавках",
     "price": 2250,
@@ -1101,7 +1101,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "cholovichyi-teplyi-kostium-z-khutrom-5626242",
-    "sku": "look2057",
+    "sku": "look2057-5626242",
     "name": "Чоловічий теплий костюм з хутром",
     "short": "Штани по низу на манжетах • Кармани на кофті на блискавках",
     "price": 2250,
@@ -1131,7 +1131,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "cholovichyi-teplyi-kostium-z-khutrom-synii-5626244",
-    "sku": "look2057",
+    "sku": "look2057-5626244",
     "name": "Чоловічий теплий костюм з хутром Синій",
     "short": "Штани по низу на манжетах • Кармани на кофті на блискавках",
     "price": 2250,
@@ -1217,7 +1217,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "zhinochyi-teplyi-kostium-z-khutrom-mokko-5628364",
-    "sku": "loo2058",
+    "sku": "loo2058-5628364",
     "name": "Жіночий теплий костюм з хутром мокко",
     "short": "Штани по низу на манжетах. • Хутро спереду, позаду та у капюшоні, рукава на флісі.",
     "price": 2050,
@@ -1246,7 +1246,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "zhinochyi-teplyi-kostium-z-khutrom-bordo-5628361",
-    "sku": "loo2058",
+    "sku": "loo2058-5628361",
     "name": "Жіночий теплий костюм з хутром бордо",
     "short": "Штани по низу на манжетах. • Хутро спереду, позаду та у капюшоні, рукава на флісі.",
     "price": 2050,
@@ -1275,7 +1275,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "zhinochyi-teplyi-kostium-z-khutrom-zelenyi-5628365",
-    "sku": "loo2058",
+    "sku": "loo2058-5628365",
     "name": "Жіночий теплий костюм з хутром зелений",
     "short": "Штани по низу на манжетах. • Хутро спереду, позаду та у капюшоні, рукава на флісі.",
     "price": 2050,
@@ -1304,7 +1304,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "zhinochyi-teplyi-kostium-z-khutrom-chornyi-5628350",
-    "sku": "loo2058",
+    "sku": "loo2058-5628350",
     "name": "Жіночий теплий костюм з хутром чорний",
     "short": "Штани по низу на манжетах. • Хутро спереду, позаду та у капюшоні, рукава на флісі.",
     "price": 2050,
@@ -1360,7 +1360,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "zhinochyi-teplyi-kostium-z-khutrom-svitlo-siryi-5628352",
-    "sku": "loo2058",
+    "sku": "loo2058-5628352",
     "name": "Жіночий теплий костюм з хутром світло-сірий",
     "short": "Штани по низу на манжетах. • Хутро спереду, позаду та у капюшоні, рукава на флісі.",
     "price": 2050,
@@ -2271,7 +2271,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "sportyvnyi-kostium-na-zamku-khaki-5492778",
-    "sku": "25",
+    "sku": "25-5492778",
     "name": "Спортивний костюм на замку хакі",
     "short": "Колір: чорний • Логотип: накатка",
     "price": 1490,
@@ -2299,7 +2299,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "sportyvnyi-kostium-na-zamku-melanzh-5492746",
-    "sku": "25",
+    "sku": "25-5492746",
     "name": "Спортивний костюм на замку меланж",
     "short": "Колір: чорний • Логотип: накатка",
     "price": 1490,
@@ -2327,7 +2327,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "sportyvnyi-kostium-na-zamku-chornyi-5492700",
-    "sku": "25",
+    "sku": "25-5492700",
     "name": "Спортивний костюм на замку чорний",
     "short": "Колір: чорний • Логотип: накатка",
     "price": 1490,
@@ -2667,7 +2667,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "model-oleni-dzhyns-3838977",
-    "sku": "07",
+    "sku": "07-3838977",
     "name": "Модель \"Олені\" джинс",
     "short": "Дитячий від 5 до 14 років • Колір: червоний, джинс, синій, білий",
     "price": 1320,
@@ -3905,7 +3905,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "model-ornament-z-horlom-dzhyns-3836185",
-    "sku": "06",
+    "sku": "06-3836185",
     "name": "Модель \"Орнамент\" з горлом джинс",
     "short": "Колір: червоний, бордо, білий,джинс • Зручна посадка",
     "price": 1320,
@@ -3931,7 +3931,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "model-ornament-dzhyns-3838980",
-    "sku": "06",
+    "sku": "06-3838980",
     "name": "Модель \"Орнамент\" джинс",
     "short": "Дитячі віком від 5 до 14 років • Колір: червоний, бордо, джинс, білий",
     "price": 1320,
@@ -4456,7 +4456,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "model-oleni-bez-horla-dzhyns-3837767",
-    "sku": "07",
+    "sku": "07-3837767",
     "name": "Модель \"Олені\" без горла джинс",
     "short": "Колір: червоний, синій, джинс, білий • Зручна посадка",
     "price": 1320,
@@ -4483,7 +4483,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "shtany-shyroki-z-skladkamy-v-styli-wide-leg-klasychni-hrafit-5478243",
-    "sku": "4",
+    "sku": "4-5478243",
     "name": "Штани широкі з складками в стилі wide-leg класичні графіт",
     "short": "дві кишені по бокам та заді зовнішня імітація кишені • Колір: чорний, графіт",
     "price": 1750,
@@ -4564,7 +4564,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "shtany-shyroki-z-skladkamy-v-styli-wide-leg-klasychni-chorni-5478241",
-    "sku": "4",
+    "sku": "4-5478241",
     "name": "Штани широкі з складками в стилі wide-leg класичні чорні",
     "short": "дві кишені по бокам та заді зовнішня імітація кишені • Колір: чорний, графіт",
     "price": 1750,
@@ -5534,7 +5534,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "holf-rubchyk-chornyi-3846268",
-    "sku": "01/6",
+    "sku": "01/6-3846268",
     "name": "Гольф рубчик чорний",
     "short": "Колір: синій, білий, графіт, сірий, червоний, чорний, хакі, коричневий • Зручна посадка",
     "price": 1280,
@@ -6176,7 +6176,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "holf-rubchyk-mokko-5452859",
-    "sku": "01/6",
+    "sku": "01/6-5452859",
     "name": "Гольф рубчик мокко",
     "short": "Колір: синій, білий, графіт, сірий, червоний, чорний, хакі, коричневий • Зручна посадка",
     "price": 1280,
@@ -7012,7 +7012,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "holf-rubchyk-bordo-5452858",
-    "sku": "01/6",
+    "sku": "01/6-5452858",
     "name": "Гольф рубчик бордо",
     "short": "Колір: синій, білий, графіт, сірий, червоний, чорний, хакі, коричневий • Зручна посадка",
     "price": 1280,
@@ -47404,7 +47404,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-weapon-dealer-torhovets-zbroieiu-koiot-4843460",
-    "sku": "SGHUDI19988",
+    "sku": "SGHUDI19988-4843460",
     "name": "Худі чоловічий на флісі з принтом Weapon Dealer торговець зброєю , Койот",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1530,
@@ -47432,7 +47432,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-divchyna-z-avtomatom-koiot-4813723",
-    "sku": "SGHUDI19988",
+    "sku": "SGHUDI19988-4813723",
     "name": "Худі чоловічий на флісі з принтом Дівчина з автоматом , Койот",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1530,
@@ -48390,7 +48390,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "tepli-chorni-oversaiz-shtany-chorni-4689290",
-    "sku": "BZH1",
+    "sku": "BZH1-4689290",
     "name": "Теплі чорні оверсайз штани чорні",
     "short": "Принт: високоякісний термодрук • Низ штанів резинка",
     "price": 1550,
@@ -48445,7 +48445,7 @@ window.PRODUCTS = [
   },
   {
     "slug": "teple-chorne-oversaiz-khudi-4689285",
-    "sku": "BZH1",
+    "sku": "BZH1-4689285",
     "name": "Тепле чорне оверсайз худі",
     "short": "Принт: високоякісний термодрук • Кишеня-кенгуру",
     "price": 1540,
