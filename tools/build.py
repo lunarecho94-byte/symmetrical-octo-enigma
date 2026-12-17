@@ -252,6 +252,7 @@ def seasons(p):
     out = (['winter'] if re.search(r'зим|фліс', t) else []) + (['demi'] if re.search(r'демі|осін|весн', t) else [])
     return out or ['demi']
 
+_CHARTS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'size_charts.json'), encoding='utf-8'))['charts']
 _SLUGS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'mydrop_slugs.json'), encoding='utf-8'))['slugs']
 
 def src_key(p):
@@ -344,6 +345,7 @@ def page2(p):
     faq_items = [[q, a] for q, a in faq(p)]
     import sizes as SZ
     p['_k'], p['_vsku'] = src_key(p), vsku(p)
+    p['_chart'] = _CHARTS.get(str(p['id']))
     return PG.head(TPL, p, VER, img, CATS, short(p)) + PG.body(p, NIMG.get(p['id'], 1), img, CATS, specs(p), faq_items, SZ.chart(p))
 
 BRAND_ABOUT = {

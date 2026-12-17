@@ -53,7 +53,12 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
     spec_rows = ''.join(f'<tr><td>{e(a)}</td><td>{e(b)}</td></tr>' for a, b in specs)
     faq_html = ''.join(acc(q, f'<p>{a}</p>') for q, a in faq)
     size_table = ''
-    if chart and len(chart) > 3 and chart[3] == 'jacket':
+    if p.get('_chart'):
+        # Розмірна сітка від постачальника (картинка з MyDrop) — точні заміри саме цієї моделі
+        src = f"/assets/img/sz/{p['_chart']}.webp"
+        size_table = (f'<figure class="u-szimg"><a href="{src}" target="_blank" rel="noopener"><img src="{src}" alt="Розмірна сітка: {e(p["name"])}" loading="lazy"></a>'
+                      '<figcaption>Розмірна сітка цієї моделі від виробника. Натисніть, щоб збільшити.</figcaption></figure>')
+    elif chart and len(chart) > 3 and chart[3] == 'jacket':
         hd, rows, note, _, have = chart
         dim = lambda j: '' if hd[j] in have else ' class="off"'
         size_table = ('<div class="u-szj">' + JACKET_SVG + '<div class="u-sizetable-wrap"><table class="u-sizetable u-sizetable-j"><thead><tr>'

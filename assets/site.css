@@ -1437,3 +1437,8 @@ html body .u-nav .u-nav-time { display: none; }
 @media (min-width: 1024px) and (max-width: 1279px) { html body .u-nav { column-gap: 1.1rem; } html body .u-nav-link { font-size: .74rem; } }
 @media (min-width: 1024px) and (max-width: 1279px) { html body .u-nav { column-gap: .85rem; } html body .u-nav-link { font-size: .7rem; } }
 @media (min-width: 1024px) { html body .u-header #searchBtn { display: none !important; } }
+
+/* Розмірна сітка постачальника картинкою (17.12.2026) */
+.u-szimg { margin: 0 0 .75rem; }
+.u-szimg img { display: block; width: 100%; height: auto; border: 1px solid var(--u-line, #e4e4e4); background: #fff; cursor: zoom-in; }
+.u-szimg figcaption { margin-top: .4rem; font-size: .72rem; color: var(--u-muted, #6f6f6f); }
