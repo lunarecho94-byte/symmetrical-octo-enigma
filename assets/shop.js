@@ -88,17 +88,9 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
 
 
   // Вивести картки в контейнер; повертає кількість показаних товарів
-<<<<<<< Updated upstream
   window.renderProducts = function (container, { exclude = null, limit = 0, cat = '', brand = '', q = '', items = null } = {}) {
     if (!container) return 0;
     let list = items ? items.slice() : (window.PRODUCTS || []).filter(p => p.slug !== exclude && (!cat || p.cat === cat) && (!brand || (brand === 'none' ? !p.brand : p.brand === brand)) && (!q || window.matchProduct(p, q)));
-=======
-  window.renderProducts = function (container, { exclude = null, limit = 0, cat = '', brand = '', test = null, sort = '' } = {}) {
-    if (!container) return 0;
-    let list = (window.PRODUCTS || []).filter(p => p.slug !== exclude && (!cat || p.cat === cat) && (!brand || (brand === 'none' ? !p.brand : p.brand === brand)) && (!test || test(p)));
-    if (sort === 'price-asc') list = list.slice().sort((a, b) => a.price - b.price);
-    else if (sort === 'price-desc') list = list.slice().sort((a, b) => b.price - a.price);
->>>>>>> Stashed changes
     if (exclude && !cat) {
       // «Дивіться також»: спершу товари з тієї ж категорії
       const cur = (window.PRODUCTS || []).find(p => p.slug === exclude);

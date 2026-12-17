@@ -1217,7 +1217,6 @@ html body .u-hero-text { max-width: 80rem !important; }
   html body .u-hero-img-1 { opacity: 1; }
 }
 
-<<<<<<< Updated upstream
 /* ==========================================================
    СТИЛЬ SVIY (16.12.2026, рішення власника): білий мінімалізм, шрифт Unbounded,
    великий логотип по центру, червоний акцент, картки в рамках, кольорові мітки, прямі кути.
@@ -1430,14 +1429,3 @@ html body .u-sizetable-j td:first-child { min-width: 7.5rem; }
 .cat-reset { grid-column: 1 / -1; min-height: 44px; padding: 0 1rem; font-size: .8rem; text-decoration: underline; color: var(--u-red, #C92B29); }
 .cat-reset.hidden { display: none !important; }
 @media (min-width: 768px) { .cat-tools { grid-template-columns: repeat(4, minmax(0, 12rem)) auto; } .cat-tools select { font-size: .85rem; } .cat-reset { grid-column: auto; } }
-=======
-/* ПОШУК І ФІЛЬТРИ URBAN (17.12.2026) */
-.u-tools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
-.u-tools-q{flex:1 1 260px;min-width:0;border:1px solid #d4d4d8;padding:12px 14px;font:inherit;font-size:14px;background:#fff;border-radius:0}
-.u-tools-sel{flex:0 1 170px;border:1px solid #d4d4d8;padding:12px 10px;font:inherit;font-size:14px;background:#fff;border-radius:0}
-.u-tools-q:focus,.u-tools-sel:focus{outline:2px solid #C92B29;outline-offset:-1px}
-.u-hsearch{display:none;align-items:center;border:1px solid #d4d4d8;background:#fff;flex:0 1 240px;margin-left:auto;margin-right:8px}
-.u-hsearch input{border:0;padding:9px 10px;font:inherit;font-size:13px;min-width:0;width:100%;background:transparent;outline:0}
-.u-hsearch button{border:0;background:transparent;padding:6px 8px;cursor:pointer}
-@media(min-width:640px){.u-hsearch{display:flex}}
->>>>>>> Stashed changes
