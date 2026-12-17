@@ -25,8 +25,8 @@
     const shown = n.length === 12 ? `+380 (${n.slice(3, 5)}) ${n.slice(5, 8)}-${n.slice(8, 10)}-${n.slice(10)}` : '+' + n;
     const money = (v) => Number(v).toLocaleString('uk-UA') + ' ₴';
     const src = (k) => { try { return k ? atob(k).split('').reverse().join('') : ''; } catch (e) { return ''; } };
-    const items = o.items.map(i => `• ${i.url ? `<a href="${i.url}">${esc(i.name)}</a>` : `<b>${esc(i.name)}</b>`}\n  Розмір: <b>${esc(i.size || '—')}</b> | Арт: <code>${esc(i.sku)}</code> | К-сть: ${i.qty} шт. | <b>${money(i.price * i.qty)}</b>` +
-      (i.vsku || src(i.k) ? `\n  🏷 Постачальник: ` + [i.vsku ? `арт. <code>${esc(i.vsku)}</code>` : '', src(i.k) ? `<a href="${src(i.k)}">відкрити в MyDrop</a>` : ''].filter(Boolean).join(' • ') : '')).join('\n\n');
+    const items = o.items.map(i => `• ${i.url ? `<a href="${i.url}">${esc(i.name)}</a>` : `<b>${esc(i.name)}</b>`}\n  Розмір: <b>${esc(i.size || '—')}</b> | Арт: <code>${esc(i.art || i.sku)}</code> | К-сть: ${i.qty} шт. | <b>${money(i.price * i.qty)}</b>` +
+      (src(i.k) ? `\n  🏷 Постачальник: <a href="${src(i.k)}">відкрити в MyDrop</a>` : '')).join('\n\n');
     return `🔥 <b>НОВЕ ЗАМОВЛЕННЯ #${o.id}</b>\n\n` +
       `👤 <b>Клієнт:</b> ${esc(o.name)}\n` +
       `📞 <b>Телефон:</b> <a href="tel:+${n}">${shown}</a>${op ? ` (${op})` : ''}\n` +
@@ -283,10 +283,10 @@
     if (!ok.firstName) return form.firstName.focus(); if (!ok.lastName) return form.lastName.focus(); if (!ok.phone) return form.phone.focus(); if (!ok.np) return (cityRef ? form.warehouse : form.city).focus();
     const ls = lines(); if (!ls.length) return show('items');
     const sum = total();
-    const list = ls.map(i => `• ${i.p.name}${i.size ? `, розмір ${i.size}` : ''} (арт. ${i.p.sku || i.slug}) × ${i.qty} = ${i.qty * i.p.price} грн`).join('\n');
+    const list = ls.map(i => `• ${i.p.name}${i.size ? `, розмір ${i.size}` : ''} (арт. ${i.p.art || i.p.sku || i.slug}) × ${i.qty} = ${i.qty * i.p.price} грн`).join('\n');
     const utm = window.getStoredUTM();
     const text = orderText({ id: orderId(), name, phone, city, wh, noCall, sum,
-      items: ls.map(i => ({ name: i.p.name, size: i.size, sku: i.p.sku || i.slug, vsku: i.p.vsku, k: i.p.k, qty: i.qty, price: i.p.price, url: `${location.origin}/products/${i.slug}/` })) });
+      items: ls.map(i => ({ name: i.p.name, size: i.size, sku: i.p.sku || i.slug, art: i.p.art, k: i.p.k, qty: i.qty, price: i.p.price, url: `${location.origin}/products/${i.slug}/` })) });
     busy = true; const btn = $('#cartSubmit'), lbl = $('.c-btn', btn), orig = lbl.innerHTML;
     btn.disabled = true; lbl.textContent = 'Відправляємо...'; $('.c-form-err', form).classList.add('hidden');
     try {

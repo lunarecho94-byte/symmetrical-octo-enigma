@@ -28,8 +28,8 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
   // Артикул: без пробілів, дефісів і «#»; кириличні літери, схожі на латинські, прирівнюються (С02 = C02, WJ 150 = wj-150).
   const LOOK = { 'а': 'a', 'в': 'b', 'е': 'e', 'і': 'i', 'к': 'k', 'м': 'm', 'н': 'h', 'о': 'o', 'р': 'p', 'с': 'c', 'т': 't', 'у': 'y', 'х': 'x' };
   const skuKey = t => String(t || '').toLowerCase().replace(/[авеікмнорстух]/g, c => LOOK[c]).replace(/[^\p{L}\p{N}]+/gu, '');
-  const hay = x => x._hay || (x._hay = ' ' + norm([x.name, x.sku, x.badge, (window.CATEGORIES || {})[x.cat], x.short, (x.sizes || []).join(' ')].join(' ')) + ' ');
-  const sku = x => x._sku || (x._sku = skuKey(x.sku));
+  const hay = x => x._hay || (x._hay = ' ' + norm([x.name, x.sku, x.art, x.badge, (window.CATEGORIES || {})[x.cat], x.short, (x.sizes || []).join(' ')].join(' ')) + ' ');
+  const sku = x => x._sku || (x._sku = skuKey(x.sku) + ' ' + skuKey(x.art));
   const hasWord = (x, w) => hay(x).includes(w) || (/\d/.test(w) && w.length > 1 && sku(x).includes(skuKey(w)));
   const matchProduct = window.matchProduct = function (p, q) {
     if (matchProduct._q !== q) {
@@ -44,7 +44,7 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
   };
   // Знайдені товари: точний артикул — перший, далі артикули, що так починаються, потім решта
   window.searchProducts = function (list, q) {
-    const key = skuKey(q), rank = p => !key ? 2 : sku(p) === key ? 0 : sku(p).startsWith(key) ? 1 : 2;
+    const key = skuKey(q), rank = p => { if (!key) return 2; const ks = sku(p).split(' '); return ks.includes(key) ? 0 : ks.some(k => k.startsWith(key)) ? 1 : 2; };
     return list.filter(p => matchProduct(p, q)).map((p, i) => [rank(p), i, p]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
   };
 

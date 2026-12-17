@@ -87,7 +87,7 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
       <div class="u-buy">
         <p class="u-buy-kicker">{('<a href="/?brand=' + p['brand'] + '#catalog" class="u-buy-brand">' + e(BR.name(p['brand'])) + '</a> · ') if p.get('brand') else ''}{e(cat_title)}</p>
         <h1 class="u-buy-title">{e(p['name'])}</h1>
-        <p class="u-buy-sku">Артикул: {e(p['sku'])}</p>
+        <p class="u-buy-sku">Артикул: {e(p['art'])}</p>
         <p class="u-buy-price">{fmt(p['price'])} грн</p>
 
         <div id="sizes" class="u-sizes scroll-mt-24">
@@ -125,7 +125,7 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
         <p class="u-muted">Залиште контакти — менеджер підтвердить замовлення. Оплата при отриманні.</p>
         <div class="u-order-item">
           <img src="{img(p)}" alt="{e(p['name'])}">
-          <div><b>{e(p['name'])}</b><span>Арт. {e(p['sku'])} • Розмір: <span class="js-size-label">не обрано</span></span></div>
+          <div><b>{e(p['name'])}</b><span>Арт. {e(p['art'])} • Розмір: <span class="js-size-label">не обрано</span></span></div>
           <strong>{fmt(p['price'])} грн</strong>
         </div>
         <form id="orderFormEl" class="u-form" novalidate>
@@ -197,7 +197,7 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
   <div id="returnModal" class="modal fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60" role="dialog" aria-modal="true"><div class="u-modal"><h3>Обмін і повернення 14 днів</h3><p>Згідно із Законом України «Про захист прав споживачів» ви можете обміняти або повернути річ протягом 14 днів, якщо вона не була у вжитку, без слідів носіння і з бирками. Напишіть або зателефонуйте нам: <a href="tel:+380974524435" class="u-link">+38 (097) 452-44-35</a>.</p><button type="button" class="js-close-modal u-btn-main">Зрозуміло</button></div></div>
 
   <script>
-    window.PRODUCT = {json.dumps({'slug': p['slug'], 'name': p['name'], 'sku': p['sku'], 'price': p['price'], 'sizes': p['sizes'], 'vsku': p.get('_vsku'), 'k': p.get('_k')}, ensure_ascii=False)};
+    window.PRODUCT = {json.dumps({'slug': p['slug'], 'name': p['name'], 'sku': p['sku'], 'art': p['art'], 'price': p['price'], 'sizes': p['sizes'], 'k': p.get('_k')}, ensure_ascii=False)};
     window.REVIEWS = [];
   </script>
 </body>

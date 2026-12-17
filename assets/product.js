@@ -29,8 +29,8 @@
     const shown = n.length === 12 ? `+380 (${n.slice(3, 5)}) ${n.slice(5, 8)}-${n.slice(8, 10)}-${n.slice(10)}` : '+' + n;
     const money = (v) => Number(v).toLocaleString('uk-UA') + ' ₴';
     const src = (k) => { try { return k ? atob(k).split('').reverse().join('') : ''; } catch (e) { return ''; } };
-    const items = o.items.map(i => `• ${i.url ? `<a href="${i.url}">${esc(i.name)}</a>` : `<b>${esc(i.name)}</b>`}\n  Розмір: <b>${esc(i.size || '—')}</b> | Арт: <code>${esc(i.sku)}</code> | К-сть: ${i.qty} шт. | <b>${money(i.price * i.qty)}</b>` +
-      (i.vsku || src(i.k) ? `\n  🏷 Постачальник: ` + [i.vsku ? `арт. <code>${esc(i.vsku)}</code>` : '', src(i.k) ? `<a href="${src(i.k)}">відкрити в MyDrop</a>` : ''].filter(Boolean).join(' • ') : '')).join('\n\n');
+    const items = o.items.map(i => `• ${i.url ? `<a href="${i.url}">${esc(i.name)}</a>` : `<b>${esc(i.name)}</b>`}\n  Розмір: <b>${esc(i.size || '—')}</b> | Арт: <code>${esc(i.art || i.sku)}</code> | К-сть: ${i.qty} шт. | <b>${money(i.price * i.qty)}</b>` +
+      (src(i.k) ? `\n  🏷 Постачальник: <a href="${src(i.k)}">відкрити в MyDrop</a>` : '')).join('\n\n');
     return `🔥 <b>НОВЕ ЗАМОВЛЕННЯ #${o.id}</b>\n\n` +
       `👤 <b>Клієнт:</b> ${esc(o.name)}\n` +
       `📞 <b>Телефон:</b> <a href="tel:+${n}">${shown}</a>${op ? ` (${op})` : ''}\n` +
@@ -135,11 +135,11 @@
     const contact = type === 'question' ? '+' + phoneClean : (f.contact?.value.trim() || '');
     const city = f.city?.value.trim() || '';
     const rating = type === 'review' ? +f.rating.value : 0;
-    const msg = [type === 'review' ? '⭐ <b>Новий відгук</b>' : '❓ <b>Нове запитання</b>', '', `🛍 ${esc(PRODUCT.name)} (арт. ${esc(PRODUCT.sku)})`,
+    const msg = [type === 'review' ? '⭐ <b>Новий відгук</b>' : '❓ <b>Нове запитання</b>', '', `🛍 ${esc(PRODUCT.name)} (арт. ${esc(PRODUCT.art || PRODUCT.sku)})`,
       type === 'review' ? `Оцінка: ${'★'.repeat(rating)}${'☆'.repeat(5 - rating)}` : '', `👤 ${esc(name)}${city ? ', ' + esc(city) : ''}`, contact ? `📞 ${esc(contact)}` : '',
       '', esc(f.text.value.trim()), '', `🕒 ${kyivTime()}`].filter((x, i, a) => x !== '' || a[i - 1] !== '').join('\n');
     try {
-      await sendLead(msg, { type: type === 'review' ? 'Відгук' : 'Запитання', name, phone: contact, city, message: f.text.value.trim() + (rating ? ` (оцінка ${rating}/5)` : ''), product: `${PRODUCT.name} (арт. ${PRODUCT.sku})`, price: '' });
+      await sendLead(msg, { type: type === 'review' ? 'Відгук' : 'Запитання', name, phone: contact, city, message: f.text.value.trim() + (rating ? ` (оцінка ${rating}/5)` : ''), product: `${PRODUCT.name} (арт. ${PRODUCT.art || PRODUCT.sku})`, price: '' });
       f.reset(); if (starPicker) $$('.star-btn', starPicker).forEach(b => b.classList.remove('on'));
       $('#feedbackModalText').textContent = type === 'review' ? 'Ваш відгук надіслано. Він зʼявиться на сайті після перевірки.' : 'Запитання отримано! Менеджер звʼяжеться з вами найближчим часом.';
       openModal('#feedbackModal');
@@ -203,9 +203,9 @@
     const btn = $('#submitBtn'); btn.disabled = true; $('.btn-text', btn).classList.add('hidden'); $('.btn-loader', btn).classList.remove('hidden');
     const comment = $('#fComment').value.trim();
     const utm = window.getStoredUTM ? window.getStoredUTM() : '';
-    const line = `• ${PRODUCT.name}, розмір ${size} (арт. ${PRODUCT.sku}) × 1 = ${PRODUCT.price} грн`;
+    const line = `• ${PRODUCT.name}, розмір ${size} (арт. ${PRODUCT.art || PRODUCT.sku}) × 1 = ${PRODUCT.price} грн`;
     const text = orderText({ id: orderId(), name, phone: digits, city, wh, comment, noCall: false, sum: PRODUCT.price,
-      items: [{ name: PRODUCT.name, size, sku: PRODUCT.sku, vsku: PRODUCT.vsku, k: PRODUCT.k, qty: 1, price: PRODUCT.price, url: location.origin + location.pathname }] });
+      items: [{ name: PRODUCT.name, size, sku: PRODUCT.sku, art: PRODUCT.art, k: PRODUCT.k, qty: 1, price: PRODUCT.price, url: location.origin + location.pathname }] });
     try {
       await sendLead(text, { type: 'Замовлення (1 клік)', name, phone: '+' + digits, city, warehouse: wh, message: line + (comment ? '\nКоментар: ' + comment : ''),
         product: `${PRODUCT.name} (розмір ${size}) × 1`, price: PRODUCT.price, utm });

@@ -55,7 +55,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "524102",
     "k": "MjAxNDI1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -85,7 +85,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "262391",
     "k": "MTkzMjYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -115,7 +115,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "262420",
     "k": "MDI0MjYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -145,7 +145,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "262392",
     "k": "MjkzMjYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -175,7 +175,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "262462",
     "k": "MjY0MjYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -205,7 +205,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "542964",
     "k": "NDY5MjQ1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -235,7 +235,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "356330",
     "k": "MDMzNjUzL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -265,7 +265,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "268901",
     "k": "MTA5ODYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -295,7 +295,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "524103",
     "k": "MzAxNDI1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -325,7 +325,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "283999",
     "k": "OTk5MzgyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -355,7 +355,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "268900",
     "k": "MDA5ODYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -385,7 +385,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "780139",
     "k": "OTMxMDg3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -415,7 +415,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "575990",
     "k": "MDk5NTc1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -445,7 +445,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "575988",
     "k": "ODg5NTc1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -475,7 +475,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "572846",
     "k": "NjQ4Mjc1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -505,7 +505,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "572851",
     "k": "MTU4Mjc1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -535,7 +535,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "283991",
     "k": "MTk5MzgyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -565,7 +565,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "700243",
     "k": "MzQyMDA3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -595,7 +595,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "700245",
     "k": "NTQyMDA3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -625,7 +625,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "700216",
     "k": "NjEyMDA3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -655,7 +655,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "700244",
     "k": "NDQyMDA3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -685,7 +685,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "700253",
     "k": "MzUyMDA3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -715,7 +715,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "327442",
     "k": "MjQ0NzIzL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -745,7 +745,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "327450",
     "k": "MDU0NzIzL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -775,7 +775,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "327468",
     "k": "ODY0NzIzL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -806,7 +806,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "260954",
     "k": "NDU5MDYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -836,7 +836,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "264274",
     "k": "NDcyNDYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -866,7 +866,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "578240",
     "k": "MDQyODc1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -896,7 +896,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "578241",
     "k": "MTQyODc1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -926,7 +926,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "82659",
     "k": "OTU2MjgvcC9ud28vYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -956,7 +956,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "2221457",
     "k": "NzU0MTIyMi9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -986,7 +986,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "542992",
     "k": "Mjk5MjQ1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1016,7 +1016,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "542991",
     "k": "MTk5MjQ1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1046,7 +1046,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "284009",
     "k": "OTAwNDgyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1076,7 +1076,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "358984",
     "k": "NDg5ODUzL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1108,7 +1108,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "look2057",
+    "art": "look2057",
     "k": "NjQyNjI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -1140,7 +1140,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "look2057",
+    "art": "look2057",
     "k": "NDcyNjI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -1172,7 +1172,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "look2057",
+    "art": "look2057",
     "k": "MzQyNjI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -1204,7 +1204,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "look2057",
+    "art": "look2057",
     "k": "MjQyNjI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -1236,7 +1236,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "look2057",
+    "art": "look2057",
     "k": "NDQyNjI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -1266,7 +1266,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "275476",
     "k": "Njc0NTcyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1296,7 +1296,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "564995",
     "k": "NTk5NDY1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1327,7 +1327,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "loo2058",
+    "art": "loo2058",
     "k": "NDYzODI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -1358,7 +1358,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "loo2058",
+    "art": "loo2058",
     "k": "MTYzODI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -1389,7 +1389,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "loo2058",
+    "art": "loo2058",
     "k": "NTYzODI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -1420,7 +1420,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "loo2058",
+    "art": "loo2058",
     "k": "MDUzODI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -1449,7 +1449,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "66181",
     "k": "MTgxNjYvcC9ud28vYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -1480,7 +1480,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "loo2058",
+    "art": "loo2058",
     "k": "MjUzODI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -1510,7 +1510,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "523868",
     "k": "ODY4MzI1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1540,7 +1540,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "780135",
     "k": "NTMxMDg3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1570,7 +1570,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "542010",
     "k": "MDEwMjQ1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1600,7 +1600,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "700226",
     "k": "NjIyMDA3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1630,7 +1630,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "700232",
     "k": "MjMyMDA3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1656,7 +1656,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "742119",
     "k": "OTExMjQ3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1686,7 +1686,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "265329",
     "k": "OTIzNTYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1715,7 +1715,7 @@ window.PRODUCTS = [
     "seasons": [
       "winter"
     ],
-    "vsku": null,
+    "art": "5633423",
     "k": "MzI0MzM2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -1745,7 +1745,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "303694",
     "k": "NDk2MzAzL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1775,7 +1775,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "275475",
     "k": "NTc0NTcyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1805,7 +1805,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "284020",
     "k": "MDIwNDgyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1833,7 +1833,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "163560",
     "k": "MDY1MzYxL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -1862,7 +1862,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5583717",
     "k": "NzE3Mzg1NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -1891,7 +1891,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5583723",
     "k": "MzI3Mzg1NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -1920,7 +1920,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "EAKP460",
+    "art": "EAKP460",
     "k": "MzExODA2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -1949,7 +1949,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5583716",
     "k": "NjE3Mzg1NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -1978,7 +1978,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5583703",
     "k": "MzA3Mzg1NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -2007,7 +2007,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5583676",
     "k": "Njc2Mzg1NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -2037,7 +2037,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5523777",
     "k": "Nzc3MzI1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -2066,7 +2066,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5583627",
     "k": "NzI2Mzg1NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -2095,7 +2095,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5583673",
     "k": "Mzc2Mzg1NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -2125,7 +2125,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5523772",
     "k": "Mjc3MzI1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -2155,7 +2155,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "255447",
     "k": "NzQ0NTUyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2185,7 +2185,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5560679",
     "k": "OTc2MDY1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -2217,7 +2217,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "7996",
+    "art": "7996",
     "k": "NjI5MDc2NS9wL3BvaHNfdGl2bmFzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2248,7 +2248,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "255449",
     "k": "OTQ0NTUyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2278,7 +2278,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5637461",
     "k": "MTY0NzM2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -2309,7 +2309,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "1983453",
     "k": "MzU0Mzg5MS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -2338,7 +2338,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "06/1",
+    "art": "06/1",
     "k": "OTk1NjM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2367,7 +2367,7 @@ window.PRODUCTS = [
     "seasons": [
       "winter"
     ],
-    "vsku": null,
+    "art": "5637435",
     "k": "NTM0NzM2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -2396,7 +2396,7 @@ window.PRODUCTS = [
     "seasons": [
       "winter"
     ],
-    "vsku": null,
+    "art": "5637436",
     "k": "NjM0NzM2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -2426,7 +2426,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "742156",
     "k": "NjUxMjQ3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2456,7 +2456,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "25",
+    "art": "25",
     "k": "ODc3Mjk0NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2486,7 +2486,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "25",
+    "art": "25",
     "k": "NjQ3Mjk0NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2516,7 +2516,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "25",
+    "art": "25",
     "k": "MDA3Mjk0NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2546,7 +2546,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "343696",
     "k": "Njk2MzQzL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2576,7 +2576,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "1957423",
     "k": "MzI0NzU5MS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -2606,7 +2606,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "276417",
     "k": "NzE0NjcyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2638,7 +2638,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "255454",
     "k": "NDU0NTUyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2668,7 +2668,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "760724",
     "k": "NDI3MDY3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2699,7 +2699,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "255455",
     "k": "NTU0NTUyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2729,7 +2729,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "571835",
     "k": "NTM4MTc1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2759,7 +2759,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5505508",
     "k": "ODA1NTA1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -2790,7 +2790,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "05/4",
+    "art": "05/4",
     "k": "NzQwOTQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2820,7 +2820,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5523773",
     "k": "Mzc3MzI1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -2850,7 +2850,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "255506",
     "k": "NjA1NTUyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2879,7 +2879,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "07",
+    "art": "07",
     "k": "Nzc5ODM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2910,7 +2910,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "09",
+    "art": "09",
     "k": "MzgwMTY5My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -2940,7 +2940,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5560671",
     "k": "MTc2MDY1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -2970,7 +2970,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5697587",
     "k": "Nzg1Nzk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3000,7 +3000,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5697586",
     "k": "Njg1Nzk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3031,7 +3031,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "54",
+    "art": "54",
     "k": "MDgxNTk3NC9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -3062,7 +3062,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "YA07",
+    "art": "YA07",
     "k": "Nzc2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -3092,7 +3092,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696697",
     "k": "Nzk2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3122,7 +3122,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696695",
     "k": "NTk2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3152,7 +3152,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696696",
     "k": "Njk2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3182,7 +3182,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696688",
     "k": "ODg2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3212,7 +3212,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696684",
     "k": "NDg2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3242,7 +3242,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696687",
     "k": "Nzg2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3272,7 +3272,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696674",
     "k": "NDc2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3302,7 +3302,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696673",
     "k": "Mzc2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3332,7 +3332,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696663",
     "k": "MzY2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3362,7 +3362,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696655",
     "k": "NTU2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3392,7 +3392,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696654",
     "k": "NDU2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3422,7 +3422,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696653",
     "k": "MzU2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3452,7 +3452,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696648",
     "k": "ODQ2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3482,7 +3482,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696641",
     "k": "MTQ2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3512,7 +3512,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696646",
     "k": "NjQ2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3542,7 +3542,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696675",
     "k": "NTc2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3572,7 +3572,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696665",
     "k": "NTY2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3602,7 +3602,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696661",
     "k": "MTY2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3632,7 +3632,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696680",
     "k": "MDg2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3662,7 +3662,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696679",
     "k": "OTc2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3691,7 +3691,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "1957424",
     "k": "NDI0NzU5MS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3721,7 +3721,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "13",
+    "art": "13",
     "k": "NDUyMDU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -3752,7 +3752,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "52",
+    "art": "52",
     "k": "MTAzMTExNC9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -3782,7 +3782,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696681",
     "k": "MTg2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3813,7 +3813,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "51",
+    "art": "51",
     "k": "OTkyMTExNC9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -3845,7 +3845,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "255483",
     "k": "Mzg0NTUyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -3876,7 +3876,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "50",
+    "art": "50",
     "k": "NTkyMTExNC9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -3907,7 +3907,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "YA08",
+    "art": "YA08",
     "k": "MTc2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -3938,7 +3938,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "05/1",
+    "art": "05/1",
     "k": "MDkxOTQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -3967,7 +3967,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "1983450",
     "k": "MDU0Mzg5MS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -3996,7 +3996,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "571834",
     "k": "NDM4MTc1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4028,7 +4028,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "05/2",
+    "art": "05/2",
     "k": "OTgxOTQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4057,7 +4057,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "07/1",
+    "art": "07/1",
     "k": "NDE3MDU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4087,7 +4087,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5584570",
     "k": "MDc1NDg1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -4117,7 +4117,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5523779",
     "k": "OTc3MzI1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -4145,7 +4145,7 @@ window.PRODUCTS = [
     "seasons": [
       "winter"
     ],
-    "vsku": null,
+    "art": "5634860",
     "k": "MDY4NDM2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -4176,7 +4176,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "YA10",
+    "art": "YA10",
     "k": "MDY2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4204,7 +4204,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "06",
+    "art": "06",
     "k": "NTgxNjM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4233,7 +4233,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "06",
+    "art": "06",
     "k": "MDg5ODM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4264,7 +4264,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "YA13",
+    "art": "YA13",
     "k": "NjU2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4292,7 +4292,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "03/1",
+    "art": "03/1",
     "k": "ODMzNTM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4322,7 +4322,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696692",
     "k": "Mjk2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -4352,7 +4352,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696682",
     "k": "Mjg2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -4382,7 +4382,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696658",
     "k": "ODU2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -4412,7 +4412,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696652",
     "k": "MjU2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -4442,7 +4442,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696649",
     "k": "OTQ2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -4472,7 +4472,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696671",
     "k": "MTc2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -4502,7 +4502,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5696677",
     "k": "Nzc2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -4531,7 +4531,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2504",
+    "art": "2504",
     "k": "MjM1NDIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4563,7 +4563,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "05/3",
+    "art": "05/3",
     "k": "NjgxOTQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4594,7 +4594,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "YA38",
+    "art": "YA38",
     "k": "NDg1NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4624,7 +4624,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "27",
+    "art": "27",
     "k": "NDgwMzcwNC9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4653,7 +4653,7 @@ window.PRODUCTS = [
     "seasons": [
       "winter"
     ],
-    "vsku": null,
+    "art": "5628318",
     "k": "ODEzODI2NS9wL3BvcmRfYWlmYW0vYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -4679,7 +4679,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5295383",
     "k": "MzgzNTkyNS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -4709,7 +4709,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "28",
+    "art": "28",
     "k": "NjgwMzcwNC9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4739,7 +4739,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "26",
+    "art": "26",
     "k": "MTgwMzcwNC9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4767,7 +4767,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5691024",
     "k": "NDIwMTk2NS9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -4796,7 +4796,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "07",
+    "art": "07",
     "k": "NzY3NzM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4825,7 +4825,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "4",
+    "art": "4",
     "k": "MzQyODc0NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4853,7 +4853,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5691023",
     "k": "MzIwMTk2NS9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -4883,7 +4883,7 @@ window.PRODUCTS = [
     "seasons": [
       "winter"
     ],
-    "vsku": null,
+    "art": "5628328",
     "k": "ODIzODI2NS9wL3BvcmRfYWlmYW0vYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -4912,7 +4912,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "4",
+    "art": "4",
     "k": "MTQyODc0NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4941,7 +4941,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5691032",
     "k": "MjMwMTk2NS9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -4970,7 +4970,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "04/1",
+    "art": "04/1",
     "k": "NzMzNTM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -4996,7 +4996,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "760722",
     "k": "MjI3MDY3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5029,7 +5029,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2472 син",
+    "art": "2472 син",
     "k": "NDMzNDg4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5059,7 +5059,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "30",
+    "art": "30",
     "k": "MDQ3MDU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5085,7 +5085,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "742142",
     "k": "MjQxMjQ3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5111,7 +5111,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "742127",
     "k": "NzIxMjQ3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5137,7 +5137,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "269432",
     "k": "MjM0OTYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5166,7 +5166,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "mk02",
+    "art": "mk02",
     "k": "MTA0MjY1NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -5197,7 +5197,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "jd101",
+    "art": "jd101",
     "k": "Mzk5NjgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -5226,7 +5226,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "03",
+    "art": "03",
     "k": "ODgyNTM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5252,7 +5252,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "742130",
     "k": "MDMxMjQ3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5278,7 +5278,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "269440",
     "k": "MDQ0OTYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5309,7 +5309,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2497",
+    "art": "2497",
     "k": "NTkyMjMxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5337,7 +5337,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "02",
+    "art": "02",
     "k": "NjE1OTY5My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5363,7 +5363,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "742138",
     "k": "ODMxMjQ3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5389,7 +5389,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "742131",
     "k": "MTMxMjQ3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5415,7 +5415,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "742132",
     "k": "MjMxMjQ3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5444,7 +5444,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "mk01",
+    "art": "mk01",
     "k": "NjkzMjY1NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -5475,7 +5475,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "YA14",
+    "art": "YA14",
     "k": "MDQ2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5506,7 +5506,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "jd107",
+    "art": "jd107",
     "k": "NTYxNzgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -5538,7 +5538,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "jd106",
+    "art": "jd106",
     "k": "NjMwNzgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -5568,7 +5568,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5584571",
     "k": "MTc1NDg1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -5597,7 +5597,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5573357",
     "k": "NzUzMzc1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -5630,7 +5630,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2597",
+    "art": "2597",
     "k": "NTY3NDM2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5659,7 +5659,7 @@ window.PRODUCTS = [
     "seasons": [
       "winter"
     ],
-    "vsku": "2445",
+    "art": "2445",
     "k": "Nzk1NTc2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5688,7 +5688,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2249 син",
+    "art": "2249 син",
     "k": "MzcwODQyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5717,7 +5717,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "01/2",
+    "art": "01/2",
     "k": "MDgyNjQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5747,7 +5747,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2488 чор",
+    "art": "2488 чор",
     "k": "OTMyNDUxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5777,7 +5777,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2549 чор",
+    "art": "2549 чор",
     "k": "NTQ4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5806,7 +5806,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "01/5",
+    "art": "01/5",
     "k": "MTcyNjQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5836,7 +5836,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2287 чор",
+    "art": "2287 чор",
     "k": "MzA2NTU4My9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5865,7 +5865,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "01/1",
+    "art": "01/1",
     "k": "MTgyNjQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5893,7 +5893,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "013",
+    "art": "013",
     "k": "NDA0NDE4NC9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5925,7 +5925,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2471 син",
+    "art": "2471 син",
     "k": "MDMzNDg4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5954,7 +5954,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "01/6",
+    "art": "01/6",
     "k": "ODYyNjQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -5984,7 +5984,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Ya16",
+    "art": "Ya16",
     "k": "OTM2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6015,7 +6015,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Ya44",
+    "art": "Ya44",
     "k": "NjYxOTI1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6044,7 +6044,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "01/4",
+    "art": "01/4",
     "k": "MjcyNjQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6074,7 +6074,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "YA46",
+    "art": "YA46",
     "k": "NjY0NTc1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6104,7 +6104,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2249 біл",
+    "art": "2249 біл",
     "k": "ODQ3MzEzNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6134,7 +6134,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2474 чор",
+    "art": "2474 чор",
     "k": "Mzc1MTEwNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6163,7 +6163,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6018 чор",
+    "art": "6018 чор",
     "k": "ODMwMzQyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6192,7 +6192,7 @@ window.PRODUCTS = [
     "seasons": [
       "demi"
     ],
-    "vsku": null,
+    "art": "4419814",
     "k": "NDE4OTE0NC9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -6222,7 +6222,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "jd102",
+    "art": "jd102",
     "k": "MTEwNzgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -6254,7 +6254,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2471 хак",
+    "art": "2471 хак",
     "k": "OTIzNDg4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6282,7 +6282,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "034/2",
+    "art": "034/2",
     "k": "NTc3MDU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6311,7 +6311,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "01/3",
+    "art": "01/3",
     "k": "NDcyNjQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6343,7 +6343,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2596",
+    "art": "2596",
     "k": "MDY3NDM2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6372,7 +6372,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5691038",
     "k": "ODMwMTk2NS9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -6401,7 +6401,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5691037",
     "k": "NzMwMTk2NS9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -6432,7 +6432,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "YA009",
+    "art": "YA009",
     "k": "MjQ2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6463,7 +6463,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Ya45",
+    "art": "Ya45",
     "k": "ODAyOTI1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6493,7 +6493,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2330 чор",
+    "art": "2330 чор",
     "k": "ODg4MjgxNC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6523,7 +6523,7 @@ window.PRODUCTS = [
     "seasons": [
       "demi"
     ],
-    "vsku": "Ya30",
+    "art": "Ya30",
     "k": "MTE2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6554,7 +6554,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6019",
+    "art": "6019",
     "k": "MTc3NjcyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6583,7 +6583,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2478 син",
+    "art": "2478 син",
     "k": "NDgwNjAxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6613,7 +6613,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5373854",
     "k": "NDU4MzczNS9wL2tjb3RzbGViYWwvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -6642,7 +6642,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "01/6",
+    "art": "01/6",
     "k": "OTU4MjU0NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6674,7 +6674,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2564",
+    "art": "2564",
     "k": "NzI3MjU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6706,7 +6706,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2551",
+    "art": "2551",
     "k": "ODM4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6734,7 +6734,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "1680 чор",
+    "art": "1680 чор",
     "k": "NjUyNTAxL3AvYXIvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -6764,7 +6764,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5636751",
     "k": "MTU3NjM2NS9wL3BvcmRfYWlmYW0vYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -6793,7 +6793,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2590 чор",
+    "art": "2590 чор",
     "k": "NTYyNTg1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6822,7 +6822,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2560",
+    "art": "2560",
     "k": "MjY4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6850,7 +6850,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2598 мол",
+    "art": "2598 мол",
     "k": "ODEwOTI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6881,7 +6881,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2120 чор",
+    "art": "2120 чор",
     "k": "NjMxMDIzL3AvYXIvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -6912,7 +6912,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Ya37",
+    "art": "Ya37",
     "k": "OTc1NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -6942,7 +6942,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "jd103",
+    "art": "jd103",
     "k": "MzIwNzgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -6972,7 +6972,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2525 чор",
+    "art": "2525 чор",
     "k": "MDE3ODcyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7001,7 +7001,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2495 чор",
+    "art": "2495 чор",
     "k": "MDU1NDIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7034,7 +7034,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2469",
+    "art": "2469",
     "k": "MjIzNDg4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7062,7 +7062,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2328 чор",
+    "art": "2328 чор",
     "k": "Nzg4MjgxNC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7090,7 +7090,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "01",
+    "art": "01",
     "k": "OTgzNTM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7120,7 +7120,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2588",
+    "art": "2588",
     "k": "OTgwMjA2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7152,7 +7152,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "we01",
+    "art": "we01",
     "k": "MDkwMTg0NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -7184,7 +7184,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2563",
+    "art": "2563",
     "k": "MzI3MjU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7214,7 +7214,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2552",
+    "art": "2552",
     "k": "MTQ4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7242,7 +7242,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "04",
+    "art": "04",
     "k": "NDc2NDM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7272,7 +7272,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2525 син",
+    "art": "2525 син",
     "k": "NDE3ODcyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7298,7 +7298,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5048",
+    "art": "5048",
     "k": "MzI2MjIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7328,7 +7328,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2495 сір",
+    "art": "2495 сір",
     "k": "MjU1NDIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7358,7 +7358,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2492 чор",
+    "art": "2492 чор",
     "k": "NjQ0MjEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7388,7 +7388,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2474 син",
+    "art": "2474 син",
     "k": "NDc1MTEwNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7419,7 +7419,7 @@ window.PRODUCTS = [
     "seasons": [
       "demi"
     ],
-    "vsku": "2476",
+    "art": "2476",
     "k": "NTA3MTEwNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7449,7 +7449,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2585 чор",
+    "art": "2585 чор",
     "k": "NTYwMjA2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7480,7 +7480,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Ya43",
+    "art": "Ya43",
     "k": "NzQ3MjI1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7509,7 +7509,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5585615",
     "k": "NTE2NTg1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -7538,7 +7538,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "01/6",
+    "art": "01/6",
     "k": "ODU4MjU0NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7568,7 +7568,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2562",
+    "art": "2562",
     "k": "MDE3MzU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7598,7 +7598,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2546 біл",
+    "art": "2546 біл",
     "k": "NTM3MDE0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7627,7 +7627,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5373851",
     "k": "MTU4MzczNS9wL2tjb3RzbGViYWwvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -7658,7 +7658,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2450",
+    "art": "2450",
     "k": "MzY3MTE4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7687,7 +7687,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2474 зел",
+    "art": "2474 зел",
     "k": "NTc1MTEwNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7716,7 +7716,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2431 чор",
+    "art": "2431 чор",
     "k": "NjY5OTQ0NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7745,7 +7745,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2584 сір",
+    "art": "2584 сір",
     "k": "MTIwOTI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7774,7 +7774,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "01/7",
+    "art": "01/7",
     "k": "NzYyNjQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7804,7 +7804,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2601",
+    "art": "2601",
     "k": "MTc3NDM2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7835,7 +7835,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2591",
+    "art": "2591",
     "k": "NDkwMjA2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7866,7 +7866,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "jd704",
+    "art": "jd704",
     "k": "MjUxNTEzNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -7896,7 +7896,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6015 чор",
+    "art": "6015 чор",
     "k": "ODE0OTcxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7927,7 +7927,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "ya26",
+    "art": "ya26",
     "k": "ODE2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7957,7 +7957,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2561",
+    "art": "2561",
     "k": "NTE3MzU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -7985,7 +7985,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5275146",
     "k": "NjQxNTcyNS9wL2tjb3RzbGViYWwvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -8015,7 +8015,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "jd105",
+    "art": "jd105",
     "k": "ODIwNzgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -8044,7 +8044,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "jd104",
+    "art": "jd104",
     "k": "NTIwNzgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -8075,7 +8075,7 @@ window.PRODUCTS = [
     "seasons": [
       "demi"
     ],
-    "vsku": "2477",
+    "art": "2477",
     "k": "NDA3MTEwNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8104,7 +8104,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2464 біл",
+    "art": "2464 біл",
     "k": "MDMwNzU4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8133,7 +8133,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "283459",
     "k": "OTU0MzgyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8162,7 +8162,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "88580",
     "k": "MDg1ODgvcC9ud28vYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -8191,7 +8191,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2584 кор",
+    "art": "2584 кор",
     "k": "NTA4OTk2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8220,7 +8220,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6030 чор",
+    "art": "6030 чор",
     "k": "OTczODA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8250,7 +8250,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2585 син",
+    "art": "2585 син",
     "k": "NjYwMjA2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8281,7 +8281,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6017",
+    "art": "6017",
     "k": "Mzc3NjcyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8311,7 +8311,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6015 сір",
+    "art": "6015 сір",
     "k": "NjE0OTcxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8340,7 +8340,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2501",
+    "art": "2501",
     "k": "MDY0MjEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8370,7 +8370,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2487",
+    "art": "2487",
     "k": "NjkyMjMxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8398,7 +8398,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2325 сір",
+    "art": "2325 сір",
     "k": "OTEzMjE0NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8426,7 +8426,7 @@ window.PRODUCTS = [
     "seasons": [
       "winter"
     ],
-    "vsku": "2593 чор",
+    "art": "2593 чор",
     "k": "MDAwOTI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8455,7 +8455,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6018 графіт",
+    "art": "6018 графіт",
     "k": "NjMwMzQyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8485,7 +8485,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2599",
+    "art": "2599",
     "k": "NzY3NDM2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8513,7 +8513,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2600 чор",
+    "art": "2600 чор",
     "k": "MzI5NDQ2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8541,7 +8541,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5507154",
     "k": "NDUxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8571,7 +8571,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2585 сір",
+    "art": "2585 сір",
     "k": "NzYwMjA2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8601,7 +8601,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2586",
+    "art": "2586",
     "k": "MDgyNTg1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8632,7 +8632,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6016",
+    "art": "6016",
     "k": "OTI0OTcxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8662,7 +8662,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2431 зел",
+    "art": "2431 зел",
     "k": "NDYyNTg1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8692,7 +8692,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2568 чор",
+    "art": "2568 чор",
     "k": "Nzg5ODU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8721,7 +8721,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2495 беж",
+    "art": "2495 беж",
     "k": "MzU1NDIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8750,7 +8750,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2584 син",
+    "art": "2584 син",
     "k": "OTcxMTY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8778,7 +8778,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5573342",
     "k": "MjQzMzc1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -8808,7 +8808,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "YA15",
+    "art": "YA15",
     "k": "NzM2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8836,7 +8836,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5507158",
     "k": "ODUxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8866,7 +8866,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2574 тс",
+    "art": "2574 тс",
     "k": "NDAxNjE1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8896,7 +8896,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2524 сір",
+    "art": "2524 сір",
     "k": "MzI3ODYyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8927,7 +8927,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2489 хак",
+    "art": "2489 хак",
     "k": "Njk3MjEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8956,7 +8956,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2485 чор",
+    "art": "2485 чор",
     "k": "MDAzMzUxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -8986,7 +8986,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2472 чор",
+    "art": "2472 чор",
     "k": "NTMzNDg4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9016,7 +9016,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6028 беж",
+    "art": "6028 беж",
     "k": "OTgwMzY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9046,7 +9046,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2492 сір",
+    "art": "2492 сір",
     "k": "NzQ0MjEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9075,7 +9075,7 @@ window.PRODUCTS = [
     "seasons": [
       "demi"
     ],
-    "vsku": "2491 сір",
+    "art": "2491 сір",
     "k": "MzkzOTgxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9104,7 +9104,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2482 сір",
+    "art": "2482 сір",
     "k": "MTAzMjMxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9132,7 +9132,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5507160",
     "k": "MDYxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9162,7 +9162,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2431 сір",
+    "art": "2431 сір",
     "k": "MzYyNTg1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9191,7 +9191,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2559 чор",
+    "art": "2559 чор",
     "k": "NjY4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9221,7 +9221,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2549 син",
+    "art": "2549 син",
     "k": "NjQ4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9250,7 +9250,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2548 бор",
+    "art": "2548 бор",
     "k": "MDIxNDI0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9280,7 +9280,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2546 чор",
+    "art": "2546 чор",
     "k": "MjM3MDE0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9309,7 +9309,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "jd108",
+    "art": "jd108",
     "k": "NjYxNzgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -9337,7 +9337,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "BB213",
+    "art": "BB213",
     "k": "MTc5MzYzNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -9367,7 +9367,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2512",
+    "art": "2512",
     "k": "NTU1NDIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9396,7 +9396,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2479 чор",
+    "art": "2479 чор",
     "k": "OTA0OTIxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9425,7 +9425,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "4941183",
     "k": "MzgxMTQ5NC9wL2tjb3RzbGViYWwvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -9455,7 +9455,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6015 біл",
+    "art": "6015 біл",
     "k": "NzE0OTcxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9484,7 +9484,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2503 чор",
+    "art": "2503 чор",
     "k": "MDg4ODEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9513,7 +9513,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2490 чор",
+    "art": "2490 чор",
     "k": "MzgwODYxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9541,7 +9541,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2470 чор",
+    "art": "2470 чор",
     "k": "NTIzNDg4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9569,7 +9569,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5507162",
     "k": "MjYxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9597,7 +9597,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "283454",
     "k": "NDU0MzgyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9626,7 +9626,7 @@ window.PRODUCTS = [
     "seasons": [
       "demi"
     ],
-    "vsku": "2491 син",
+    "art": "2491 син",
     "k": "MzA0OTgxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9656,7 +9656,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2488 жов",
+    "art": "2488 жов",
     "k": "ODMyNDUxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9684,7 +9684,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2600 син",
+    "art": "2600 син",
     "k": "NTI5NDQ2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9714,7 +9714,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2574 сір",
+    "art": "2574 сір",
     "k": "NTAxNjE1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9743,7 +9743,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6030 мол",
+    "art": "6030 мол",
     "k": "MTgzODA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9772,7 +9772,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2565",
+    "art": "2565",
     "k": "OTIyMTU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9800,7 +9800,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2547 хак",
+    "art": "2547 хак",
     "k": "NTExNDI0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9828,7 +9828,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2518",
+    "art": "2518",
     "k": "MjQwMzQyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9856,7 +9856,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2516 чор",
+    "art": "2516 чор",
     "k": "MDQwMzQyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9886,7 +9886,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2511",
+    "art": "2511",
     "k": "NDU1NDIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9917,7 +9917,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6014 сір",
+    "art": "6014 сір",
     "k": "OTE0OTcxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -9946,7 +9946,7 @@ window.PRODUCTS = [
     "seasons": [
       "demi"
     ],
-    "vsku": null,
+    "art": "4435947",
     "k": "NzQ5NTM0NC9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -9974,7 +9974,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2325 хак",
+    "art": "2325 хак",
     "k": "MDIzMjE0NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10002,7 +10002,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5573995",
     "k": "NTk5Mzc1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10030,7 +10030,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2598 блак",
+    "art": "2598 блак",
     "k": "MDIwOTI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10058,7 +10058,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6027 чор",
+    "art": "6027 чор",
     "k": "MDgwMzY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10087,7 +10087,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2503 кор",
+    "art": "2503 кор",
     "k": "MDY4ODEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10115,7 +10115,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6027 кор",
+    "art": "6027 кор",
     "k": "NDgwMzY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10144,7 +10144,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2065 чор",
+    "art": "2065 чор",
     "k": "NDY2NjQyL3AvYXIvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -10173,7 +10173,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2289",
+    "art": "2289",
     "k": "ODg2OTQ4My9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10201,7 +10201,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5507155",
     "k": "NTUxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10229,7 +10229,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5560678",
     "k": "ODc2MDY1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -10259,7 +10259,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "jd118",
+    "art": "jd118",
     "k": "ODAxNDM2NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -10289,7 +10289,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2579 чор",
+    "art": "2579 чор",
     "k": "MzgxNTU1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10318,7 +10318,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2572 тсин",
+    "art": "2572 тсин",
     "k": "NzMzOTI1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10346,7 +10346,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2572 блак",
+    "art": "2572 блак",
     "k": "NDMzOTI1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10375,7 +10375,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2524 син",
+    "art": "2524 син",
     "k": "NTI3ODYyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10405,7 +10405,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6010 сір",
+    "art": "6010 сір",
     "k": "NDE5NTE4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10433,7 +10433,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2224 чор",
+    "art": "2224 чор",
     "k": "MzUxODQ4Mi9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10461,7 +10461,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2584 мок",
+    "art": "2584 мок",
     "k": "MjIwOTI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10491,7 +10491,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2488 син",
+    "art": "2488 син",
     "k": "MDQyNDUxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10519,7 +10519,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5608637",
     "k": "NzM2ODA2NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10547,7 +10547,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5507156",
     "k": "NjUxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10577,7 +10577,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2585 зел",
+    "art": "2585 зел",
     "k": "OTg5ODI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10606,7 +10606,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "mars1",
+    "art": "mars1",
     "k": "NjQ4MTQ1NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -10634,7 +10634,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2576 сір",
+    "art": "2576 сір",
     "k": "NzAxNjE1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10660,7 +10660,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5059",
+    "art": "5059",
     "k": "MjgxODc0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10688,7 +10688,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2558",
+    "art": "2558",
     "k": "MDY4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10718,7 +10718,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2546 сір",
+    "art": "2546 сір",
     "k": "NDM3MDE0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10748,7 +10748,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2556",
+    "art": "2556",
     "k": "OTU4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10774,7 +10774,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5046",
+    "art": "5046",
     "k": "NDI2MjIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10803,7 +10803,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2544 сір",
+    "art": "2544 сір",
     "k": "MTI3MDE0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10832,7 +10832,7 @@ window.PRODUCTS = [
     "seasons": [
       "demi"
     ],
-    "vsku": null,
+    "art": "4435952",
     "k": "MjU5NTM0NC9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -10860,7 +10860,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5507169",
     "k": "OTYxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10888,7 +10888,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5573997",
     "k": "Nzk5Mzc1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10918,7 +10918,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2515 ссір",
+    "art": "2515 ссір",
     "k": "OTIwMzQyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10946,7 +10946,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2514 чор",
+    "art": "2514 чор",
     "k": "NTMwMzQyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -10974,7 +10974,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2598 беж",
+    "art": "2598 беж",
     "k": "NzEwOTI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11002,7 +11002,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "255471",
     "k": "MTc0NTUyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11031,7 +11031,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2240 чор",
+    "art": "2240 чор",
     "k": "MjE4MDYxMy9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11059,7 +11059,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5507159",
     "k": "OTUxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11088,7 +11088,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "276365",
     "k": "NTYzNjcyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11114,7 +11114,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "004/1",
+    "art": "004/1",
     "k": "NDk0MTU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11144,7 +11144,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "W155",
+    "art": "W155",
     "k": "ODYxNTc1NS9wL3BvcmRfeWFkaXJmL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11170,7 +11170,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "004",
+    "art": "004",
     "k": "MDU1MTU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11199,7 +11199,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2548 кой",
+    "art": "2548 кой",
     "k": "MzAxNjE1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11229,7 +11229,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp117",
+    "art": "Jp117",
     "k": "MzUzMjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11258,7 +11258,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2568 син",
+    "art": "2568 син",
     "k": "MDk5ODU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11284,7 +11284,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5035 ск",
+    "art": "5035 ск",
     "k": "ODA1ODY0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11313,7 +11313,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2545 чор",
+    "art": "2545 чор",
     "k": "MzI3MDE0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11343,7 +11343,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "jd109",
+    "art": "jd109",
     "k": "NzYxNzgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -11372,7 +11372,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6014 кап",
+    "art": "6014 кап",
     "k": "NzI0OTcxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11400,7 +11400,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6013 беж",
+    "art": "6013 беж",
     "k": "MTI5MDQ5NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11428,7 +11428,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6012 беж",
+    "art": "6012 беж",
     "k": "NjA5MDQ5NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11456,7 +11456,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6012 чор",
+    "art": "6012 чор",
     "k": "Nzk4MDQ5NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11484,7 +11484,7 @@ window.PRODUCTS = [
     "seasons": [
       "demi"
     ],
-    "vsku": null,
+    "art": "4419816",
     "k": "NjE4OTE0NC9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -11513,7 +11513,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2405 тс",
+    "art": "2405 тс",
     "k": "MTAxMjkzNC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11541,7 +11541,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5573998",
     "k": "ODk5Mzc1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11570,7 +11570,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "1680 хак",
+    "art": "1680 хак",
     "k": "NzUyNTAxL3AvYXIvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -11598,7 +11598,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5507166",
     "k": "NjYxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11627,7 +11627,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2493",
+    "art": "2493",
     "k": "MTIzNTAyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11655,7 +11655,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5573993",
     "k": "Mzk5Mzc1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11684,7 +11684,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5575109",
     "k": "OTAxNTc1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -11712,7 +11712,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "ch02",
+    "art": "ch02",
     "k": "NTQ2NjA1NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -11740,7 +11740,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "jd111",
+    "art": "jd111",
     "k": "MDY4NjU0NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -11769,7 +11769,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2496",
+    "art": "2496",
     "k": "MDU0MjEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11797,7 +11797,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6013 біл2",
+    "art": "6013 біл2",
     "k": "MzE5MDQ5NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11825,7 +11825,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2467",
+    "art": "2467",
     "k": "NTYyNjc4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11854,7 +11854,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "1.12",
+    "art": "1.12",
     "k": "NjI1NDE4NC9wL3BvaHNwb3JkX2Vocy9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -11883,7 +11883,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "542095",
     "k": "NTkwMjQ1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11913,7 +11913,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2227 хак",
+    "art": "2227 хак",
     "k": "NTcyMTQ4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11943,7 +11943,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2490 син",
+    "art": "2490 син",
     "k": "NzU4ODEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11971,7 +11971,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5507164",
     "k": "NDYxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -11999,7 +11999,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6025 сір",
+    "art": "6025 сір",
     "k": "OTgzODA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12027,7 +12027,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2584 тсин",
+    "art": "2584 тсин",
     "k": "NzcxMTY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12055,7 +12055,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2584 чор",
+    "art": "2584 чор",
     "k": "ODcxMTY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12085,7 +12085,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2050 чор",
+    "art": "2050 чор",
     "k": "NDcyMjMyL3AvYXIvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -12113,7 +12113,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6007",
+    "art": "6007",
     "k": "Njg3MTE4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12144,7 +12144,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2089 чор",
+    "art": "2089 чор",
     "k": "MzgzMDYyL3AvYXIvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -12172,7 +12172,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2570 сір",
+    "art": "2570 сір",
     "k": "MDU0NTE1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12200,7 +12200,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "ch01",
+    "art": "ch01",
     "k": "OTE2NjA1NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -12228,7 +12228,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2570 чор",
+    "art": "2570 чор",
     "k": "NzYxNjg0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12256,7 +12256,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2575 чор",
+    "art": "2575 чор",
     "k": "Nzk0MzA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12285,7 +12285,7 @@ window.PRODUCTS = [
     "seasons": [
       "demi"
     ],
-    "vsku": "Ya31",
+    "art": "Ya31",
     "k": "NzA2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12314,7 +12314,7 @@ window.PRODUCTS = [
     "seasons": [
       "demi"
     ],
-    "vsku": "Ya36",
+    "art": "Ya36",
     "k": "NTk1NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12344,7 +12344,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2545 сір",
+    "art": "2545 сір",
     "k": "NTI3MDE0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12372,7 +12372,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "mar04",
+    "art": "mar04",
     "k": "MzM5NDg0NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -12401,7 +12401,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "jd70",
+    "art": "jd70",
     "k": "OTUxNTEzNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -12430,7 +12430,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2595 сір",
+    "art": "2595 сір",
     "k": "MTk5ODI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12456,7 +12456,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5035 зел",
+    "art": "5035 зел",
     "k": "Mjc4Mjg3NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12485,7 +12485,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "283457",
     "k": "NzU0MzgyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12513,7 +12513,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2227 син",
+    "art": "2227 син",
     "k": "NDcyMTQ4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12541,7 +12541,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6025 син",
+    "art": "6025 син",
     "k": "NTgzODA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12570,7 +12570,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2271 чор",
+    "art": "2271 чор",
     "k": "NjY0NDU3My9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12598,7 +12598,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "42-4",
+    "art": "42-4",
     "k": "NjU2NjU1NS9wL3BvaHNwb3JkX2Vocy9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -12626,7 +12626,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5572492",
     "k": "Mjk0Mjc1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -12654,7 +12654,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2573 чор",
+    "art": "2573 чор",
     "k": "ODkwNjE1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12682,7 +12682,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp31",
+    "art": "Jp31",
     "k": "MzA2MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12710,7 +12710,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "jd114-k14",
+    "art": "jd114-k14",
     "k": "MDk1NTI1NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -12738,7 +12738,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp113",
+    "art": "Jp113",
     "k": "OTI5MjI1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12766,7 +12766,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "bw04",
+    "art": "bw04",
     "k": "NTcwMTg0NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -12795,7 +12795,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2568 сір",
+    "art": "2568 сір",
     "k": "ODg5ODU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12823,7 +12823,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2545 син",
+    "art": "2545 син",
     "k": "NjI3MDE0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12851,7 +12851,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "mar03",
+    "art": "mar03",
     "k": "MDM5NDg0NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -12879,7 +12879,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5485064",
     "k": "NDYwNTg0NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -12905,7 +12905,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5045 блак",
+    "art": "5045 блак",
     "k": "NDM2NTcyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12933,7 +12933,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2500 кор",
+    "art": "2500 кор",
     "k": "MzY0MjEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12962,7 +12962,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6008 син",
+    "art": "6008 син",
     "k": "MzE5NTE4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -12991,7 +12991,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2404",
+    "art": "2404",
     "k": "MDk3MzgzNC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13020,7 +13020,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2503 син",
+    "art": "2503 син",
     "k": "MzA2NzIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13048,7 +13048,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "539731",
     "k": "MTM3OTM1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13077,7 +13077,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "539732",
     "k": "MjM3OTM1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13105,7 +13105,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2065 хак",
+    "art": "2065 хак",
     "k": "ODU3OTQ3My9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13133,7 +13133,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "1680 сір",
+    "art": "1680 сір",
     "k": "NDEzNDY3My9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13161,7 +13161,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2329 чор",
+    "art": "2329 чор",
     "k": "Nzk4MjgxNC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13189,7 +13189,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "1425",
+    "art": "1425",
     "k": "MTI4NDgzL3AvYXIvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -13217,7 +13217,7 @@ window.PRODUCTS = [
     "seasons": [
       "demi"
     ],
-    "vsku": "2491 чор",
+    "art": "2491 чор",
     "k": "MjA0OTgxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13245,7 +13245,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5608635",
     "k": "NTM2ODA2NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13271,7 +13271,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6029 чор",
+    "art": "6029 чор",
     "k": "OTc0MTY2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13297,7 +13297,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5061 мел",
+    "art": "5061 мел",
     "k": "MjY4Mzc1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13323,7 +13323,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5061 тс",
+    "art": "5061 тс",
     "k": "MzY4Mzc1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13352,7 +13352,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2488 хак",
+    "art": "2488 хак",
     "k": "Mzg4MjE1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13378,7 +13378,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5061 інд",
+    "art": "5061 інд",
     "k": "ODU4Mzc1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13407,7 +13407,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp73",
+    "art": "Jp73",
     "k": "NjQ0MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13436,7 +13436,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp78",
+    "art": "Jp78",
     "k": "NjM0MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13466,7 +13466,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2489 чор",
+    "art": "2489 чор",
     "k": "Njg3MjEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13496,7 +13496,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6010",
+    "art": "6010",
     "k": "MjI4OTA1NS9wL3BvaHNwb3JkX2Vocy9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -13524,7 +13524,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "jd131",
+    "art": "jd131",
     "k": "NDYyMjkzNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -13553,7 +13553,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5476906",
     "k": "NjA5Njc0NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -13581,7 +13581,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2595 чор",
+    "art": "2595 чор",
     "k": "NDk5ODI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13608,7 +13608,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "C025",
+    "art": "C025",
     "k": "MDQ1MzA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13636,7 +13636,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6025 чор",
+    "art": "6025 чор",
     "k": "ODgzODA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13662,7 +13662,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "008/1",
+    "art": "008/1",
     "k": "MDY1MTU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13691,7 +13691,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "276355",
     "k": "NTUzNjcyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13717,7 +13717,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "007",
+    "art": "007",
     "k": "OTU1MTU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13745,7 +13745,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "88578",
     "k": "ODc1ODgvcC9ud28vYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -13774,7 +13774,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2589",
+    "art": "2589",
     "k": "MjkwMjA2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13800,7 +13800,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5061 тзел",
+    "art": "5061 тзел",
     "k": "NjY4Mzc1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13826,7 +13826,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5061 сір",
+    "art": "5061 сір",
     "k": "MTY4Mzc1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13854,7 +13854,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2576 тсір",
+    "art": "2576 тсір",
     "k": "MTExNjE1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13883,7 +13883,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp56",
+    "art": "Jp56",
     "k": "MjY1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13909,7 +13909,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5061 рож",
+    "art": "5061 рож",
     "k": "NzU4Mzc1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13938,7 +13938,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp79",
+    "art": "Jp79",
     "k": "MzM0MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13967,7 +13967,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp104",
+    "art": "Jp104",
     "k": "NzczMjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -13996,7 +13996,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp106",
+    "art": "Jp106",
     "k": "NTczMjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14024,7 +14024,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp116",
+    "art": "Jp116",
     "k": "ODUzMjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14053,7 +14053,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp111",
+    "art": "Jp111",
     "k": "NDYzMjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14082,7 +14082,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2513 сір-2",
+    "art": "2513 сір-2",
     "k": "NTEzOTU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14111,7 +14111,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5006",
+    "art": "5006",
     "k": "MzI4OTA1NS9wL3BvaHNwb3JkX2Vocy9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -14140,7 +14140,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6030 мок",
+    "art": "6030 мок",
     "k": "MDgzODA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14169,7 +14169,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2489 сір",
+    "art": "2489 сір",
     "k": "NDk3MjEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14198,7 +14198,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Ya23",
+    "art": "Ya23",
     "k": "MDM2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14226,7 +14226,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2453 біл",
+    "art": "2453 біл",
     "k": "NDg3MTE4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14252,7 +14252,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5039",
+    "art": "5039",
     "k": "Mjg4Mjg3NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14280,7 +14280,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2405 син",
+    "art": "2405 син",
     "k": "MDAxMjkzNC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14308,7 +14308,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2299 чор",
+    "art": "2299 чор",
     "k": "MTY3NTEwNC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14336,7 +14336,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6001 лав",
+    "art": "6001 лав",
     "k": "MDM1MzQ0NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14362,7 +14362,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "008",
+    "art": "008",
     "k": "MjY1MTU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14388,7 +14388,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6029 рож",
+    "art": "6029 рож",
     "k": "Mzg0MTY2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14416,7 +14416,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "03/3",
+    "art": "03/3",
     "k": "OTIwOTQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14442,7 +14442,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6029 білі",
+    "art": "6029 білі",
     "k": "Mjg0MTY2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14470,7 +14470,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "EK76016",
+    "art": "EK76016",
     "k": "NTE5Njk2NS9wL3BvaHNwb3JkX2Vocy9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -14496,7 +14496,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5061 чор",
+    "art": "5061 чор",
     "k": "MDYyMTY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14524,7 +14524,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp55",
+    "art": "Jp55",
     "k": "MDY1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14552,7 +14552,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp57",
+    "art": "Jp57",
     "k": "ODU1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14580,7 +14580,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp59",
+    "art": "Jp59",
     "k": "NjU1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14608,7 +14608,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp100",
+    "art": "Jp100",
     "k": "MjgzMjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14636,7 +14636,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp87",
+    "art": "Jp87",
     "k": "MzE0MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14664,7 +14664,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "YA11",
+    "art": "YA11",
     "k": "MjU2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14692,7 +14692,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp103",
+    "art": "Jp103",
     "k": "OTczMjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14720,7 +14720,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp102",
+    "art": "Jp102",
     "k": "MDgzMjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14748,7 +14748,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "YA19",
+    "art": "YA19",
     "k": "NjQ2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14776,7 +14776,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Ya41",
+    "art": "Ya41",
     "k": "MjU1NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14804,7 +14804,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "YA22",
+    "art": "YA22",
     "k": "MjM2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14832,7 +14832,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2566",
+    "art": "2566",
     "k": "OTI3MjU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14860,7 +14860,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2572 чер",
+    "art": "2572 чер",
     "k": "NTMzOTI1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14886,7 +14886,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5051",
+    "art": "5051",
     "k": "MTM1NDIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14912,7 +14912,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5045",
+    "art": "5045",
     "k": "MjI2MjIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14940,7 +14940,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2555",
+    "art": "2555",
     "k": "MzU4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -14968,7 +14968,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "ax.007",
+    "art": "ax.007",
     "k": "MDY2Mjk2NC9wL3BvaHNwb3JkX2Vocy9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -14994,7 +14994,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5035 беж",
+    "art": "5035 беж",
     "k": "MDc4Mjg3NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15022,7 +15022,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2325 син",
+    "art": "2325 син",
     "k": "ODEzMjE0NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15050,7 +15050,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6027 сір",
+    "art": "6027 сір",
     "k": "NjgwMzY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15077,7 +15077,7 @@ window.PRODUCTS = [
     "seasons": [
       "winter"
     ],
-    "vsku": "2593 син",
+    "art": "2593 син",
     "k": "OTk5ODI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15105,7 +15105,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6027 рож",
+    "art": "6027 рож",
     "k": "NDM2Mjg1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15133,7 +15133,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2598 чор",
+    "art": "2598 чор",
     "k": "NDEwOTI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15161,7 +15161,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2280 син",
+    "art": "2280 син",
     "k": "NjkzODk3My9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15189,7 +15189,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "2319 мол",
+    "art": "2319 мол",
     "k": "ODc4MjgxNC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15217,7 +15217,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "49",
+    "art": "49",
     "k": "MzQyMTU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15245,7 +15245,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": null,
+    "art": "5573323",
     "k": "MzIzMzc1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
@@ -15273,7 +15273,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "43/4",
+    "art": "43/4",
     "k": "MDAyMTU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15299,7 +15299,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "007/1",
+    "art": "007/1",
     "k": "NzU1MTU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15325,7 +15325,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6029 сір",
+    "art": "6029 сір",
     "k": "Nzg0MTY2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15351,7 +15351,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6029 тс",
+    "art": "6029 тс",
     "k": "NDg0MTY2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15377,7 +15377,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "6029 скор",
+    "art": "6029 скор",
     "k": "Nzc0MTY2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15403,7 +15403,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5061 зел",
+    "art": "5061 зел",
     "k": "NTY4Mzc1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15429,7 +15429,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp47",
+    "art": "Jp47",
     "k": "NTc1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15455,7 +15455,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp49",
+    "art": "Jp49",
     "k": "Mjc1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15481,7 +15481,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp52",
+    "art": "Jp52",
     "k": "NTY1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15507,7 +15507,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp48",
+    "art": "Jp48",
     "k": "Mzc1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15533,7 +15533,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Jp51",
+    "art": "Jp51",
     "k": "NzY1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15559,7 +15559,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5035 інд",
+    "art": "5035 інд",
     "k": "NDA1ODY0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15585,7 +15585,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "5035 бк",
+    "art": "5035 бк",
     "k": "MTA1ODY0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
@@ -15616,7 +15616,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH067",
+    "art": "SGPETLH067",
     "k": "MjYzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -15647,7 +15647,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH078",
+    "art": "SGPETLH078",
     "k": "NDYzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -15678,7 +15678,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH089",
+    "art": "SGPETLH089",
     "k": "NjYzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -15709,7 +15709,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH100",
+    "art": "SGPETLH100",
     "k": "ODYzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -15740,7 +15740,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH001",
+    "art": "SGPETLH001",
     "k": "MDUzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -15771,7 +15771,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH023",
+    "art": "SGPETLH023",
     "k": "NDUzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -15802,7 +15802,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH133",
+    "art": "SGPETLH133",
     "k": "NDczODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -15833,7 +15833,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH034",
+    "art": "SGPETLH034",
     "k": "NjUzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -15864,7 +15864,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH144",
+    "art": "SGPETLH144",
     "k": "NjczODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -15895,7 +15895,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ019BL48",
+    "art": "MSVZ019BL48",
     "k": "MDUxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -15926,7 +15926,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ020BL48",
+    "art": "MSVZ020BL48",
     "k": "NDUxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -15957,7 +15957,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ021BL48",
+    "art": "MSVZ021BL48",
     "k": "ODUxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -15988,7 +15988,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ022BL48",
+    "art": "MSVZ022BL48",
     "k": "MjYxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16019,7 +16019,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ023BL48",
+    "art": "MSVZ023BL48",
     "k": "NjYxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16050,7 +16050,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ024BL48",
+    "art": "MSVZ024BL48",
     "k": "MDcxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16081,7 +16081,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ025BL48",
+    "art": "MSVZ025BL48",
     "k": "NDcxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16112,7 +16112,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ026BL48",
+    "art": "MSVZ026BL48",
     "k": "OTcxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16143,7 +16143,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ027BL48",
+    "art": "MSVZ027BL48",
     "k": "MzgxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16174,7 +16174,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ029BL48",
+    "art": "MSVZ029BL48",
     "k": "MjkxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16205,7 +16205,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ028BL48",
+    "art": "MSVZ028BL48",
     "k": "NzgxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16236,7 +16236,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ032BL48",
+    "art": "MSVZ032BL48",
     "k": "NTAyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16267,7 +16267,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ033BL48",
+    "art": "MSVZ033BL48",
     "k": "OTAyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16298,7 +16298,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ031BL48",
+    "art": "MSVZ031BL48",
     "k": "MDAyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16329,7 +16329,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ034BL48",
+    "art": "MSVZ034BL48",
     "k": "NDEyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16360,7 +16360,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ035BL48",
+    "art": "MSVZ035BL48",
     "k": "ODEyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16391,7 +16391,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ036BL48",
+    "art": "MSVZ036BL48",
     "k": "MjIyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16422,7 +16422,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ038BL48",
+    "art": "MSVZ038BL48",
     "k": "MDMyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16453,7 +16453,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ040BL48",
+    "art": "MSVZ040BL48",
     "k": "ODMyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16484,7 +16484,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ037BL48",
+    "art": "MSVZ037BL48",
     "k": "NjIyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16515,7 +16515,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ039BL48",
+    "art": "MSVZ039BL48",
     "k": "NDMyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16546,7 +16546,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ042BL48",
+    "art": "MSVZ042BL48",
     "k": "NjQyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16577,7 +16577,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ002BL48",
+    "art": "MSVZ002BL48",
     "k": "OTcwNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16608,7 +16608,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ043BL48",
+    "art": "MSVZ043BL48",
     "k": "MDUyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16639,7 +16639,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ004BL48",
+    "art": "MSVZ004BL48",
     "k": "NzgwNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16670,7 +16670,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ001BL48",
+    "art": "MSVZ001BL48",
     "k": "NDcwNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16701,7 +16701,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ005BL48",
+    "art": "MSVZ005BL48",
     "k": "MTkwNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16732,7 +16732,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ008BL48",
+    "art": "MSVZ008BL48",
     "k": "NDAxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16763,7 +16763,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ006BL48",
+    "art": "MSVZ006BL48",
     "k": "NTkwNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16794,7 +16794,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ009BL48",
+    "art": "MSVZ009BL48",
     "k": "MDExNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16825,7 +16825,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ010BL48",
+    "art": "MSVZ010BL48",
     "k": "NDExNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16856,7 +16856,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ014BL48",
+    "art": "MSVZ014BL48",
     "k": "MDMxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16887,7 +16887,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ013BL48",
+    "art": "MSVZ013BL48",
     "k": "NjIxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16918,7 +16918,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ011BL48",
+    "art": "MSVZ011BL48",
     "k": "ODExNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16949,7 +16949,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ012BL48",
+    "art": "MSVZ012BL48",
     "k": "MjIxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -16980,7 +16980,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ017BL48",
+    "art": "MSVZ017BL48",
     "k": "MjQxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17011,7 +17011,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ015BL48",
+    "art": "MSVZ015BL48",
     "k": "NDMxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17042,7 +17042,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ016BL48",
+    "art": "MSVZ016BL48",
     "k": "ODMxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17073,7 +17073,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ069BL48",
+    "art": "MSVZ069BL48",
     "k": "ODUzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17104,7 +17104,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ018BL48",
+    "art": "MSVZ018BL48",
     "k": "NjQxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17135,7 +17135,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ070BL48",
+    "art": "MSVZ070BL48",
     "k": "MjYzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17166,7 +17166,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ077BL48",
+    "art": "MSVZ077BL48",
     "k": "MjkzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17197,7 +17197,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ076BL48",
+    "art": "MSVZ076BL48",
     "k": "ODgzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17228,7 +17228,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ072BL48",
+    "art": "MSVZ072BL48",
     "k": "MjczNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17259,7 +17259,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ071BL48",
+    "art": "MSVZ071BL48",
     "k": "ODYzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17290,7 +17290,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ075BL48",
+    "art": "MSVZ075BL48",
     "k": "NDgzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17321,7 +17321,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ078BL48",
+    "art": "MSVZ078BL48",
     "k": "NjkzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17352,7 +17352,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ079BL48",
+    "art": "MSVZ079BL48",
     "k": "MDA0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17383,7 +17383,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ080BL48",
+    "art": "MSVZ080BL48",
     "k": "NDA0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17414,7 +17414,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ081BL48",
+    "art": "MSVZ081BL48",
     "k": "ODA0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17445,7 +17445,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ082BL48",
+    "art": "MSVZ082BL48",
     "k": "MjE0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17476,7 +17476,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ083BL48",
+    "art": "MSVZ083BL48",
     "k": "NjE0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17507,7 +17507,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ086BL48",
+    "art": "MSVZ086BL48",
     "k": "ODI0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17538,7 +17538,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ087BL48",
+    "art": "MSVZ087BL48",
     "k": "MjM0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17569,7 +17569,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ085BL48",
+    "art": "MSVZ085BL48",
     "k": "NDI0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17600,7 +17600,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ084BL48",
+    "art": "MSVZ084BL48",
     "k": "MDI0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17631,7 +17631,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ088BL48",
+    "art": "MSVZ088BL48",
     "k": "NjM0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17662,7 +17662,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ089BL48",
+    "art": "MSVZ089BL48",
     "k": "MDQ0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17693,7 +17693,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ090BL48",
+    "art": "MSVZ090BL48",
     "k": "NTQ0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17724,7 +17724,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ092BL48",
+    "art": "MSVZ092BL48",
     "k": "MzU0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17755,7 +17755,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ091BL48",
+    "art": "MSVZ091BL48",
     "k": "OTQ0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17786,7 +17786,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ093BL48",
+    "art": "MSVZ093BL48",
     "k": "ODU0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17817,7 +17817,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ046BL48",
+    "art": "MSVZ046BL48",
     "k": "MzYyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17848,7 +17848,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ045BL48",
+    "art": "MSVZ045BL48",
     "k": "OTUyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17879,7 +17879,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ049BL48",
+    "art": "MSVZ049BL48",
     "k": "NTcyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17910,7 +17910,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ048BL48",
+    "art": "MSVZ048BL48",
     "k": "MTcyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17941,7 +17941,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ047BL48",
+    "art": "MSVZ047BL48",
     "k": "NzYyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -17972,7 +17972,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ050BL48",
+    "art": "MSVZ050BL48",
     "k": "OTcyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18003,7 +18003,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ051BL48",
+    "art": "MSVZ051BL48",
     "k": "MzgyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18034,7 +18034,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ053BL48",
+    "art": "MSVZ053BL48",
     "k": "MTkyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18065,7 +18065,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ052BL48",
+    "art": "MSVZ052BL48",
     "k": "NzgyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18096,7 +18096,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ054BL48",
+    "art": "MSVZ054BL48",
     "k": "NTkyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18127,7 +18127,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ056BL48",
+    "art": "MSVZ056BL48",
     "k": "MzAzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18158,7 +18158,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ057BL48",
+    "art": "MSVZ057BL48",
     "k": "ODAzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18189,7 +18189,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ055BL48",
+    "art": "MSVZ055BL48",
     "k": "OTkyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18220,7 +18220,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ059BL48",
+    "art": "MSVZ059BL48",
     "k": "NjEzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18251,7 +18251,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ060BL48",
+    "art": "MSVZ060BL48",
     "k": "MTIzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18282,7 +18282,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ064BL48",
+    "art": "MSVZ064BL48",
     "k": "ODMzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18313,7 +18313,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ063BL48",
+    "art": "MSVZ063BL48",
     "k": "NDMzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18344,7 +18344,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ065BL48",
+    "art": "MSVZ065BL48",
     "k": "MjQzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18375,7 +18375,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ061BL48",
+    "art": "MSVZ061BL48",
     "k": "NTIzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18406,7 +18406,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ062BL48",
+    "art": "MSVZ062BL48",
     "k": "MDMzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18437,7 +18437,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ067BL48",
+    "art": "MSVZ067BL48",
     "k": "MDUzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18468,7 +18468,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ094BL48",
+    "art": "MSVZ094BL48",
     "k": "MjY0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18499,7 +18499,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ096BL48",
+    "art": "MSVZ096BL48",
     "k": "Mzc0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18530,7 +18530,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ095BL48",
+    "art": "MSVZ095BL48",
     "k": "ODY0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18561,7 +18561,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ068BL48",
+    "art": "MSVZ068BL48",
     "k": "NDUzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18592,7 +18592,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ097BL48",
+    "art": "MSVZ097BL48",
     "k": "OTc0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18623,7 +18623,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ099BL48",
+    "art": "MSVZ099BL48",
     "k": "Nzg0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18654,7 +18654,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ100BL48",
+    "art": "MSVZ100BL48",
     "k": "MTk0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18685,7 +18685,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ098BL48",
+    "art": "MSVZ098BL48",
     "k": "Mzg0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18716,7 +18716,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ101BL48",
+    "art": "MSVZ101BL48",
     "k": "NTk0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18747,7 +18747,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ102BL48",
+    "art": "MSVZ102BL48",
     "k": "OTk0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18778,7 +18778,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ103BL48",
+    "art": "MSVZ103BL48",
     "k": "MzA1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18809,7 +18809,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ105BL48",
+    "art": "MSVZ105BL48",
     "k": "MTE1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18840,7 +18840,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ104BL48",
+    "art": "MSVZ104BL48",
     "k": "NzA1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18871,7 +18871,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ106BL48",
+    "art": "MSVZ106BL48",
     "k": "NTE1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18902,7 +18902,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ107BL48",
+    "art": "MSVZ107BL48",
     "k": "MjI1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18933,7 +18933,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ110BL48",
+    "art": "MSVZ110BL48",
     "k": "NTM1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18964,7 +18964,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ109BL48",
+    "art": "MSVZ109BL48",
     "k": "MTM1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -18995,7 +18995,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ111BL48",
+    "art": "MSVZ111BL48",
     "k": "OTM1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19026,7 +19026,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ112BL48",
+    "art": "MSVZ112BL48",
     "k": "MzQ1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19057,7 +19057,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ113BL48",
+    "art": "MSVZ113BL48",
     "k": "NzQ1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19088,7 +19088,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ117BL48",
+    "art": "MSVZ117BL48",
     "k": "NTY1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19119,7 +19119,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ115BL48",
+    "art": "MSVZ115BL48",
     "k": "NjU1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19150,7 +19150,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ114BL48",
+    "art": "MSVZ114BL48",
     "k": "MTU1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19181,7 +19181,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ118BL48",
+    "art": "MSVZ118BL48",
     "k": "MDc1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19212,7 +19212,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ119BL48",
+    "art": "MSVZ119BL48",
     "k": "NDc1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19243,7 +19243,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ122BL48",
+    "art": "MSVZ122BL48",
     "k": "Nzg1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19274,7 +19274,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ120BL48",
+    "art": "MSVZ120BL48",
     "k": "ODc1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19305,7 +19305,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ121BL48",
+    "art": "MSVZ121BL48",
     "k": "Mzg1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19336,7 +19336,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ123BL48",
+    "art": "MSVZ123BL48",
     "k": "MTk1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19367,7 +19367,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ125BL48",
+    "art": "MSVZ125BL48",
     "k": "MTA2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19398,7 +19398,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ127BL48",
+    "art": "MSVZ127BL48",
     "k": "MjE2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19429,7 +19429,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ128BL48",
+    "art": "MSVZ128BL48",
     "k": "NzE2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19460,7 +19460,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ131BL48",
+    "art": "MSVZ131BL48",
     "k": "MTM2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19491,7 +19491,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ126BL48",
+    "art": "MSVZ126BL48",
     "k": "NzA2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19522,7 +19522,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ132BL48",
+    "art": "MSVZ132BL48",
     "k": "NTM2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19553,7 +19553,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ133BL48",
+    "art": "MSVZ133BL48",
     "k": "OTM2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19584,7 +19584,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ134BL48",
+    "art": "MSVZ134BL48",
     "k": "MzQ2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19615,7 +19615,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ136BL48",
+    "art": "MSVZ136BL48",
     "k": "MTU2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19646,7 +19646,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ135BL48",
+    "art": "MSVZ135BL48",
     "k": "NzQ2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19677,7 +19677,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ137BL48",
+    "art": "MSVZ137BL48",
     "k": "NTU2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19708,7 +19708,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ138BL48",
+    "art": "MSVZ138BL48",
     "k": "OTU2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19739,7 +19739,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ139BL48",
+    "art": "MSVZ139BL48",
     "k": "MzY2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19770,7 +19770,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ140BL48",
+    "art": "MSVZ140BL48",
     "k": "ODY2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19801,7 +19801,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ142BL48",
+    "art": "MSVZ142BL48",
     "k": "Njc2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19832,7 +19832,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ141BL48",
+    "art": "MSVZ141BL48",
     "k": "Mjc2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19863,7 +19863,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ144BL48",
+    "art": "MSVZ144BL48",
     "k": "Nzg2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19894,7 +19894,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ143BL48",
+    "art": "MSVZ143BL48",
     "k": "Mjg2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19925,7 +19925,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ145BL48",
+    "art": "MSVZ145BL48",
     "k": "MTk2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19956,7 +19956,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ147BL48",
+    "art": "MSVZ147BL48",
     "k": "OTk2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -19987,7 +19987,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ146BL48",
+    "art": "MSVZ146BL48",
     "k": "NTk2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20018,7 +20018,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ149BL48",
+    "art": "MSVZ149BL48",
     "k": "NzA3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20049,7 +20049,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ148BL48",
+    "art": "MSVZ148BL48",
     "k": "MzA3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20080,7 +20080,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ150BL48",
+    "art": "MSVZ150BL48",
     "k": "MTE3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20111,7 +20111,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ151BL48",
+    "art": "MSVZ151BL48",
     "k": "NTE3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20142,7 +20142,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ153BL48",
+    "art": "MSVZ153BL48",
     "k": "MzI3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20173,7 +20173,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ154BL48",
+    "art": "MSVZ154BL48",
     "k": "NzI3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20204,7 +20204,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ152BL48",
+    "art": "MSVZ152BL48",
     "k": "OTE3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20235,7 +20235,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ156BL48",
+    "art": "MSVZ156BL48",
     "k": "NzM3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20266,7 +20266,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ155BL48",
+    "art": "MSVZ155BL48",
     "k": "MzM3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20297,7 +20297,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ157BL48",
+    "art": "MSVZ157BL48",
     "k": "MTQ3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20328,7 +20328,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ158BL48",
+    "art": "MSVZ158BL48",
     "k": "NTQ3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20359,7 +20359,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ159BL48",
+    "art": "MSVZ159BL48",
     "k": "OTQ3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20390,7 +20390,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ160BL48",
+    "art": "MSVZ160BL48",
     "k": "NDU3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20421,7 +20421,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ161BL48",
+    "art": "MSVZ161BL48",
     "k": "OTU3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20452,7 +20452,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ162BL48",
+    "art": "MSVZ162BL48",
     "k": "MzY3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20483,7 +20483,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ163BL48",
+    "art": "MSVZ163BL48",
     "k": "NzY3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20514,7 +20514,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ164BL48",
+    "art": "MSVZ164BL48",
     "k": "MTc3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20545,7 +20545,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ165BL48",
+    "art": "MSVZ165BL48",
     "k": "NTc3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20576,7 +20576,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ166BL48",
+    "art": "MSVZ166BL48",
     "k": "OTc3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20607,7 +20607,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ167BL48",
+    "art": "MSVZ167BL48",
     "k": "Mzg3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20638,7 +20638,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ168BL48",
+    "art": "MSVZ168BL48",
     "k": "Nzg3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20669,7 +20669,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ169BL48",
+    "art": "MSVZ169BL48",
     "k": "MTk3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20700,7 +20700,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ171BL48",
+    "art": "MSVZ171BL48",
     "k": "MDA4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20731,7 +20731,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ170BL48",
+    "art": "MSVZ170BL48",
     "k": "NTk3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20762,7 +20762,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ172BL48",
+    "art": "MSVZ172BL48",
     "k": "NTA4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20793,7 +20793,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ173BL48",
+    "art": "MSVZ173BL48",
     "k": "OTA4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20824,7 +20824,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ176BL48",
+    "art": "MSVZ176BL48",
     "k": "MTI4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20855,7 +20855,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ175BL48",
+    "art": "MSVZ175BL48",
     "k": "NzE4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20886,7 +20886,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ174BL48",
+    "art": "MSVZ174BL48",
     "k": "MzE4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20917,7 +20917,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ178BL48",
+    "art": "MSVZ178BL48",
     "k": "MDM4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20948,7 +20948,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ177BL48",
+    "art": "MSVZ177BL48",
     "k": "NjI4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -20979,7 +20979,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ179BL48",
+    "art": "MSVZ179BL48",
     "k": "NDM4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21010,7 +21010,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ180BL48",
+    "art": "MSVZ180BL48",
     "k": "ODM4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21041,7 +21041,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ181BL48",
+    "art": "MSVZ181BL48",
     "k": "MjQ4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21072,7 +21072,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ185BL48",
+    "art": "MSVZ185BL48",
     "k": "ODU4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21103,7 +21103,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ184BL48",
+    "art": "MSVZ184BL48",
     "k": "NDU4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21134,7 +21134,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ187BL48",
+    "art": "MSVZ187BL48",
     "k": "OTY4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21165,7 +21165,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ183BL48",
+    "art": "MSVZ183BL48",
     "k": "MDU4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21196,7 +21196,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ190BL48",
+    "art": "MSVZ190BL48",
     "k": "Mjg4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21227,7 +21227,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ189BL48",
+    "art": "MSVZ189BL48",
     "k": "Nzc4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21258,7 +21258,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ194BL48",
+    "art": "MSVZ194BL48",
     "k": "OTk4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21289,7 +21289,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ193BL48",
+    "art": "MSVZ193BL48",
     "k": "NDk4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21320,7 +21320,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ220BL48",
+    "art": "MSVZ220BL48",
     "k": "ODAwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21351,7 +21351,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ221BL48",
+    "art": "MSVZ221BL48",
     "k": "MjEwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21382,7 +21382,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ222BL48",
+    "art": "MSVZ222BL48",
     "k": "NjEwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21413,7 +21413,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ226BL48",
+    "art": "MSVZ226BL48",
     "k": "MjMwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21444,7 +21444,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ223BL48",
+    "art": "MSVZ223BL48",
     "k": "MDIwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21475,7 +21475,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ227BL48",
+    "art": "MSVZ227BL48",
     "k": "NjMwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21506,7 +21506,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ228BL48",
+    "art": "MSVZ228BL48",
     "k": "MDQwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21537,7 +21537,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ229BL48",
+    "art": "MSVZ229BL48",
     "k": "NDQwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21568,7 +21568,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ230BL48",
+    "art": "MSVZ230BL48",
     "k": "ODQwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21599,7 +21599,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ232BL48",
+    "art": "MSVZ232BL48",
     "k": "NjUwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21630,7 +21630,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ233BL48",
+    "art": "MSVZ233BL48",
     "k": "MDYwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21661,7 +21661,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ231BL48",
+    "art": "MSVZ231BL48",
     "k": "MjUwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21692,7 +21692,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ235BL48",
+    "art": "MSVZ235BL48",
     "k": "ODYwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21723,7 +21723,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ236BL48",
+    "art": "MSVZ236BL48",
     "k": "MjcwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21754,7 +21754,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ238BL48",
+    "art": "MSVZ238BL48",
     "k": "MDgwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21785,7 +21785,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ239BL48",
+    "art": "MSVZ239BL48",
     "k": "NDgwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21816,7 +21816,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ242BL48",
+    "art": "MSVZ242BL48",
     "k": "NzkwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21847,7 +21847,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ240BL48",
+    "art": "MSVZ240BL48",
     "k": "OTgwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21878,7 +21878,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ241BL48",
+    "art": "MSVZ241BL48",
     "k": "MzkwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21909,7 +21909,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ198BL48",
+    "art": "MSVZ198BL48",
     "k": "NTE5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21940,7 +21940,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ200BL48",
+    "art": "MSVZ200BL48",
     "k": "MzI5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -21971,7 +21971,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ199BL48",
+    "art": "MSVZ199BL48",
     "k": "OTE5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22002,7 +22002,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ201BL48",
+    "art": "MSVZ201BL48",
     "k": "NzI5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22033,7 +22033,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ202BL48",
+    "art": "MSVZ202BL48",
     "k": "MTM5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22064,7 +22064,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ203BL48",
+    "art": "MSVZ203BL48",
     "k": "NTM5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22095,7 +22095,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ204BL48",
+    "art": "MSVZ204BL48",
     "k": "OTM5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22126,7 +22126,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ205BL48",
+    "art": "MSVZ205BL48",
     "k": "MzQ5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22157,7 +22157,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ206BL48",
+    "art": "MSVZ206BL48",
     "k": "NzQ5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22188,7 +22188,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ207BL48",
+    "art": "MSVZ207BL48",
     "k": "MTU5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22219,7 +22219,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ208BL48",
+    "art": "MSVZ208BL48",
     "k": "NTU5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22250,7 +22250,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ209BL48",
+    "art": "MSVZ209BL48",
     "k": "MDY5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22281,7 +22281,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ210BL48",
+    "art": "MSVZ210BL48",
     "k": "NDY5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22312,7 +22312,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ211BL48",
+    "art": "MSVZ211BL48",
     "k": "ODY5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22343,7 +22343,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ212BL48",
+    "art": "MSVZ212BL48",
     "k": "Mjc5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22374,7 +22374,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ213BL48",
+    "art": "MSVZ213BL48",
     "k": "Njc5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22405,7 +22405,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ215BL48",
+    "art": "MSVZ215BL48",
     "k": "Nzg5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22436,7 +22436,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ214BL48",
+    "art": "MSVZ214BL48",
     "k": "Mzg5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22467,7 +22467,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ217BL48",
+    "art": "MSVZ217BL48",
     "k": "Njk5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22498,7 +22498,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ216BL48",
+    "art": "MSVZ216BL48",
     "k": "Mjk5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22529,7 +22529,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ218BL48",
+    "art": "MSVZ218BL48",
     "k": "MDAwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22560,7 +22560,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ219BL48",
+    "art": "MSVZ219BL48",
     "k": "NDAwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22591,7 +22591,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ245BL48",
+    "art": "MSVZ245BL48",
     "k": "OTAxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22622,7 +22622,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ247BL48",
+    "art": "MSVZ247BL48",
     "k": "NzExNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22653,7 +22653,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ246BL48",
+    "art": "MSVZ246BL48",
     "k": "MzExNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22684,7 +22684,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ248BL48",
+    "art": "MSVZ248BL48",
     "k": "MTIxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22715,7 +22715,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ249BL48",
+    "art": "MSVZ249BL48",
     "k": "NTIxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22746,7 +22746,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ251BL48",
+    "art": "MSVZ251BL48",
     "k": "NDMxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22777,7 +22777,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ250BL48",
+    "art": "MSVZ250BL48",
     "k": "OTIxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22808,7 +22808,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ253BL48",
+    "art": "MSVZ253BL48",
     "k": "MzQxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22839,7 +22839,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ256BL48",
+    "art": "MSVZ256BL48",
     "k": "NTUxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22870,7 +22870,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ257BL48",
+    "art": "MSVZ257BL48",
     "k": "MDYxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22901,7 +22901,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ258BL48",
+    "art": "MSVZ258BL48",
     "k": "NDYxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22932,7 +22932,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ259BL48",
+    "art": "MSVZ259BL48",
     "k": "ODYxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22963,7 +22963,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ261BL48",
+    "art": "MSVZ261BL48",
     "k": "NjcxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -22994,7 +22994,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ262BL48",
+    "art": "MSVZ262BL48",
     "k": "MDgxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23025,7 +23025,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ263BL48",
+    "art": "MSVZ263BL48",
     "k": "NDgxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23056,7 +23056,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ264BL48",
+    "art": "MSVZ264BL48",
     "k": "OTgxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23087,7 +23087,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ266BL48",
+    "art": "MSVZ266BL48",
     "k": "NzkxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23118,7 +23118,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ265BL48",
+    "art": "MSVZ265BL48",
     "k": "MzkxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23149,7 +23149,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ269BL48",
+    "art": "MSVZ269BL48",
     "k": "OTAyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23180,7 +23180,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ267BL48",
+    "art": "MSVZ267BL48",
     "k": "MTAyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23211,7 +23211,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH019BL48",
+    "art": "MZIPH019BL48",
     "k": "MTgyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23242,7 +23242,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH023BL48",
+    "art": "MZIPH023BL48",
     "k": "NzkyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23273,7 +23273,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH021BL48",
+    "art": "MZIPH021BL48",
     "k": "OTgyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23304,7 +23304,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH020BL48",
+    "art": "MZIPH020BL48",
     "k": "NTgyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23335,7 +23335,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH027BL48",
+    "art": "MZIPH027BL48",
     "k": "MzEzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23366,7 +23366,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH028BL48",
+    "art": "MZIPH028BL48",
     "k": "NzEzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23397,7 +23397,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH022BL48",
+    "art": "MZIPH022BL48",
     "k": "MzkyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23428,7 +23428,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH029BL48",
+    "art": "MZIPH029BL48",
     "k": "MTIzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23459,7 +23459,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH034BL48",
+    "art": "MZIPH034BL48",
     "k": "MjQzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23490,7 +23490,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH036BL48",
+    "art": "MZIPH036BL48",
     "k": "MDUzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23521,7 +23521,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH035BL48",
+    "art": "MZIPH035BL48",
     "k": "NjQzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23552,7 +23552,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH037BL48",
+    "art": "MZIPH037BL48",
     "k": "NDUzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23583,7 +23583,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH031BL48",
+    "art": "MZIPH031BL48",
     "k": "MDMzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23614,7 +23614,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH038BL48",
+    "art": "MZIPH038BL48",
     "k": "ODUzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23645,7 +23645,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH039BL48",
+    "art": "MZIPH039BL48",
     "k": "MjYzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23676,7 +23676,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH041BL48",
+    "art": "MZIPH041BL48",
     "k": "MDczNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23707,7 +23707,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH042BL48",
+    "art": "MZIPH042BL48",
     "k": "NDczNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23738,7 +23738,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ271BL48",
+    "art": "MSVZ271BL48",
     "k": "NzEyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23769,7 +23769,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ273BL48",
+    "art": "MSVZ273BL48",
     "k": "NTIyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23800,7 +23800,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ272BL48",
+    "art": "MSVZ272BL48",
     "k": "MTIyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23831,7 +23831,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ274BL48",
+    "art": "MSVZ274BL48",
     "k": "OTIyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23862,7 +23862,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ275BL48",
+    "art": "MSVZ275BL48",
     "k": "MzMyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23893,7 +23893,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ276BL48",
+    "art": "MSVZ276BL48",
     "k": "NzMyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23924,7 +23924,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ277BL48",
+    "art": "MSVZ277BL48",
     "k": "MTQyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23955,7 +23955,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH002BL48",
+    "art": "MZIPH002BL48",
     "k": "MjEyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -23986,7 +23986,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH003BL48",
+    "art": "MZIPH003BL48",
     "k": "NjEyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24017,7 +24017,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH005BL48",
+    "art": "MZIPH005BL48",
     "k": "NDIyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24048,7 +24048,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH007BL48",
+    "art": "MZIPH007BL48",
     "k": "MzMyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24079,7 +24079,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH004BL48",
+    "art": "MZIPH004BL48",
     "k": "MDIyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24110,7 +24110,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH008BL48",
+    "art": "MZIPH008BL48",
     "k": "NzMyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24141,7 +24141,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH012BL48",
+    "art": "MZIPH012BL48",
     "k": "MzUyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24172,7 +24172,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH013BL48",
+    "art": "MZIPH013BL48",
     "k": "NzUyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24203,7 +24203,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH014BL48",
+    "art": "MZIPH014BL48",
     "k": "MTYyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24234,7 +24234,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH015BL48",
+    "art": "MZIPH015BL48",
     "k": "NTYyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24265,7 +24265,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH016BL48",
+    "art": "MZIPH016BL48",
     "k": "OTYyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24296,7 +24296,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH043BL48",
+    "art": "MZIPH043BL48",
     "k": "ODczNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24327,7 +24327,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH048BL48",
+    "art": "MZIPH048BL48",
     "k": "ODkzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24358,7 +24358,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH047BL48",
+    "art": "MZIPH047BL48",
     "k": "NDkzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24389,7 +24389,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH046BL48",
+    "art": "MZIPH046BL48",
     "k": "MDkzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24420,7 +24420,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH017BL48",
+    "art": "MZIPH017BL48",
     "k": "MzcyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24451,7 +24451,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH050BL48",
+    "art": "MZIPH050BL48",
     "k": "NjA0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24482,7 +24482,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH052BL48",
+    "art": "MZIPH052BL48",
     "k": "NDE0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24513,7 +24513,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH056BL48",
+    "art": "MZIPH056BL48",
     "k": "MDM0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24544,7 +24544,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH053BL48",
+    "art": "MZIPH053BL48",
     "k": "ODE0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24575,7 +24575,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH055BL48",
+    "art": "MZIPH055BL48",
     "k": "NjI0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24606,7 +24606,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH059BL48",
+    "art": "MZIPH059BL48",
     "k": "MjQ0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24637,7 +24637,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH060BL48",
+    "art": "MZIPH060BL48",
     "k": "NjQ0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24668,7 +24668,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH061BL48",
+    "art": "MZIPH061BL48",
     "k": "MDU0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24699,7 +24699,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH062BL48",
+    "art": "MZIPH062BL48",
     "k": "NDU0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24730,7 +24730,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH064BL48",
+    "art": "MZIPH064BL48",
     "k": "MjY0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24761,7 +24761,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH063BL48",
+    "art": "MZIPH063BL48",
     "k": "ODU0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24792,7 +24792,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH066BL48",
+    "art": "MZIPH066BL48",
     "k": "MDc0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24823,7 +24823,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH065BL48",
+    "art": "MZIPH065BL48",
     "k": "NjY0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24854,7 +24854,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH067BL48",
+    "art": "MZIPH067BL48",
     "k": "NDc0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24885,7 +24885,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH068BL48",
+    "art": "MZIPH068BL48",
     "k": "ODc0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24916,7 +24916,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH071BL48",
+    "art": "MZIPH071BL48",
     "k": "MDk0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24947,7 +24947,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH069BL48",
+    "art": "MZIPH069BL48",
     "k": "Mjg0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -24978,7 +24978,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH070BL48",
+    "art": "MZIPH070BL48",
     "k": "Njg0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25009,7 +25009,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH072BL48",
+    "art": "MZIPH072BL48",
     "k": "NDk0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25040,7 +25040,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH073BL48",
+    "art": "MZIPH073BL48",
     "k": "ODk0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25071,7 +25071,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH075BL48",
+    "art": "MZIPH075BL48",
     "k": "NjA1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25102,7 +25102,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH079BL48",
+    "art": "MZIPH079BL48",
     "k": "MjI1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25133,7 +25133,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH077BL48",
+    "art": "MZIPH077BL48",
     "k": "NDE1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25164,7 +25164,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH078BL48",
+    "art": "MZIPH078BL48",
     "k": "ODE1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25195,7 +25195,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH080BL48",
+    "art": "MZIPH080BL48",
     "k": "NjI1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25226,7 +25226,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH081BL48",
+    "art": "MZIPH081BL48",
     "k": "MDM1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25257,7 +25257,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH082BL48",
+    "art": "MZIPH082BL48",
     "k": "NDM1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25288,7 +25288,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH083BL48",
+    "art": "MZIPH083BL48",
     "k": "ODM1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25319,7 +25319,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH084BL48",
+    "art": "MZIPH084BL48",
     "k": "MjQ1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25350,7 +25350,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH085BL48",
+    "art": "MZIPH085BL48",
     "k": "NjQ1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25381,7 +25381,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH089BL48",
+    "art": "MZIPH089BL48",
     "k": "MjY1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25412,7 +25412,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH088BL48",
+    "art": "MZIPH088BL48",
     "k": "ODU1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25443,7 +25443,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH093BL48",
+    "art": "MZIPH093BL48",
     "k": "ODc1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25474,7 +25474,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH092BL48",
+    "art": "MZIPH092BL48",
     "k": "NDc1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25505,7 +25505,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH091BL48",
+    "art": "MZIPH091BL48",
     "k": "MDc1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25536,7 +25536,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH094BL48",
+    "art": "MZIPH094BL48",
     "k": "Mjg1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25567,7 +25567,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH096BL48",
+    "art": "MZIPH096BL48",
     "k": "MDk1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25598,7 +25598,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH095BL48",
+    "art": "MZIPH095BL48",
     "k": "Njg1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25629,7 +25629,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH097BL48",
+    "art": "MZIPH097BL48",
     "k": "NDk1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25660,7 +25660,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH098BL48",
+    "art": "MZIPH098BL48",
     "k": "ODk1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25691,7 +25691,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH099BL48",
+    "art": "MZIPH099BL48",
     "k": "MjA2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25722,7 +25722,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH102BL48",
+    "art": "MZIPH102BL48",
     "k": "NDE2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25753,7 +25753,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH100BL48",
+    "art": "MZIPH100BL48",
     "k": "NjA2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25784,7 +25784,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH101BL48",
+    "art": "MZIPH101BL48",
     "k": "MDE2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25815,7 +25815,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH103BL48",
+    "art": "MZIPH103BL48",
     "k": "ODE2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25846,7 +25846,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH106BL48",
+    "art": "MZIPH106BL48",
     "k": "MDM2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25877,7 +25877,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH107BL48",
+    "art": "MZIPH107BL48",
     "k": "NDM2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25908,7 +25908,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH105BL48",
+    "art": "MZIPH105BL48",
     "k": "NjI2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25939,7 +25939,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH109BL48",
+    "art": "MZIPH109BL48",
     "k": "MjQ2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -25970,7 +25970,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH108BL48",
+    "art": "MZIPH108BL48",
     "k": "ODM2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26001,7 +26001,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH110BL48",
+    "art": "MZIPH110BL48",
     "k": "NjQ2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26032,7 +26032,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH113BL48",
+    "art": "MZIPH113BL48",
     "k": "ODU2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26063,7 +26063,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH112BL48",
+    "art": "MZIPH112BL48",
     "k": "NDU2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26094,7 +26094,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH111BL48",
+    "art": "MZIPH111BL48",
     "k": "MDU2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26125,7 +26125,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH115BL48",
+    "art": "MZIPH115BL48",
     "k": "NjY2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26156,7 +26156,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH114BL48",
+    "art": "MZIPH114BL48",
     "k": "MjY2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26187,7 +26187,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH116BL48",
+    "art": "MZIPH116BL48",
     "k": "MTc2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26218,7 +26218,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH117BL48",
+    "art": "MZIPH117BL48",
     "k": "NTc2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26249,7 +26249,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH144BL48",
+    "art": "MZIPH144BL48",
     "k": "NDg3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26280,7 +26280,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH143BL48",
+    "art": "MZIPH143BL48",
     "k": "MDg3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26311,7 +26311,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH145BL48",
+    "art": "MZIPH145BL48",
     "k": "ODg3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26342,7 +26342,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH146BL48",
+    "art": "MZIPH146BL48",
     "k": "Mjk3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26373,7 +26373,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH147BL48",
+    "art": "MZIPH147BL48",
     "k": "Njk3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26404,7 +26404,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH148BL48",
+    "art": "MZIPH148BL48",
     "k": "MDA4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26435,7 +26435,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH149BL48",
+    "art": "MZIPH149BL48",
     "k": "NDA4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26466,7 +26466,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH150BL48",
+    "art": "MZIPH150BL48",
     "k": "ODA4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26497,7 +26497,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH154BL48",
+    "art": "MZIPH154BL48",
     "k": "NDI4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26528,7 +26528,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH152BL48",
+    "art": "MZIPH152BL48",
     "k": "NjE4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26559,7 +26559,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH151BL48",
+    "art": "MZIPH151BL48",
     "k": "MjE4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26590,7 +26590,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH155BL48",
+    "art": "MZIPH155BL48",
     "k": "ODI4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26621,7 +26621,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH156BL48",
+    "art": "MZIPH156BL48",
     "k": "MjM4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26652,7 +26652,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH158BL48",
+    "art": "MZIPH158BL48",
     "k": "MDQ4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26683,7 +26683,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH160BL48",
+    "art": "MZIPH160BL48",
     "k": "ODQ4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26714,7 +26714,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH157BL48",
+    "art": "MZIPH157BL48",
     "k": "NjM4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26745,7 +26745,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH165BL48",
+    "art": "MZIPH165BL48",
     "k": "ODY4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26776,7 +26776,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH162BL48",
+    "art": "MZIPH162BL48",
     "k": "NjU4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26807,7 +26807,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH163BL48",
+    "art": "MZIPH163BL48",
     "k": "MDY4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26838,7 +26838,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH161BL48",
+    "art": "MZIPH161BL48",
     "k": "MjU4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26869,7 +26869,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH164BL48",
+    "art": "MZIPH164BL48",
     "k": "NDY4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26900,7 +26900,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH166BL48",
+    "art": "MZIPH166BL48",
     "k": "Mjc4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26931,7 +26931,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH169BL48",
+    "art": "MZIPH169BL48",
     "k": "NTg4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26962,7 +26962,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH167BL48",
+    "art": "MZIPH167BL48",
     "k": "Njc4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -26993,7 +26993,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH168BL48",
+    "art": "MZIPH168BL48",
     "k": "MTg4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27024,7 +27024,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH170BL48",
+    "art": "MZIPH170BL48",
     "k": "OTg4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27055,7 +27055,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH171BL48",
+    "art": "MZIPH171BL48",
     "k": "Mzk4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27086,7 +27086,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH172BL48",
+    "art": "MZIPH172BL48",
     "k": "Nzk4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27117,7 +27117,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH173BL48",
+    "art": "MZIPH173BL48",
     "k": "MTA5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27148,7 +27148,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH174BL48",
+    "art": "MZIPH174BL48",
     "k": "NTA5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27179,7 +27179,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH176BL48",
+    "art": "MZIPH176BL48",
     "k": "MzE5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27210,7 +27210,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH175BL48",
+    "art": "MZIPH175BL48",
     "k": "OTA5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27241,7 +27241,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH177BL48",
+    "art": "MZIPH177BL48",
     "k": "NzE5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27272,7 +27272,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH179BL48",
+    "art": "MZIPH179BL48",
     "k": "NTI5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27303,7 +27303,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH180BL48",
+    "art": "MZIPH180BL48",
     "k": "OTI5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27334,7 +27334,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH181BL48",
+    "art": "MZIPH181BL48",
     "k": "MzM5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27365,7 +27365,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH183BL48",
+    "art": "MZIPH183BL48",
     "k": "MTQ5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27396,7 +27396,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH185BL48",
+    "art": "MZIPH185BL48",
     "k": "OTQ5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27427,7 +27427,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH187BL48",
+    "art": "MZIPH187BL48",
     "k": "NzU5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27458,7 +27458,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH184BL48",
+    "art": "MZIPH184BL48",
     "k": "NTQ5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27489,7 +27489,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH192BL48",
+    "art": "MZIPH192BL48",
     "k": "OTc5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27520,7 +27520,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH119BL48",
+    "art": "MZIPH119BL48",
     "k": "Mzg2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27551,7 +27551,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH193BL48",
+    "art": "MZIPH193BL48",
     "k": "Mzg5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27582,7 +27582,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH120BL48",
+    "art": "MZIPH120BL48",
     "k": "Nzg2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27613,7 +27613,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH121BL48",
+    "art": "MZIPH121BL48",
     "k": "MTk2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27644,7 +27644,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH124BL48",
+    "art": "MZIPH124BL48",
     "k": "MzA3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27675,7 +27675,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH125BL48",
+    "art": "MZIPH125BL48",
     "k": "NzA3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27706,7 +27706,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH129BL48",
+    "art": "MZIPH129BL48",
     "k": "MzI3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27737,7 +27737,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH127BL48",
+    "art": "MZIPH127BL48",
     "k": "NTE3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27768,7 +27768,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH126BL48",
+    "art": "MZIPH126BL48",
     "k": "MTE3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27799,7 +27799,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH128BL48",
+    "art": "MZIPH128BL48",
     "k": "OTE3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27830,7 +27830,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH131BL48",
+    "art": "MZIPH131BL48",
     "k": "MTM3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27861,7 +27861,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH132BL48",
+    "art": "MZIPH132BL48",
     "k": "NjM3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27892,7 +27892,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH133BL48",
+    "art": "MZIPH133BL48",
     "k": "MDQ3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27923,7 +27923,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH134BL48",
+    "art": "MZIPH134BL48",
     "k": "NDQ3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27954,7 +27954,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH135BL48",
+    "art": "MZIPH135BL48",
     "k": "ODQ3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -27985,7 +27985,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH136BL48",
+    "art": "MZIPH136BL48",
     "k": "MjU3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28016,7 +28016,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH137BL48",
+    "art": "MZIPH137BL48",
     "k": "NjU3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28047,7 +28047,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH138BL48",
+    "art": "MZIPH138BL48",
     "k": "MDY3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28078,7 +28078,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH139BL48",
+    "art": "MZIPH139BL48",
     "k": "NDY3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28109,7 +28109,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH140BL48",
+    "art": "MZIPH140BL48",
     "k": "ODY3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28140,7 +28140,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH141BL48",
+    "art": "MZIPH141BL48",
     "k": "Mjc3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28171,7 +28171,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH194BL48",
+    "art": "MZIPH194BL48",
     "k": "Nzg5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28202,7 +28202,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH142BL48",
+    "art": "MZIPH142BL48",
     "k": "Njc3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28233,7 +28233,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH195BL48",
+    "art": "MZIPH195BL48",
     "k": "MTk5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28264,7 +28264,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH196BL48",
+    "art": "MZIPH196BL48",
     "k": "NTk5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28295,7 +28295,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH198BL48",
+    "art": "MZIPH198BL48",
     "k": "MzAwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28326,7 +28326,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH199BL48",
+    "art": "MZIPH199BL48",
     "k": "NzAwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28357,7 +28357,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH200BL48",
+    "art": "MZIPH200BL48",
     "k": "MTEwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28388,7 +28388,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH201BL48",
+    "art": "MZIPH201BL48",
     "k": "NTEwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28419,7 +28419,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH204BL48",
+    "art": "MZIPH204BL48",
     "k": "NzIwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28450,7 +28450,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH205BL48",
+    "art": "MZIPH205BL48",
     "k": "MTMwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28481,7 +28481,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH206BL48",
+    "art": "MZIPH206BL48",
     "k": "NTMwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28512,7 +28512,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH208BL48",
+    "art": "MZIPH208BL48",
     "k": "MzQwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28543,7 +28543,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH210BL48",
+    "art": "MZIPH210BL48",
     "k": "MTUwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28574,7 +28574,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH209BL48",
+    "art": "MZIPH209BL48",
     "k": "NzQwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28605,7 +28605,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH211BL48",
+    "art": "MZIPH211BL48",
     "k": "NTUwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28636,7 +28636,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH212BL48",
+    "art": "MZIPH212BL48",
     "k": "OTUwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28667,7 +28667,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH213BL48",
+    "art": "MZIPH213BL48",
     "k": "MzYwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28698,7 +28698,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH216BL48",
+    "art": "MZIPH216BL48",
     "k": "NTcwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28729,7 +28729,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH218BL48",
+    "art": "MZIPH218BL48",
     "k": "MzgwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28760,7 +28760,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH214BL48",
+    "art": "MZIPH214BL48",
     "k": "NzYwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28791,7 +28791,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH220BL48",
+    "art": "MZIPH220BL48",
     "k": "MTkwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28822,7 +28822,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH219BL48",
+    "art": "MZIPH219BL48",
     "k": "NzgwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28853,7 +28853,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH221BL48",
+    "art": "MZIPH221BL48",
     "k": "NTkwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28884,7 +28884,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH223BL48",
+    "art": "MZIPH223BL48",
     "k": "MzAxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28915,7 +28915,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH226BL48",
+    "art": "MZIPH226BL48",
     "k": "NTExODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28946,7 +28946,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH225BL48",
+    "art": "MZIPH225BL48",
     "k": "MTExODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -28977,7 +28977,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH227BL48",
+    "art": "MZIPH227BL48",
     "k": "OTExODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29008,7 +29008,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH229BL48",
+    "art": "MZIPH229BL48",
     "k": "NzIxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29039,7 +29039,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH230BL48",
+    "art": "MZIPH230BL48",
     "k": "MTMxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29070,7 +29070,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH228BL48",
+    "art": "MZIPH228BL48",
     "k": "MzIxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29101,7 +29101,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH231BL48",
+    "art": "MZIPH231BL48",
     "k": "NTMxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29132,7 +29132,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH232BL48",
+    "art": "MZIPH232BL48",
     "k": "MDQxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29163,7 +29163,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH233BL48",
+    "art": "MZIPH233BL48",
     "k": "NDQxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29194,7 +29194,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH235BL48",
+    "art": "MZIPH235BL48",
     "k": "MjUxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29225,7 +29225,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH239BL48",
+    "art": "MZIPH239BL48",
     "k": "ODYxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29256,7 +29256,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH238BL48",
+    "art": "MZIPH238BL48",
     "k": "NDYxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29287,7 +29287,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH240BL48",
+    "art": "MZIPH240BL48",
     "k": "MjcxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29318,7 +29318,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH241BL48",
+    "art": "MZIPH241BL48",
     "k": "NjcxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29349,7 +29349,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH245BL48",
+    "art": "MZIPH245BL48",
     "k": "MzkxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29380,7 +29380,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH242BL48",
+    "art": "MZIPH242BL48",
     "k": "MTgxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29411,7 +29411,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH246BL48",
+    "art": "MZIPH246BL48",
     "k": "NzkxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29442,7 +29442,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH248BL48",
+    "art": "MZIPH248BL48",
     "k": "NTAyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29473,7 +29473,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH253BL48",
+    "art": "MZIPH253BL48",
     "k": "NTIyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29504,7 +29504,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH251BL48",
+    "art": "MZIPH251BL48",
     "k": "NzEyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29535,7 +29535,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH254BL48",
+    "art": "MZIPH254BL48",
     "k": "OTIyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29566,7 +29566,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH257BL48",
+    "art": "MZIPH257BL48",
     "k": "MTQyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29597,7 +29597,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH256BL48",
+    "art": "MZIPH256BL48",
     "k": "NzMyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29628,7 +29628,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH258BL48",
+    "art": "MZIPH258BL48",
     "k": "NTQyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29659,7 +29659,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH261BL48",
+    "art": "MZIPH261BL48",
     "k": "NzUyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29690,7 +29690,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH259BL48",
+    "art": "MZIPH259BL48",
     "k": "OTQyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29721,7 +29721,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH262BL48",
+    "art": "MZIPH262BL48",
     "k": "MTYyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29752,7 +29752,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH264BL48",
+    "art": "MZIPH264BL48",
     "k": "MDcyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29783,7 +29783,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH263BL48",
+    "art": "MZIPH263BL48",
     "k": "NTYyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29814,7 +29814,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH266BL48",
+    "art": "MZIPH266BL48",
     "k": "ODcyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29845,7 +29845,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH265BL48",
+    "art": "MZIPH265BL48",
     "k": "NDcyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29876,7 +29876,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH267BL48",
+    "art": "MZIPH267BL48",
     "k": "MjgyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29907,7 +29907,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI065",
+    "art": "SGHUDI065",
     "k": "MTQwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29938,7 +29938,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI129",
+    "art": "SGHUDI129",
     "k": "MzUwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -29969,7 +29969,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI209",
+    "art": "SGHUDI209",
     "k": "ODYwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30000,7 +30000,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI145",
+    "art": "SGHUDI145",
     "k": "NjUwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30031,7 +30031,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI193",
+    "art": "SGHUDI193",
     "k": "NTYwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30062,7 +30062,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI241",
+    "art": "SGHUDI241",
     "k": "NDcwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30093,7 +30093,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI321",
+    "art": "SGHUDI321",
     "k": "OTgwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30124,7 +30124,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI289",
+    "art": "SGHUDI289",
     "k": "MzgwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30155,7 +30155,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI449",
+    "art": "SGHUDI449",
     "k": "NTExNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30186,7 +30186,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI305",
+    "art": "SGHUDI305",
     "k": "NjgwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30217,7 +30217,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI529",
+    "art": "SGHUDI529",
     "k": "MDMxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30248,7 +30248,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI545",
+    "art": "SGHUDI545",
     "k": "MzMxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30279,7 +30279,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH272BL48",
+    "art": "MZIPH272BL48",
     "k": "MjAzODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30310,7 +30310,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH269BL48",
+    "art": "MZIPH269BL48",
     "k": "MDkyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30341,7 +30341,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI561",
+    "art": "SGHUDI561",
     "k": "NjMxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30372,7 +30372,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH271BL48",
+    "art": "MZIPH271BL48",
     "k": "ODkyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30403,7 +30403,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI577",
+    "art": "SGHUDI577",
     "k": "OTMxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30434,7 +30434,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI641",
+    "art": "SGHUDI641",
     "k": "MTUxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30465,7 +30465,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH274BL48",
+    "art": "MZIPH274BL48",
     "k": "MDEzODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30496,7 +30496,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH275BL48",
+    "art": "MZIPH275BL48",
     "k": "NDEzODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30527,7 +30527,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH277BL48",
+    "art": "MZIPH277BL48",
     "k": "MzIzODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30558,7 +30558,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH276BL48",
+    "art": "MZIPH276BL48",
     "k": "ODEzODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30589,7 +30589,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI769",
+    "art": "SGHUDI769",
     "k": "NTcxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30620,7 +30620,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI705",
+    "art": "SGHUDI705",
     "k": "MzYxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30651,7 +30651,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI785",
+    "art": "SGHUDI785",
     "k": "ODcxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30682,7 +30682,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI849",
+    "art": "SGHUDI849",
     "k": "MDkxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30713,7 +30713,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1025",
+    "art": "SGHUDI1025",
     "k": "NzEyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30744,7 +30744,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1073",
+    "art": "SGHUDI1073",
     "k": "ODIyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30775,7 +30775,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1153",
+    "art": "SGHUDI1153",
     "k": "MzQyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30806,7 +30806,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1233",
+    "art": "SGHUDI1233",
     "k": "ODUyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30837,7 +30837,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1057",
+    "art": "SGHUDI1057",
     "k": "MzIyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30868,7 +30868,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1249",
+    "art": "SGHUDI1249",
     "k": "MTYyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30899,7 +30899,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1265",
+    "art": "SGHUDI1265",
     "k": "NDYyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30930,7 +30930,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1313",
+    "art": "SGHUDI1313",
     "k": "NTcyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30961,7 +30961,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1329",
+    "art": "SGHUDI1329",
     "k": "ODcyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -30992,7 +30992,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1345",
+    "art": "SGHUDI1345",
     "k": "MTgyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31023,7 +31023,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1361",
+    "art": "SGHUDI1361",
     "k": "NDgyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31054,7 +31054,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1393",
+    "art": "SGHUDI1393",
     "k": "MDkyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31085,7 +31085,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1425",
+    "art": "SGHUDI1425",
     "k": "NjkyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31116,7 +31116,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1457",
+    "art": "SGHUDI1457",
     "k": "MjAzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31147,7 +31147,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1473",
+    "art": "SGHUDI1473",
     "k": "NTAzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31178,7 +31178,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1505",
+    "art": "SGHUDI1505",
     "k": "MTEzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31209,7 +31209,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1521",
+    "art": "SGHUDI1521",
     "k": "NTEzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31240,7 +31240,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1537",
+    "art": "SGHUDI1537",
     "k": "ODEzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31271,7 +31271,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1585",
+    "art": "SGHUDI1585",
     "k": "OTIzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31302,7 +31302,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1553",
+    "art": "SGHUDI1553",
     "k": "MTIzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31333,7 +31333,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1569",
+    "art": "SGHUDI1569",
     "k": "NTIzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31364,7 +31364,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1601",
+    "art": "SGHUDI1601",
     "k": "MjMzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31395,7 +31395,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1617",
+    "art": "SGHUDI1617",
     "k": "NTMzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31426,7 +31426,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1633",
+    "art": "SGHUDI1633",
     "k": "ODMzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31457,7 +31457,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1697",
+    "art": "SGHUDI1697",
     "k": "MDUzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31488,7 +31488,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1745",
+    "art": "SGHUDI1745",
     "k": "OTUzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31519,7 +31519,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1729",
+    "art": "SGHUDI1729",
     "k": "NjUzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31550,7 +31550,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1793",
+    "art": "SGHUDI1793",
     "k": "ODYzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31581,7 +31581,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1777",
+    "art": "SGHUDI1777",
     "k": "NTYzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31612,7 +31612,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1857",
+    "art": "SGHUDI1857",
     "k": "MDgzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31643,7 +31643,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1841",
+    "art": "SGHUDI1841",
     "k": "NzczNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31674,7 +31674,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1761",
+    "art": "SGHUDI1761",
     "k": "MjYzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31705,7 +31705,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1873",
+    "art": "SGHUDI1873",
     "k": "MzgzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31736,7 +31736,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1889",
+    "art": "SGHUDI1889",
     "k": "NjgzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31767,7 +31767,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1921",
+    "art": "SGHUDI1921",
     "k": "MjkzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31798,7 +31798,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1937",
+    "art": "SGHUDI1937",
     "k": "NTkzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31829,7 +31829,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2033",
+    "art": "SGHUDI2033",
     "k": "NDE0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31860,7 +31860,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1953",
+    "art": "SGHUDI1953",
     "k": "ODkzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31891,7 +31891,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1985",
+    "art": "SGHUDI1985",
     "k": "NDA0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31922,7 +31922,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2065",
+    "art": "SGHUDI2065",
     "k": "MDI0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31953,7 +31953,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2081",
+    "art": "SGHUDI2081",
     "k": "NDI0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -31984,7 +31984,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2097",
+    "art": "SGHUDI2097",
     "k": "NzI0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32015,7 +32015,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2113",
+    "art": "SGHUDI2113",
     "k": "MDM0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32046,7 +32046,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2129",
+    "art": "SGHUDI2129",
     "k": "MzM0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32077,7 +32077,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2145",
+    "art": "SGHUDI2145",
     "k": "NjM0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32108,7 +32108,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2161",
+    "art": "SGHUDI2161",
     "k": "MDQ0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32139,7 +32139,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2177",
+    "art": "SGHUDI2177",
     "k": "MzQ0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32170,7 +32170,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2225",
+    "art": "SGHUDI2225",
     "k": "MzU0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32201,7 +32201,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2241",
+    "art": "SGHUDI2241",
     "k": "NjU0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32232,7 +32232,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2257",
+    "art": "SGHUDI2257",
     "k": "OTU0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32263,7 +32263,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2274",
+    "art": "SGHUDI2274",
     "k": "MjY0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32294,7 +32294,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2289",
+    "art": "SGHUDI2289",
     "k": "NTY0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32325,7 +32325,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2865",
+    "art": "SGHUDI2865",
     "k": "Mzc1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32356,7 +32356,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2833",
+    "art": "SGHUDI2833",
     "k": "NzY1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32387,7 +32387,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2897",
+    "art": "SGHUDI2897",
     "k": "OTc1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32418,7 +32418,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2945",
+    "art": "SGHUDI2945",
     "k": "ODg1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32449,7 +32449,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2913",
+    "art": "SGHUDI2913",
     "k": "Mjg1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32480,7 +32480,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3041",
+    "art": "SGHUDI3041",
     "k": "NjA2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32511,7 +32511,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2977",
+    "art": "SGHUDI2977",
     "k": "NDk1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32542,7 +32542,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3169",
+    "art": "SGHUDI3169",
     "k": "MTM2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32573,7 +32573,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2961",
+    "art": "SGHUDI2961",
     "k": "MTk1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32604,7 +32604,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3233",
+    "art": "SGHUDI3233",
     "k": "MzQ2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32635,7 +32635,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3249",
+    "art": "SGHUDI3249",
     "k": "NjQ2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32666,7 +32666,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3281",
+    "art": "SGHUDI3281",
     "k": "MjU2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32697,7 +32697,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3313",
+    "art": "SGHUDI3313",
     "k": "ODU2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32728,7 +32728,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3329",
+    "art": "SGHUDI3329",
     "k": "MTY2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32759,7 +32759,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3265",
+    "art": "SGHUDI3265",
     "k": "OTQ2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32790,7 +32790,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3393",
+    "art": "SGHUDI3393",
     "k": "Mzc2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32821,7 +32821,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3425",
+    "art": "SGHUDI3425",
     "k": "OTc2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32852,7 +32852,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3345",
+    "art": "SGHUDI3345",
     "k": "NDY2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32883,7 +32883,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3537",
+    "art": "SGHUDI3537",
     "k": "MDA3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32914,7 +32914,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3441",
+    "art": "SGHUDI3441",
     "k": "Mjg2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32945,7 +32945,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3489",
+    "art": "SGHUDI3489",
     "k": "MTk2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -32976,7 +32976,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3569",
+    "art": "SGHUDI3569",
     "k": "NjA3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33007,7 +33007,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3585",
+    "art": "SGHUDI3585",
     "k": "OTA3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33038,7 +33038,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3617",
+    "art": "SGHUDI3617",
     "k": "NTE3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33069,7 +33069,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3665",
+    "art": "SGHUDI3665",
     "k": "NDI3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33100,7 +33100,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3697",
+    "art": "SGHUDI3697",
     "k": "MTM3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33131,7 +33131,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3745",
+    "art": "SGHUDI3745",
     "k": "MTQ3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33162,7 +33162,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3857",
+    "art": "SGHUDI3857",
     "k": "MjY3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33193,7 +33193,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3889",
+    "art": "SGHUDI3889",
     "k": "ODY3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33224,7 +33224,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3905",
+    "art": "SGHUDI3905",
     "k": "MTc3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33255,7 +33255,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2305",
+    "art": "SGHUDI2305",
     "k": "ODY0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33286,7 +33286,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2337",
+    "art": "SGHUDI2337",
     "k": "NDc0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33317,7 +33317,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2321",
+    "art": "SGHUDI2321",
     "k": "MTc0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33348,7 +33348,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2353",
+    "art": "SGHUDI2353",
     "k": "Nzc0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33379,7 +33379,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2369",
+    "art": "SGHUDI2369",
     "k": "MDg0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33410,7 +33410,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2433",
+    "art": "SGHUDI2433",
     "k": "Mjk0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33441,7 +33441,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2449",
+    "art": "SGHUDI2449",
     "k": "NTk0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33472,7 +33472,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2465",
+    "art": "SGHUDI2465",
     "k": "ODk0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33503,7 +33503,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2481",
+    "art": "SGHUDI2481",
     "k": "MTA1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33534,7 +33534,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2497",
+    "art": "SGHUDI2497",
     "k": "NDA1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33565,7 +33565,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2513",
+    "art": "SGHUDI2513",
     "k": "NzA1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33596,7 +33596,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2529",
+    "art": "SGHUDI2529",
     "k": "MDE1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33627,7 +33627,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2545",
+    "art": "SGHUDI2545",
     "k": "MzE1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33658,7 +33658,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2561",
+    "art": "SGHUDI2561",
     "k": "NjE1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33689,7 +33689,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2593",
+    "art": "SGHUDI2593",
     "k": "MjI1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33720,7 +33720,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2577",
+    "art": "SGHUDI2577",
     "k": "OTE1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33751,7 +33751,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2609",
+    "art": "SGHUDI2609",
     "k": "NTI1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33782,7 +33782,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2641",
+    "art": "SGHUDI2641",
     "k": "MTM1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33813,7 +33813,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2625",
+    "art": "SGHUDI2625",
     "k": "ODI1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33844,7 +33844,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2673",
+    "art": "SGHUDI2673",
     "k": "NzM1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33875,7 +33875,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2657",
+    "art": "SGHUDI2657",
     "k": "NDM1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33906,7 +33906,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2689",
+    "art": "SGHUDI2689",
     "k": "MDQ1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33937,7 +33937,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2721",
+    "art": "SGHUDI2721",
     "k": "NjQ1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33968,7 +33968,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2737",
+    "art": "SGHUDI2737",
     "k": "OTQ1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -33999,7 +33999,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2753",
+    "art": "SGHUDI2753",
     "k": "MjU1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34030,7 +34030,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2785",
+    "art": "SGHUDI2785",
     "k": "ODU1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34061,7 +34061,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3921",
+    "art": "SGHUDI3921",
     "k": "NDc3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34092,7 +34092,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3953",
+    "art": "SGHUDI3953",
     "k": "MDg3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34123,7 +34123,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3985",
+    "art": "SGHUDI3985",
     "k": "Njg3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34154,7 +34154,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4017",
+    "art": "SGHUDI4017",
     "k": "Mjk3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34185,7 +34185,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4225",
+    "art": "SGHUDI4225",
     "k": "MTM4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34216,7 +34216,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4065",
+    "art": "SGHUDI4065",
     "k": "MTA4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34247,7 +34247,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4273",
+    "art": "SGHUDI4273",
     "k": "MDQ4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34278,7 +34278,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4241",
+    "art": "SGHUDI4241",
     "k": "NDM4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34309,7 +34309,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4321",
+    "art": "SGHUDI4321",
     "k": "OTQ4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34340,7 +34340,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4369",
+    "art": "SGHUDI4369",
     "k": "ODU4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34371,7 +34371,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4417",
+    "art": "SGHUDI4417",
     "k": "NzY4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34402,7 +34402,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4481",
+    "art": "SGHUDI4481",
     "k": "OTc4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34433,7 +34433,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4465",
+    "art": "SGHUDI4465",
     "k": "Njc4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34464,7 +34464,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4497",
+    "art": "SGHUDI4497",
     "k": "Mjg4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34495,7 +34495,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4545",
+    "art": "SGHUDI4545",
     "k": "MTk4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34526,7 +34526,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4561",
+    "art": "SGHUDI4561",
     "k": "NDk4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34557,7 +34557,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4577",
+    "art": "SGHUDI4577",
     "k": "Nzk4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34588,7 +34588,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4593",
+    "art": "SGHUDI4593",
     "k": "MDA5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34619,7 +34619,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4625",
+    "art": "SGHUDI4625",
     "k": "NjA5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34650,7 +34650,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4641",
+    "art": "SGHUDI4641",
     "k": "OTA5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34681,7 +34681,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4689",
+    "art": "SGHUDI4689",
     "k": "ODE5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34712,7 +34712,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4673",
+    "art": "SGHUDI4673",
     "k": "NTE5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34743,7 +34743,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4705",
+    "art": "SGHUDI4705",
     "k": "MTI5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34774,7 +34774,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4721",
+    "art": "SGHUDI4721",
     "k": "NDI5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34805,7 +34805,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4753",
+    "art": "SGHUDI4753",
     "k": "MDM5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34836,7 +34836,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5009",
+    "art": "SGHUDI5009",
     "k": "OTc5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34867,7 +34867,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4817",
+    "art": "SGHUDI4817",
     "k": "MzQ5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34898,7 +34898,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5073",
+    "art": "SGHUDI5073",
     "k": "MTk5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34929,7 +34929,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5057",
+    "art": "SGHUDI5057",
     "k": "ODg5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34960,7 +34960,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5121",
+    "art": "SGHUDI5121",
     "k": "MDAwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -34991,7 +34991,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5137",
+    "art": "SGHUDI5137",
     "k": "MzAwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35022,7 +35022,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5153",
+    "art": "SGHUDI5153",
     "k": "NjAwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35053,7 +35053,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5201",
+    "art": "SGHUDI5201",
     "k": "NjEwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35084,7 +35084,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5169",
+    "art": "SGHUDI5169",
     "k": "OTAwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35115,7 +35115,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5185",
+    "art": "SGHUDI5185",
     "k": "MjEwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35146,7 +35146,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5233",
+    "art": "SGHUDI5233",
     "k": "MjIwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35177,7 +35177,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5217",
+    "art": "SGHUDI5217",
     "k": "OTEwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35208,7 +35208,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5313",
+    "art": "SGHUDI5313",
     "k": "NzMwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35239,7 +35239,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5265",
+    "art": "SGHUDI5265",
     "k": "ODIwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35270,7 +35270,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5345",
+    "art": "SGHUDI5345",
     "k": "MzQwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35301,7 +35301,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5377",
+    "art": "SGHUDI5377",
     "k": "OTQwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35332,7 +35332,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5425",
+    "art": "SGHUDI5425",
     "k": "ODUwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35363,7 +35363,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH155",
+    "art": "SGPETLH155",
     "k": "ODczODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35394,7 +35394,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5441",
+    "art": "SGHUDI5441",
     "k": "MTYwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35425,7 +35425,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5489",
+    "art": "SGHUDI5489",
     "k": "MDcwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35456,7 +35456,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH177",
+    "art": "SGPETLH177",
     "k": "MjgzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35487,7 +35487,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5505",
+    "art": "SGHUDI5505",
     "k": "MzcwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35518,7 +35518,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH188",
+    "art": "SGPETLH188",
     "k": "NDgzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35549,7 +35549,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH199",
+    "art": "SGPETLH199",
     "k": "NjgzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35580,7 +35580,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH221",
+    "art": "SGPETLH221",
     "k": "MDkzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35611,7 +35611,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH232",
+    "art": "SGPETLH232",
     "k": "MjkzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35642,7 +35642,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH243",
+    "art": "SGPETLH243",
     "k": "NDkzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35673,7 +35673,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH265",
+    "art": "SGPETLH265",
     "k": "ODkzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35704,7 +35704,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH298",
+    "art": "SGPETLH298",
     "k": "NDA0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35735,7 +35735,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH309",
+    "art": "SGPETLH309",
     "k": "NjA0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35766,7 +35766,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH320",
+    "art": "SGPETLH320",
     "k": "ODA0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35797,7 +35797,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH342",
+    "art": "SGPETLH342",
     "k": "MjE0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35828,7 +35828,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH353",
+    "art": "SGPETLH353",
     "k": "NDE0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35859,7 +35859,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH364",
+    "art": "SGPETLH364",
     "k": "NjE0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35890,7 +35890,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH375",
+    "art": "SGPETLH375",
     "k": "ODE0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35921,7 +35921,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH386",
+    "art": "SGPETLH386",
     "k": "MDI0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35952,7 +35952,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH408",
+    "art": "SGPETLH408",
     "k": "NDI0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -35983,7 +35983,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH463",
+    "art": "SGPETLH463",
     "k": "NDM0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36014,7 +36014,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH507",
+    "art": "SGPETLH507",
     "k": "MjQ0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36045,7 +36045,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH496",
+    "art": "SGPETLH496",
     "k": "MDQ0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36076,7 +36076,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH529",
+    "art": "SGPETLH529",
     "k": "NjQ0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36107,7 +36107,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH562",
+    "art": "SGPETLH562",
     "k": "MjU0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36138,7 +36138,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH540",
+    "art": "SGPETLH540",
     "k": "ODQ0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36169,7 +36169,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH584",
+    "art": "SGPETLH584",
     "k": "NjU0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36200,7 +36200,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1156",
+    "art": "SGPETLH1156",
     "k": "MjY1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36231,7 +36231,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1178",
+    "art": "SGPETLH1178",
     "k": "NjY1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36262,7 +36262,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1189",
+    "art": "SGPETLH1189",
     "k": "ODY1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36293,7 +36293,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1200",
+    "art": "SGPETLH1200",
     "k": "MTc1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36324,7 +36324,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1222",
+    "art": "SGPETLH1222",
     "k": "NTc1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36355,7 +36355,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1233",
+    "art": "SGPETLH1233",
     "k": "Nzc1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36386,7 +36386,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1211",
+    "art": "SGPETLH1211",
     "k": "Mzc1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36417,7 +36417,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1244",
+    "art": "SGPETLH1244",
     "k": "OTc1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36448,7 +36448,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1266",
+    "art": "SGPETLH1266",
     "k": "NDg1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36479,7 +36479,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1277",
+    "art": "SGPETLH1277",
     "k": "Nzg1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36510,7 +36510,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1299",
+    "art": "SGPETLH1299",
     "k": "MTk1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36541,7 +36541,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1343",
+    "art": "SGPETLH1343",
     "k": "OTk1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36572,7 +36572,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1365",
+    "art": "SGPETLH1365",
     "k": "MzA2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36603,7 +36603,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1387",
+    "art": "SGPETLH1387",
     "k": "NzA2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36634,7 +36634,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1398",
+    "art": "SGPETLH1398",
     "k": "OTA2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36665,7 +36665,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1332",
+    "art": "SGPETLH1332",
     "k": "Nzk1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36696,7 +36696,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1431",
+    "art": "SGPETLH1431",
     "k": "NjE2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36727,7 +36727,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1442",
+    "art": "SGPETLH1442",
     "k": "ODE2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36758,7 +36758,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1475",
+    "art": "SGPETLH1475",
     "k": "NDI2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36789,7 +36789,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1453",
+    "art": "SGPETLH1453",
     "k": "MDI2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36820,7 +36820,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1464",
+    "art": "SGPETLH1464",
     "k": "MjI2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36851,7 +36851,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1486",
+    "art": "SGPETLH1486",
     "k": "NjI2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36882,7 +36882,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1497",
+    "art": "SGPETLH1497",
     "k": "ODI2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36913,7 +36913,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1508",
+    "art": "SGPETLH1508",
     "k": "MDM2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36944,7 +36944,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1530",
+    "art": "SGPETLH1530",
     "k": "NDM2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -36975,7 +36975,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1541",
+    "art": "SGPETLH1541",
     "k": "NjM2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37006,7 +37006,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1519",
+    "art": "SGPETLH1519",
     "k": "MjM2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37037,7 +37037,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1574",
+    "art": "SGPETLH1574",
     "k": "MjQ2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37068,7 +37068,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1552",
+    "art": "SGPETLH1552",
     "k": "ODM2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37099,7 +37099,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1563",
+    "art": "SGPETLH1563",
     "k": "MDQ2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37130,7 +37130,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1585",
+    "art": "SGPETLH1585",
     "k": "NDQ2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37161,7 +37161,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1596",
+    "art": "SGPETLH1596",
     "k": "NjQ2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37192,7 +37192,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1607",
+    "art": "SGPETLH1607",
     "k": "ODQ2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37223,7 +37223,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1618",
+    "art": "SGPETLH1618",
     "k": "MDU2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37254,7 +37254,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1640",
+    "art": "SGPETLH1640",
     "k": "NDU2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37285,7 +37285,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1629",
+    "art": "SGPETLH1629",
     "k": "MjU2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37316,7 +37316,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1651",
+    "art": "SGPETLH1651",
     "k": "NjU2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37347,7 +37347,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1695",
+    "art": "SGPETLH1695",
     "k": "NDY2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37378,7 +37378,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1706",
+    "art": "SGPETLH1706",
     "k": "NjY2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37409,7 +37409,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1728",
+    "art": "SGPETLH1728",
     "k": "MDc2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37440,7 +37440,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1717",
+    "art": "SGPETLH1717",
     "k": "ODY2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37471,7 +37471,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1739",
+    "art": "SGPETLH1739",
     "k": "Mjc2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37502,7 +37502,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1750",
+    "art": "SGPETLH1750",
     "k": "NDc2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37533,7 +37533,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1761",
+    "art": "SGPETLH1761",
     "k": "Njc2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37564,7 +37564,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1772",
+    "art": "SGPETLH1772",
     "k": "ODc2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37595,7 +37595,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1794",
+    "art": "SGPETLH1794",
     "k": "Mjg2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37626,7 +37626,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1783",
+    "art": "SGPETLH1783",
     "k": "MDg2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37657,7 +37657,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1805",
+    "art": "SGPETLH1805",
     "k": "NDg2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37688,7 +37688,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1816",
+    "art": "SGPETLH1816",
     "k": "Njg2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37719,7 +37719,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1838",
+    "art": "SGPETLH1838",
     "k": "MDk2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37750,7 +37750,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1827",
+    "art": "SGPETLH1827",
     "k": "ODg2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37781,7 +37781,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1849",
+    "art": "SGPETLH1849",
     "k": "Mjk2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37812,7 +37812,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1860",
+    "art": "SGPETLH1860",
     "k": "NDk2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37843,7 +37843,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1871",
+    "art": "SGPETLH1871",
     "k": "Njk2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37874,7 +37874,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1882",
+    "art": "SGPETLH1882",
     "k": "ODk2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37905,7 +37905,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1904",
+    "art": "SGPETLH1904",
     "k": "MjA3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37936,7 +37936,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1915",
+    "art": "SGPETLH1915",
     "k": "NDA3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37967,7 +37967,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1937",
+    "art": "SGPETLH1937",
     "k": "ODA3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -37998,7 +37998,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1926",
+    "art": "SGPETLH1926",
     "k": "NjA3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38029,7 +38029,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1948",
+    "art": "SGPETLH1948",
     "k": "MDE3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38060,7 +38060,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1959",
+    "art": "SGPETLH1959",
     "k": "MjE3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38091,7 +38091,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2003",
+    "art": "SGPETLH2003",
     "k": "MDI3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38122,7 +38122,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2025",
+    "art": "SGPETLH2025",
     "k": "NDI3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38153,7 +38153,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2113",
+    "art": "SGPETLH2113",
     "k": "MDQ3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38184,7 +38184,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2047",
+    "art": "SGPETLH2047",
     "k": "ODI3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38215,7 +38215,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1970",
+    "art": "SGPETLH1970",
     "k": "NDE3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38246,7 +38246,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2179",
+    "art": "SGPETLH2179",
     "k": "MjU3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38277,7 +38277,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2168",
+    "art": "SGPETLH2168",
     "k": "MDU3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38308,7 +38308,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2201",
+    "art": "SGPETLH2201",
     "k": "NjU3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38339,7 +38339,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2080",
+    "art": "SGPETLH2080",
     "k": "NDM3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38370,7 +38370,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2223",
+    "art": "SGPETLH2223",
     "k": "MDY3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38401,7 +38401,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2267",
+    "art": "SGPETLH2267",
     "k": "ODY3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38432,7 +38432,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2278",
+    "art": "SGPETLH2278",
     "k": "MDc3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38463,7 +38463,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2289",
+    "art": "SGPETLH2289",
     "k": "Mjc3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38494,7 +38494,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2311",
+    "art": "SGPETLH2311",
     "k": "Njc3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38525,7 +38525,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2300",
+    "art": "SGPETLH2300",
     "k": "NDc3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38556,7 +38556,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2322",
+    "art": "SGPETLH2322",
     "k": "ODc3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38587,7 +38587,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2333",
+    "art": "SGPETLH2333",
     "k": "MDg3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38618,7 +38618,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2399",
+    "art": "SGPETLH2399",
     "k": "Mjk3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38649,7 +38649,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2344",
+    "art": "SGPETLH2344",
     "k": "Mjg3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38680,7 +38680,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2421",
+    "art": "SGPETLH2421",
     "k": "Njk3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38711,7 +38711,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2476",
+    "art": "SGPETLH2476",
     "k": "NjA4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38742,7 +38742,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2487",
+    "art": "SGPETLH2487",
     "k": "ODA4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38773,7 +38773,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2498",
+    "art": "SGPETLH2498",
     "k": "MDE4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38804,7 +38804,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2509",
+    "art": "SGPETLH2509",
     "k": "MjE4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38835,7 +38835,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2553",
+    "art": "SGPETLH2553",
     "k": "MDI4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38866,7 +38866,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2531",
+    "art": "SGPETLH2531",
     "k": "NjE4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38897,7 +38897,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2608",
+    "art": "SGPETLH2608",
     "k": "MDM4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38928,7 +38928,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2641",
+    "art": "SGPETLH2641",
     "k": "NjM4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38959,7 +38959,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2685",
+    "art": "SGPETLH2685",
     "k": "NDQ4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -38990,7 +38990,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2707",
+    "art": "SGPETLH2707",
     "k": "ODQ4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39021,7 +39021,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2696",
+    "art": "SGPETLH2696",
     "k": "NjQ4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39052,7 +39052,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2718",
+    "art": "SGPETLH2718",
     "k": "MDU4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39083,7 +39083,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2729",
+    "art": "SGPETLH2729",
     "k": "MjU4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39114,7 +39114,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2774",
+    "art": "SGPETLH2774",
     "k": "MDY4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39145,7 +39145,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2740",
+    "art": "SGPETLH2740",
     "k": "NDU4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39176,7 +39176,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2784",
+    "art": "SGPETLH2784",
     "k": "MjY4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39207,7 +39207,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH606",
+    "art": "SGPETLH606",
     "k": "MDY0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39238,7 +39238,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH595",
+    "art": "SGPETLH595",
     "k": "ODU0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39269,7 +39269,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH639",
+    "art": "SGPETLH639",
     "k": "NzY0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39300,7 +39300,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH650",
+    "art": "SGPETLH650",
     "k": "OTY0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39331,7 +39331,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH661",
+    "art": "SGPETLH661",
     "k": "MTc0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39362,7 +39362,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH672",
+    "art": "SGPETLH672",
     "k": "Mzc0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39393,7 +39393,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH694",
+    "art": "SGPETLH694",
     "k": "ODc0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39424,7 +39424,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH683",
+    "art": "SGPETLH683",
     "k": "Njc0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39455,7 +39455,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH727",
+    "art": "SGPETLH727",
     "k": "NDg0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39486,7 +39486,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH738",
+    "art": "SGPETLH738",
     "k": "Njg0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39517,7 +39517,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH749",
+    "art": "SGPETLH749",
     "k": "ODg0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39548,7 +39548,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH760",
+    "art": "SGPETLH760",
     "k": "MDk0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39579,7 +39579,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH771",
+    "art": "SGPETLH771",
     "k": "Mjk0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39610,7 +39610,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH815",
+    "art": "SGPETLH815",
     "k": "MDA1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39641,7 +39641,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH793",
+    "art": "SGPETLH793",
     "k": "Njk0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39672,7 +39672,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH826",
+    "art": "SGPETLH826",
     "k": "MjA1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39703,7 +39703,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH848",
+    "art": "SGPETLH848",
     "k": "NjA1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39734,7 +39734,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH881",
+    "art": "SGPETLH881",
     "k": "MjE1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39765,7 +39765,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH870",
+    "art": "SGPETLH870",
     "k": "MDE1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39796,7 +39796,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH859",
+    "art": "SGPETLH859",
     "k": "ODA1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39827,7 +39827,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH892",
+    "art": "SGPETLH892",
     "k": "NDE1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39858,7 +39858,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH903",
+    "art": "SGPETLH903",
     "k": "NjE1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39889,7 +39889,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH925",
+    "art": "SGPETLH925",
     "k": "MDI1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39920,7 +39920,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH958",
+    "art": "SGPETLH958",
     "k": "NjI1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39951,7 +39951,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH947",
+    "art": "SGPETLH947",
     "k": "NDI1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -39982,7 +39982,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH969",
+    "art": "SGPETLH969",
     "k": "ODI1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40013,7 +40013,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH991",
+    "art": "SGPETLH991",
     "k": "MjM1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40044,7 +40044,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH980",
+    "art": "SGPETLH980",
     "k": "MDM1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40075,7 +40075,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1002",
+    "art": "SGPETLH1002",
     "k": "NDM1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40106,7 +40106,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1035",
+    "art": "SGPETLH1035",
     "k": "MDQ1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40137,7 +40137,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1013",
+    "art": "SGPETLH1013",
     "k": "NjM1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40168,7 +40168,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1024",
+    "art": "SGPETLH1024",
     "k": "ODM1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40199,7 +40199,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1057",
+    "art": "SGPETLH1057",
     "k": "NDQ1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40230,7 +40230,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1046",
+    "art": "SGPETLH1046",
     "k": "MjQ1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40261,7 +40261,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1068",
+    "art": "SGPETLH1068",
     "k": "NjQ1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40292,7 +40292,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1079",
+    "art": "SGPETLH1079",
     "k": "ODQ1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40323,7 +40323,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1112",
+    "art": "SGPETLH1112",
     "k": "NDU1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40354,7 +40354,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1101",
+    "art": "SGPETLH1101",
     "k": "MjU1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40385,7 +40385,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2806",
+    "art": "SGPETLH2806",
     "k": "NjY4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40416,7 +40416,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1123",
+    "art": "SGPETLH1123",
     "k": "NjU1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40447,7 +40447,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2817",
+    "art": "SGPETLH2817",
     "k": "ODY4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40478,7 +40478,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2861",
+    "art": "SGPETLH2861",
     "k": "Njc4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40509,7 +40509,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2828",
+    "art": "SGPETLH2828",
     "k": "MDc4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40540,7 +40540,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2883",
+    "art": "SGPETLH2883",
     "k": "MDg4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40571,7 +40571,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2894",
+    "art": "SGPETLH2894",
     "k": "Mjg4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40602,7 +40602,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2916",
+    "art": "SGPETLH2916",
     "k": "Njg4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40633,7 +40633,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2949",
+    "art": "SGPETLH2949",
     "k": "Mjk4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40664,7 +40664,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2982",
+    "art": "SGPETLH2982",
     "k": "ODk4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40695,7 +40695,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2993",
+    "art": "SGPETLH2993",
     "k": "MDA5ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40726,7 +40726,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH3004",
+    "art": "SGPETLH3004",
     "k": "MjA5ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40757,7 +40757,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH3026",
+    "art": "SGPETLH3026",
     "k": "NjA5ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40788,7 +40788,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH999",
+    "art": "SGPETLH999",
     "k": "MDEzMDIzNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40819,7 +40819,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH056",
+    "art": "SGPETLH056",
     "k": "MDYzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40850,7 +40850,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ041BL48",
+    "art": "MSVZ041BL48",
     "k": "MjQyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40881,7 +40881,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ003BL48",
+    "art": "MSVZ003BL48",
     "k": "MzgwNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40912,7 +40912,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH045",
+    "art": "SGPETLH045",
     "k": "ODUzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40943,7 +40943,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH122",
+    "art": "SGPETLH122",
     "k": "MjczODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -40974,7 +40974,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ108BL48",
+    "art": "MSVZ108BL48",
     "k": "NzI1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41005,7 +41005,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ066BL48",
+    "art": "MSVZ066BL48",
     "k": "NjQzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41036,7 +41036,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ007BL48",
+    "art": "MSVZ007BL48",
     "k": "MDAxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41067,7 +41067,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ073BL48",
+    "art": "MSVZ073BL48",
     "k": "NjczNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41098,7 +41098,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ116BL48",
+    "art": "MSVZ116BL48",
     "k": "MDY1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41129,7 +41129,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ124BL48",
+    "art": "MSVZ124BL48",
     "k": "Njk1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41160,7 +41160,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ129BL48",
+    "art": "MSVZ129BL48",
     "k": "MjI2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41191,7 +41191,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ225BL48",
+    "art": "MSVZ225BL48",
     "k": "ODIwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41222,7 +41222,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ192BL48",
+    "art": "MSVZ192BL48",
     "k": "MDk4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41253,7 +41253,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ237BL48",
+    "art": "MSVZ237BL48",
     "k": "NjcwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41284,7 +41284,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ224BL48",
+    "art": "MSVZ224BL48",
     "k": "NDIwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41315,7 +41315,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ243BL48",
+    "art": "MSVZ243BL48",
     "k": "MTAxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41346,7 +41346,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ195BL48",
+    "art": "MSVZ195BL48",
     "k": "MzA5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41377,7 +41377,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ254BL48",
+    "art": "MSVZ254BL48",
     "k": "NzQxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41408,7 +41408,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ196BL48",
+    "art": "MSVZ196BL48",
     "k": "NzA5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41439,7 +41439,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH018BL48",
+    "art": "MZIPH018BL48",
     "k": "NzcyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41470,7 +41470,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ197BL48",
+    "art": "MSVZ197BL48",
     "k": "MTE5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41501,7 +41501,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH025BL48",
+    "art": "MZIPH025BL48",
     "k": "NTAzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41532,7 +41532,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH032BL48",
+    "art": "MZIPH032BL48",
     "k": "NDMzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41563,7 +41563,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH001BL48",
+    "art": "MZIPH001BL48",
     "k": "ODAyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41594,7 +41594,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH026BL48",
+    "art": "MZIPH026BL48",
     "k": "OTAzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41625,7 +41625,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH033BL48",
+    "art": "MZIPH033BL48",
     "k": "ODMzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41656,7 +41656,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH006BL48",
+    "art": "MZIPH006BL48",
     "k": "ODIyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41687,7 +41687,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH009BL48",
+    "art": "MZIPH009BL48",
     "k": "MTQyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41718,7 +41718,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH011BL48",
+    "art": "MZIPH011BL48",
     "k": "OTQyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41749,7 +41749,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH045BL48",
+    "art": "MZIPH045BL48",
     "k": "NjgzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41780,7 +41780,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH049BL48",
+    "art": "MZIPH049BL48",
     "k": "MjA0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41811,7 +41811,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH051BL48",
+    "art": "MZIPH051BL48",
     "k": "MDE0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41842,7 +41842,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH054BL48",
+    "art": "MZIPH054BL48",
     "k": "MjI0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41873,7 +41873,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH076BL48",
+    "art": "MZIPH076BL48",
     "k": "MDE1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41904,7 +41904,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH086BL48",
+    "art": "MZIPH086BL48",
     "k": "MDU1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41935,7 +41935,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH087BL48",
+    "art": "MZIPH087BL48",
     "k": "NDU1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41966,7 +41966,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH090BL48",
+    "art": "MZIPH090BL48",
     "k": "NjY1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -41997,7 +41997,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH189BL48",
+    "art": "MZIPH189BL48",
     "k": "NTY5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42028,7 +42028,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH104BL48",
+    "art": "MZIPH104BL48",
     "k": "MjI2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42059,7 +42059,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH159BL48",
+    "art": "MZIPH159BL48",
     "k": "NDQ4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42090,7 +42090,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH118BL48",
+    "art": "MZIPH118BL48",
     "k": "OTc2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42121,7 +42121,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH190BL48",
+    "art": "MZIPH190BL48",
     "k": "OTY5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42152,7 +42152,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH123BL48",
+    "art": "MZIPH123BL48",
     "k": "OTk2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42183,7 +42183,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH122BL48",
+    "art": "MZIPH122BL48",
     "k": "NTk2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42214,7 +42214,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH203BL48",
+    "art": "MZIPH203BL48",
     "k": "MzIwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42245,7 +42245,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH202BL48",
+    "art": "MZIPH202BL48",
     "k": "OTEwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42276,7 +42276,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH215BL48",
+    "art": "MZIPH215BL48",
     "k": "MTcwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42307,7 +42307,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH207BL48",
+    "art": "MZIPH207BL48",
     "k": "OTMwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42338,7 +42338,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH217BL48",
+    "art": "MZIPH217BL48",
     "k": "OTcwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42369,7 +42369,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH222BL48",
+    "art": "MZIPH222BL48",
     "k": "OTkwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42400,7 +42400,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH224BL48",
+    "art": "MZIPH224BL48",
     "k": "NzAxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42431,7 +42431,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH236BL48",
+    "art": "MZIPH236BL48",
     "k": "NjUxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42462,7 +42462,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH237BL48",
+    "art": "MZIPH237BL48",
     "k": "MDYxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42493,7 +42493,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH247BL48",
+    "art": "MZIPH247BL48",
     "k": "MTAyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42524,7 +42524,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH249BL48",
+    "art": "MZIPH249BL48",
     "k": "OTAyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42555,7 +42555,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH250BL48",
+    "art": "MZIPH250BL48",
     "k": "MzEyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42586,7 +42586,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH268BL48",
+    "art": "MZIPH268BL48",
     "k": "NjgyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42617,7 +42617,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI097",
+    "art": "SGHUDI097",
     "k": "NzQwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42648,7 +42648,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI257",
+    "art": "SGHUDI257",
     "k": "NzcwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42679,7 +42679,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI353",
+    "art": "SGHUDI353",
     "k": "NTkwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42710,7 +42710,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI609",
+    "art": "SGHUDI609",
     "k": "NTQxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42741,7 +42741,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH273BL48",
+    "art": "MZIPH273BL48",
     "k": "NjAzODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42772,7 +42772,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI657",
+    "art": "SGHUDI657",
     "k": "NDUxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42803,7 +42803,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI673",
+    "art": "SGHUDI673",
     "k": "NzUxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42834,7 +42834,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI689",
+    "art": "SGHUDI689",
     "k": "MDYxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42865,7 +42865,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI977",
+    "art": "SGHUDI977",
     "k": "ODAyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42896,7 +42896,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI721",
+    "art": "SGHUDI721",
     "k": "NjYxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42927,7 +42927,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI753",
+    "art": "SGHUDI753",
     "k": "MjcxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42958,7 +42958,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI881",
+    "art": "SGHUDI881",
     "k": "NjkxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -42989,7 +42989,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI833",
+    "art": "SGHUDI833",
     "k": "NzgxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43020,7 +43020,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI993",
+    "art": "SGHUDI993",
     "k": "MTEyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43051,7 +43051,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1169",
+    "art": "SGHUDI1169",
     "k": "NjQyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43082,7 +43082,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1121",
+    "art": "SGHUDI1121",
     "k": "NzMyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43113,7 +43113,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1009",
+    "art": "SGHUDI1009",
     "k": "NDEyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43144,7 +43144,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1201",
+    "art": "SGHUDI1201",
     "k": "MjUyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43175,7 +43175,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1217",
+    "art": "SGHUDI1217",
     "k": "NTUyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43206,7 +43206,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1185",
+    "art": "SGHUDI1185",
     "k": "OTQyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43237,7 +43237,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1377",
+    "art": "SGHUDI1377",
     "k": "NzgyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43268,7 +43268,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1281",
+    "art": "SGHUDI1281",
     "k": "ODYyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43299,7 +43299,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1409",
+    "art": "SGHUDI1409",
     "k": "MzkyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43330,7 +43330,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1681",
+    "art": "SGHUDI1681",
     "k": "NzQzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43361,7 +43361,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1713",
+    "art": "SGHUDI1713",
     "k": "MzUzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43392,7 +43392,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1649",
+    "art": "SGHUDI1649",
     "k": "MTQzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43423,7 +43423,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1905",
+    "art": "SGHUDI1905",
     "k": "OTgzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43454,7 +43454,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1809",
+    "art": "SGHUDI1809",
     "k": "MTczNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43485,7 +43485,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2193",
+    "art": "SGHUDI2193",
     "k": "NjQ0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43516,7 +43516,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2929",
+    "art": "SGHUDI2929",
     "k": "NTg1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43547,7 +43547,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2881",
+    "art": "SGHUDI2881",
     "k": "Njc1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43578,7 +43578,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3009",
+    "art": "SGHUDI3009",
     "k": "MDA2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43609,7 +43609,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2993",
+    "art": "SGHUDI2993",
     "k": "Nzk1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43640,7 +43640,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2849",
+    "art": "SGHUDI2849",
     "k": "MDc1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43671,7 +43671,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3057",
+    "art": "SGHUDI3057",
     "k": "OTA2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43702,7 +43702,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3121",
+    "art": "SGHUDI3121",
     "k": "MjI2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43733,7 +43733,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3217",
+    "art": "SGHUDI3217",
     "k": "MDQ2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43764,7 +43764,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3361",
+    "art": "SGHUDI3361",
     "k": "NzY2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43795,7 +43795,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3409",
+    "art": "SGHUDI3409",
     "k": "Njc2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43826,7 +43826,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3473",
+    "art": "SGHUDI3473",
     "k": "ODg2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43857,7 +43857,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3505",
+    "art": "SGHUDI3505",
     "k": "NDk2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43888,7 +43888,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3521",
+    "art": "SGHUDI3521",
     "k": "Nzk2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43919,7 +43919,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3553",
+    "art": "SGHUDI3553",
     "k": "MzA3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43950,7 +43950,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3841",
+    "art": "SGHUDI3841",
     "k": "OTU3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -43981,7 +43981,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3681",
+    "art": "SGHUDI3681",
     "k": "NzI3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44012,7 +44012,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2385",
+    "art": "SGHUDI2385",
     "k": "Mzg0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44043,7 +44043,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2417",
+    "art": "SGHUDI2417",
     "k": "OTg0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44074,7 +44074,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2705",
+    "art": "SGHUDI2705",
     "k": "MzQ1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44105,7 +44105,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2801",
+    "art": "SGHUDI2801",
     "k": "MTY1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44136,7 +44136,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2769",
+    "art": "SGHUDI2769",
     "k": "NTU1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44167,7 +44167,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2817",
+    "art": "SGHUDI2817",
     "k": "NDY1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44198,7 +44198,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4001",
+    "art": "SGHUDI4001",
     "k": "OTg3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44229,7 +44229,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4033",
+    "art": "SGHUDI4033",
     "k": "NTk3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44260,7 +44260,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4097",
+    "art": "SGHUDI4097",
     "k": "NzA4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44291,7 +44291,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4193",
+    "art": "SGHUDI4193",
     "k": "NTI4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44322,7 +44322,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4209",
+    "art": "SGHUDI4209",
     "k": "ODI4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44353,7 +44353,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4113",
+    "art": "SGHUDI4113",
     "k": "MDE4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44384,7 +44384,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4433",
+    "art": "SGHUDI4433",
     "k": "MDc4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44415,7 +44415,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4401",
+    "art": "SGHUDI4401",
     "k": "NDY4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44446,7 +44446,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4513",
+    "art": "SGHUDI4513",
     "k": "NTg4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44477,7 +44477,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4609",
+    "art": "SGHUDI4609",
     "k": "MzA5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44508,7 +44508,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4529",
+    "art": "SGHUDI4529",
     "k": "ODg4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44539,7 +44539,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4993",
+    "art": "SGHUDI4993",
     "k": "Njc5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44570,7 +44570,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4897",
+    "art": "SGHUDI4897",
     "k": "ODU5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44601,7 +44601,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5025",
+    "art": "SGHUDI5025",
     "k": "Mjg5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44632,7 +44632,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH254",
+    "art": "SGPETLH254",
     "k": "NjkzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44663,7 +44663,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5281",
+    "art": "SGHUDI5281",
     "k": "MTMwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44694,7 +44694,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH166",
+    "art": "SGPETLH166",
     "k": "MDgzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44725,7 +44725,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH287",
+    "art": "SGPETLH287",
     "k": "MjA0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44756,7 +44756,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5457",
+    "art": "SGHUDI5457",
     "k": "NDYwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44787,7 +44787,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5393",
+    "art": "SGHUDI5393",
     "k": "MjUwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44818,7 +44818,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH551",
+    "art": "SGPETLH551",
     "k": "MDU0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44849,7 +44849,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH419",
+    "art": "SGPETLH419",
     "k": "NjI0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44880,7 +44880,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH441",
+    "art": "SGPETLH441",
     "k": "MDM0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44911,7 +44911,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH573",
+    "art": "SGPETLH573",
     "k": "NDU0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44942,7 +44942,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1167",
+    "art": "SGPETLH1167",
     "k": "NDY1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -44973,7 +44973,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1145",
+    "art": "SGPETLH1145",
     "k": "MDY1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45004,7 +45004,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1288",
+    "art": "SGPETLH1288",
     "k": "OTg1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45035,7 +45035,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1321",
+    "art": "SGPETLH1321",
     "k": "NTk1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45066,7 +45066,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1255",
+    "art": "SGPETLH1255",
     "k": "MTg1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45097,7 +45097,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1662",
+    "art": "SGPETLH1662",
     "k": "ODU2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45128,7 +45128,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1354",
+    "art": "SGPETLH1354",
     "k": "MTA2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45159,7 +45159,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1376",
+    "art": "SGPETLH1376",
     "k": "NTA2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45190,7 +45190,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1684",
+    "art": "SGPETLH1684",
     "k": "MjY2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45221,7 +45221,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1673",
+    "art": "SGPETLH1673",
     "k": "MDY2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45252,7 +45252,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1893",
+    "art": "SGPETLH1893",
     "k": "MDA3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45283,7 +45283,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1981",
+    "art": "SGPETLH1981",
     "k": "NjE3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45314,7 +45314,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2069",
+    "art": "SGPETLH2069",
     "k": "MjM3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45345,7 +45345,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2102",
+    "art": "SGPETLH2102",
     "k": "ODM3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45376,7 +45376,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2124",
+    "art": "SGPETLH2124",
     "k": "MjQ3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45407,7 +45407,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2190",
+    "art": "SGPETLH2190",
     "k": "NDU3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45438,7 +45438,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2245",
+    "art": "SGPETLH2245",
     "k": "NDY3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45469,7 +45469,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2212",
+    "art": "SGPETLH2212",
     "k": "ODU3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45500,7 +45500,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2366",
+    "art": "SGPETLH2366",
     "k": "Njg3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45531,7 +45531,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2256",
+    "art": "SGPETLH2256",
     "k": "NjY3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45562,7 +45562,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2388",
+    "art": "SGPETLH2388",
     "k": "MDk3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45593,7 +45593,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2575",
+    "art": "SGPETLH2575",
     "k": "NDI4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45624,7 +45624,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2410",
+    "art": "SGPETLH2410",
     "k": "NDk3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45655,7 +45655,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2443",
+    "art": "SGPETLH2443",
     "k": "MDA4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45686,7 +45686,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2586",
+    "art": "SGPETLH2586",
     "k": "NjI4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45717,7 +45717,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2619",
+    "art": "SGPETLH2619",
     "k": "MjM4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45748,7 +45748,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH804",
+    "art": "SGPETLH804",
     "k": "ODk0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45779,7 +45779,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH716",
+    "art": "SGPETLH716",
     "k": "Mjg0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45810,7 +45810,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2630",
+    "art": "SGPETLH2630",
     "k": "NDM4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45841,7 +45841,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2652",
+    "art": "SGPETLH2652",
     "k": "ODM4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45872,7 +45872,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1090",
+    "art": "SGPETLH1090",
     "k": "MDU1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45903,7 +45903,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH914",
+    "art": "SGPETLH914",
     "k": "ODE1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45934,7 +45934,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2839",
+    "art": "SGPETLH2839",
     "k": "Mjc4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45965,7 +45965,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2872",
+    "art": "SGPETLH2872",
     "k": "ODc4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -45996,7 +45996,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2905",
+    "art": "SGPETLH2905",
     "k": "NDg4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46027,7 +46027,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2927",
+    "art": "SGPETLH2927",
     "k": "ODg4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46058,7 +46058,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH3037",
+    "art": "SGPETLH3037",
     "k": "ODA5ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46089,7 +46089,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2971",
+    "art": "SGPETLH2971",
     "k": "Njk4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46120,7 +46120,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ030BL48",
+    "art": "MSVZ030BL48",
     "k": "NjkxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46151,7 +46151,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH024BL48",
+    "art": "MZIPH024BL48",
     "k": "MTAzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46182,7 +46182,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH030BL48",
+    "art": "MZIPH030BL48",
     "k": "NTIzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46213,7 +46213,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ268BL48",
+    "art": "MSVZ268BL48",
     "k": "NTAyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46244,7 +46244,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH040BL48",
+    "art": "MZIPH040BL48",
     "k": "NjYzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46275,7 +46275,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH044BL48",
+    "art": "MZIPH044BL48",
     "k": "MjgzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46306,7 +46306,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH057BL48",
+    "art": "MZIPH057BL48",
     "k": "NDM0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46337,7 +46337,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH197BL48",
+    "art": "MZIPH197BL48",
     "k": "OTk5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46368,7 +46368,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH178BL48",
+    "art": "MZIPH178BL48",
     "k": "MTI5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46399,7 +46399,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI225",
+    "art": "SGHUDI225",
     "k": "MTcwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46430,7 +46430,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1041",
+    "art": "SGHUDI1041",
     "k": "MDIyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46461,7 +46461,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1105",
+    "art": "SGHUDI1105",
     "k": "NDMyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46492,7 +46492,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI497",
+    "art": "SGHUDI497",
     "k": "NDIxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46523,7 +46523,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI385",
+    "art": "SGHUDI385",
     "k": "MjAxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46554,7 +46554,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI817",
+    "art": "SGHUDI817",
     "k": "NDgxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46585,7 +46585,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1137",
+    "art": "SGHUDI1137",
     "k": "MDQyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46616,7 +46616,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1441",
+    "art": "SGHUDI1441",
     "k": "OTkyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46647,7 +46647,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1489",
+    "art": "SGHUDI1489",
     "k": "ODAzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46678,7 +46678,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1665",
+    "art": "SGHUDI1665",
     "k": "NDQzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46709,7 +46709,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2401",
+    "art": "SGHUDI2401",
     "k": "Njg0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46740,7 +46740,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3457",
+    "art": "SGHUDI3457",
     "k": "NTg2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46771,7 +46771,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3969",
+    "art": "SGHUDI3969",
     "k": "Mzg3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46802,7 +46802,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4257",
+    "art": "SGHUDI4257",
     "k": "NzM4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46833,7 +46833,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4049",
+    "art": "SGHUDI4049",
     "k": "ODk3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46864,7 +46864,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4081",
+    "art": "SGHUDI4081",
     "k": "NDA4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46895,7 +46895,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4913",
+    "art": "SGHUDI4913",
     "k": "MTY5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46926,7 +46926,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4769",
+    "art": "SGHUDI4769",
     "k": "MzM5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46957,7 +46957,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4929",
+    "art": "SGHUDI4929",
     "k": "NDY5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -46988,7 +46988,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5329",
+    "art": "SGHUDI5329",
     "k": "MDQwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47019,7 +47019,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5089",
+    "art": "SGHUDI5089",
     "k": "NDk5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47050,7 +47050,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5521",
+    "art": "SGHUDI5521",
     "k": "NjcwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47081,7 +47081,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH276",
+    "art": "SGPETLH276",
     "k": "MDA0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47112,7 +47112,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH331",
+    "art": "SGPETLH331",
     "k": "MDE0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47143,7 +47143,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH452",
+    "art": "SGPETLH452",
     "k": "MjM0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47174,7 +47174,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH397",
+    "art": "SGPETLH397",
     "k": "MjI0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47205,7 +47205,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1409",
+    "art": "SGPETLH1409",
     "k": "MTE2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47236,7 +47236,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH518",
+    "art": "SGPETLH518",
     "k": "NDQ0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47267,7 +47267,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2014",
+    "art": "SGPETLH2014",
     "k": "MjI3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47298,7 +47298,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2355",
+    "art": "SGPETLH2355",
     "k": "NDg3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47329,7 +47329,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2234",
+    "art": "SGPETLH2234",
     "k": "MjY3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47360,7 +47360,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2465",
+    "art": "SGPETLH2465",
     "k": "NDA4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47391,7 +47391,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2520",
+    "art": "SGPETLH2520",
     "k": "NDE4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47422,7 +47422,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH705",
+    "art": "SGPETLH705",
     "k": "MDg0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47453,7 +47453,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH837",
+    "art": "SGPETLH837",
     "k": "NDA1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47484,7 +47484,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1134",
+    "art": "SGPETLH1134",
     "k": "ODU1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47515,7 +47515,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2938",
+    "art": "SGPETLH2938",
     "k": "MDk4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47546,7 +47546,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH111",
+    "art": "SGPETLH111",
     "k": "MDczODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47577,7 +47577,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ044BL48",
+    "art": "MSVZ044BL48",
     "k": "NDUyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47608,7 +47608,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH3015",
+    "art": "SGPETLH3015",
     "k": "NDA5ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47639,7 +47639,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH153BL48",
+    "art": "MZIPH153BL48",
     "k": "MDI4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47670,7 +47670,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH243BL48",
+    "art": "MZIPH243BL48",
     "k": "NTgxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47701,7 +47701,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI017",
+    "art": "SGHUDI017",
     "k": "MjMwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47732,7 +47732,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI161",
+    "art": "SGHUDI161",
     "k": "OTUwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47763,7 +47763,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI081",
+    "art": "SGHUDI081",
     "k": "NDQwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47794,7 +47794,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI177",
+    "art": "SGHUDI177",
     "k": "MjYwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47825,7 +47825,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI369",
+    "art": "SGHUDI369",
     "k": "ODkwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47856,7 +47856,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI625",
+    "art": "SGHUDI625",
     "k": "ODQxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47887,7 +47887,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI897",
+    "art": "SGHUDI897",
     "k": "OTkxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47918,7 +47918,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3073",
+    "art": "SGHUDI3073",
     "k": "MjE2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47949,7 +47949,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3825",
+    "art": "SGHUDI3825",
     "k": "NjU3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -47980,7 +47980,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3649",
+    "art": "SGHUDI3649",
     "k": "MTI3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48011,7 +48011,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3777",
+    "art": "SGHUDI3777",
     "k": "NzQ3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48042,7 +48042,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3201",
+    "art": "SGHUDI3201",
     "k": "NzM2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48073,7 +48073,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4177",
+    "art": "SGHUDI4177",
     "k": "MjI4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48104,7 +48104,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4305",
+    "art": "SGHUDI4305",
     "k": "NjQ4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48135,7 +48135,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4657",
+    "art": "SGHUDI4657",
     "k": "MjE5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48166,7 +48166,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4353",
+    "art": "SGHUDI4353",
     "k": "NTU4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48197,7 +48197,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4833",
+    "art": "SGHUDI4833",
     "k": "NjQ5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48228,7 +48228,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4737",
+    "art": "SGHUDI4737",
     "k": "NzI5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48259,7 +48259,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4945",
+    "art": "SGHUDI4945",
     "k": "NzY5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48290,7 +48290,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH210",
+    "art": "SGPETLH210",
     "k": "ODgzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48321,7 +48321,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4961",
+    "art": "SGHUDI4961",
     "k": "MDc5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48352,7 +48352,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5041",
+    "art": "SGHUDI5041",
     "k": "NTg5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48383,7 +48383,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5249",
+    "art": "SGHUDI5249",
     "k": "NTIwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48414,7 +48414,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5409",
+    "art": "SGHUDI5409",
     "k": "NTUwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48445,7 +48445,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH474",
+    "art": "SGPETLH474",
     "k": "NjM0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48476,7 +48476,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2454",
+    "art": "SGPETLH2454",
     "k": "MjA4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48507,7 +48507,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2377",
+    "art": "SGPETLH2377",
     "k": "ODg3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48538,7 +48538,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2432",
+    "art": "SGPETLH2432",
     "k": "ODk3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48569,7 +48569,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2597",
+    "art": "SGPETLH2597",
     "k": "ODI4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48600,7 +48600,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH012",
+    "art": "SGPETLH012",
     "k": "MjUzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48631,7 +48631,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI033",
+    "art": "SGHUDI033",
     "k": "NTMwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48662,7 +48662,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1969",
+    "art": "SGHUDI1969",
     "k": "MTA0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48693,7 +48693,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2049",
+    "art": "SGHUDI2049",
     "k": "NzE0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48724,7 +48724,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3377",
+    "art": "SGHUDI3377",
     "k": "MDc2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48755,7 +48755,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3873",
+    "art": "SGHUDI3873",
     "k": "NTY3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48786,7 +48786,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4449",
+    "art": "SGHUDI4449",
     "k": "Mzc4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48817,7 +48817,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI865",
+    "art": "SGHUDI865",
     "k": "MzkxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48848,7 +48848,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4881",
+    "art": "SGHUDI4881",
     "k": "NTU5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48879,7 +48879,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH485",
+    "art": "SGPETLH485",
     "k": "ODM0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48910,7 +48910,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH1310",
+    "art": "SGPETLH1310",
     "k": "Mzk1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48941,7 +48941,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5297",
+    "art": "SGHUDI5297",
     "k": "NDMwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -48972,7 +48972,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH900448792",
+    "art": "SGPETLH900448792",
     "k": "MjI3MzE4NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49003,7 +49003,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2157",
+    "art": "SGPETLH2157",
     "k": "ODQ3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49034,7 +49034,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH010BL48",
+    "art": "MZIPH010BL48",
     "k": "NTQyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49065,7 +49065,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI113",
+    "art": "SGHUDI113",
     "k": "MDUwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49096,7 +49096,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3793",
+    "art": "SGHUDI3793",
     "k": "MDU3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49127,7 +49127,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4129",
+    "art": "SGHUDI4129",
     "k": "MzE4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49158,7 +49158,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5473",
+    "art": "SGHUDI5473",
     "k": "NzYwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49189,7 +49189,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2135",
+    "art": "SGPETLH2135",
     "k": "NDQ3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49220,7 +49220,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2542",
+    "art": "SGPETLH2542",
     "k": "ODE4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49251,7 +49251,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH782",
+    "art": "SGPETLH782",
     "k": "NDk0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49282,7 +49282,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI945",
+    "art": "SGHUDI945",
     "k": "MjAyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49313,7 +49313,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4785",
+    "art": "SGHUDI4785",
     "k": "NzM5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49344,7 +49344,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3025",
+    "art": "SGHUDI3025",
     "k": "MzA2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49375,7 +49375,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4865",
+    "art": "SGHUDI4865",
     "k": "MjU5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49406,7 +49406,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2751",
+    "art": "SGPETLH2751",
     "k": "NjU4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49437,7 +49437,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "HMCH002",
+    "art": "HMCH002",
     "k": "Mzc3OTc3NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49468,7 +49468,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI337",
+    "art": "SGHUDI337",
     "k": "MjkwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49499,7 +49499,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI433",
+    "art": "SGHUDI433",
     "k": "MjExNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49530,7 +49530,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3729",
+    "art": "SGHUDI3729",
     "k": "NzM3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49561,7 +49561,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI961",
+    "art": "SGHUDI961",
     "k": "NTAyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49592,7 +49592,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2001",
+    "art": "SGHUDI2001",
     "k": "NzA0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49623,7 +49623,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3713",
+    "art": "SGHUDI3713",
     "k": "NDM3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49654,7 +49654,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4849",
+    "art": "SGHUDI4849",
     "k": "OTQ5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49685,7 +49685,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3137",
+    "art": "SGHUDI3137",
     "k": "NTI2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49716,7 +49716,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5105",
+    "art": "SGHUDI5105",
     "k": "Nzk5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49747,7 +49747,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH936",
+    "art": "SGPETLH936",
     "k": "MjI1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49778,7 +49778,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3633",
+    "art": "SGHUDI3633",
     "k": "ODE3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49809,7 +49809,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2663",
+    "art": "SGPETLH2663",
     "k": "MDQ4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49840,7 +49840,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH2146",
+    "art": "SGPETLH2146",
     "k": "NjQ3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49871,7 +49871,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3937",
+    "art": "SGHUDI3937",
     "k": "Nzc3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49902,7 +49902,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH9069915",
+    "art": "SGPETLH9069915",
     "k": "MTk1OTQ0NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49933,7 +49933,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3761",
+    "art": "SGHUDI3761",
     "k": "NDQ3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49964,7 +49964,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3089",
+    "art": "SGHUDI3089",
     "k": "NTE2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -49995,7 +49995,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI417",
+    "art": "SGHUDI417",
     "k": "ODAxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50026,7 +50026,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3297",
+    "art": "SGHUDI3297",
     "k": "NTU2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50057,7 +50057,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4289",
+    "art": "SGHUDI4289",
     "k": "MzQ4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50088,7 +50088,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI5361",
+    "art": "SGHUDI5361",
     "k": "NjQwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50119,7 +50119,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI2017",
+    "art": "SGHUDI2017",
     "k": "MDE0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50150,7 +50150,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH617",
+    "art": "SGPETLH617",
     "k": "MjY0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50181,7 +50181,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4337",
+    "art": "SGHUDI4337",
     "k": "MjU4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50212,7 +50212,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI001",
+    "art": "SGHUDI001",
     "k": "OTIwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50243,7 +50243,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI401",
+    "art": "SGHUDI401",
     "k": "NTAxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50274,7 +50274,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4385",
+    "art": "SGHUDI4385",
     "k": "MTY4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50305,7 +50305,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI465",
+    "art": "SGHUDI465",
     "k": "ODExNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50336,7 +50336,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4801",
+    "art": "SGHUDI4801",
     "k": "MDQ5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50367,7 +50367,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGPETLH430",
+    "art": "SGPETLH430",
     "k": "ODI0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50398,7 +50398,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI481",
+    "art": "SGHUDI481",
     "k": "MTIxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50429,7 +50429,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI049",
+    "art": "SGHUDI049",
     "k": "ODMwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50460,7 +50460,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI593",
+    "art": "SGHUDI593",
     "k": "MjQxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50491,7 +50491,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI18746",
+    "art": "SGHUDI18746",
     "k": "NDQwODMxNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50522,7 +50522,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI4145",
+    "art": "SGHUDI4145",
     "k": "NjE4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50553,7 +50553,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI11450",
+    "art": "SGHUDI11450",
     "k": "NzU0MzQ4NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50584,7 +50584,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI3105",
+    "art": "SGHUDI3105",
     "k": "ODE2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50615,7 +50615,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI1993",
+    "art": "SGHUDI1993",
     "k": "NDc0MzQ4NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50646,7 +50646,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI19981",
+    "art": "SGHUDI19981",
     "k": "MTcxNTE4NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50677,7 +50677,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI111103",
+    "art": "SGHUDI111103",
     "k": "NzY0MzQ4NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50707,7 +50707,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MSVZ002GR50",
+    "art": "MSVZ002GR50",
     "k": "MTgwNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50737,7 +50737,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MZIPH002GR50",
+    "art": "MZIPH002GR50",
     "k": "NDEyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50767,7 +50767,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI19988",
+    "art": "SGHUDI19988",
     "k": "MDY0MzQ4NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50797,7 +50797,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI19988",
+    "art": "SGHUDI19988",
     "k": "MzI3MzE4NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50827,7 +50827,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "SGHUDI19087",
+    "art": "SGHUDI19087",
     "k": "NTc0MzQ4NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50857,7 +50857,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TEPLYSHTANY001",
+    "art": "TEPLYSHTANY001",
     "k": "NjI5ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50887,7 +50887,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TEPLYSHTANY002",
+    "art": "TEPLYSHTANY002",
     "k": "NzI5ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50917,7 +50917,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TEPLYSHTANY003",
+    "art": "TEPLYSHTANY003",
     "k": "OTI5ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50946,7 +50946,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Poncho2",
+    "art": "Poncho2",
     "k": "ODQ0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -50975,7 +50975,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Tvin1",
+    "art": "Tvin1",
     "k": "MTU0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51005,7 +51005,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Venice",
+    "art": "Venice",
     "k": "OTY0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51034,7 +51034,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Kross1",
+    "art": "Kross1",
     "k": "NDU0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51063,7 +51063,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Miledi1",
+    "art": "Miledi1",
     "k": "NjY0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51092,7 +51092,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Couture",
+    "art": "Couture",
     "k": "OTM0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51121,7 +51121,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Amour1",
+    "art": "Amour1",
     "k": "NjM0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51150,7 +51150,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Line",
+    "art": "Line",
     "k": "OTU0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51181,7 +51181,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TZPHR26",
+    "art": "TZPHR26",
     "k": "MTQzMjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51212,7 +51212,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TZPHR24",
+    "art": "TZPHR24",
     "k": "MTIzMjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51243,7 +51243,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TZPHR20",
+    "art": "TZPHR20",
     "k": "NDAzMjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51274,7 +51274,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TZPHR12",
+    "art": "TZPHR12",
     "k": "NDcyMjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51305,7 +51305,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TZPHR15",
+    "art": "TZPHR15",
     "k": "ODgyMjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51336,7 +51336,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TZPHR08",
+    "art": "TZPHR08",
     "k": "NzQyMjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51367,7 +51367,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TZPHR1033",
+    "art": "TZPHR1033",
     "k": "MzU5MTE3NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51398,7 +51398,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TZPHR04",
+    "art": "TZPHR04",
     "k": "NDMyMjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51429,7 +51429,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TZPHR48",
+    "art": "TZPHR48",
     "k": "MzU1MjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51460,7 +51460,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TZPHR44",
+    "art": "TZPHR44",
     "k": "OTQ1MjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51491,7 +51491,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TZPHR52",
+    "art": "TZPHR52",
     "k": "ODU1MjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51522,7 +51522,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TZPHR40",
+    "art": "TZPHR40",
     "k": "MDc0MjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51553,7 +51553,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TZPHR36",
+    "art": "TZPHR36",
     "k": "MDY0MjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51584,7 +51584,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "TZPHR32",
+    "art": "TZPHR32",
     "k": "OTYzMjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51615,7 +51615,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MST0001750",
+    "art": "MST0001750",
     "k": "OTAzOTIyMy9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51646,7 +51646,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "VS0014",
+    "art": "VS0014",
     "k": "MTg4NzE0NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51677,7 +51677,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "MST0001871",
+    "art": "MST0001871",
     "k": "NjQ2NjcyMy9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51705,7 +51705,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Angora1",
+    "art": "Angora1",
     "k": "MDY0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51733,7 +51733,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "Monika1",
+    "art": "Monika1",
     "k": "OTQ0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51763,7 +51763,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "BZK01",
+    "art": "BZK01",
     "k": "NjE5NTEyNS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51793,7 +51793,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "BZH2",
+    "art": "BZH2",
     "k": "NTA5NTEyNS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51823,7 +51823,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "BZH1",
+    "art": "BZH1",
     "k": "MDkyOTg2NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51852,7 +51852,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "BZK1",
+    "art": "BZK1",
     "k": "ODcwOTg2NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
@@ -51881,7 +51881,7 @@ window.PRODUCTS = [
       "winter",
       "demi"
     ],
-    "vsku": "BZH1",
+    "art": "BZH1",
     "k": "NTgyOTg2NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   }
 ];

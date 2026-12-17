@@ -73,7 +73,7 @@ def use_cases(p):
 
 def specs(p):
     extra = [['Бренд', BR.name(p['brand'])], ['Походження', 'Оригінал, підтверджено постачальником']] if p.get('brand') and p.get('origin') == 'original' else []
-    return extra + [['Артикул', p['sku']], ['Категорія', CATS[p['cat']][0]], ['Розміри в наявності', ', '.join(p['sizes'])],
+    return extra + [['Артикул', p['art']], ['Категорія', CATS[p['cat']][0]], ['Розміри в наявності', ', '.join(p['sizes'])],
             ['Розмірна сітка', p['fit']], ['Матеріал', p['material']], ['Утеплювач', p['fill']],
             ['Підкладка', p['lining']], ['Сезон', p['season']], ['Країна виробництва', p['made']]]
 
@@ -109,7 +109,7 @@ def hero(p):
         </div>
 
         <div class="order-2 md:order-1">
-          <p class="text-xs font-bold uppercase tracking-wider text-slate-500">{e(CATS[p['cat']][0])} • Арт. {e(p['sku'])}</p>
+          <p class="text-xs font-bold uppercase tracking-wider text-slate-500">{e(CATS[p['cat']][0])} • Арт. {e(p['art'])}</p>
           <h1 class="mt-2 font-display font-extrabold text-[1.75rem] leading-tight sm:text-4xl lg:text-5xl text-graphite">
             {e(p['name'].split(',')[0])}{(', <span class="text-fire-600">' + e(p['name'].split(',', 1)[1].strip()) + '</span>') if ',' in p['name'] else ''}
           </h1>
@@ -173,7 +173,7 @@ def page(p):
     s = s.replace('Технічні характеристики', 'Характеристики')
     kit = ''.join(f'''
             <li class="flex items-center gap-3 p-4 rounded-xl bg-cream border border-slate-100"><i data-lucide="{ic}" class="w-6 h-6 text-fire-600"></i> {e(t)}</li>''' for ic, t in [
-        ('shirt', p['name']), ('tag', f'Артикул {p["sku"]}, фабричні бирки'), ('package', 'Акуратне пакування для відправки')])
+        ('shirt', p['name']), ('tag', f'Артикул {p["art"]}, фабричні бирки'), ('package', 'Акуратне пакування для відправки')])
     s = re.sub(r'(<h3[^>]*>)Комплектація товару(</h3>\s*<ul class="mt-4 space-y-3">).*?(</ul>)', lambda m: m.group(1) + 'Що ви отримаєте' + m.group(2) + kit + '\n          ' + m.group(3), s, count=1, flags=re.S)
     s = re.sub(r'(<a href="#orderForm" class="mt-6 flex[^>]*>)Замовити за .*? грн(</a>)', lambda m: m.group(1).replace('<a ', '<a ').replace('class="', 'class="js-need-size ', 1) + f'Замовити за {fmt(p["price"])} грн' + m.group(2), s, count=1)
     s = re.sub(r'<p id="feedbackLead"[^>]*>.*?</p>', '<p id="feedbackLead" class="text-center text-slate-500 mt-3">Вже носите цю річ? Поділіться враженнями. Маєте запитання щодо розміру чи доставки — ми швидко відповімо.</p>', s, count=1, flags=re.S)
@@ -182,7 +182,7 @@ def page(p):
             <img src="{img(p)}" alt="{e(p['name'])}" class="w-16 h-16 rounded-xl object-cover shrink-0">
             <div class="flex-1 min-w-0">
               <h3 class="font-display font-bold text-sm text-graphite truncate">{e(p['name'])}</h3>
-              <p class="text-xs text-slate-500">Артикул: {e(p['sku'])} • Розмір: <span class="js-size-label font-semibold text-graphite">не обрано</span></p>
+              <p class="text-xs text-slate-500">Артикул: {e(p['art'])} • Розмір: <span class="js-size-label font-semibold text-graphite">не обрано</span></p>
             </div>
             <div class="text-right shrink-0">
               <span class="font-display font-extrabold text-xl sm:text-2xl text-fire-600">{fmt(p['price'])} грн</span>
@@ -222,7 +222,7 @@ def page(p):
     s = s.replace('<a href="#orderForm" class="cta-pulse flex-1 inline-flex', '<a href="#orderForm" class="js-need-size cta-pulse flex-1 inline-flex')
     # Дані сторінки
     gallery = [[img(p, i), f'{p["name"]} — фото {i}'] for i in range(1, NIMG.get(p['id'], 1) + 1)]
-    data = {'PRODUCT': {'name': p['name'], 'sku': p['sku'], 'price': p['price'], 'oldPrice': None, 'sizes': p['sizes'], 'vsku': vsku(p), 'k': src_key(p)},
+    data = {'PRODUCT': {'name': p['name'], 'sku': p['sku'], 'price': p['price'], 'oldPrice': None, 'sizes': p['sizes'], 'art': p['art'], 'k': src_key(p)},
             'REVIEWS': [], 'BENEFITS': benefits(p), 'GALLERY': gallery, 'USE_CASES': use_cases(p), 'SPECS': specs(p), 'FAQ': faq(p)}
     for k, v in data.items():
         s = re.sub(rf'const {k} = [\[{{].*?\n *[\]}}];', lambda m, k=k, v=v: js_block(k, v), s, count=1, flags=re.S)
@@ -272,7 +272,7 @@ def products_js():
         items.append({'slug': p['slug'], 'sku': p['sku'], 'name': p['name'], 'short': short(p), 'price': p['price'], 'oldPrice': None,
                       'badge': p['badge'], 'cat': p['cat'], 'sizes': p['sizes'], 'image': img(p), 'image2': img(p, 2) if NIMG.get(p['id'], 1) > 1 else None, 'url': f'/products/{p["slug"]}/',
                       'brand': p.get('brand'), 'brandName': BR.name(p.get('brand')), 'origin': p.get('origin'),
-                      'isNew': is_new(p), 'seasons': seasons(p), 'vsku': vsku(p), 'k': src_key(p)})
+                      'isNew': is_new(p), 'seasons': seasons(p), 'art': p['art'], 'k': src_key(p)})
     head = '''/* ==========================================================
    КАТАЛОГ ТОВАРІВ URBAN (зимовий одяг)
    Один блок = один товар. З цього списку автоматично будуються
@@ -314,14 +314,14 @@ def feed():
         items += f'''    <item>
       <g:id>{e(p['sku'])}</g:id>
       <g:title>{e(p['name'])}</g:title>
-      <g:description>{e(p['name'] + '. ' + p['material'] + '. Утеплювач: ' + p['fill'] + '. Сезон: ' + p['season'] + '. Артикул: ' + p['sku'] + '. Розміри: ' + ', '.join(p['sizes']) + '.')}</g:description>
+      <g:description>{e(p['name'] + '. ' + p['material'] + '. Утеплювач: ' + p['fill'] + '. Сезон: ' + p['season'] + '. Артикул: ' + p['art'] + '. Розміри: ' + ', '.join(p['sizes']) + '.')}</g:description>
       <g:link>https://urbangrid.com.ua/products/{p['slug']}/</g:link>
       <g:image_link>https://urbangrid.com.ua{img(p)}</g:image_link>
 {''.join(f'      <g:additional_image_link>https://urbangrid.com.ua{img(p, i)}</g:additional_image_link>' + chr(10) for i in range(2, NIMG.get(p['id'], 1) + 1))}      <g:availability>in stock</g:availability>
       <g:price>{p['price']}.00 UAH</g:price>
       <g:condition>new</g:condition>
       <g:brand>{e(BR.name(p['brand'])) if p.get('brand') else 'URBAN'}</g:brand>
-      <g:mpn>{e(p['sku'])}</g:mpn>
+      <g:mpn>{e(p['art'])}</g:mpn>
       <g:product_type>{e(CATS[p['cat']][0])}</g:product_type>
       <g:google_product_category>1604</g:google_product_category>
       <g:gender>{'female' if p['cat'] == 'women' else 'male'}</g:gender>
