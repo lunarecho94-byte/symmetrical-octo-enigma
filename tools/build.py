@@ -389,6 +389,8 @@ def sync_nav():
     used = [k for k in CATS if any(p['cat'] == k for p in SHOWN)]
     if used:
         layout.NAV[:] = [(f'/?cat={k}#catalog', CATS[k][1]) for k in used] + [('/#catalog', 'Усі товари')]
+    else:
+        layout.NAV[:] = [('/#catalog', 'Каталог')]
     f = os.path.join(ROOT, 'index.html'); s = open(f, encoding='utf-8').read()
     s = re.sub(r'<header class="u-header.*?</header>', lambda m: layout.header(), s, count=1, flags=re.S)
     s = re.sub(r'<footer class="u-footer">.*?</footer>', lambda m: layout.footer(), s, count=1, flags=re.S)
