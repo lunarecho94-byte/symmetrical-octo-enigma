@@ -622,3 +622,13 @@ for _p in P:
         _pr = _proofs.get(_p['id'])
         if not (_pr and _pr.get('brand') == _p['brand']):
             _p['hidden'] = 'бренд без чинного підтвердження оригінальності'
+
+# Дитячі товари на сайті не продаємо (рішення власника 17.12.2026): за назвою або віковими розмірами (5–6, 7–8 …).
+import re as _re
+_KIDS = _re.compile(r'дитяч|дитин|для дівчинки|для хлопчика|дівчинк|хлопчик|підліт|малюк|шкільн|\bkids\b|\bbaby\b|junior', _re.I)
+def _age(_s):
+    _m = _re.match(r'^(\d{1,2})\s*[-–]\s*(\d{1,2})$', str(_s).strip())
+    return bool(_m) and int(_m.group(1)) <= 16
+for _p in P:
+    if _KIDS.search(_p.get('name', '')) or (_p.get('sizes') and sum(_age(_x) for _x in _p['sizes']) >= max(1, len(_p['sizes']) / 2)):
+        _p['hidden'] = 'дитячий товар — на сайті не продаємо'

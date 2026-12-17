@@ -2778,35 +2778,6 @@ window.PRODUCTS = [
     ]
   },
   {
-    "slug": "model-dytiachi-oleni-bez-horla-dzhyns-3838125",
-    "sku": "3838125",
-    "name": "Модель \"дитячі Олені\" без горла джинс",
-    "short": "Колір: червоний, білий, джинс • Зручна посадка",
-    "price": 1250,
-    "oldPrice": null,
-    "badge": "🆕 Новинка",
-    "cat": "pants",
-    "sizes": [
-      "5–6",
-      "7–8",
-      "9–10",
-      "10–11",
-      "12–13",
-      "14–15"
-    ],
-    "image": "/assets/img/w-3838125-1.webp",
-    "image2": "/assets/img/w-3838125-2.webp",
-    "url": "/products/model-dytiachi-oleni-bez-horla-dzhyns-3838125/",
-    "brand": null,
-    "brandName": "",
-    "origin": null,
-    "isNew": true,
-    "seasons": [
-      "winter",
-      "demi"
-    ]
-  },
-  {
     "slug": "flisovyi-kostium-21-chorni-shtany-bile-khudi-5697586",
     "sku": "5697586",
     "name": "Флісовий костюм (№21) чорні штани + біле худі",
@@ -3555,35 +3526,6 @@ window.PRODUCTS = [
     "image": "/assets/img/w-5696681-1.webp",
     "image2": "/assets/img/w-5696681-2.webp",
     "url": "/products/flis-kostium-chornyi-z-khudi-17-5696681/",
-    "brand": null,
-    "brandName": "",
-    "origin": null,
-    "isNew": true,
-    "seasons": [
-      "winter",
-      "demi"
-    ]
-  },
-  {
-    "slug": "model-dytiachyi-domik-bez-horlovyny-dzhyns-5606742",
-    "sku": "001",
-    "name": "Модель \"дитячий Домік\" без горловини джинс",
-    "short": "Колір: червоний, бордо, білий,джинс • Зручна посадка",
-    "price": 1280,
-    "oldPrice": null,
-    "badge": "🆕 Новинка",
-    "cat": "pants",
-    "sizes": [
-      "5–6",
-      "7–8",
-      "9–10",
-      "10–11",
-      "12–13",
-      "14–15"
-    ],
-    "image": "/assets/img/w-5606742-1.webp",
-    "image2": "/assets/img/w-5606742-2.webp",
-    "url": "/products/model-dytiachyi-domik-bez-horlovyny-dzhyns-5606742/",
     "brand": null,
     "brandName": "",
     "origin": null,
@@ -13688,32 +13630,6 @@ window.PRODUCTS = [
     "image": "/assets/img/w-5512413-1.webp",
     "image2": "/assets/img/w-5512413-2.webp",
     "url": "/products/kurtka-dzhynsova-bezheva-pioneer-5512413/",
-    "brand": null,
-    "brandName": "",
-    "origin": null,
-    "isNew": true,
-    "seasons": [
-      "winter",
-      "demi"
-    ]
-  },
-  {
-    "slug": "dzhynsy-dytiachi-dvusloini-kamufliazh-syni-5512381",
-    "sku": "Jp101",
-    "name": "Джинси дитячі двуслойні камуфляж/сині",
-    "short": "Якісне пошиття • Зручна посадка",
-    "price": 2200,
-    "oldPrice": null,
-    "badge": "🆕 Новинка",
-    "cat": "pants",
-    "sizes": [
-      "XS",
-      "S",
-      "M"
-    ],
-    "image": "/assets/img/w-5512381-1.webp",
-    "image2": null,
-    "url": "/products/dzhynsy-dytiachi-dvusloini-kamufliazh-syni-5512381/",
     "brand": null,
     "brandName": "",
     "origin": null,
