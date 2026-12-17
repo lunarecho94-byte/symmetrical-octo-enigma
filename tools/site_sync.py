@@ -111,7 +111,8 @@ def cmd_check(ids):
 def square(data):
     """Фото → 1000×1000 WebP тим самим способом, що й URBAN_PHOTOS: розмитий фон + фото цілком, без обрізання."""
     from PIL import Image, ImageEnhance, ImageFilter
-    im = Image.open(io.BytesIO(data)).convert('RGB')
+    from PIL import ImageOps
+    im = ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert('RGB')  # поворот, записаний телефоном (EXIF)
     try:
         from photo_fix import trim_bars
         im = trim_bars(im)  # прибрати білі смуги, якими постачальник «доробив» фото до квадрата
