@@ -70,17 +70,17 @@
 
   <!-- Стилі та скрипти з оновленою версією кешування -->
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v154">
+  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v155">
 
   <!-- Іконки Lucide -->
   <script>window.URBAN_BRAND = "jordan";
   window.URBAN_BRAND_EMPTY = function (total) { var b = document.getElementById('brandSoon'); if (!b || total) return; b.classList.remove('hidden'); document.getElementById('catalog').classList.add('hidden'); if (window.renderProducts) renderProducts(document.getElementById('brandSoonGrid'), { brand: 'none', limit: 12 }); };</script>
-  <script src="/assets/products.js?v=hn20261017-v154"></script>
-  <script src="/assets/shop.js?v=hn20261017-v154"></script>
-  <script src="/assets/icons.js?v=hn20261017-v154" defer></script>
-  <script src="/assets/cart.js?v=hn20261017-v154" defer></script>
+  <script src="/assets/products.js?v=hn20261017-v155"></script>
+  <script src="/assets/shop.js?v=hn20261017-v155"></script>
+  <script src="/assets/icons.js?v=hn20261017-v155" defer></script>
+  <script src="/assets/cart.js?v=hn20261017-v155" defer></script>
 
-  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v154">
+  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v155">
   <link rel="icon" type="image/png" href="/assets/img/favicon.png">
   <link rel="apple-touch-icon" href="/assets/img/favicon.png">
 </head>
@@ -355,19 +355,23 @@
   // Нові товари з products.js потрапляють сюди автоматично.
   (function heroCarousel() {
     const box = $('#heroPreview');
-    const list = (window.PRODUCTS || []).filter(p => p.image);
-    if (!box || !list.length) return;
+    // лише 12 найсвіжіших товарів і лише якщо блок видно (на телефоні він схований) — без масового завантаження фото
+    if (!box || !box.offsetParent) return;
+    const list = (window.PRODUCTS || []).filter(p => p.image).slice(0, 12);
+    if (!list.length) return;
     const escA = (t) => String(t).replace(/"/g, '&quot;');
     const img = (p, extra = '') => `<img src="${p.image}" alt="${escA(p.name)}" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ${extra}" loading="eager">`;
     box.innerHTML = `<a href="${list[0].url}" title="${escA(list[0].name)}" class="relative block rounded-3xl overflow-hidden bg-white shadow-2xl aspect-square">${img(list[0])}</a>`;
     if (list.length < 2) return;
-    list.slice(1).forEach(p => { const i = new Image(); i.src = p.image; });  // попереднє завантаження
+    const pre = (k) => { const i = new Image(); i.src = list[k % list.length].image; };  // заздалегідь лише наступне фото
+    pre(1);
     const a = box.firstElementChild;
     let cur = 0;
     setInterval(() => {
       if (document.hidden) return;
       cur = (cur + 1) % list.length;
       const p = list[cur];
+      pre(cur + 1);
       a.insertAdjacentHTML('beforeend', img(p, 'opacity-0'));
       const fresh = a.lastElementChild;
       const swap = () => {
