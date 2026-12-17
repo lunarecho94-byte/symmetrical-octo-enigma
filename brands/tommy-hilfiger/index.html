@@ -70,17 +70,17 @@
 
   <!-- Стилі та скрипти з оновленою версією кешування -->
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v148">
+  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v149">
 
   <!-- Іконки Lucide -->
   <script>window.URBAN_BRAND = "tommy-hilfiger";
   window.URBAN_BRAND_EMPTY = function (total) { var b = document.getElementById('brandSoon'); if (!b || total) return; b.classList.remove('hidden'); document.getElementById('catalog').classList.add('hidden'); if (window.renderProducts) renderProducts(document.getElementById('brandSoonGrid'), { brand: 'none', limit: 12 }); };</script>
-  <script src="/assets/products.js?v=hn20261017-v148"></script>
-  <script src="/assets/shop.js?v=hn20261017-v148"></script>
-  <script src="/assets/icons.js?v=hn20261017-v148" defer></script>
-  <script src="/assets/cart.js?v=hn20261017-v148" defer></script>
+  <script src="/assets/products.js?v=hn20261017-v149"></script>
+  <script src="/assets/shop.js?v=hn20261017-v149"></script>
+  <script src="/assets/icons.js?v=hn20261017-v149" defer></script>
+  <script src="/assets/cart.js?v=hn20261017-v149" defer></script>
 
-  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v148">
+  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v149">
   <link rel="icon" type="image/png" href="/assets/img/favicon.png">
   <link rel="apple-touch-icon" href="/assets/img/favicon.png">
 </head>
@@ -132,8 +132,15 @@
           <p id="catalogCount" class="text-slate-500 text-sm font-medium"></p>
         </div>
         <div id="catFilter" class="cat-filter -mx-4 px-4 mb-5 sm:mb-6" role="tablist" aria-label="Категорії"></div>
+        <div id="catTools" class="cat-tools" aria-label="Фільтри">
+          <label>Сезон<select id="fSeason"><option value="">Усі</option><option value="winter">Зима</option><option value="demi">Демісезон</option></select></label>
+          <label>Розмір<select id="fSize"><option value="">Усі</option></select></label>
+          <label>Ціна<select id="fPrice"><option value="">Будь-яка</option><option value="0-1000">до 1000 грн</option><option value="1000-1500">1000–1500 грн</option><option value="1500-2000">1500–2000 грн</option><option value="2000-3000">2000–3000 грн</option><option value="3000-">від 3000 грн</option></select></label>
+          <label>Сортування<select id="fSort"><option value="">Спочатку нові</option><option value="cheap">Дешевші</option><option value="dear">Дорожчі</option></select></label>
+          <button type="button" id="fReset" class="cat-reset hidden">Скинути</button>
+        </div>
         <div id="catalogGrid" class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-6"></div>
-        <p id="catalogEmpty" class="hidden mt-10 text-center text-slate-500">Товари скоро зʼявляться.</p>
+        <p id="catalogEmpty" class="hidden mt-10 text-center text-slate-500">За цими умовами нічого не знайдено. Спробуйте скинути фільтри або змінити запит.</p>
         <div class="text-center mt-8"><button type="button" id="catalogMore" class="u-btn u-btn-dark hidden">Показати ще</button></div>
       </div>
     </section>
@@ -245,22 +252,45 @@
 
   // Каталог
   const word = (k) => (k % 10 === 1 && k % 100 !== 11) ? 'товар' : (k % 10 >= 2 && k % 10 <= 4 && (k % 100 < 10 || k % 100 >= 20)) ? 'товари' : 'товарів';
-  const state = { cat: '', brand: window.URBAN_BRAND || '', q: '', shown: 48 };
+  const state = { cat: '', brand: window.URBAN_BRAND || '', q: '', season: '', size: '', price: '', sort: '', shown: 48 };
+  const SIZE_EQ = { XXL: '2XL', XXXL: '3XL', XXXXL: '4XL' }, sizeKey = s => { const u = String(s).toUpperCase().trim(); return SIZE_EQ[u] || u; };
   const PAGE = 48;
-  function filtered() { return (window.PRODUCTS || []).filter(p => (!state.cat || p.cat === state.cat) && (!state.brand || (state.brand === 'none' ? !p.brand : p.brand === state.brand)) && (!state.q || window.matchProduct(p, state.q))); }
+  function filtered() {
+    const [lo, hi] = state.price ? state.price.split('-').map(Number) : [0, 0];
+    let list = (window.PRODUCTS || []).filter(p => (!state.cat || p.cat === state.cat) && (!state.brand || (state.brand === 'none' ? !p.brand : p.brand === state.brand))
+      && (!state.season || (p.seasons || []).includes(state.season)) && (!state.size || (p.sizes || []).some(s => sizeKey(s) === state.size))
+      && (!state.price || (p.price >= lo && (!hi || p.price <= hi))));
+    if (state.q) list = window.searchProducts(list, state.q);
+    if (state.sort) list = list.slice().sort((a, b) => state.sort === 'cheap' ? a.price - b.price : b.price - a.price);
+    return list;
+  }
   function render() {
-    const total = filtered().length;
-    if (window.renderProducts) renderProducts($('#catalogGrid'), { cat: state.cat, brand: state.brand, q: state.q, limit: state.shown });
+    const list = filtered(), total = list.length;
+    if (window.renderProducts) renderProducts($('#catalogGrid'), { items: list, limit: state.shown });
     $('#catalogEmpty').classList.toggle('hidden', !!total);
     $('#catalogTitle').textContent = state.q ? 'Пошук: «' + state.q + '»' : 'Каталог';
     $('#catalogCount').textContent = total ? total + ' ' + word(total) : '';
+    syncTools();
     const left = Math.max(0, total - state.shown);
     $('#catalogMore').classList.toggle('hidden', left === 0);
     $('#catalogMore').textContent = 'Показати ще (' + Math.min(PAGE, left) + ' з ' + left + ')';
     $$('#catFilter .cat-chip').forEach(b => { const on = b.dataset.cat === state.cat; b.classList.toggle('is-active', on); b.setAttribute('aria-selected', String(on)); });
     if ($('#brandSelect')) $('#brandSelect').value = state.brand;
     if (window.URBAN_BRAND) { if (window.URBAN_BRAND_EMPTY) window.URBAN_BRAND_EMPTY(total); return; }
-    try { const u = new URL(location.href); state.cat ? u.searchParams.set('cat', state.cat) : u.searchParams.delete('cat'); state.q ? u.searchParams.set('q', state.q) : u.searchParams.delete('q'); state.brand ? u.searchParams.set('brand', state.brand) : u.searchParams.delete('brand'); history.replaceState(null, '', u); } catch (e) {}
+    try { const u = new URL(location.href); state.cat ? u.searchParams.set('cat', state.cat) : u.searchParams.delete('cat'); state.q ? u.searchParams.set('q', state.q) : u.searchParams.delete('q'); state.brand ? u.searchParams.set('brand', state.brand) : u.searchParams.delete('brand'); ['season', 'size', 'price', 'sort'].forEach(k => state[k] ? u.searchParams.set(k, state[k]) : u.searchParams.delete(k)); history.replaceState(null, '', u); } catch (e) {}
+  }
+  // Фільтри: сезон, розмір, ціна, сортування
+  const TOOLS = { season: '#fSeason', size: '#fSize', price: '#fPrice', sort: '#fSort' };
+  (function tools() {
+    const ORDER = ['XXS', 'XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL', '5XL', '6XL'], pos = s => ORDER.includes(s) ? ORDER.indexOf(s) : 100 + (parseInt(s, 10) || 900);
+    const sizes = [...new Set((window.PRODUCTS || []).flatMap(p => (p.sizes || []).map(sizeKey)))].sort((a, b) => pos(a) - pos(b) || a.localeCompare(b, 'uk'));
+    sizes.forEach(s => $('#fSize').add(new Option(s.length > 4 ? s[0] + s.slice(1).toLowerCase() : s, s)));
+    Object.keys(TOOLS).forEach(k => $(TOOLS[k]).addEventListener('change', e => { state[k] = e.target.value; state.shown = PAGE; render(); }));
+    $('#fReset').addEventListener('click', () => { Object.keys(TOOLS).forEach(k => { state[k] = ''; }); state.shown = PAGE; render(); });
+  })();
+  function syncTools() {
+    Object.keys(TOOLS).forEach(k => { $(TOOLS[k]).value = state[k]; $(TOOLS[k]).classList.toggle('is-on', !!state[k]); });
+    $('#fReset').classList.toggle('hidden', !Object.keys(TOOLS).some(k => state[k]));
   }
   $('#catalogMore').addEventListener('click', () => { state.shown += PAGE; render(); });
   function showCat(cat) { state.cat = cat; state.shown = PAGE; render(); }
@@ -297,10 +327,11 @@
     const c = q.get('cat') || '', b = q.get('brand') || ''; state.q = (q.get('q') || '').trim().slice(0, 60);
     if ((window.CATEGORIES || {})[c]) state.cat = c;
     if (!window.URBAN_BRAND && (b === 'none' || (window.BRANDS || {})[b])) state.brand = b;
+    Object.keys(TOOLS).forEach(k => { const v = q.get(k) || ''; if ([...$(TOOLS[k]).options].some(o => o.value === v)) state[k] = v; });
   } catch (e) {}
   render();
   if (state.q) setTimeout(() => $('#catalog').scrollIntoView(), 50);
-  $$('.u-search').forEach(f => { const i = $('input', f); i.value = state.q; f.dataset.local = '1'; f.addEventListener('submit', e => { e.preventDefault(); state.q = i.value.trim().slice(0, 60); state.cat = ''; state.shown = PAGE; render(); $('#catalog').scrollIntoView({ behavior: 'smooth' }); if (typeof setMobileMenuState === 'function') setMobileMenuState(false); const sb = $('#searchBar'); if (sb) sb.classList.add('hidden'); i.blur(); $$('.u-search input').forEach(x => { x.value = state.q; }); }); });
+  $$('.u-search').forEach(f => { const i = $('input', f); i.value = state.q; f.dataset.local = '1'; f.addEventListener('submit', e => { e.preventDefault(); state.q = i.value.trim().slice(0, 60); state.cat = state.season = state.size = state.price = ''; state.shown = PAGE; render(); $('#catalog').scrollIntoView({ behavior: 'smooth' }); if (typeof setMobileMenuState === 'function') setMobileMenuState(false); const sb = $('#searchBar'); if (sb) sb.classList.add('hidden'); i.blur(); $$('.u-search input').forEach(x => { x.value = state.q; }); }); });
   window.addEventListener('hashchange', () => {});
 
   // Банер: три плитки найбільших категорій з фото свіжих товарів

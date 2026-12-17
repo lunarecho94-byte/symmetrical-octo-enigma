@@ -246,13 +246,19 @@ def is_new(p):
     except ValueError:
         return False
 
+def seasons(p):
+    """Сезон для фільтра каталогу: winter / demi (річ «осінь / зима» потрапляє в обидва)."""
+    t = f"{p.get('season') or ''} {p.get('badge') or ''}".lower()
+    out = (['winter'] if re.search(r'зим|фліс', t) else []) + (['demi'] if re.search(r'демі|осін|весн', t) else [])
+    return out or ['demi']
+
 def products_js():
     items = []
     for p in SHOWN:
         items.append({'slug': p['slug'], 'sku': p['sku'], 'name': p['name'], 'short': short(p), 'price': p['price'], 'oldPrice': None,
                       'badge': p['badge'], 'cat': p['cat'], 'sizes': p['sizes'], 'image': img(p), 'image2': img(p, 2) if NIMG.get(p['id'], 1) > 1 else None, 'url': f'/products/{p["slug"]}/',
                       'brand': p.get('brand'), 'brandName': BR.name(p.get('brand')), 'origin': p.get('origin'),
-                      'isNew': is_new(p)})
+                      'isNew': is_new(p), 'seasons': seasons(p)})
     head = '''/* ==========================================================
    КАТАЛОГ ТОВАРІВ URBAN (зимовий одяг)
    Один блок = один товар. З цього списку автоматично будуються

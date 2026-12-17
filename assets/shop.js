@@ -25,18 +25,27 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
   // Пошук: назва, артикул, категорія, опис. Розуміє різні форми слова (куртка/куртки/куртку, штани/штанів).
   function norm(t) { return String(t || '').toLowerCase().replace(/ё/g, 'е').replace(/[’'`ʼ]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim(); }
   function stem(w) { return w.length >= 5 ? w.replace(/(ами|ями|ові|еві|ах|ях|ів|їв|ом|ем|ою|ею|ий|ій|а|я|и|і|ї|у|ю|е|о)$/u, '') : w; }
+  // Артикул: без пробілів, дефісів і «#»; кириличні літери, схожі на латинські, прирівнюються (С02 = C02, WJ 150 = wj-150).
+  const LOOK = { 'а': 'a', 'в': 'b', 'е': 'e', 'і': 'i', 'к': 'k', 'м': 'm', 'н': 'h', 'о': 'o', 'р': 'p', 'с': 'c', 'т': 't', 'у': 'y', 'х': 'x' };
+  const skuKey = t => String(t || '').toLowerCase().replace(/[авеікмнорстух]/g, c => LOOK[c]).replace(/[^\p{L}\p{N}]+/gu, '');
+  const hay = x => x._hay || (x._hay = ' ' + norm([x.name, x.sku, x.badge, (window.CATEGORIES || {})[x.cat], x.short, (x.sizes || []).join(' ')].join(' ')) + ' ');
+  const sku = x => x._sku || (x._sku = skuKey(x.sku));
+  const hasWord = (x, w) => hay(x).includes(w) || (/\d/.test(w) && w.length > 1 && sku(x).includes(skuKey(w)));
   const matchProduct = window.matchProduct = function (p, q) {
-    const hay = x => x._hay || (x._hay = ' ' + norm([x.name, x.sku, x.badge, (window.CATEGORIES || {})[x.cat], x.short, (x.sizes || []).join(' ')].join(' ')) + ' ');
     if (matchProduct._q !== q) {
-      // Слова, яких немає в жодному товарі (наприклад, колір), не обнуляють пошук — враховуємо решту
-      let words = norm(q).split(' ').filter(Boolean).map(stem);
-      const all = window.PRODUCTS || [];
-      const known = words.filter(w => all.some(x => hay(x).includes(w)));
-      matchProduct._q = q; matchProduct._w = known.length ? known : words;
+      // Слова, яких немає в жодному товарі (наприклад, колір), не обнуляють пошук — враховуємо решту. Артикули (з цифрами) не відкидаємо.
+      const words = norm(q).split(' ').filter(Boolean).map(stem), all = window.PRODUCTS || [];
+      const known = words.filter(w => /\d/.test(w) || all.some(x => hay(x).includes(w)));
+      const key = skuKey(q);
+      matchProduct._q = q; matchProduct._w = known.length ? known : words; matchProduct._k = /\d/.test(key) && key.length > 1 ? key : '';
     }
-    const words = matchProduct._w;
-    if (!words.length) return true;
-    return words.every(w => hay(p).includes(w));
+    if (matchProduct._k && sku(p).includes(matchProduct._k)) return true;
+    return matchProduct._w.every(w => hasWord(p, w));
+  };
+  // Знайдені товари: точний артикул — перший, далі артикули, що так починаються, потім решта
+  window.searchProducts = function (list, q) {
+    const key = skuKey(q), rank = p => !key ? 2 : sku(p) === key ? 0 : sku(p).startsWith(key) ? 1 : 2;
+    return list.filter(p => matchProduct(p, q)).map((p, i) => [rank(p), i, p]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
   };
 
   // Підказки під рядком пошуку: показуються одразу під час набору (на всіх сторінках)
@@ -51,7 +60,7 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
       const draw = () => {
         const q = input.value.trim();
         if (q.length < 2) { box.classList.add('hidden'); box.innerHTML = ''; return; }
-        const hits = (window.PRODUCTS || []).filter(p => window.matchProduct(p, q));
+        const hits = window.searchProducts(window.PRODUCTS || [], q);
         box.innerHTML = hits.length
           ? hits.slice(0, 6).map(p => `<a href="${esc(p.url)}" class="u-sugg-item" role="option"><img src="${esc(p.image)}" alt="" width="48" height="48" loading="lazy"><span><b>${esc(p.name)}</b><small>${esc(p.sku || '')}</small></span><em>${fmt(p.price)} грн</em></a>`).join('') +
             `<a href="/?q=${encodeURIComponent(q)}#catalog" class="u-sugg-all" data-all>Усі результати (${hits.length})</a>`
@@ -79,9 +88,9 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
 
 
   // Вивести картки в контейнер; повертає кількість показаних товарів
-  window.renderProducts = function (container, { exclude = null, limit = 0, cat = '', brand = '', q = '' } = {}) {
+  window.renderProducts = function (container, { exclude = null, limit = 0, cat = '', brand = '', q = '', items = null } = {}) {
     if (!container) return 0;
-    let list = (window.PRODUCTS || []).filter(p => p.slug !== exclude && (!cat || p.cat === cat) && (!brand || (brand === 'none' ? !p.brand : p.brand === brand)) && (!q || window.matchProduct(p, q)));
+    let list = items ? items.slice() : (window.PRODUCTS || []).filter(p => p.slug !== exclude && (!cat || p.cat === cat) && (!brand || (brand === 'none' ? !p.brand : p.brand === brand)) && (!q || window.matchProduct(p, q)));
     if (exclude && !cat) {
       // «Дивіться також»: спершу товари з тієї ж категорії
       const cur = (window.PRODUCTS || []).find(p => p.slug === exclude);

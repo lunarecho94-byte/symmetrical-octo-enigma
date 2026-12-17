@@ -1420,3 +1420,12 @@ html body .u-sizetable-j .off { opacity: .35; }
 html body .u-sizetable-j { table-layout: auto; }
 html body .u-sizetable-j td, html body .u-sizetable-j th { padding: .5rem .3rem; }
 html body .u-sizetable-j td:first-child { min-width: 7.5rem; }
+
+/* Фільтри каталогу: сезон, розмір, ціна, сортування */
+.cat-tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; margin-bottom: 1.25rem; align-items: end; }
+.cat-tools label { display: block; font-size: .68rem; color: var(--u-muted, #6f6f6f); }
+.cat-tools select { display: block; width: 100%; margin-top: .25rem; min-height: 44px; padding: .5rem .6rem; border: 1px solid var(--u-line, #e4e4e4); border-radius: 0; background: #fff; color: var(--u-black, #121212); font-size: 16px; }
+.cat-tools select.is-on { border-color: var(--u-black, #121212); }
+.cat-reset { grid-column: 1 / -1; min-height: 44px; padding: 0 1rem; font-size: .8rem; text-decoration: underline; color: var(--u-red, #C92B29); }
+.cat-reset.hidden { display: none !important; }
+@media (min-width: 768px) { .cat-tools { grid-template-columns: repeat(4, minmax(0, 12rem)) auto; } .cat-tools select { font-size: .85rem; } .cat-reset { grid-column: auto; } }
