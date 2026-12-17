@@ -54,7 +54,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MjAxNDI1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flys-komplekt-s-zhyletkoi-ander-zhyletka-kepka-shtan-262391",
@@ -82,7 +84,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTkzMjYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flis-komplekt-s-vetrovkoiu-ander-khudi-na-zmeitsi-shtany-kepka-vetrovka-262420",
@@ -110,7 +114,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDI0MjYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flys-komplekt-s-zhyletkoi-ander-khudy-na-zmeike-shtan-kepka-zhyletka-262392",
@@ -138,7 +144,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MjkzMjYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flis-komplekt-s-vetrovkoiu-ander-vetrovka-kepka-shtany-262462",
@@ -166,7 +174,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MjY0MjYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flys-kostium-khudy-542964",
@@ -194,7 +204,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDY5MjQ1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flys-shtan-anyme-356330",
@@ -222,7 +234,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDMzNjUzL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flys-kostium-zmeika-bmw-268901",
@@ -250,7 +264,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTA5ODYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flys-kostium-zk-524103",
@@ -278,7 +294,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MzAxNDI1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flys-kostium-zmeika-283999",
@@ -306,7 +324,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "OTk5MzgyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flys-kostium-zmeika-amg-268900",
@@ -334,7 +354,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDA5ODYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-kostium-ua-780139",
@@ -362,7 +384,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "OTMxMDg3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kurtka-stobana-baza-575990",
@@ -390,7 +414,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDk5NTc1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kurtka-stobana-under-575988",
@@ -418,7 +444,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "ODg5NTc1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flys-komplekt-s-kurtkoi-khudy-na-zmeike-shtan-kepka-kurtka-572846",
@@ -446,7 +474,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NjQ4Mjc1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flys-komplekt-s-kurtkoi-kurtka-shtan-kepka-572851",
@@ -474,7 +504,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTU4Mjc1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-kostium-khudy-283991",
@@ -502,7 +534,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTk5MzgyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flis-komplekt-baza-3-v-1-700243",
@@ -530,7 +564,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MzQyMDA3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flis-komplekt-baza-3-v-1-z-chornoi-khudi-700245",
@@ -558,7 +594,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTQyMDA3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flis-komplekt-5-v-1-baza-700216",
@@ -586,7 +624,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NjEyMDA3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flis-komplekt-baza-3-v-1-z-biloi-khudi-700244",
@@ -614,7 +654,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDQyMDA3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flis-komplekt-baza-4-v-1-700253",
@@ -642,7 +684,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MzUyMDA3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flis-komplekt-5-v-1-ander-327442",
@@ -670,7 +714,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MjQ0NzIzL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flis-komplekt-5-v-1-fila-327450",
@@ -698,7 +744,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDU0NzIzL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flis-komplekt-5-v-1-palm-327468",
@@ -726,7 +774,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "ODY0NzIzL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flys-shtan-baza-260954",
@@ -755,7 +805,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDU5MDYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kostium-fila-264274",
@@ -783,7 +835,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDcyNDYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-komplekt-s-zhyletkoi-ander-shtan-kepka-zhyletka-578240",
@@ -811,7 +865,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDQyODc1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-komplekt-s-zhyletkoi-ander-khudy-na-zmeike-shtan-kepka-zhyletka-578241",
@@ -839,7 +895,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTQyODc1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhyletka-chernaia-under-82659",
@@ -867,7 +925,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "OTU2MjgvcC9ud28vYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zhyletka-kosovorotka-2221457",
@@ -895,7 +955,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NzU0MTIyMi9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "p-kostium-zmeika-amg-542992",
@@ -923,7 +985,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Mjk5MjQ1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-kostium-zmeika-bmw-542991",
@@ -951,7 +1015,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTk5MjQ1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-kostium-zmeika-284009",
@@ -979,7 +1045,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "OTAwNDgyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhyletka-chernaia-358984",
@@ -1007,7 +1075,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDg5ODUzL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-teplyi-kostium-z-khutrom-siryi-5626246",
@@ -1037,7 +1107,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "look2057",
+    "k": "NjQyNjI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "cholovichyi-teplyi-kostium-z-khutrom-hrafit-5626274",
@@ -1067,7 +1139,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "look2057",
+    "k": "NDcyNjI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "cholovichyi-teplyi-kostium-z-khutrom-khaki-5626243",
@@ -1097,7 +1171,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "look2057",
+    "k": "MzQyNjI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "cholovichyi-teplyi-kostium-z-khutrom-5626242",
@@ -1127,7 +1203,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "look2057",
+    "k": "MjQyNjI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "cholovichyi-teplyi-kostium-z-khutrom-synii-5626244",
@@ -1157,7 +1235,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "look2057",
+    "k": "NDQyNjI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "p-kostium-givenchi-275476",
@@ -1185,7 +1265,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Njc0NTcyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-kostium-s-pryntom-564995",
@@ -1213,7 +1295,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTk5NDY1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinochyi-teplyi-kostium-z-khutrom-mokko-5628364",
@@ -1242,7 +1326,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "loo2058",
+    "k": "NDYzODI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "zhinochyi-teplyi-kostium-z-khutrom-bordo-5628361",
@@ -1271,7 +1357,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "loo2058",
+    "k": "MTYzODI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "zhinochyi-teplyi-kostium-z-khutrom-zelenyi-5628365",
@@ -1300,7 +1388,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "loo2058",
+    "k": "NTYzODI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "zhinochyi-teplyi-kostium-z-khutrom-chornyi-5628350",
@@ -1329,7 +1419,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "loo2058",
+    "k": "MDUzODI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "bomber-alexander-wang-66181",
@@ -1356,7 +1448,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTgxNjYvcC9ud28vYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zhinochyi-teplyi-kostium-z-khutrom-svitlo-siryi-5628352",
@@ -1385,7 +1479,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "loo2058",
+    "k": "MjUzODI2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "p-kostium-ia-523868",
@@ -1413,7 +1509,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "ODY4MzI1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-kostium-ufc-780135",
@@ -1441,7 +1539,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTMxMDg3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kostium-zk-542010",
@@ -1469,7 +1569,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDEwMjQ1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "komplekt-baza-3-v-1-z-chornoi-khudi-700226",
@@ -1497,7 +1599,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NjIyMDA3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "komplekt-baza-3-v-1-z-biloi-khudi-700232",
@@ -1525,7 +1629,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MjMyMDA3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kepka-baza-chorna-742119",
@@ -1549,7 +1655,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "OTExMjQ3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flys-kostium-fila-265329",
@@ -1577,7 +1685,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "OTIzNTYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kurtka-arctrx-zyma-chorna-5633423",
@@ -1604,7 +1714,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "winter"
-    ]
+    ],
+    "vsku": null,
+    "k": "MzI0MzM2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "p-flys-khudy-zmeika-303694",
@@ -1632,7 +1744,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDk2MzAzL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flys-kostium-givenchi-275475",
@@ -1660,7 +1774,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTc0NTcyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flys-khudy-284020",
@@ -1688,7 +1804,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDIwNDgyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "muzhskoi-bomber-163560",
@@ -1714,7 +1832,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDY1MzYxL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "novorichnyi-svetr-z-oleniamy-synii-5583717",
@@ -1741,7 +1861,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NzE3Mzg1NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "novorichnyi-svetr-z-oleniamy-bordovyi-5583723",
@@ -1768,7 +1890,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MzI3Mzg1NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "zhinochii-nabir-z-plashchivky-vitrovka-ta-shtany-chornyi-1-1-do-oryhinalu-liuks-5608113",
@@ -1795,7 +1919,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "EAKP460",
+    "k": "MzExODA2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "novorichnyi-svetr-z-oleniamy-bilyi-5583716",
@@ -1822,7 +1948,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NjE3Mzg1NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "novorichnyi-svetr-z-oleniamy-bezhevyi-5583703",
@@ -1849,7 +1977,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MzA3Mzg1NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "novorichnyi-svetr-z-oleniamy-chervonyi-5583676",
@@ -1876,7 +2006,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Njc2Mzg1NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-baza-khudi-shtany-hrafit-5523777",
@@ -1904,7 +2036,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Nzc3MzI1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "novorichnyi-svetr-zymova-kazka-chervonyi-5583627",
@@ -1931,7 +2065,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NzI2Mzg1NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "novorichnyi-svetr-zymova-skazka-chervonyi-5583673",
@@ -1958,7 +2094,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Mzc2Mzg1NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-baza-khudi-shtany-chornyi-5523772",
@@ -1986,7 +2124,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Mjc3MzI1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-khudi-chornyi-baza-255447",
@@ -2014,7 +2154,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NzQ0NTUyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "baza-khudi-hrafit-flis-5560679",
@@ -2042,7 +2184,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "OTc2MDY1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "dzhynsy-mom-v-temno-synomu-kolori-5670926",
@@ -2072,7 +2216,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "7996",
+    "k": "NjI5MDc2NS9wL3BvaHNfdGl2bmFzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flis-khudi-bile-baza-255449",
@@ -2101,7 +2247,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "OTQ0NTUyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "sportyvni-shtany-llesse-zyma-chorni-liuks-5637461",
@@ -2129,7 +2277,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTY0NzM2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "baza-shtany-chorni-na-flisi-1983453",
@@ -2158,7 +2308,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MzU0Mzg5MS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "model-ornament-z-horlom-dzhyns-batal-3836599",
@@ -2185,7 +2337,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "06/1",
+    "k": "OTk1NjM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "sportyvnyi-kostium-ellesse-bordovyi-chornyi-liuks-5637435",
@@ -2212,7 +2366,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "winter"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTM0NzM2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "sportyvnyi-kostium-ellesse-bilo-chornyi-liuks-5637436",
@@ -2239,7 +2395,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "winter"
-    ]
+    ],
+    "vsku": null,
+    "k": "NjM0NzM2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "komplekt-z-khudi-4v1-742156",
@@ -2267,7 +2425,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NjUxMjQ3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "sportyvnyi-kostium-na-zamku-khaki-5492778",
@@ -2295,7 +2455,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "25",
+    "k": "ODc3Mjk0NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "sportyvnyi-kostium-na-zamku-melanzh-5492746",
@@ -2323,7 +2485,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "25",
+    "k": "NjQ3Mjk0NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "sportyvnyi-kostium-na-zamku-chornyi-5492700",
@@ -2351,7 +2515,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "25",
+    "k": "MDA3Mjk0NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-flys-shtan-343696",
@@ -2379,7 +2545,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Njk2MzQzL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtan-chern-e-na-flyse-1957423",
@@ -2407,7 +2575,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MzI0NzU5MS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "p-flys-shtan-givenchi-276417",
@@ -2435,7 +2605,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NzE0NjcyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flis-khudi-bezheve-baza-255454",
@@ -2465,7 +2637,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDU0NTUyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kostium-anyme-760724",
@@ -2493,7 +2667,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDI3MDY3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flis-khudi-khaki-baza-255455",
@@ -2522,7 +2698,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTU0NTUyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flis-khudi-shokolad-baza-571835",
@@ -2550,7 +2728,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTM4MTc1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "khudi-baza-dzhyns-flis-5505508",
@@ -2578,7 +2758,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "ODA1NTA1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "bazovyi-holf-na-mikroflisi-chornyi-3849047",
@@ -2607,7 +2789,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "05/4",
+    "k": "NzQwOTQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flis-kostium-baza-khudi-shtany-melanzh-5523773",
@@ -2635,7 +2819,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Mzc3MzI1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-khudi-bordovyi-baza-255506",
@@ -2663,7 +2849,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NjA1NTUyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "model-oleni-dzhyns-3838977",
@@ -2690,7 +2878,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "07",
+    "k": "Nzc5ODM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-flisovi-cholovichi-chorni-3961083",
@@ -2719,7 +2909,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "09",
+    "k": "MzgwMTY5My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "baza-khudi-flis-melanzh-5560671",
@@ -2747,7 +2939,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTc2MDY1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flisovyi-kostium-22-chorni-shtany-bile-khudi-5697587",
@@ -2775,7 +2969,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Nzg1Nzk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flisovyi-kostium-21-chorni-shtany-bile-khudi-5697586",
@@ -2803,7 +2999,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Njg1Nzk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "khudi-teddi-kapuchino-4795180",
@@ -2832,7 +3030,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "54",
+    "k": "MDgxNTk3NC9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zip-khudi-yarm-base-oversize-black-5506677",
@@ -2861,7 +3061,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "YA07",
+    "k": "Nzc2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flis-kostium-chornyi-z-khudi-19-5696697",
@@ -2889,7 +3091,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Nzk2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-hrafit-z-khudi-19-5696695",
@@ -2917,7 +3121,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTk2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-melanzh-z-khudi-19-5696696",
@@ -2945,7 +3151,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Njk2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-chornyi-z-khudi-18-5696688",
@@ -2973,7 +3181,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "ODg2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-hrafit-z-khudi-18-5696684",
@@ -3001,7 +3211,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDg2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-melanzh-z-khudi-18-5696687",
@@ -3029,7 +3241,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Nzg2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-melanzh-z-khudi-16-5696674",
@@ -3057,7 +3271,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDc2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-hrafit-z-khudi-16-5696673",
@@ -3085,7 +3301,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Mzc2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-melanzh-z-khudi-15-5696663",
@@ -3113,7 +3331,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MzY2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-chornyi-z-khudi-14-5696655",
@@ -3141,7 +3361,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTU2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-melanzh-z-khudi-14-5696654",
@@ -3169,7 +3391,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDU2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-hrafit-z-khudi-14-5696653",
@@ -3197,7 +3421,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MzU2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-melanzh-z-khudi-13-5696648",
@@ -3225,7 +3451,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "ODQ2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-chornyi-z-khudi-13-5696641",
@@ -3253,7 +3481,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTQ2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-hrafit-z-khudi-13-5696646",
@@ -3281,7 +3511,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NjQ2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-chornyi-z-khudi-16-5696675",
@@ -3309,7 +3541,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTc2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-chornyi-z-khudi-15-5696665",
@@ -3337,7 +3571,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTY2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-hrafit-z-khudi-15-5696661",
@@ -3365,7 +3601,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTY2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-melanzh-z-khudi-17-5696680",
@@ -3393,7 +3631,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDg2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-hrafit-z-khudi-17-5696679",
@@ -3421,7 +3661,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "OTc2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "shtan-ser-e-na-flyse-1957424",
@@ -3448,7 +3690,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDI0NzU5MS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "sportyvnyi-kostium-karra-flis-zyma-chornyi-3850254",
@@ -3476,7 +3720,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "13",
+    "k": "NDUyMDU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "khudi-teddi-molochnyi-4111301",
@@ -3505,7 +3751,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "52",
+    "k": "MTAzMTExNC9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flis-kostium-chornyi-z-khudi-17-5696681",
@@ -3533,7 +3781,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTg2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "khudi-teddi-siryi-4111299",
@@ -3562,7 +3812,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "51",
+    "k": "OTkyMTExNC9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flis-khudi-rozhevyi-baza-255483",
@@ -3592,7 +3844,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Mzg0NTUyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "khudi-teddi-chornyi-4111295",
@@ -3621,7 +3875,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "50",
+    "k": "NTkyMTExNC9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zip-khudi-yarm-base-oversize-graphite-5506671",
@@ -3650,7 +3906,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "YA08",
+    "k": "MTc2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "bazovyi-holf-na-mikroflisi-hrafit-3849190",
@@ -3679,7 +3937,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "05/1",
+    "k": "MDkxOTQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "baza-shtany-siri-na-flisi-1983450",
@@ -3706,7 +3966,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDU0Mzg5MS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-khudi-blakytnyi-baza-571834",
@@ -3733,7 +3995,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDM4MTc1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "bazovyi-holf-na-mikroflisi-khaki-3849189",
@@ -3763,7 +4027,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "05/2",
+    "k": "OTgxOTQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "model-oleni-bez-horla-dzhyns-batal-3850714",
@@ -3790,7 +4056,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "07/1",
+    "k": "NDE3MDU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "baza-shtany-hrafit-na-flisi-5584570",
@@ -3818,7 +4086,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDc1NDg1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-baza-khudi-shtany-khaki-5523779",
@@ -3846,7 +4116,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "OTc3MzI1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "kurtka-pal-shrk-zyma-chorna-5634860",
@@ -3872,7 +4144,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "winter"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDY4NDM2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "zip-khudi-yarm-base-gray-fleece-5506660",
@@ -3901,7 +4175,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "YA10",
+    "k": "MDY2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "model-ornament-z-horlom-dzhyns-3836185",
@@ -3927,7 +4203,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "06",
+    "k": "NTgxNjM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "model-ornament-dzhyns-3838980",
@@ -3954,7 +4232,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "06",
+    "k": "MDg5ODM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zip-khudi-yarm-base-black-fleece-5506656",
@@ -3983,7 +4263,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "YA13",
+    "k": "NjU2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "model-domik-bez-horla-dzhyns-batal-3835338",
@@ -4009,7 +4291,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "03/1",
+    "k": "ODMzNTM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flis-kostium-khaki-z-khudi-19-5696692",
@@ -4037,7 +4321,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Mjk2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-khaki-z-khudi-18-5696682",
@@ -4065,7 +4351,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Mjg2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-khaki-z-khudi-15-5696658",
@@ -4093,7 +4381,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "ODU2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-khaki-z-khudi-14-5696652",
@@ -4121,7 +4411,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MjU2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-khaki-z-khudi-13-5696649",
@@ -4149,7 +4441,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "OTQ2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-khaki-z-khudi-16-5696671",
@@ -4177,7 +4471,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTc2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-kostium-khaki-z-khudi-17-5696677",
@@ -4205,7 +4501,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Nzc2Njk2NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "chorna-cholovicha-kurtka-z-eko-shkiry-kysheni-na-hrudiakh-5224532",
@@ -4232,7 +4530,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2504",
+    "k": "MjM1NDIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "bazovyi-holf-na-mikroflisi-synii-3849186",
@@ -4262,7 +4562,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "05/3",
+    "k": "NjgxOTQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-yarm-flared-one-gray-5506584",
@@ -4291,7 +4593,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "YA38",
+    "k": "NDg1NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "sportyvnyi-kostium-bez-brendu-plashchivka-siryi-4073084",
@@ -4319,7 +4623,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "27",
+    "k": "NDgwMzcwNC9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "parka-5628318",
@@ -4346,7 +4652,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "winter"
-    ]
+    ],
+    "vsku": null,
+    "k": "ODEzODI2NS9wL3BvcmRfYWlmYW0vYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "p-kepka-5295383",
@@ -4370,7 +4678,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MzgzNTkyNS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "sportyvnyi-kostium-bez-brendu-plashchivka-hrafit-4073086",
@@ -4398,7 +4708,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "28",
+    "k": "NjgwMzcwNC9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "sportyvnyi-kostium-bez-brendu-plashchivka-chornyi-4073081",
@@ -4426,7 +4738,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "26",
+    "k": "MTgwMzcwNC9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-na-zatiazhkakh-z-kantom-siryi-5691024",
@@ -4452,7 +4766,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDIwMTk2NS9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "model-oleni-bez-horla-dzhyns-3837767",
@@ -4479,7 +4795,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "07",
+    "k": "NzY3NzM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-shyroki-z-skladkamy-v-styli-wide-leg-klasychni-hrafit-5478243",
@@ -4506,7 +4824,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "4",
+    "k": "MzQyODc0NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-na-zatiazhkakh-z-kantom-chornyi-5691023",
@@ -4532,7 +4852,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MzIwMTk2NS9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "kurtka-5628328",
@@ -4560,7 +4882,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "winter"
-    ]
+    ],
+    "vsku": null,
+    "k": "ODIzODI2NS9wL3BvcmRfYWlmYW0vYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "shtany-shyroki-z-skladkamy-v-styli-wide-leg-klasychni-chorni-5478241",
@@ -4587,7 +4911,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "4",
+    "k": "MTQyODc0NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-oversaiz-chornyi-5691032",
@@ -4614,7 +4940,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MjMwMTk2NS9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "model-domik-z-horlom-dzhyns-batal-3835337",
@@ -4641,7 +4969,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "04/1",
+    "k": "NzMzNTM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kepka-anyme-760722",
@@ -4665,7 +4995,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MjI3MDY3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-temno-syni-briuky-ls-koton-4884334",
@@ -4696,7 +5028,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2472 син",
+    "k": "NDMzNDg4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kurtka-stohana-chorna-3850740",
@@ -4724,7 +5058,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "30",
+    "k": "MDQ3MDU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kepka-baza-temno-synia-742142",
@@ -4748,7 +5084,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MjQxMjQ3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kepka-baza-synia-742127",
@@ -4772,7 +5110,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NzIxMjQ3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-kepka-fila-269432",
@@ -4796,7 +5136,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MjM0OTYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zymovyi-oversaiz-pukhovyk-balloon-siryi-5562401",
@@ -4823,7 +5165,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "mk02",
+    "k": "MTA0MjY1NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "dzhynsy-balloon-siri-5286993",
@@ -4852,7 +5196,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "jd101",
+    "k": "Mzk5NjgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "model-domik-bez-horla-dzhyns-3835288",
@@ -4879,7 +5225,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "03",
+    "k": "ODgyNTM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kepka-baza-pliashkova-742130",
@@ -4903,7 +5251,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDMxMjQ3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "p-kepka-ander-269440",
@@ -4927,7 +5277,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDQ0OTYyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "chorna-shkiriana-kurtka-na-chornomu-khutri-kysheni-na-hrudiakh-5132295",
@@ -4956,7 +5308,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2497",
+    "k": "NTkyMjMxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "model-budynochok-z-horlom-dzhyns-3969516",
@@ -4982,7 +5336,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "02",
+    "k": "NjE1OTY5My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kepka-baza-khaki-742138",
@@ -5006,7 +5362,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "ODMxMjQ3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kepka-baza-chervona-742131",
@@ -5030,7 +5388,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTMxMjQ3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kepka-baza-bila-742132",
@@ -5054,7 +5414,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MjMxMjQ3L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zymovyi-oversaiz-pukhovyk-balloon-chornyi-5562396",
@@ -5081,7 +5443,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "mk01",
+    "k": "NjkzMjY1NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "shtany-yarm-flis-siri-5506640",
@@ -5110,7 +5474,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "YA14",
+    "k": "MDQ2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-balloon-blakytni-5287165",
@@ -5139,7 +5505,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "jd107",
+    "k": "NTYxNzgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "dzhynsy-balloon-syni-5287036",
@@ -5169,7 +5537,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "jd106",
+    "k": "NjMwNzgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "baza-shtany-khaki-na-flisi-5584571",
@@ -5197,7 +5567,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTc1NDg1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "baza-flis-svitshot-synii-5573357",
@@ -5224,7 +5596,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NzUzMzc1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "cholovichi-utepleni-temno-siri-dzhynsy-gx-klasychni-5634765",
@@ -5255,7 +5629,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2597",
+    "k": "NTY3NDM2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "chorna-zymova-cholovicha-kurtka-z-khutrom-na-kapiushoni-5675597",
@@ -5282,7 +5658,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "winter"
-    ]
+    ],
+    "vsku": "2445",
+    "k": "Nzk1NTc2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "bazovyi-cholovichyi-synii-lonhsliv-long-blue-5248073",
@@ -5309,7 +5687,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2249 син",
+    "k": "MzcwODQyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "holf-rubchyk-siryi-3846280",
@@ -5336,7 +5716,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "01/2",
+    "k": "MDgyNjQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "chorna-kurtka-demisezon-fest-5154239",
@@ -5364,7 +5746,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2488 чор",
+    "k": "OTMyNDUxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kofta-cholovicha-flisova-chorna-fm-5442845",
@@ -5392,7 +5776,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2549 чор",
+    "k": "NTQ4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "holf-rubchyk-synii-3846271",
@@ -5419,7 +5805,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "01/5",
+    "k": "MTcyNjQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-shkiriana-kurtka-bomber-chorna-3855603",
@@ -5447,7 +5835,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2287 чор",
+    "k": "MzA2NTU4My9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "holf-rubchyk-khaki-3846281",
@@ -5474,7 +5864,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "01/1",
+    "k": "MTgyNjQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "model-prianik-z-horlom-dzhyns-4814404",
@@ -5500,7 +5892,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "013",
+    "k": "NDA0NDE4NC9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-syni-utepleni-briuky-ls-na-flisi-4884330",
@@ -5530,7 +5924,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2471 син",
+    "k": "MDMzNDg4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "holf-rubchyk-chornyi-3846268",
@@ -5557,7 +5953,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "01/6",
+    "k": "ODYyNjQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-yarm-flis-chorni-5506639",
@@ -5585,7 +5983,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Ya16",
+    "k": "OTM2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zip-khudi-yarm-crop-hot-black-oversize-fleece-5529166",
@@ -5614,7 +6014,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Ya44",
+    "k": "NjYxOTI1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "holf-rubchyk-chervonyi-3846272",
@@ -5641,7 +6043,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "01/4",
+    "k": "MjcyNjQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-yarm-flared-one-dark-gray-5575466",
@@ -5669,7 +6073,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "YA46",
+    "k": "NjY0NTc1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "bazovyi-cholovichyi-long-white-lonhsliv-bilyi-5313748",
@@ -5697,7 +6103,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2249 біл",
+    "k": "ODQ3MzEzNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-chorna-zhyletka-r-q-5011573",
@@ -5725,7 +6133,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2474 чор",
+    "k": "Mzc1MTEwNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinocha-kurtka-kosukha-chorna-5243038",
@@ -5752,7 +6162,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6018 чор",
+    "k": "ODMwMzQyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "khudi-bilyi-stuss-money-osin-4419814",
@@ -5779,7 +6191,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDE4OTE0NC9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "dzhynsy-balloon-hrafit-5287011",
@@ -5807,7 +6221,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "jd102",
+    "k": "MTEwNzgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "cholovichi-khaki-utepleni-briuky-ls-na-flisi-4884329",
@@ -5837,7 +6253,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2471 хак",
+    "k": "OTIzNDg4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhyletka-bez-brendu-stohana-chornyi-3850775",
@@ -5863,7 +6281,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "034/2",
+    "k": "NTc3MDU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "holf-rubchyk-hrafit-3846274",
@@ -5890,7 +6310,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "01/3",
+    "k": "NDcyNjQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-utepleni-syni-dzhynsy-gx-poias-na-rezyntsi-5634760",
@@ -5920,7 +6342,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2596",
+    "k": "MDY3NDM2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kostium-oversaiz-chornyi-5691038",
@@ -5947,7 +6371,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "ODMwMTk2NS9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "ziper-oversaiz-chornyi-5691037",
@@ -5974,7 +6400,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NzMwMTk2NS9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "shtany-yarm-reverse-flis-siri-5506642",
@@ -6003,7 +6431,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "YA009",
+    "k": "MjQ2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-yarm-flared-sport-black-fleece-5529208",
@@ -6032,7 +6462,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Ya45",
+    "k": "ODAyOTI1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "uteplena-chorna-kurtka-midnight-demisezon-4182888",
@@ -6060,7 +6492,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2330 чор",
+    "k": "ODg4MjgxNC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zip-khudi-double-core-black-demi-kopiia-5506611",
@@ -6088,7 +6522,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "demi"
-    ]
+    ],
+    "vsku": "Ya30",
+    "k": "MTE2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinochi-siri-dzhynsy-slim-fit-5276771",
@@ -6117,7 +6553,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6019",
+    "k": "MTc3NjcyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "bazovyi-cholovichyi-synii-lonhsliv-odnotonnyi-5106084",
@@ -6144,7 +6582,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2478 син",
+    "k": "NDgwNjAxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-stusi-chorni-vyshytyi-znak-bilyi-5373854",
@@ -6172,7 +6612,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDU4MzczNS9wL2tjb3RzbGViYWwvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "holf-rubchyk-mokko-5452859",
@@ -6199,7 +6641,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "01/6",
+    "k": "OTU4MjU0NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-syni-dzhynsy-ls-5452727",
@@ -6229,7 +6673,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2564",
+    "k": "NzI3MjU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-blakytni-dzhynsy-bj-5442838",
@@ -6259,7 +6705,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2551",
+    "k": "ODM4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-uteplena-kurtka-bomber-oscar-chornoho-koloru-105256",
@@ -6285,7 +6733,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "1680 чор",
+    "k": "NjUyNTAxL3AvYXIvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "sportyvnyi-kostium-uteplenyi-5636751",
@@ -6313,7 +6763,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTU3NjM2NS9wL3BvcmRfYWlmYW0vYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovicha-kurtka-chorna-uteplena-batal-flis-5585265",
@@ -6340,7 +6792,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2590 чор",
+    "k": "NTYyNTg1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-kurtka-z-eko-shkiry-chorna-uteplena-5442862",
@@ -6367,7 +6821,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2560",
+    "k": "MjY4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-holf-viazka-molochnyi-5629018",
@@ -6393,7 +6849,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2598 мол",
+    "k": "ODEwOTI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "chorna-zymova-wp-kurtka-z-kapiushonom-320136",
@@ -6422,7 +6880,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2120 чор",
+    "k": "NjMxMDIzL3AvYXIvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "shtany-yarm-reverse-demi-5506579",
@@ -6451,7 +6911,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Ya37",
+    "k": "OTc1NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-mom-blakytni-5287023",
@@ -6479,7 +6941,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "jd103",
+    "k": "MzIwNzgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "cholovichi-chorni-briuky-fs-5278710",
@@ -6507,7 +6971,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2525 чор",
+    "k": "MDE3ODcyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kostium-chornyi-z-plashchivky-cholovichyi-na-manzhetakh-5224550",
@@ -6534,7 +7000,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2495 чор",
+    "k": "MDU1NDIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-utepleni-temno-siri-dzhynsy-z-nakladenymy-kysheniamy-4884322",
@@ -6565,7 +7033,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2469",
+    "k": "MjIzNDg4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "uteplena-chorna-kurtka-might-demisezon-4182887",
@@ -6591,7 +7061,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2328 чор",
+    "k": "Nzg4MjgxNC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "model-budynochok-bez-horla-dzhyns-3835389",
@@ -6617,7 +7089,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "01",
+    "k": "OTgzNTM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dublianka-cholovicha-chorna-na-khutri-5602089",
@@ -6645,7 +7119,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2588",
+    "k": "OTgwMjA2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-mom-z-potertostiamy-5481090",
@@ -6675,7 +7151,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "we01",
+    "k": "MDkwMTg0NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "cholovichi-temno-syni-dzhynsy-ls-5452723",
@@ -6705,7 +7183,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2563",
+    "k": "MzI3MjU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-chorni-dzhynsy-bj-5442841",
@@ -6733,7 +7213,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2552",
+    "k": "MTQ4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "model-domik-z-horlom-dzhynsovyi-3834674",
@@ -6759,7 +7241,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "04",
+    "k": "NDc2NDM4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-syni-briuky-fs-5278714",
@@ -6787,7 +7271,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2525 син",
+    "k": "NDE3ODcyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-kepka-koton-chorna-5222623",
@@ -6811,7 +7297,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5048",
+    "k": "MzI2MjIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kostium-siryi-z-plashchivky-cholovichyi-na-manzhetakh-5224552",
@@ -6839,7 +7327,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2495 сір",
+    "k": "MjU1NDIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-uteplena-kurtka-spruce-chorna-demisezon-5212446",
@@ -6867,7 +7357,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2492 чор",
+    "k": "NjQ0MjEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-synia-zhyletka-r-q-5011574",
@@ -6895,7 +7387,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2474 син",
+    "k": "NDc1MTEwNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-siri-dzhynsy-streich-koton-demisezon-5011705",
@@ -6924,7 +7418,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "demi"
-    ]
+    ],
+    "vsku": "2476",
+    "k": "NTA3MTEwNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kurtka-batal-cholovicha-chorna-uteplena-na-synteponi-5602065",
@@ -6952,7 +7448,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2585 чор",
+    "k": "NTYwMjA2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-yarm-harem-black-fleece-5522747",
@@ -6981,7 +7479,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Ya43",
+    "k": "NzQ3MjI1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "novorichnyi-svetr-bordo-5585615",
@@ -7008,7 +7508,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTE2NTg1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "holf-rubchyk-bordo-5452858",
@@ -7035,7 +7537,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "01/6",
+    "k": "ODU4MjU0NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-dzhynsivka-chorna-na-hudzykakh-5453710",
@@ -7063,7 +7567,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2562",
+    "k": "MDE3MzU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "svitshot-cholovichyi-denim-bilyi-5410735",
@@ -7091,7 +7597,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2546 біл",
+    "k": "NTM3MDE0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-stusi-siri-vyshytyi-znak-chornyi-5373851",
@@ -7118,7 +7626,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTU4MzczNS9wL2tjb3RzbGViYWwvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovicha-chorna-shkiriana-kurtka-kosukha-na-khutri-4811763",
@@ -7147,7 +7657,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2450",
+    "k": "MzY3MTE4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-zelena-zhyletka-r-q-5011575",
@@ -7174,7 +7686,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2474 зел",
+    "k": "NTc1MTEwNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-uteplenyi-zhylet-chornyi-batal-4449966",
@@ -7201,7 +7715,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2431 чор",
+    "k": "NjY5OTQ0NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-holf-vovna-siryi-5629021",
@@ -7228,7 +7744,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2584 сір",
+    "k": "MTIwOTI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "holf-rubchyk-bilyi-3846267",
@@ -7255,7 +7773,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "01/7",
+    "k": "NzYyNjQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-utepleni-chorni-dzhynsy-vv-karho-5634771",
@@ -7283,7 +7803,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2601",
+    "k": "MTc3NDM2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dublianka-cholovicha-na-khutri-klasychna-5602094",
@@ -7312,7 +7834,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2591",
+    "k": "NDkwMjA2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-mom-svitlo-blakytni-5315152",
@@ -7341,7 +7865,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "jd704",
+    "k": "MjUxNTEzNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "zhinocha-chorna-uteplena-zhyletka-bez-kapiushona-5179418",
@@ -7369,7 +7895,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6015 чор",
+    "k": "ODE0OTcxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "khudi-thumb-cut-chornyi-5506618",
@@ -7398,7 +7926,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "ya26",
+    "k": "ODE2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-dzhynsivka-blakytna-na-hudzykakh-5453715",
@@ -7426,7 +7956,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2561",
+    "k": "NTE3MzU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-daimy-syni-5275146",
@@ -7452,7 +7984,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NjQxNTcyNS9wL2tjb3RzbGViYWwvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "dzhynsy-baggy-siri-5287028",
@@ -7480,7 +8014,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "jd105",
+    "k": "ODIwNzgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "dzhynsy-mom-syni-5287025",
@@ -7507,7 +8043,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "jd104",
+    "k": "NTIwNzgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "cholovichi-blakytni-dzhynsy-mom-demisezon-5011704",
@@ -7536,7 +8074,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "demi"
-    ]
+    ],
+    "vsku": "2477",
+    "k": "NDA3MTEwNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-bila-kofta-na-flisi-legend-4857030",
@@ -7563,7 +8103,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2464 біл",
+    "k": "MDMwNzU4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "holf-v-rubchyk-bezhev-i-malomeriat-283459",
@@ -7590,7 +8132,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "OTU0MzgyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "muzhskoi-bomber-ser-i-88580",
@@ -7617,7 +8161,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDg1ODgvcC9ud28vYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-holf-vovna-svitlo-korychnevyi-5699805",
@@ -7644,7 +8190,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2584 кор",
+    "k": "NTA4OTk2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinochyi-uteplenyi-kostium-taen-chornyi-5508379",
@@ -7671,7 +8219,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6030 чор",
+    "k": "OTczODA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kurtka-batal-cholovicha-temno-synia-uteplena-5602066",
@@ -7699,7 +8249,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2585 син",
+    "k": "NjYwMjA2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinochi-temno-syni-dzhynsy-5276773",
@@ -7728,7 +8280,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6017",
+    "k": "Mzc3NjcyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinocha-sira-uteplena-zhyletka-bez-kapiushona-5179416",
@@ -7756,7 +8310,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6015 сір",
+    "k": "NjE0OTcxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-blakytni-dzhynsy-av-klasychni-5212460",
@@ -7783,7 +8339,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2501",
+    "k": "MDY0MjEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shkiriana-kurtka-klasychna-na-khutri-5132296",
@@ -7811,7 +8369,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2487",
+    "k": "NjkyMjMxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "uteplena-sira-kurtka-osin-vesna-4412319",
@@ -7837,7 +8397,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2325 сір",
+    "k": "OTEzMjE0NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zymova-podovzhena-parka-cholovicha-chorna-batal-5629000",
@@ -7863,7 +8425,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "winter"
-    ]
+    ],
+    "vsku": "2593 чор",
+    "k": "MDAwOTI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinocha-kurtka-kosukha-hrafit-5243036",
@@ -7890,7 +8454,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6018 графіт",
+    "k": "NjMwMzQyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-utepleni-temno-siri-dzhynsy-vv-karho-5634767",
@@ -7918,7 +8484,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2599",
+    "k": "NzY3NDM2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-uteplenyi-sportyvnyi-kostium-batal-fm-chornyi-5644923",
@@ -7944,7 +8512,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2600 чор",
+    "k": "MzI5NDQ2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "svetr-z-kruhlym-horlom-mariner-siryi-5507154",
@@ -7970,7 +8540,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDUxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kurtka-batal-cholovicha-sira-uteplena-5602067",
@@ -7998,7 +8570,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2585 сір",
+    "k": "NzYwMjA2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-uteplena-vitrivka-dvostoronnia-uteplena-batal-5585280",
@@ -8026,7 +8600,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2586",
+    "k": "MDgyNTg1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinochi-dzhynsy-wide-leg-blakytni-5179429",
@@ -8055,7 +8631,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6016",
+    "k": "OTI0OTcxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-uteplenyi-zhylet-zelenyi-batal-5585264",
@@ -8083,7 +8661,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2431 зел",
+    "k": "NDYyNTg1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-kurtka-bs-uteplena-chorna-5458987",
@@ -8111,7 +8691,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2568 чор",
+    "k": "Nzg5ODU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kostium-plashchivka-bezhevyi-5224553",
@@ -8138,7 +8720,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2495 беж",
+    "k": "MzU1NDIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-holf-vovna-synii-5561179",
@@ -8165,7 +8749,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2584 син",
+    "k": "OTcxMTY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "baza-shtany-syni-na-flisi-5573342",
@@ -8191,7 +8777,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MjQzMzc1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "shtany-yarm-oversize-chorni-5506637",
@@ -8219,7 +8807,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "YA15",
+    "k": "NzM2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "klasychnyi-svetr-na-blyskavtsi-bergen-siryi-5507158",
@@ -8245,7 +8835,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "ODUxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "temno-sira-cholovicha-kofta-bc-na-flisi-5516104",
@@ -8273,7 +8865,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2574 тс",
+    "k": "NDAxNjE1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "sira-zhyletka-znimnyi-kapiushon-5268723",
@@ -8301,7 +8895,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2524 сір",
+    "k": "MzI3ODYyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-khaki-dzhynsy-poias-rezynka-shnurok-5212796",
@@ -8330,7 +8926,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2489 хак",
+    "k": "Njk3MjEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "svitshot-cholovichyi-chornyi-casual-5153300",
@@ -8357,7 +8955,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2485 чор",
+    "k": "MDAzMzUxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-chorni-briuky-ls-koton-4884335",
@@ -8385,7 +8985,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2472 чор",
+    "k": "NTMzNDg4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinocha-uteplena-kurtka-podovzhena-bezheva-5563089",
@@ -8413,7 +9015,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6028 беж",
+    "k": "OTgwMzY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-uteplena-kurtka-spruce-sira-demisezon-5212447",
@@ -8441,7 +9045,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2492 сір",
+    "k": "NzQ0MjEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-demisezonna-kurtka-side-z-plankoiu-sira-5189393",
@@ -8468,7 +9074,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "demi"
-    ]
+    ],
+    "vsku": "2491 сір",
+    "k": "MzkzOTgxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-kurtka-demi-sira-bez-kapiushona-new-5132301",
@@ -8495,7 +9103,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2482 сір",
+    "k": "MTAzMjMxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "klasychnyi-svetr-na-blyskavtsi-bergen-chornyi-5507160",
@@ -8521,7 +9131,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MDYxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-uteplenyi-zhylet-siryi-batal-5585263",
@@ -8549,7 +9161,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2431 сір",
+    "k": "MzYyNTg1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-uteplenyi-zhylet-chornyi-kyshenia-na-hrudiakh-batal-5442866",
@@ -8576,7 +9190,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2559 чор",
+    "k": "NjY4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kofta-cholovicha-flisova-temno-synia-fm-5442846",
@@ -8604,7 +9220,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2549 син",
+    "k": "NjQ4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kofta-cholovicha-flisova-chorna-z-bordovym-5424120",
@@ -8631,7 +9249,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2548 бор",
+    "k": "MDIxNDI0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "svitshot-cholovichyi-denim-chornyi-5410732",
@@ -8659,7 +9279,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2546 чор",
+    "k": "MjM3MDE0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-mom-hrafit-5287166",
@@ -8686,7 +9308,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "jd108",
+    "k": "NjYxNzgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "dzhynsy-mom-chorni-5363971",
@@ -8712,7 +9336,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "BB213",
+    "k": "MTc5MzYzNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "chorni-cholovichi-sportyvni-shtany-bl-priami-5224555",
@@ -8740,7 +9366,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2512",
+    "k": "NTU1NDIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "uteplena-vitrivka-zastibky-na-hrudiakh-chorna-5129409",
@@ -8767,7 +9395,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2479 чор",
+    "k": "OTA0OTIxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-daimy-holubi-4941183",
@@ -8794,7 +9424,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MzgxMTQ5NC9wL2tjb3RzbGViYWwvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zhinocha-bila-uteplena-zhyletka-bez-kapiushona-5179417",
@@ -8822,7 +9454,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6015 біл",
+    "k": "NzE0OTcxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "chorna-zamsheva-kurtka-trendy-komir-stiika-5218880",
@@ -8849,7 +9483,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2503 чор",
+    "k": "MDg4ODEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "chorna-zamsheva-kurtka-woody-komir-stiika-5168083",
@@ -8876,7 +9512,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2490 чор",
+    "k": "MzgwODYxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-chorna-kurtka-bomber-suf-4884325",
@@ -8902,7 +9540,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2470 чор",
+    "k": "NTIzNDg4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "obiemnyi-svetr-na-piv-zamok-echo-siryi-5507162",
@@ -8928,7 +9568,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MjYxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "holf-v-rubchyk-ser-i-malomeriat-283454",
@@ -8954,7 +9596,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDU0MzgyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-demisezonna-kurtka-side-z-plankoiu-synia-5189403",
@@ -8981,7 +9625,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "demi"
-    ]
+    ],
+    "vsku": "2491 син",
+    "k": "MzA0OTgxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhovta-kurtka-demisezon-fest-5154238",
@@ -9009,7 +9655,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2488 жов",
+    "k": "ODMyNDUxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-uteplenyi-sportyvnyi-kostium-batal-fm-temno-synii-5644925",
@@ -9035,7 +9683,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2600 син",
+    "k": "NTI5NDQ2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "sira-cholovicha-kofta-bc-na-flisi-5516105",
@@ -9063,7 +9713,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2574 сір",
+    "k": "NTAxNjE1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinochyi-uteplenyi-kostium-taen-molochnyi-5508381",
@@ -9090,7 +9742,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6030 мол",
+    "k": "MTgzODA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-kurtka-chorna-demisezon-uteplena-batal-5451229",
@@ -9117,7 +9771,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2565",
+    "k": "OTIyMTU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kofta-cholovicha-flisova-z-kysheneiu-na-hrudiakh-khaki-5424115",
@@ -9143,7 +9799,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2547 хак",
+    "k": "NTExNDI0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "chorni-cholovichi-sportyvni-shtany-batal-fm-na-manzheti-5243042",
@@ -9169,7 +9827,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2518",
+    "k": "MjQwMzQyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "chorni-cholovichi-sportyvni-shtany-batal-fm-5243040",
@@ -9195,7 +9855,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2516 чор",
+    "k": "MDQwMzQyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "chorni-cholovichi-sportyvni-shtany-bl-na-manzheti-5224554",
@@ -9223,7 +9885,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2511",
+    "k": "NDU1NDIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinochi-dzhynsy-temno-siri-poias-ne-rezyntsi-5179419",
@@ -9252,7 +9916,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6014 сір",
+    "k": "OTE0OTcxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "khudi-bilyi-stuss-baza-osin-4435947",
@@ -9279,7 +9945,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NzQ5NTM0NC9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "uteplena-khaki-kurtka-osin-vesna-4412320",
@@ -9305,7 +9973,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2325 хак",
+    "k": "MDIzMjE0NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "klasychnyi-svetr-viazka-na-blyskavtsi-vizier-chornyi-5573995",
@@ -9331,7 +10001,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTk5Mzc1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-holf-viazka-blakytnyi-5629020",
@@ -9357,7 +10029,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2598 блак",
+    "k": "MDIwOTI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinocha-uteplena-kurtka-chorna-korotka-5563080",
@@ -9383,7 +10057,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6027 чор",
+    "k": "MDgwMzY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "korychneva-zamsheva-kurtka-trendy-komir-stiika-5218860",
@@ -9410,7 +10086,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2503 кор",
+    "k": "MDY4ODEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinocha-uteplena-kurtka-korychneva-korotka-5563084",
@@ -9436,7 +10114,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6027 кор",
+    "k": "NDgwMzY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kurtka-soft-shell-na-flisi-chorna-246664",
@@ -9463,7 +10143,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2065 чор",
+    "k": "NDY2NjQyL3AvYXIvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovicha-shkiriana-kurtka-uteplena-bez-kapiushona-3849688",
@@ -9490,7 +10172,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2289",
+    "k": "ODg2OTQ4My9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "svetr-z-kruhlym-horlom-mariner-bezh-5507155",
@@ -9516,7 +10200,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTUxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "baza-khudi-flis-pudrovyi-rozhevyi-5560678",
@@ -9542,7 +10228,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "ODc2MDY1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "dzhynsy-balloon-chorni-5634108",
@@ -9570,7 +10258,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "jd118",
+    "k": "ODAxNDM2NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "cholovicha-kurtka-demisezon-stobana-chorna-5555183",
@@ -9598,7 +10288,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2579 чор",
+    "k": "MzgxNTU1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "svitshot-cholovichyi-temno-synii-casual-na-flisi-5529337",
@@ -9625,7 +10317,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2572 тсин",
+    "k": "NzMzOTI1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "svitshot-cholovichyi-blakytnyi-casual-na-flisi-5529334",
@@ -9651,7 +10345,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2572 блак",
+    "k": "NDMzOTI1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "synia-zhyletka-znimnyi-kapiushon-5268725",
@@ -9678,7 +10374,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2524 син",
+    "k": "NTI3ODYyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinochi-utepleni-dzhynsy-siri-poias-rezynka-4815914",
@@ -9706,7 +10404,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6010 сір",
+    "k": "NDE5NTE4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "chorna-stobana-kurtka-z-kapiushonom-2848153",
@@ -9732,7 +10432,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2224 чор",
+    "k": "MzUxODQ4Mi9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-holf-vovna-mokko-5629022",
@@ -9758,7 +10460,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2584 мок",
+    "k": "MjIwOTI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "synia-kurtka-demisezon-fest-5154240",
@@ -9786,7 +10490,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2488 син",
+    "k": "MDQyNDUxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "obiemnyi-svetr-na-piv-zamok-echo-korychnevyi-5608637",
@@ -9812,7 +10518,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NzM2ODA2NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "svetr-z-kruhlym-horlom-mariner-chornyi-5507156",
@@ -9838,7 +10546,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NjUxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kurtka-batal-cholovicha-zelena-uteplena-5628989",
@@ -9866,7 +10576,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2585 зел",
+    "k": "OTg5ODI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-mom-chorni-5541846",
@@ -9893,7 +10605,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "mars1",
+    "k": "NjQ4MTQ1NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "sira-cholovicha-kofta-tb-na-flisi-5516107",
@@ -9919,7 +10633,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2576 сір",
+    "k": "NzAxNjE1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-kepka-koton-molochna-5478182",
@@ -9943,7 +10659,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5059",
+    "k": "MjgxODc0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-kurtka-z-eko-shkiry-z-zastibkamy-chorna-uteplena-5442860",
@@ -9969,7 +10687,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2558",
+    "k": "MDY4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "svitshot-cholovichyi-denim-siryi-5410734",
@@ -9997,7 +10717,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2546 сір",
+    "k": "NDM3MDE0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-kurtka-bomber-z-eko-shkiry-chorna-uteplena-5442859",
@@ -10025,7 +10747,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2556",
+    "k": "OTU4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-kepka-koton-bezheva-5222624",
@@ -10049,7 +10773,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5046",
+    "k": "NDI2MjIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-sportyvnyi-kostium-siryi-z-kysheneiu-na-hrudiakh-5410721",
@@ -10076,7 +10802,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2544 сір",
+    "k": "MTI3MDE0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "khudi-bilyi-stuss-kolo-black-osin-4435952",
@@ -10103,7 +10831,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MjU5NTM0NC9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "obiemnyi-svetr-na-piv-zamok-echo-chornyi-5507169",
@@ -10129,7 +10859,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "OTYxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "klasychnyi-svetr-viazka-na-blyskavtsi-vizier-hrafit-5573997",
@@ -10155,7 +10887,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Nzk5Mzc1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-kostium-batal-plashchivka-kurtka-shtany-svitlo-siryi-5243029",
@@ -10183,7 +10917,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2515 ссір",
+    "k": "OTIwMzQyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-kostium-fm-chornyi-5243035",
@@ -10209,7 +10945,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2514 чор",
+    "k": "NTMwMzQyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-holf-viazka-bezhevyi-5629017",
@@ -10235,7 +10973,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2598 беж",
+    "k": "NzEwOTI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flis-khudi-fioletovyi-baza-255471",
@@ -10261,7 +11001,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTc0NTUyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-sportyvnyi-kostium-chornyi-velyki-rozmiry-casual-3160812",
@@ -10288,7 +11030,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2240 чор",
+    "k": "MjE4MDYxMy9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "klasychnyi-svetr-na-blyskavtsi-bergen-bezh-5507159",
@@ -10314,7 +11058,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "OTUxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kurtka-nba-belaia-276365",
@@ -10341,7 +11087,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTYzNjcyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-flisova-khaki-3851494",
@@ -10365,7 +11113,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "004/1",
+    "k": "NDk0MTU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-kurtka-soft-shell-flis-chorna-5575168",
@@ -10393,7 +11143,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "W155",
+    "k": "ODYxNTc1NS9wL3BvcmRfeWFkaXJmL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-flisova-chornyi-3851550",
@@ -10417,7 +11169,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "004",
+    "k": "MDU1MTU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kofta-cholovicha-flisova-chorna-z-pisochnym-5516103",
@@ -10444,7 +11198,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2548 кой",
+    "k": "MzAxNjE1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-syni-z-flisom-5512353",
@@ -10472,7 +11228,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp117",
+    "k": "MzUzMjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-kurtka-bs-uteplena-synia-5458990",
@@ -10499,7 +11257,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2568 син",
+    "k": "MDk5ODU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-cholovicha-svitlo-korychneva-5468508",
@@ -10523,7 +11283,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5035 ск",
+    "k": "ODA1ODY0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-sportyvnyi-kostium-priami-shtany-chornyi-5410723",
@@ -10550,7 +11312,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2545 чор",
+    "k": "MzI3MDE0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-mom-svitlo-siri-5287167",
@@ -10578,7 +11342,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "jd109",
+    "k": "NzYxNzgyNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "zhinochi-dzhynsy-kapuchyno-poias-ne-rezyntsi-5179427",
@@ -10605,7 +11371,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6014 кап",
+    "k": "NzI0OTcxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinocha-uteplena-kofta-khudi-chorna-ynt-4940921",
@@ -10631,7 +11399,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6013 беж",
+    "k": "MTI5MDQ5NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinocha-uteplena-kofta-khudi-bezheva-4940906",
@@ -10657,7 +11427,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6012 беж",
+    "k": "NjA5MDQ5NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinocha-uteplena-kofta-khudi-chorna-4940897",
@@ -10683,7 +11455,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6012 чор",
+    "k": "Nzk4MDQ5NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "khudi-bilyi-stuss-kub-osin-4419816",
@@ -10709,7 +11483,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NjE4OTE0NC9wL3BvcmRzZGEvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovicha-dzhynsivka-temno-sira-na-hudzykakh-4392101",
@@ -10736,7 +11512,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2405 тс",
+    "k": "MTAxMjkzNC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "klasychnyi-svetr-viazka-na-blyskavtsi-vizier-molochnyi-5573998",
@@ -10762,7 +11540,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "ODk5Mzc1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-uteplena-kurtka-bomber-oscar-khaki-koloru-105257",
@@ -10789,7 +11569,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "1680 хак",
+    "k": "NzUyNTAxL3AvYXIvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "obiemnyi-svetr-na-piv-zamok-echo-bezh-5507166",
@@ -10815,7 +11597,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NjYxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "chorna-kurtka-kysheni-na-hrudiakh-batal-znimnyi-kapiushon-5205321",
@@ -10842,7 +11626,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2493",
+    "k": "MTIzNTAyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "klasychnyi-svetr-na-blyskavtsi-bergen-molochnyi-5573993",
@@ -10868,7 +11654,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Mzk5Mzc1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "213-flis-khudi-na-zmiitsi-5575109",
@@ -10895,7 +11683,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "OTAxNTc1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "svitshot-varenyi-day-korychnevyi-5506645",
@@ -10921,7 +11711,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "ch02",
+    "k": "NTQ2NjA1NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "dzhynsy-baggy-skater-temno-siri-5456860",
@@ -10947,7 +11739,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "jd111",
+    "k": "MDY4NjU0NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "cholovichi-siri-dzhynsy-av-klasychni-5212450",
@@ -10974,7 +11768,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2496",
+    "k": "MDU0MjEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinocha-uteplena-kofta-khudi-bila-ynt-4940913",
@@ -11000,7 +11796,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6013 біл2",
+    "k": "MzE5MDQ5NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "chornyi-uteplenyi-cholovichyi-khudi-na-flisi-4876265",
@@ -11026,7 +11824,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2467",
+    "k": "NTYyNjc4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "ne-brend-na-flisi-4814526",
@@ -11053,7 +11853,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "1.12",
+    "k": "NjI1NDE4NC9wL3BvaHNwb3JkX2Vocy9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "holf-v-rubchyk-khaky-malomeriat-542095",
@@ -11080,7 +11882,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTkwMjQ1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "vesnianyi-bomber-khaki-uteplenyi-casual-4841275",
@@ -11108,7 +11912,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2227 хак",
+    "k": "NTcyMTQ4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "temno-synia-zamsheva-kurtka-woody-komir-stiika-5218857",
@@ -11136,7 +11942,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2490 син",
+    "k": "NzU4ODEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "obiemnyi-svetr-na-piv-zamok-echo-hrafit-5507164",
@@ -11162,7 +11970,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDYxNzA1NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinocha-uteplena-kurtka-svitlo-sira-na-pukhu-5508389",
@@ -11188,7 +11998,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6025 сір",
+    "k": "OTgzODA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-holf-vovna-temno-synii-5561177",
@@ -11214,7 +12026,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2584 тсин",
+    "k": "NzcxMTY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-holf-vovna-chornyi-5561178",
@@ -11240,7 +12054,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2584 чор",
+    "k": "ODcxMTY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kostium-cholovichyi-chornyi-plashchivka-bez-pidkladky-232274",
@@ -11268,7 +12084,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2050 чор",
+    "k": "NDcyMjMyL3AvYXIvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zhinocha-kurtka-kosukha-na-khutri-4811786",
@@ -11294,7 +12112,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6007",
+    "k": "Njg3MTE4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zymova-kurtka-casual-chorna-cholovicha-260383",
@@ -11323,7 +12143,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2089 чор",
+    "k": "MzgzMDYyL3AvYXIvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-sportyvnyi-uteplenyi-kostium-hood-siryi-na-flisi-5515450",
@@ -11349,7 +12171,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2570 сір",
+    "k": "MDU0NTE1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "svitshot-varenyi-day-chornyi-5506619",
@@ -11375,7 +12199,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "ch01",
+    "k": "OTE2NjA1NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "cholovichyi-sportyvnyi-uteplenyi-kostium-hood-chornyi-na-flisi-5486167",
@@ -11401,7 +12227,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2570 чор",
+    "k": "NzYxNjg0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "svitshot-cholovichyi-chornyi-na-flisi-prime-5503497",
@@ -11427,7 +12255,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2575 чор",
+    "k": "Nzk0MzA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-karho-baggy-split-chorni-demi-5506607",
@@ -11454,7 +12284,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "demi"
-    ]
+    ],
+    "vsku": "Ya31",
+    "k": "NzA2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-karho-baggy-split-chrome-chorni-demi-5506595",
@@ -11481,7 +12313,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "demi"
-    ]
+    ],
+    "vsku": "Ya36",
+    "k": "NTk1NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-sportyvnyi-kostium-priami-shtany-siryi-5410725",
@@ -11509,7 +12343,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2545 сір",
+    "k": "NTI3MDE0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "svetr-oversize-siryi-5484933",
@@ -11535,7 +12371,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "mar04",
+    "k": "MzM5NDg0NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "dzhynsy-mom-temno-syni-5315159",
@@ -11562,7 +12400,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "jd70",
+    "k": "OTUxNTEzNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "zymova-sira-kurtka-cholovicha-prime-5628991",
@@ -11589,7 +12429,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2595 сір",
+    "k": "MTk5ODI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-cholovicha-zelena-4782872",
@@ -11613,7 +12455,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5035 зел",
+    "k": "Mjc4Mjg3NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "holf-v-rubchyk-rozov-i-malomeriat-283457",
@@ -11640,7 +12484,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NzU0MzgyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "vesnianyi-bomber-synii-uteplenyi-casual-4841274",
@@ -11666,7 +12512,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2227 син",
+    "k": "NDcyMTQ4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinocha-uteplena-kurtka-synia-na-pukhu-5508385",
@@ -11692,7 +12540,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6025 син",
+    "k": "NTgzODA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "chorna-cholovicha-shkiriana-kurtka-lehka-3754466",
@@ -11719,7 +12569,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2271 чор",
+    "k": "NjY0NDU3My9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "2-storonnii-flis-5556656",
@@ -11745,7 +12597,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "42-4",
+    "k": "NjU2NjU1NS9wL3BvaHNwb3JkX2Vocy9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "162-flis-kostium-5572492",
@@ -11771,7 +12625,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "Mjk0Mjc1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "cholovicha-kurtka-demisezon-kyshenia-na-hrudiakh-chorna-5516098",
@@ -11797,7 +12653,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2573 чор",
+    "k": "ODkwNjE1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-khaki-kamufliazh-svitli-5512603",
@@ -11823,7 +12681,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp31",
+    "k": "MzA2MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-mom-rzhavo-syni-5525590",
@@ -11849,7 +12709,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "jd114-k14",
+    "k": "MDk1NTI1NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "shtany-z-plashchivky-chorni-tonki-dzhohery-5522929",
@@ -11875,7 +12737,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp113",
+    "k": "OTI5MjI1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "briuky-baggy-korychnevi-5481075",
@@ -11901,7 +12765,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "bw04",
+    "k": "NTcwMTg0NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "cholovicha-kurtka-bs-uteplena-sira-5458988",
@@ -11928,7 +12794,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2568 сір",
+    "k": "ODg5ODU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-sportyvnyi-kostium-priami-shtany-synii-5410726",
@@ -11954,7 +12822,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2545 син",
+    "k": "NjI3MDE0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "svetr-oversize-bilyi-5484930",
@@ -11980,7 +12850,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "mar03",
+    "k": "MDM5NDg0NS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "86-flis-khudi-5485064",
@@ -12006,7 +12878,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NDYwNTg0NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "cholovicha-kepka-koton-dzhynsova-blakytna-5275634",
@@ -12030,7 +12904,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5045 блак",
+    "k": "NDM2NTcyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kosukha-korychneva-cholovicha-miaka-eko-shkira-5212463",
@@ -12056,7 +12932,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2500 кор",
+    "k": "MzY0MjEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinochi-utepleni-dzhynsy-syni-dcl-4815913",
@@ -12083,7 +12961,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6008 син",
+    "k": "MzE5NTE4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-kofta-polo-chorna-4383790",
@@ -12110,7 +12990,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2404",
+    "k": "MDk3MzgzNC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "temno-synia-zamsheva-kurtka-trendy-komir-stiika-5227603",
@@ -12137,7 +13019,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2503 син",
+    "k": "MzA2NzIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "holf-v-rubchyk-synyi-malomeriat-539731",
@@ -12163,7 +13047,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MTM3OTM1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "holf-v-rubchyk-dzhyns-malomeriat-539732",
@@ -12190,7 +13076,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MjM3OTM1L3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kurtka-soft-shell-na-flisi-khaki-3749758",
@@ -12216,7 +13104,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2065 хак",
+    "k": "ODU3OTQ3My9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-uteplena-kurtka-bomber-oscar-siroho-koloru-3764314",
@@ -12242,7 +13132,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "1680 сір",
+    "k": "NDEzNDY3My9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-sportyvnyi-kostium-chornyi-z-kapiushonom-gold-4182897",
@@ -12268,7 +13160,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2329 чор",
+    "k": "Nzk4MjgxNC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kurtka-bomber-uteplena-chorna-kyshenia-na-rukavi-384821",
@@ -12294,7 +13188,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "1425",
+    "k": "MTI4NDgzL3AvYXIvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovicha-demisezonna-kurtka-side-z-plankoiu-chorna-5189402",
@@ -12320,7 +13216,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "demi"
-    ]
+    ],
+    "vsku": "2491 чор",
+    "k": "MjA0OTgxNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "obiemnyi-svetr-na-piv-zamok-echo-indiho-5608635",
@@ -12346,7 +13244,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTM2ODA2NS9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-chorni-5661479",
@@ -12370,7 +13270,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6029 чор",
+    "k": "OTc0MTY2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-cholovicha-beanies-melanzh-5573862",
@@ -12394,7 +13296,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5061 мел",
+    "k": "MjY4Mzc1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-cholovicha-beanies-temno-synia-5573863",
@@ -12418,7 +13322,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5061 тс",
+    "k": "MzY4Mzc1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "khaki-kurtka-demisezon-fest-5512883",
@@ -12445,7 +13351,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2488 хак",
+    "k": "Mzg4MjE1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-cholovicha-beanies-indiho-5573858",
@@ -12469,7 +13377,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5061 інд",
+    "k": "ODU4Mzc1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-decency-concept-siri-z-militari-vstavkamy-5512446",
@@ -12496,7 +13406,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp73",
+    "k": "NjQ0MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-groucho-tonkyi-dzhyns-bili-z-hradiientom-5512436",
@@ -12523,7 +13435,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp78",
+    "k": "NjM0MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-chorni-dzhynsy-poias-rezynka-shnurok-5212786",
@@ -12551,7 +13465,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2489 чор",
+    "k": "Njg3MjEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-zhin-hraf-5509822",
@@ -12579,7 +13495,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6010",
+    "k": "MjI4OTA1NS9wL3BvaHNwb3JkX2Vocy9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "dzhynsy-balloon-svitlo-siri-5392264",
@@ -12605,7 +13523,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "jd131",
+    "k": "NDYyMjkzNS9wL2VnYXJpbS9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "flis-khudi-38-5476906",
@@ -12632,7 +13552,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NjA5Njc0NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "zymova-chorna-kurtka-cholovicha-prime-5628994",
@@ -12658,7 +13580,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2595 чор",
+    "k": "NDk5ODI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-play-5503540",
@@ -12683,7 +13607,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "C025",
+    "k": "MDQ1MzA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinocha-uteplena-kurtka-chorna-na-pukhu-5508388",
@@ -12709,7 +13635,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6025 чор",
+    "k": "ODgzODA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "komplekt-shapka-baf-perchatky-flisovi-khaki-3851560",
@@ -12733,7 +13661,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "008/1",
+    "k": "MDY1MTU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kurtka-nba-chernaia-276355",
@@ -12760,7 +13690,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "NTUzNjcyL3AvbndvL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-baf-flisovyi-khaki-3851559",
@@ -12784,7 +13716,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "007",
+    "k": "OTU1MTU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "bomber-synyi-na-molnyy-88578",
@@ -12810,7 +13744,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "ODc1ODgvcC9ud28vYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "dublianka-kosukha-cholovicha-chorna-na-khutri-5602092",
@@ -12837,7 +13773,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2589",
+    "k": "MjkwMjA2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-cholovicha-beanies-temno-zelena-5573866",
@@ -12861,7 +13799,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5061 тзел",
+    "k": "NjY4Mzc1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-cholovicha-beanies-svitlo-sira-5573861",
@@ -12885,7 +13825,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5061 сір",
+    "k": "MTY4Mzc1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "antratsyt-cholovicha-kofta-tb-na-flisi-oversize-5516111",
@@ -12911,7 +13853,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2576 тсір",
+    "k": "MTExNjE1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-blakytni-tonki-black-armada-5512562",
@@ -12938,7 +13882,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp56",
+    "k": "MjY1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-cholovicha-beanies-rozheva-5573857",
@@ -12962,7 +13908,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5061 рож",
+    "k": "NzU4Mzc1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-balony-siri-decency-concept-5512433",
@@ -12989,7 +13937,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp79",
+    "k": "MzM0MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-sportyvni-plashchivka-siri-blackarmada-5512377",
@@ -13016,7 +13966,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp104",
+    "k": "NzczMjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-sportyvni-black-armada-plashchivka-syzo-siryi-5512375",
@@ -13043,7 +13995,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp106",
+    "k": "NTczMjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-chorni-z-bozhestvennym-pryntom-zzadu-5512358",
@@ -13069,7 +14023,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp116",
+    "k": "ODUzMjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-zi-strazamy-malenki-5512364",
@@ -13096,7 +14052,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp111",
+    "k": "NDYzMjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-kostium-sorochka-shtany-siryi-batal-5459315",
@@ -13123,7 +14081,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2513 сір-2",
+    "k": "NTEzOTU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "dzhynsy-zhin-bahhi-5509823",
@@ -13150,7 +14110,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5006",
+    "k": "MzI4OTA1NS9wL3BvaHNwb3JkX2Vocy9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "zhinochyi-uteplenyi-kostium-taen-moko-5508380",
@@ -13177,7 +14139,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6030 мок",
+    "k": "MDgzODA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-siri-dzhynsy-poias-rezynka-shnurok-5212794",
@@ -13204,7 +14168,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2489 сір",
+    "k": "NDk3MjEyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zip-khudi-scripture-flis-chorna-5506630",
@@ -13231,7 +14197,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Ya23",
+    "k": "MDM2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-khudi-na-flisi-lost-minds-bilyi-4811784",
@@ -13257,7 +14225,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2453 біл",
+    "k": "NDg3MTE4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-cholovicha-4782882",
@@ -13281,7 +14251,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5039",
+    "k": "Mjg4Mjg3NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-dzhynsivka-synia-na-hudzykakh-4392100",
@@ -13307,7 +14279,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2405 син",
+    "k": "MDAxMjkzNC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-shtany-softshell-chorni-na-flisi-4015761",
@@ -13333,7 +14307,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2299 чор",
+    "k": "MTY3NTEwNC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "uteplena-zhinocha-kurtka-demisezon-svitlo-lavandova-4443530",
@@ -13359,7 +14335,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6001 лав",
+    "k": "MDM1MzQ0NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "komplekt-shapka-baf-perchatky-flisovi-chorni-3851562",
@@ -13383,7 +14361,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "008",
+    "k": "MjY1MTU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-rozhevi-5661483",
@@ -13407,7 +14387,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6029 рож",
+    "k": "Mzg0MTY2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kofta-rubchyk-bilyi-3849029",
@@ -13433,7 +14415,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "03/3",
+    "k": "OTIwOTQ4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-bili-5661482",
@@ -13457,7 +14441,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6029 білі",
+    "k": "Mjg0MTY2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "chol-dzhemper-vovna-na-polu-ziptsi-kiton-5696915",
@@ -13483,7 +14469,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "EK76016",
+    "k": "NTE5Njk2NS9wL3BvaHNwb3JkX2Vocy9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "shapka-cholovicha-beanies-chorna-5561260",
@@ -13507,7 +14495,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5061 чор",
+    "k": "MDYyMTY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-plashchivka-chorni-black-armada-kopiia-5512560",
@@ -13533,7 +14523,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp55",
+    "k": "MDY1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-plashchivka-siri-black-armada-5512558",
@@ -13559,7 +14551,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp57",
+    "k": "ODU1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-plashchivka-sizyi-black-armada-5512556",
@@ -13585,7 +14579,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp59",
+    "k": "NjU1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-v-sportyvni-plashchivka-chorni-z-poloskamy-na-blyskavkakh-5512382",
@@ -13611,7 +14607,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp100",
+    "k": "MjgzMjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kurtka-dzhynsova-bezheva-pioneer-5512413",
@@ -13637,7 +14635,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp87",
+    "k": "MzE0MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zip-khudi-yarm-grim-chorna-5506652",
@@ -13663,7 +14663,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "YA11",
+    "k": "MjU2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-bili-yang-dynamism-5512379",
@@ -13689,7 +14691,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp103",
+    "k": "OTczMjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-khaki-yang-dynamist-5512380",
@@ -13715,7 +14719,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp102",
+    "k": "MDgzMjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zip-khudi-yarm-gothic-flis-chorna-5506646",
@@ -13741,7 +14747,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "YA19",
+    "k": "NjQ2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zip-khudi-yarm-uzd-hrafit-5506552",
@@ -13767,7 +14775,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Ya41",
+    "k": "MjU1NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shtany-yarm-gothic-flis-siri-5506632",
@@ -13793,7 +14803,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "YA22",
+    "k": "MjM2NjA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichi-temno-siri-dzhynsy-ls-5452729",
@@ -13819,7 +14831,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2566",
+    "k": "OTI3MjU0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "svitshot-cholovichyi-chervonyi-casual-na-flisi-5529335",
@@ -13845,7 +14859,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2572 чер",
+    "k": "NTMzOTI1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-kepka-koton-korychneva-5224531",
@@ -13869,7 +14885,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5051",
+    "k": "MTM1NDIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-kepka-koton-dzhynsova-synia-5222622",
@@ -13893,7 +14911,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5045",
+    "k": "MjI2MjIyNS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovicha-kurtka-bomber-z-eko-shkiry-chorna-uteplena-kysheni-na-hrudiakh-5442853",
@@ -13919,7 +14939,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2555",
+    "k": "MzU4MjQ0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kurtka-arm-uteplena-z-napovniuvachem-4692660",
@@ -13945,7 +14967,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "ax.007",
+    "k": "MDY2Mjk2NC9wL3BvaHNwb3JkX2Vocy9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "shapka-cholovicha-bezheva-4782870",
@@ -13969,7 +14993,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5035 беж",
+    "k": "MDc4Mjg3NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "uteplena-synia-kurtka-osin-vesna-4412318",
@@ -13995,7 +15021,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2325 син",
+    "k": "ODEzMjE0NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinocha-uteplena-kurtka-svitlo-sira-korotka-5563086",
@@ -14021,7 +15049,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6027 сір",
+    "k": "NjgwMzY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zymova-podovzhena-parka-cholovicha-temno-synia-batal-5628999",
@@ -14046,7 +15076,9 @@ window.PRODUCTS = [
     "isNew": true,
     "seasons": [
       "winter"
-    ]
+    ],
+    "vsku": "2593 син",
+    "k": "OTk5ODI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinocha-uteplena-kurtka-rozheva-korotka-5582634",
@@ -14072,7 +15104,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6027 рож",
+    "k": "NDM2Mjg1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-holf-viazka-chornyi-5629014",
@@ -14098,7 +15132,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2598 чор",
+    "k": "NDEwOTI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "synia-cholovicha-uteplena-zhyletka-z-kysheneiu-na-hrudiakh-wp-znimnyi-kapiushon-3798396",
@@ -14124,7 +15160,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2280 син",
+    "k": "NjkzODk3My9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zamsheva-cholovicha-kurtka-na-zastibtsi-molochna-z-komirom-4182878",
@@ -14150,7 +15188,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "2319 мол",
+    "k": "ODc4MjgxNC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kofta-na-zamku-synia-3851243",
@@ -14176,7 +15216,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "49",
+    "k": "MzQyMTU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "flis-khudi-baza-svitle-kakao-5573323",
@@ -14202,7 +15244,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": null,
+    "k": "MzIzMzc1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "khudi-i-am-ukrainian-khaki-z-dyfektom-3851200",
@@ -14228,7 +15272,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "43/4",
+    "k": "MDAyMTU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-baf-flisovyi-chornyi-3851557",
@@ -14252,7 +15298,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "007/1",
+    "k": "NzU1MTU4My9wL2FyYXBfcmV0aXZzL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-siri-5661487",
@@ -14276,7 +15324,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6029 сір",
+    "k": "Nzg0MTY2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-temno-siri-5661484",
@@ -14300,7 +15350,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6029 тс",
+    "k": "NDg0MTY2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "zhinochi-rukavychky-mitenky-kotiachi-lapky-svitlo-korychnevi-5661477",
@@ -14324,7 +15376,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "6029 скор",
+    "k": "Nzc0MTY2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-cholovicha-beanies-zelena-5573865",
@@ -14348,7 +15402,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5061 зел",
+    "k": "NTY4Mzc1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kepka-rozheva-z-bulavkoi-ta-pirsoiu-5512575",
@@ -14372,7 +15428,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp47",
+    "k": "NTc1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kepka-sira-zi-shkirianoiu-vstavkoiu-i-zaklopkamy-5512572",
@@ -14396,7 +15454,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp49",
+    "k": "Mjc1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kepka-rozheva-z-zhovtymy-rozvodamy-5512565",
@@ -14420,7 +15480,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp52",
+    "k": "NTY1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kepka-zi-shkirianoiu-vstavkoiu-5512573",
@@ -14444,7 +15506,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp48",
+    "k": "Mzc1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "kepka-kamufliazh-5512567",
@@ -14468,7 +15532,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Jp51",
+    "k": "NzY1MjE1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-cholovicha-indiho-5468504",
@@ -14492,7 +15558,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5035 інд",
+    "k": "NDA1ODY0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "shapka-cholovicha-baklazhan-5468501",
@@ -14516,7 +15584,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "5035 бк",
+    "k": "MTA1ODY0NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-ligibus-tuis-non-parebo-ne-korius-zakonam-cho-4068362",
@@ -14545,7 +15615,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH067",
+    "k": "MjYzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-tsinui-kozhen-moment-skelet-ta-divchyna-ch-b--4068364",
@@ -14574,7 +15646,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH078",
+    "k": "NDYzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-shchob-ne-stalosia-ia-zavzhdy-poruch-skelet-t-4068366",
@@ -14603,7 +15677,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH089",
+    "k": "NjYzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-ty-ia-minomet-i-ram-privet-skelety-chornyi-4068368",
@@ -14632,7 +15708,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH100",
+    "k": "ODYzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-varangian-way-shchyt-chornyi-4068350",
@@ -14661,7 +15739,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH001",
+    "k": "MDUzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-skelet-ta-sobaka-na-khammeri-chornyi-4068354",
@@ -14690,7 +15770,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH023",
+    "k": "NDUzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-snaiper-na-zakhodi-sontsia-chornyi-4068374",
@@ -14719,7 +15801,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH133",
+    "k": "NDczODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-volnovakha-skelet-ta-divchyna-chornyi-4068356",
@@ -14748,7 +15832,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH034",
+    "k": "NjUzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-aerial-reconnaissance-povitriana-rozvidka-cho-4068376",
@@ -14777,7 +15863,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH144",
+    "k": "NjczODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-minometnyi-doshch-welcome-to-hell--4035150",
@@ -14806,7 +15894,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ019BL48",
+    "k": "MDUxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-viiskovyi-skelet-krov-chornyi-4035154",
@@ -14835,7 +15925,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ020BL48",
+    "k": "NDUxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-zachekaie-skelet-z-hvyntivkoiu-cho-4035158",
@@ -14864,7 +15956,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ021BL48",
+    "k": "ODUxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-viiskovyi-skelet-hvyntivka-teplovizor-ch-4035162",
@@ -14893,7 +15987,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ022BL48",
+    "k": "MjYxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-snaiper-na-kladovyshchi-chornyi-4035166",
@@ -14922,7 +16018,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ023BL48",
+    "k": "NjYxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-skelet-pokazuie-shcho-v-tebe-malenkyi-ch-4035170",
@@ -14951,7 +16049,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ024BL48",
+    "k": "MDcxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-snaiper-bez-prava-na-pomylku-chornyi-4035174",
@@ -14980,7 +16080,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ025BL48",
+    "k": "NDcxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-voron-ta-runy-priama-chornyi-4035179",
@@ -15009,7 +16111,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ026BL48",
+    "k": "OTcxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-zachekaie-runy-chornyi-4035183",
@@ -15038,7 +16142,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ027BL48",
+    "k": "MzgxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-artyleriia-zolotyi-herb-chornyi-4035192",
@@ -15067,7 +16173,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ029BL48",
+    "k": "MjkxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-viiskovyi-skelet-ta-vynyshchuvach-chorny-4035187",
@@ -15096,7 +16204,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ028BL48",
+    "k": "NzgxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-moia-liubov-zavzhdy-z-toboiu-divchyna-sk-4035205",
@@ -15125,7 +16235,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ032BL48",
+    "k": "NTAyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-my-vse-bachymo-divchyna-dron-chornyi-4035209",
@@ -15154,7 +16266,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ033BL48",
+    "k": "OTAyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-okop-de-zhaneiro-rio-de-posadka-skelet-c-4035200",
@@ -15183,7 +16297,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ031BL48",
+    "k": "MDAyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-mekhvod-cherep-kryla-chornyi-4035214",
@@ -15212,7 +16328,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ034BL48",
+    "k": "NDEyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-krynky-viiskovyi-skelet-krapli-chornyi-4035218",
@@ -15241,7 +16359,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ035BL48",
+    "k": "ODEyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-karta-taro-diva-mariia-teplovizor-sunset-4035222",
@@ -15270,7 +16390,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ036BL48",
+    "k": "MjIyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-zhyttia-batkivshchyni-chest-nikomu-skele-4035230",
@@ -15299,7 +16421,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ038BL48",
+    "k": "MDMyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-daster-ne-ide-dym-mashyna-chornyi-4035238",
@@ -15328,7 +16452,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ040BL48",
+    "k": "ODMyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-viiskovyi-skelet-z-klykamy-chornyi-4035226",
@@ -15357,7 +16483,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ037BL48",
+    "k": "NjIyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-zhyttiv-deviat-smert-odna-koty-chornyi-4035234",
@@ -15386,7 +16514,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ039BL48",
+    "k": "NDMyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-morska-pikhota-zolotyi-herb-iakir-kryla--4035246",
@@ -15415,7 +16545,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ042BL48",
+    "k": "NjQyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-pereat-mundus-et-fiat-justitia-spravedly-4035079",
@@ -15444,7 +16576,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ002BL48",
+    "k": "OTcwNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-voron-na-cherepi-chornyi-4035250",
@@ -15473,7 +16607,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ043BL48",
+    "k": "MDUyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-volnovakha-skelet-ta-divchyna-chornyi-4035087",
@@ -15502,7 +16638,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ004BL48",
+    "k": "NzgwNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-varangian-way-shchyt-chornyi-4035074",
@@ -15531,7 +16669,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ001BL48",
+    "k": "NDcwNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-volia-bahatstvo-skelety-viiskovi-chornyi-4035091",
@@ -15560,7 +16700,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ005BL48",
+    "k": "MTkwNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-tsinui-kozhen-moment-skelet-ta-divchyna--4035104",
@@ -15589,7 +16731,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ008BL48",
+    "k": "NDAxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-shchob-ne-stalosia-ia-zavzhdy-poruch-ske-4035095",
@@ -15618,7 +16762,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ006BL48",
+    "k": "NTkwNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-shchob-ne-stalosia-ia-zavzhdy-poruch-ske-4035110",
@@ -15647,7 +16793,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ009BL48",
+    "k": "MDExNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-ty-ia-minomet-i-ram-privet-skelety-chorn-4035114",
@@ -15676,7 +16824,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ010BL48",
+    "k": "NDExNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-aerial-reconnaissance-povitriana-rozvidk-4035130",
@@ -15705,7 +16855,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ014BL48",
+    "k": "MDMxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-snaiper-na-zakhodi-sontsia-chornyi-4035126",
@@ -15734,7 +16886,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ013BL48",
+    "k": "NjIxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-tsinui-kozhen-moment-poky-ne-stav-spohad-4035118",
@@ -15763,7 +16917,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ011BL48",
+    "k": "ODExNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-khto-ide-na-smert-bezsmertnyi-skelet-cho-4035122",
@@ -15792,7 +16948,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ012BL48",
+    "k": "MjIxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-snaiper-u-truni-chornyi-4035142",
@@ -15821,7 +16979,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ017BL48",
+    "k": "MjQxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-snaiper-karta-taro-chornyi-4035134",
@@ -15850,7 +17010,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ015BL48",
+    "k": "NDMxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-snaiper-u-dymu-skelet-rozvidka-chornyi-4035138",
@@ -15879,7 +17041,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ016BL48",
+    "k": "ODMxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-zhertva-sekta-skelety-chorn-4035358",
@@ -15908,7 +17072,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ069BL48",
+    "k": "ODUzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-zachekaie-skelet-sobaka-runy-chorn-4035146",
@@ -15937,7 +17103,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ018BL48",
+    "k": "NjQxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-skelet-ta-divchyna-pid-misi-4035362",
@@ -15966,7 +17134,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ070BL48",
+    "k": "MjYzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-kolo-runy-chornyi-4035392",
@@ -15995,7 +17165,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ077BL48",
+    "k": "MjkzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-skelet-vovchansk-memento-mori-chornyi-4035388",
@@ -16024,7 +17196,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ076BL48",
+    "k": "ODgzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-chervoni-tatu-chor-4035372",
@@ -16053,7 +17227,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ072BL48",
+    "k": "MjczNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-viiskova-zsu-chorn-4035368",
@@ -16082,7 +17258,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ071BL48",
+    "k": "ODYzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-skelet-teplovizor-welcome-to-hell-chorny-4035384",
@@ -16111,7 +17289,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ075BL48",
+    "k": "NDgzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-v-valhalla-valhalla-chornyi-4035396",
@@ -16140,7 +17320,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ078BL48",
+    "k": "NjkzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-khrest-paramedyk-cherep-chornyi-4035400",
@@ -16169,7 +17351,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ079BL48",
+    "k": "MDA0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-never-lose-your-smile-ne-vtrachai-posmis-4035404",
@@ -16198,7 +17382,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ080BL48",
+    "k": "NDA0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-memento-skelet-na-kolinakh-runy-memento--4035408",
@@ -16227,7 +17413,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ081BL48",
+    "k": "ODA0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-move-to-kill-smert-z-kosoiu-misiats-chor-4035412",
@@ -16256,7 +17444,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ082BL48",
+    "k": "MjE0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-lyman-smert-z-kosoiu-rushnytseiu-chornyi-4035416",
@@ -16285,7 +17475,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ083BL48",
+    "k": "NjE0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-kill-to-ru-an-khlopets-z-nozhem-i-holovo-4035428",
@@ -16314,7 +17506,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ086BL48",
+    "k": "ODI0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-death-from-above-smert-skydaie-miny-chor-4035432",
@@ -16343,7 +17537,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ087BL48",
+    "k": "MjM0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-vovchansk-skelet-z-tryzubtsem-chornyi-4035424",
@@ -16372,7 +17568,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ085BL48",
+    "k": "NDI0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-lilit-divchyna-viiskova-rohy-chornyi-4035420",
@@ -16401,7 +17599,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ084BL48",
+    "k": "MDI0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-bakhmut-skelet-z-kosoiu-chornyi-4035436",
@@ -16430,7 +17630,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ088BL48",
+    "k": "NjM0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-tserber-art-skelet-chornyi-4035440",
@@ -16459,7 +17661,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ089BL48",
+    "k": "MDQ0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-iakyi-sens-boiatys-smerti-skelet-z-kryla-4035445",
@@ -16488,7 +17692,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ090BL48",
+    "k": "NTQ0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-hladiator-shchyt-chornyi-4035453",
@@ -16517,7 +17723,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ092BL48",
+    "k": "MzU0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-iakyi-sens-boiatys-smerti-skelet-z-kryla-4035449",
@@ -16546,7 +17754,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ091BL48",
+    "k": "OTQ0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-pekelnyi-kukhar-cherep-nozhi-chornyi-4035458",
@@ -16575,7 +17785,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ093BL48",
+    "k": "ODU0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-intelekt-cherep-robot-vovk-chornyi-4035263",
@@ -16604,7 +17816,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ046BL48",
+    "k": "MzYyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-volia-abo-smert-skelety-taiemna-vecheria-4035259",
@@ -16633,7 +17847,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ045BL48",
+    "k": "OTUyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-bafomet-pentohrama-chornyi-4035275",
@@ -16662,7 +17878,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ049BL48",
+    "k": "NTcyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-tank-chorne-sontse-chornyi-4035271",
@@ -16691,7 +17909,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ048BL48",
+    "k": "MTcyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-karta-taro-chaklun-wizard-chornyi-4035267",
@@ -16720,7 +17940,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ047BL48",
+    "k": "NzYyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-dambitelnitsa-bambasa-skelet-sobaka-chor-4035279",
@@ -16749,7 +17971,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ050BL48",
+    "k": "OTcyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-ia-zavzhdy-poruch-skelet-ta-divchyna-kol-4035283",
@@ -16778,7 +18002,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ051BL48",
+    "k": "MzgyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-divchyna-z-minometom-romb-sunset-goons-c-4035291",
@@ -16807,7 +18033,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ053BL48",
+    "k": "MTkyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-tsinui-kozhen-moment-divchyna-skelet-ch--4035287",
@@ -16836,7 +18064,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ052BL48",
+    "k": "NzgyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-monashka-z-dzhavelinom-chornyi-4035295",
@@ -16865,7 +18095,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ054BL48",
+    "k": "NTkyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-divchyna-z-hvyntivkoiu-ta-zelenymy-tatu--4035303",
@@ -16894,7 +18126,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ056BL48",
+    "k": "MzAzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-divchyna-z-chervonymy-tatu-u-sholomi-sun-4035308",
@@ -16923,7 +18157,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ057BL48",
+    "k": "ODAzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-divchyna-z-hvyntivkoiu-ta-chervonymy-tat-4035299",
@@ -16952,7 +18188,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ055BL48",
+    "k": "OTkyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-divchyna-tantsiuie-zi-smertiu-chornyi-4035316",
@@ -16981,7 +18219,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ059BL48",
+    "k": "NjEzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-divchyna-ta-skelet-obiimy-ch-b-chornyi-4035321",
@@ -17010,7 +18250,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ060BL48",
+    "k": "MTIzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-na-misiatsi-sertse-4035338",
@@ -17039,7 +18281,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ064BL48",
+    "k": "ODMzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-sviata-teplovizor--4035334",
@@ -17068,7 +18312,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ063BL48",
+    "k": "NDMzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-viiskova-divchyna-z-kosoiu--4035342",
@@ -17097,7 +18343,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ065BL48",
+    "k": "MjQzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-iazyk-tatu-chornyi-4035325",
@@ -17126,7 +18374,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ061BL48",
+    "k": "NTIzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-demon-z-khvostom-c-4035330",
@@ -17155,7 +18405,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ062BL48",
+    "k": "MDMzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-z-minometom-heliko-4035350",
@@ -17184,7 +18436,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ067BL48",
+    "k": "MDUzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-cherep-ta-kobra-chornyi-4035462",
@@ -17213,7 +18467,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ094BL48",
+    "k": "MjY0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-khto-ne-zhyv-posered-buri-viiskovyi-skel-4035473",
@@ -17242,7 +18498,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ096BL48",
+    "k": "Mzc0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-tsinui-kozhen-moment-obiimy-skelet-ta-di-4035468",
@@ -17271,7 +18529,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ095BL48",
+    "k": "ODY0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-z-hvyntivkoiu-ta-t-4035354",
@@ -17300,7 +18560,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ068BL48",
+    "k": "NDUzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-boiovyi-khomiak-prapor-chornyi-4035479",
@@ -17329,7 +18591,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ097BL48",
+    "k": "OTc0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-tin-u-plashchi-shadow-chornyi-4035487",
@@ -17358,7 +18622,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ099BL48",
+    "k": "Nzg0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-traky-syla-tank-ta-skelet-chornyi-4035491",
@@ -17387,7 +18653,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ100BL48",
+    "k": "MTk0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-z-hvyntivkoiu-na-troni-chornyi-4035483",
@@ -17416,7 +18684,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ098BL48",
+    "k": "Mzg0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-karta-taro-viiskovyi-snaiper-rozvidka-ch-4035495",
@@ -17445,7 +18715,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ101BL48",
+    "k": "NTk0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-skelet-ta-sobaka-drony-chornyi-4035499",
@@ -17474,7 +18746,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ102BL48",
+    "k": "OTk0NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-skydaie-miny-chornyi-4035503",
@@ -17503,7 +18777,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ103BL48",
+    "k": "MzA1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-tilky-vdvokh-skelet-ta-sobaka-chornyi-4035511",
@@ -17532,7 +18808,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ105BL48",
+    "k": "MTE1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-zachekaie-skelet-runy-chornyi-4035507",
@@ -17561,7 +18839,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ104BL48",
+    "k": "NzA1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-skelet-u-plashchi-chornyi-4035515",
@@ -17590,7 +18870,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ106BL48",
+    "k": "NTE1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-vtomlenyi-skelet-bilia-stiny-tsyharka-ch-4035522",
@@ -17619,7 +18901,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ107BL48",
+    "k": "MjI1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-pokazuie-paltsem-chervona-luna-cho-4035535",
@@ -17648,7 +18932,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ110BL48",
+    "k": "NTM1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-viiskovyi-skelet-u-panami-chervona-luna--4035531",
@@ -17677,7 +18963,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ109BL48",
+    "k": "MTM1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-lytsar-na-chornomu-koni-viisko-skeletiv--4035539",
@@ -17706,7 +18994,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ111BL48",
+    "k": "OTM1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-rubizh-herb-chornyi-4035543",
@@ -17735,7 +19025,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ112BL48",
+    "k": "MzQ1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-robymo-nemozhlyve-dlia-nevdiachnykh-skel-4035547",
@@ -17764,7 +19056,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ113BL48",
+    "k": "NzQ1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-zapobihty-vriatuvaty-dopomohty-medyk-cho-4035565",
@@ -17793,7 +19087,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ117BL48",
+    "k": "NTY1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-po-i-na-smert-skelet-na-mini-chornyi-4035556",
@@ -17822,7 +19118,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ115BL48",
+    "k": "NjU1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-z-hvyntivkoiu-u-rombi-skelet-chorn-4035551",
@@ -17851,7 +19149,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ114BL48",
+    "k": "MTU1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-vyhnannia-zla-palaie-ru-nia-chornyi-4035570",
@@ -17880,7 +19180,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ118BL48",
+    "k": "MDc1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smertelnyi-kukhar-cherep-chornyi-4035574",
@@ -17909,7 +19211,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ119BL48",
+    "k": "NDc1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-skelet-z-sobakoiu-tryzub-chornyi-4035587",
@@ -17938,7 +19242,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ122BL48",
+    "k": "Nzg1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-skelety-ta-drony-fpv-chornyi-4035578",
@@ -17967,7 +19273,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ120BL48",
+    "k": "ODc1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-skelet-prytsil-opa-liant-chornyi-4035583",
@@ -17996,7 +19304,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ121BL48",
+    "k": "Mzg1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-viiskovyi-medyk-maska-chuma-chornyi-4035591",
@@ -18025,7 +19335,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ123BL48",
+    "k": "MTk1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-molodist-v-okopakh-viiskovyi-skelet-chor-4035601",
@@ -18054,7 +19366,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ125BL48",
+    "k": "MTA2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-skelet-z-kulemetom-chornyi-4035612",
@@ -18083,7 +19397,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ127BL48",
+    "k": "MjE2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-my-ne-obyraly-viinu-skelet-viiskovyi-cho-4035617",
@@ -18112,7 +19428,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ128BL48",
+    "k": "NzE2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-cherep-v-dumkakh-i-v-sertsi-4035631",
@@ -18141,7 +19459,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ131BL48",
+    "k": "MTM2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-himn-azov-molytva-ukrainskoho-natsionali-4035607",
@@ -18170,7 +19490,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ126BL48",
+    "k": "NzA2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-piatnytsia-chornyi-4035635",
@@ -18199,7 +19521,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ132BL48",
+    "k": "NTM2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-truna-zakhid-sonts-4035639",
@@ -18228,7 +19552,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ133BL48",
+    "k": "OTM2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-never-hurried-skelet-tank-c-4035643",
@@ -18257,7 +19583,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ134BL48",
+    "k": "MzQ2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-chornyi-4035651",
@@ -18286,7 +19614,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ136BL48",
+    "k": "MTU2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-minometnytsia-chor-4035647",
@@ -18315,7 +19645,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ135BL48",
+    "k": "NzQ2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-karta-taro-smert-na-koni-ch-4035655",
@@ -18344,7 +19676,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ137BL48",
+    "k": "NTU2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-skelet-snaiper-ta-troiandy--4035659",
@@ -18373,7 +19707,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ138BL48",
+    "k": "OTU2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-skelet-smert-na-kraiu-prirv-4035663",
@@ -18402,7 +19738,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ139BL48",
+    "k": "MzY2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-stay-strapped-or-get-clappe-4035668",
@@ -18431,7 +19769,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ140BL48",
+    "k": "ODY2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-samurai-chornyi-4035676",
@@ -18460,7 +19800,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ142BL48",
+    "k": "Njc2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-rodovid-povstannia-skelet-z-4035672",
@@ -18489,7 +19831,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ141BL48",
+    "k": "Mjc2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-sontse-poluden-cho-4035687",
@@ -18518,7 +19862,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ144BL48",
+    "k": "Nzg2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-z-synim-volossiam--4035682",
@@ -18547,7 +19893,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ143BL48",
+    "k": "Mjg2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-skelet-zi-skeitom-chornyi-4035691",
@@ -18576,7 +19924,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ145BL48",
+    "k": "MTk2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-viiskova-divchyna-chervona--4035699",
@@ -18605,7 +19955,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ147BL48",
+    "k": "OTk2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-na-serfinhu-chorny-4035695",
@@ -18634,7 +19986,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ146BL48",
+    "k": "NTk2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-cherep-kosy-teplovizor-chor-4035707",
@@ -18663,7 +20017,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ149BL48",
+    "k": "NzA3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-ta-sobaka-ne-khoch-4035703",
@@ -18692,7 +20048,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ148BL48",
+    "k": "MzA3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-na-mini-memento-mo-4035711",
@@ -18721,7 +20079,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ150BL48",
+    "k": "MTE3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-smert-hraie-na-biliardi-cho-4035715",
@@ -18750,7 +20110,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ151BL48",
+    "k": "NTE3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-boh-pishov-skelety-bilia-vo-4035723",
@@ -18779,7 +20141,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ153BL48",
+    "k": "MzI3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-rio-de-posadka-skelet-rio-d-4035727",
@@ -18808,7 +20172,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ154BL48",
+    "k": "NzI3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-ta-skelet-ianhol-c-4035719",
@@ -18837,7 +20203,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ152BL48",
+    "k": "OTE3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-zelenyi-cherep-z-teplovizor-4035737",
@@ -18866,7 +20234,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ156BL48",
+    "k": "NzM3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-z-binoklem-chornyi-4035733",
@@ -18895,7 +20265,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ155BL48",
+    "k": "MzM3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-mashyna-pliazh-cho-4035741",
@@ -18924,7 +20296,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ157BL48",
+    "k": "MTQ3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-vira-u-vdachu-vohon-skelet--4035745",
@@ -18953,7 +20327,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ158BL48",
+    "k": "NTQ3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-zhovti-tatu-avtoma-4035749",
@@ -18982,7 +20358,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ159BL48",
+    "k": "OTQ3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchata-iashchyk-snariadiv-4035754",
@@ -19011,7 +20389,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ160BL48",
+    "k": "NDU3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-kali-indiiska-chor-4035759",
@@ -19040,7 +20420,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ161BL48",
+    "k": "OTU3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-na-pliazhi-helikop-4035763",
@@ -19069,7 +20451,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ162BL48",
+    "k": "MzY3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-skelet-na-troni-dzhunhli-ch-4035767",
@@ -19098,7 +20482,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ163BL48",
+    "k": "NzY3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-ne-biisia-art-chornyi-4035771",
@@ -19127,7 +20513,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ164BL48",
+    "k": "MTc3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-snaiperska-hvyntivka-u-trun-4035775",
@@ -19156,7 +20544,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ165BL48",
+    "k": "NTc3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-minomet-u-truni-z-troiandam-4035779",
@@ -19185,7 +20575,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ166BL48",
+    "k": "OTc3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-reid-na-zakhodi-so-4035783",
@@ -19214,7 +20606,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ167BL48",
+    "k": "Mzg3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-skelet-zakhid-sontsia-helik-4035787",
@@ -19243,7 +20637,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ168BL48",
+    "k": "Nzg3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-borodatyi-skelet-na-foni-vy-4035791",
@@ -19272,7 +20668,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ169BL48",
+    "k": "MTk3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-morska-pikhota-prytsil-palm-4035800",
@@ -19301,7 +20699,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ171BL48",
+    "k": "MDA4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-vinok-z-cherepamy--4035795",
@@ -19330,7 +20730,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ170BL48",
+    "k": "NTk3NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-ta-skelet-chornyi-4035805",
@@ -19359,7 +20761,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ172BL48",
+    "k": "NTA4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-death-never-waits-karta-ske-4035809",
@@ -19388,7 +20792,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ173BL48",
+    "k": "OTA4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-palaiut-palmy-heli-4035821",
@@ -19417,7 +20823,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ176BL48",
+    "k": "MTI4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-avto-palmy-chornyi-4035817",
@@ -19446,7 +20854,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ175BL48",
+    "k": "NzE4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-karta-taro-memento-mori-ske-4035813",
@@ -19475,7 +20885,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ174BL48",
+    "k": "MzE4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-faith-in-luck-skelet-miny-c-4035830",
@@ -19504,7 +20916,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ178BL48",
+    "k": "MDM4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-oni-katana-chornyi-4035826",
@@ -19533,7 +20947,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ177BL48",
+    "k": "NjI4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-na-khmarakh-chorny-4035834",
@@ -19562,7 +20978,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ179BL48",
+    "k": "NDM4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-idu-na-vy-herb-vinok-vovk-chornyi-4035838",
@@ -19591,7 +21009,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ180BL48",
+    "k": "ODM4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-volia-tryzub-voron-chornyi-4035842",
@@ -19620,7 +21040,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ181BL48",
+    "k": "MjQ4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-kozak-art-strashnyi-ukraina-chornyi-4035858",
@@ -19649,7 +21071,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ185BL48",
+    "k": "ODU4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-ne-pry-zhenyi-a-kontuzhenyi-viiskovyi-sk-4035854",
@@ -19678,7 +21102,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ184BL48",
+    "k": "NDU4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-idu-na-vy-vovk-chervona-luna-chornyi-4035869",
@@ -19707,7 +21133,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ187BL48",
+    "k": "OTY4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-avto-politsii-dym-palaie-chornyi-4035850",
@@ -19736,7 +21164,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ183BL48",
+    "k": "MDU4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-zavzhdy-pershi-herb-kryla-chornyi-4035882",
@@ -19765,7 +21195,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ190BL48",
+    "k": "Mjg4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-zakhysnyk-neba-ppo-pvo-chornyi-4035877",
@@ -19794,7 +21226,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ189BL48",
+    "k": "Nzc4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-donetska-oblast-stela-stella-fpv-chornyi-4035899",
@@ -19823,7 +21257,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ194BL48",
+    "k": "OTk4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-dron-posmishka-skydaie-minu-chornyi-4035894",
@@ -19852,7 +21288,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ193BL48",
+    "k": "NDk4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-vona-ioho-chekaie-a-vin-riv-striliaie-ar-4036008",
@@ -19881,7 +21319,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ220BL48",
+    "k": "ODAwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-volia-do-peremohy-v-nashii-krovi-vikinh--4036012",
@@ -19910,7 +21350,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ221BL48",
+    "k": "MjEwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-ne-ssy-vyvezu-vodii-kolorovyi-art-chorny-4036016",
@@ -19939,7 +21381,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ222BL48",
+    "k": "NjEwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-divchyna-ta-skelet-obiimy-kolir-versiia--4036032",
@@ -19968,7 +21412,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ226BL48",
+    "k": "MjMwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-vikinh-dovhyi-art-runy-chornyi-4036020",
@@ -19997,7 +21443,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ223BL48",
+    "k": "MDIwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-divchyna-ta-skelet-obiimy-ch-b-versiia-1-4036036",
@@ -20026,7 +21474,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ227BL48",
+    "k": "NjMwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-navkolo-letiat-kul-4036040",
@@ -20055,7 +21505,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ228BL48",
+    "k": "MDQwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-motanka-divchyna-vinok-z-chervonykh-maki-4036044",
@@ -20084,7 +21536,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ229BL48",
+    "k": "NDQwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-z-avtomatom-ta-dvo-4036048",
@@ -20113,7 +21567,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ230BL48",
+    "k": "ODQwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-z-avtomatom-tatu-c-4036056",
@@ -20142,7 +21598,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ232BL48",
+    "k": "NjUwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-tatu-prykryvaie-hr-4036060",
@@ -20171,7 +21629,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ233BL48",
+    "k": "MDYwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-divchyna-ukrainka-z-avtomatom-vinok-maky-4036052",
@@ -20200,7 +21660,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ231BL48",
+    "k": "MjUwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-z-pistoletom-zmiia-4036068",
@@ -20229,7 +21691,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ235BL48",
+    "k": "ODYwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-zeleni-tatu-v-ramt-4036072",
@@ -20258,7 +21722,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ236BL48",
+    "k": "MjcwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-artyleriia-bohy-viiny-cherep-chornyi-4036080",
@@ -20287,7 +21753,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ238BL48",
+    "k": "MDgwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-artyleriia-ta-raketni-viiska-herb-chorno-4036084",
@@ -20316,7 +21784,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ239BL48",
+    "k": "NDgwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-ahs-skelet-striliaie-chornyi-4036097",
@@ -20345,7 +21815,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ242BL48",
+    "k": "NzkwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-demonytsia-z-avtomatom-v-navushnykakh-pa-4036089",
@@ -20374,7 +21846,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ240BL48",
+    "k": "OTgwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-azovstal-mariupol-azovstal-mariupol-viis-4036093",
@@ -20403,7 +21877,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ241BL48",
+    "k": "MzkwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-cherep-teplovizor-chornyi-4035915",
@@ -20432,7 +21908,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ198BL48",
+    "k": "NTE5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-skout-skelet-viiskovyi-avtomat-zori-chor-4035923",
@@ -20461,7 +21939,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ200BL48",
+    "k": "MzI5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-cherep-probytyi-kuleiu-kistka-chornyi-4035919",
@@ -20490,7 +21970,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ199BL48",
+    "k": "OTE5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-viiskovyi-v-teplovizori-z-hvyntivkoiu-ch-4035927",
@@ -20519,7 +22001,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ201BL48",
+    "k": "NzI5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-cherepy-tatu-chorn-4035931",
@@ -20548,7 +22032,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ202BL48",
+    "k": "MTM5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-viiskovyi-skelet-rushnytsia-dron-fpv-roz-4035935",
@@ -20577,7 +22063,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ203BL48",
+    "k": "NTM5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-borotba-zi-smertiu-brosok-cherez-sebe-sk-4035939",
@@ -20606,7 +22094,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ204BL48",
+    "k": "OTM5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-z-avtomatom-pid-po-4035943",
@@ -20635,7 +22125,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ205BL48",
+    "k": "MzQ5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-combat-medic-viiskovyi-medyk-aptechka-ma-4035947",
@@ -20664,7 +22156,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ206BL48",
+    "k": "NzQ5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-izh-slabkyi-kit-z-mysheiu-v-zubakh-chere-4035951",
@@ -20693,7 +22187,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ207BL48",
+    "k": "MTU5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-bombastik-molytva-na-vdachu-miny-letiat--4035955",
@@ -20722,7 +22218,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ208BL48",
+    "k": "NTU5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-voron-rozkryv-kryla-kolo-iz-run-chornyi-4035960",
@@ -20751,7 +22249,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ209BL48",
+    "k": "MDY5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-viiskova-divchyna-z-mikrofo-4035964",
@@ -20780,7 +22280,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ210BL48",
+    "k": "NDY5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-zachekaie-karta-vidobrazhennia-vii-4035968",
@@ -20809,7 +22311,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ211BL48",
+    "k": "ODY5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-borotba-skeletiv-brosok-cherez-stehno-ch-4035972",
@@ -20838,7 +22342,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ212BL48",
+    "k": "Mjc5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-llie-viinu-na-zemliu-chornyi-4035976",
@@ -20867,7 +22373,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ213BL48",
+    "k": "Njc5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-politsiia-palaie-u-vohni-dym-mashyna-cho-4035987",
@@ -20896,7 +22404,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ215BL48",
+    "k": "Nzg5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-diva-mariia-z-minamy-u-rukakh-chornyi-4035983",
@@ -20925,7 +22435,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ214BL48",
+    "k": "Mzg5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-dali-boha-nemaie-skelet-donetska-stela-c-4035996",
@@ -20954,7 +22466,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ217BL48",
+    "k": "Njk5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-dambil-bambas-2014-skelet-na-zaliznomu-t-4035992",
@@ -20983,7 +22497,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ216BL48",
+    "k": "Mjk5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-cherep-tryzub-zhovto-blakytnyi-chornyi-4036000",
@@ -21012,7 +22528,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ218BL48",
+    "k": "MDAwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-vse-pid-kontrolem-vyi-napriamok-skelet-p-4036004",
@@ -21041,7 +22559,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ219BL48",
+    "k": "NDAwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-this-too-shall-pass-viiskov-4036109",
@@ -21070,7 +22590,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ245BL48",
+    "k": "OTAxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-maska-oni-z-rohamy-mechi-katana-kvity-ch-4036117",
@@ -21099,7 +22621,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ247BL48",
+    "k": "NzExNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-one-shot-one-kill-cherep-sn-4036113",
@@ -21128,7 +22652,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ246BL48",
+    "k": "MzExNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-scumzilla-skelet-u-balakhoni-kolorovyi-a-4036121",
@@ -21157,7 +22683,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ248BL48",
+    "k": "MTIxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-save-ukraine-kill-sian-viiskovyi-prapor--4036125",
@@ -21186,7 +22714,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ249BL48",
+    "k": "NTIxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-medic-viiskovyi-medyk-skelet-vytiahaie-p-4036134",
@@ -21215,7 +22745,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ251BL48",
+    "k": "NDMxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-ready-to-act-viiskovyi-skelet-ta-sobaka--4036129",
@@ -21244,7 +22776,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ250BL48",
+    "k": "OTIxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-machine-gunner-minometnyk-skelet-z-minom-4036143",
@@ -21273,7 +22807,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ253BL48",
+    "k": "MzQxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-into-the-storm-morska-pikho-4036155",
@@ -21302,7 +22838,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ256BL48",
+    "k": "NTUxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-infantry-viiskovyi-v-balaklavi-z-avtomat-4036160",
@@ -21331,7 +22869,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ257BL48",
+    "k": "MDYxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-happy-tree-friends-try-skelety-tantsiuiu-4036164",
@@ -21360,7 +22900,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ258BL48",
+    "k": "NDYxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-karta-taro-minometnyk-postril-chornyi-4036168",
@@ -21389,7 +22931,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ259BL48",
+    "k": "ODYxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-boom-drone-pilot-fpv-dron-u-poloti-herb--4036176",
@@ -21418,7 +22962,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ261BL48",
+    "k": "NjcxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-for-the-boys-dlia-khloptsiv-4036180",
@@ -21447,7 +22993,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ262BL48",
+    "k": "MDgxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-bohynia-spravedlyvosti-neme-4036184",
@@ -21476,7 +23024,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ263BL48",
+    "k": "NDgxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-warrior-viiskovyi-runy-avtomat-hvyntivka-4036189",
@@ -21505,7 +23055,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ264BL48",
+    "k": "OTgxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-drone-pilot-fpv-dron-z-hranatoiu-skyd-ch-4036197",
@@ -21534,7 +23086,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ266BL48",
+    "k": "NzkxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-engineer-troops-skelet-z-minamy-tryzub-p-4036193",
@@ -21563,7 +23117,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ265BL48",
+    "k": "MzkxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-donbas-porozhniak-ne-zhene-cherep-z-kosa-4036209",
@@ -21592,7 +23148,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ269BL48",
+    "k": "OTAyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-hraf-drakula-vladislav-dracula-art-chorn-4036201",
@@ -21621,7 +23179,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ267BL48",
+    "k": "MTAyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-minometnyi-doshch-welcome-to-hell-4037281",
@@ -21650,7 +23210,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH019BL48",
+    "k": "MTgyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-snaiper-na-kladovyshchi-chornyi-4037297",
@@ -21679,7 +23241,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH023BL48",
+    "k": "NzkyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-zachekaie-skelet-z-hvyntivkoiu-ch-4037289",
@@ -21708,7 +23272,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH021BL48",
+    "k": "OTgyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-viiskovyi-skelet-krov-chornyi-4037285",
@@ -21737,7 +23303,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH020BL48",
+    "k": "NTgyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-zachekaie-runy-chornyi-4037313",
@@ -21766,7 +23334,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH027BL48",
+    "k": "MzEzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-viiskovyi-skelet-ta-vynyshchuvach-chorn-4037317",
@@ -21795,7 +23365,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH028BL48",
+    "k": "NzEzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-viiskovyi-skelet-hvyntivka-teplovizor-c-4037293",
@@ -21824,7 +23396,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH022BL48",
+    "k": "MzkyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-artyleriia-zolotyi-herb-chornyi-4037321",
@@ -21853,7 +23427,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH029BL48",
+    "k": "MTIzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-mekhvod-cherep-kryla-chornyi-4037342",
@@ -21882,7 +23458,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH034BL48",
+    "k": "MjQzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-karta-taro-diva-mariia-teplovizor-sunse-4037350",
@@ -21911,7 +23489,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH036BL48",
+    "k": "MDUzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-krynky-viiskovyi-skelet-krapli-chornyi-4037346",
@@ -21940,7 +23520,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH035BL48",
+    "k": "NjQzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-viiskovyi-skelet-z-klykamy-chornyi-4037354",
@@ -21969,7 +23551,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH037BL48",
+    "k": "NDUzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-okop-de-zhaneiro-rio-de-posadka-skelet--4037330",
@@ -21998,7 +23582,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH031BL48",
+    "k": "MDMzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-zhyttia-batkivshchyni-chest-nikomu-skel-4037358",
@@ -22027,7 +23613,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH038BL48",
+    "k": "ODUzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-zhyttiv-deviat-smert-odna-koty-chornyi-4037362",
@@ -22056,7 +23644,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH039BL48",
+    "k": "MjYzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-dambil-bambas-skelet-na-zaliznomu-troni-4037370",
@@ -22085,7 +23675,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH041BL48",
+    "k": "MDczNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-morska-pikhota-zolotyi-herb-iakir-kryla-4037374",
@@ -22114,7 +23706,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH042BL48",
+    "k": "NDczNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-dead-soul-mertva-dusha-skelet-na-zalizno-4036217",
@@ -22143,7 +23737,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ271BL48",
+    "k": "NzEyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-combat-medic-cherep-herb-medytsyny-chorn-4036225",
@@ -22172,7 +23768,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ273BL48",
+    "k": "NTIyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-shadow-team-skelet-smert-na-kladovyshchi-4036221",
@@ -22201,7 +23799,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ272BL48",
+    "k": "MTIyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-bro-viiskovyi-skelet-krapli-chornyi-4036229",
@@ -22230,7 +23830,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ274BL48",
+    "k": "OTIyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-bombass-viiskovyi-skelet-z-hvyntivkoiu-c-4036233",
@@ -22259,7 +23861,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ275BL48",
+    "k": "MzMyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-smert-zachekaie-vidobrazhennia-karty-ske-4036237",
@@ -22288,7 +23892,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ276BL48",
+    "k": "NzMyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-better-to-die-than-to-be-a-coward-skelet-4036241",
@@ -22317,7 +23923,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ277BL48",
+    "k": "MTQyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-pereat-mundus-et-fiat-justitia-spravedl-4037212",
@@ -22346,7 +23954,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH002BL48",
+    "k": "MjEyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-skelet-ta-sobaka-na-khammeri-chornyi-4037216",
@@ -22375,7 +23985,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH003BL48",
+    "k": "NjEyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-volia-bahatstvo-skelety-viiskovi-chorny-4037224",
@@ -22404,7 +24016,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH005BL48",
+    "k": "NDIyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-ligibus-tuis-non-parebo-ne-korius-zakon-4037233",
@@ -22433,7 +24047,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH007BL48",
+    "k": "MzMyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-volnovakha-skelet-ta-divchyna-chornyi-4037220",
@@ -22462,7 +24078,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH004BL48",
+    "k": "MDIyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-tsinui-kozhen-moment-skelet-ta-divchyna-4037237",
@@ -22491,7 +24109,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH008BL48",
+    "k": "NzMyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-khto-ide-na-smert-bezsmertnyi-skelet-ch-4037253",
@@ -22520,7 +24140,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH012BL48",
+    "k": "MzUyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-snaiper-na-zakhodi-sontsia-chorny-4037257",
@@ -22549,7 +24171,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH013BL48",
+    "k": "NzUyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-aerial-reconnaissance-povitriana-rozvid-4037261",
@@ -22578,7 +24202,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH014BL48",
+    "k": "MTYyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-snaiper-karta-taro-chornyi-4037265",
@@ -22607,7 +24233,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH015BL48",
+    "k": "NTYyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-snaiper-u-dymu-skelet-rozvidka-chornyi-4037269",
@@ -22636,7 +24264,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH016BL48",
+    "k": "OTYyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-voron-na-cherepi-chornyi-4037378",
@@ -22665,7 +24295,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH043BL48",
+    "k": "ODczNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-tank-chorne-sontse-chornyi-4037398",
@@ -22694,7 +24326,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH048BL48",
+    "k": "ODkzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-karta-taro-chaklun-wizard-chornyi-4037394",
@@ -22723,7 +24357,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH047BL48",
+    "k": "NDkzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-intelekt-cherep-robot-vovk-chornyi-4037390",
@@ -22752,7 +24388,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH046BL48",
+    "k": "MDkzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-snaiper-u-truni-chornyi-4037273",
@@ -22781,7 +24419,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH017BL48",
+    "k": "MzcyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-dambitelnitsa-bambasa-skelet-sobaka-cho-4037406",
@@ -22810,7 +24450,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH050BL48",
+    "k": "NjA0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-tsinui-kozhen-moment-divchyna-skelet-ch-4037414",
@@ -22839,7 +24481,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH052BL48",
+    "k": "NDE0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-divchyna-z-hvyntivkoiu-ta-zelenymy-tatu-4037430",
@@ -22868,7 +24512,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH056BL48",
+    "k": "MDM0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-divchyna-z-minometom-romb-sunset-goons--4037418",
@@ -22897,7 +24543,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH053BL48",
+    "k": "ODE0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-divchyna-z-hvyntivkoiu-ta-chervonymy-ta-4037426",
@@ -22926,7 +24574,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH055BL48",
+    "k": "NjI0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-divchyna-tantsiuie-zi-smertiu-chornyi-4037442",
@@ -22955,7 +24605,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH059BL48",
+    "k": "MjQ0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-divchyna-ta-skelet-obiimy-ch-b-chornyi-4037446",
@@ -22984,7 +24636,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH060BL48",
+    "k": "NjQ0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-iazyk-tatu-chorny-4037450",
@@ -23013,7 +24667,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH061BL48",
+    "k": "MDU0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-demon-z-khvostom--4037454",
@@ -23042,7 +24698,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH062BL48",
+    "k": "NDU0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-na-misiatsi-serts-4037462",
@@ -23071,7 +24729,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH064BL48",
+    "k": "MjY0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-sviata-teplovizor-4037458",
@@ -23100,7 +24760,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH063BL48",
+    "k": "ODU0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-z-avtomatom-terez-4037470",
@@ -23129,7 +24791,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH066BL48",
+    "k": "MDc0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-viiskova-divchyna-z-kosoiu-4037466",
@@ -23158,7 +24822,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH065BL48",
+    "k": "NjY0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-z-minometom-helik-4037474",
@@ -23187,7 +24853,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH067BL48",
+    "k": "NDc0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-z-hvyntivkoiu-ta--4037478",
@@ -23216,7 +24884,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH068BL48",
+    "k": "ODc0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-viiskova-zsu-chor-4037490",
@@ -23245,7 +24915,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH071BL48",
+    "k": "MDk0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-zhertva-sekta-skelety-chor-4037482",
@@ -23274,7 +24946,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH069BL48",
+    "k": "Mjg0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-skelet-ta-divchyna-pid-mis-4037486",
@@ -23303,7 +24977,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH070BL48",
+    "k": "Njg0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-chervoni-tatu-cho-4037494",
@@ -23332,7 +25008,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH072BL48",
+    "k": "NDk0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-karta-taro-artyleryst-miny-smert-chorny-4037498",
@@ -23361,7 +25039,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH073BL48",
+    "k": "ODk0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-skelet-teplovizor-welcome-to-hell-chorn-4037506",
@@ -23390,7 +25070,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH075BL48",
+    "k": "NjA1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-khrest-paramedyk-cherep-chornyi-4037522",
@@ -23419,7 +25101,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH079BL48",
+    "k": "MjI1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-kolo-runy-chornyi-4037514",
@@ -23448,7 +25132,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH077BL48",
+    "k": "NDE1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-v-valhalla-valhalla-chornyi-4037518",
@@ -23477,7 +25163,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH078BL48",
+    "k": "ODE1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-never-lose-your-smile-ne-vtrachai-posmi-4037526",
@@ -23506,7 +25194,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH080BL48",
+    "k": "NjI1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-memento-skelet-na-kolinakh-runy-memento-4037530",
@@ -23535,7 +25225,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH081BL48",
+    "k": "MDM1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-move-to-kill-smert-z-kosoiu-misiats-cho-4037534",
@@ -23564,7 +25256,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH082BL48",
+    "k": "NDM1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-lyman-smert-z-kosoiu-rushnytseiu-chorny-4037538",
@@ -23593,7 +25287,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH083BL48",
+    "k": "ODM1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-lilit-divchyna-viiskova-rohy-chornyi-4037542",
@@ -23622,7 +25318,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH084BL48",
+    "k": "MjQ1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-vovchansk-skelet-z-tryzubtsem-chornyi-4037546",
@@ -23651,7 +25349,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH085BL48",
+    "k": "NjQ1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-tserber-art-skelet-chornyi-4037562",
@@ -23680,7 +25380,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH089BL48",
+    "k": "MjY1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-bakhmut-skelet-z-kosoiu-chornyi-4037558",
@@ -23709,7 +25411,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH088BL48",
+    "k": "ODU1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-pekelnyi-kukhar-cherep-nozhi-chornyi-4037578",
@@ -23738,7 +25442,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH093BL48",
+    "k": "ODc1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-hladiator-shchyt-chornyi-4037574",
@@ -23767,7 +25473,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH092BL48",
+    "k": "NDc1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-iakyi-sens-boiatys-smerti-skelet-z-kryl-4037570",
@@ -23796,7 +25504,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH091BL48",
+    "k": "MDc1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-cherep-ta-kobra-chornyi-4037582",
@@ -23825,7 +25535,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH094BL48",
+    "k": "Mjg1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-khto-ne-zhyv-posered-buri-viiskovyi-ske-4037590",
@@ -23854,7 +25566,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH096BL48",
+    "k": "MDk1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-tsinui-kozhen-moment-obiimy-skelet-ta-d-4037586",
@@ -23883,7 +25597,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH095BL48",
+    "k": "Njg1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-boiovyi-khomiak-prapor-chornyi-4037594",
@@ -23912,7 +25628,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH097BL48",
+    "k": "NDk1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-z-hvyntivkoiu-na-troni-chornyi-4037598",
@@ -23941,7 +25659,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH098BL48",
+    "k": "ODk1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-tin-u-plashchi-shadow-chornyi-4037602",
@@ -23970,7 +25690,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH099BL48",
+    "k": "MjA2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-skelet-ta-sobaka-drony-chornyi-4037614",
@@ -23999,7 +25721,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH102BL48",
+    "k": "NDE2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-traky-syla-tank-ta-skelet-chornyi-4037606",
@@ -24028,7 +25752,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH100BL48",
+    "k": "NjA2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-karta-taro-viiskovyi-snaiper-rozvidka-c-4037610",
@@ -24057,7 +25783,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH101BL48",
+    "k": "MDE2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-skydaie-miny-chornyi-4037618",
@@ -24086,7 +25814,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH103BL48",
+    "k": "ODE2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-skelet-u-plashchi-chornyi-4037630",
@@ -24115,7 +25845,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH106BL48",
+    "k": "MDM2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-vtomlenyi-skelet-bilia-stiny-tsyharka-c-4037634",
@@ -24144,7 +25876,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH107BL48",
+    "k": "NDM2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-tilky-vdvokh-skelet-ta-sobaka-chornyi-4037626",
@@ -24173,7 +25907,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH105BL48",
+    "k": "NjI2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-viiskovyi-skelet-u-panami-chervona-luna-4037642",
@@ -24202,7 +25938,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH109BL48",
+    "k": "MjQ2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-skelet-zi-snaiperskoiu-hvyntivkoiu-na-f-4037638",
@@ -24231,7 +25969,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH108BL48",
+    "k": "ODM2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-pokazuie-paltsem-chervona-luna-ch-4037646",
@@ -24260,7 +26000,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH110BL48",
+    "k": "NjQ2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-robymo-nemozhlyve-dlia-nevdiachnykh-ske-4037658",
@@ -24289,7 +26031,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH113BL48",
+    "k": "ODU2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-rubizh-herb-chornyi-4037654",
@@ -24318,7 +26062,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH112BL48",
+    "k": "NDU2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-lytsar-na-chornomu-koni-viisko-skeletiv-4037650",
@@ -24347,7 +26093,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH111BL48",
+    "k": "MDU2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-po-i-na-smert-skelet-na-mini-chornyi-4037666",
@@ -24376,7 +26124,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH115BL48",
+    "k": "NjY2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-z-hvyntivkoiu-u-rombi-skelet-chor-4037662",
@@ -24405,7 +26155,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH114BL48",
+    "k": "MjY2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-viiskovyi-u-tini-chornyi-4037671",
@@ -24434,7 +26186,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH116BL48",
+    "k": "MTc2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-zapobihty-vriatuvaty-dopomohty-medyk-ch-4037675",
@@ -24463,7 +26217,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH117BL48",
+    "k": "NTc2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-sontse-poluden-ch-4037784",
@@ -24492,7 +26248,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH144BL48",
+    "k": "NDg3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-z-synim-volossiam-4037780",
@@ -24521,7 +26279,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH143BL48",
+    "k": "MDg3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-skelet-zi-skeitom-chornyi-4037788",
@@ -24550,7 +26310,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH145BL48",
+    "k": "ODg3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-na-serfinhu-chorn-4037792",
@@ -24579,7 +26341,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH146BL48",
+    "k": "Mjk3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-viiskova-divchyna-chervona-4037796",
@@ -24608,7 +26372,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH147BL48",
+    "k": "Njk3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-ta-sobaka-ne-khoc-4037800",
@@ -24637,7 +26403,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH148BL48",
+    "k": "MDA4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-cherep-kosy-teplovizor-cho-4037804",
@@ -24666,7 +26434,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH149BL48",
+    "k": "NDA4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-na-mini-memento-m-4037808",
@@ -24695,7 +26465,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH150BL48",
+    "k": "ODA4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-rio-de-posadka-skelet-rio--4037824",
@@ -24724,7 +26496,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH154BL48",
+    "k": "NDI4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-ta-skelet-ianhol--4037816",
@@ -24753,7 +26527,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH152BL48",
+    "k": "NjE4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-smert-hraie-na-biliardi-ch-4037812",
@@ -24782,7 +26558,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH151BL48",
+    "k": "MjE4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-z-binoklem-chorny-4037828",
@@ -24811,7 +26589,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH155BL48",
+    "k": "ODI4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-zelenyi-cherep-z-teplovizo-4037832",
@@ -24840,7 +26620,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH156BL48",
+    "k": "MjM4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-vira-u-vdachu-vohon-skelet-4037840",
@@ -24869,7 +26651,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH158BL48",
+    "k": "MDQ4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchata-iashchyk-snariadi-4037848",
@@ -24898,7 +26682,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH160BL48",
+    "k": "ODQ4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-mashyna-pliazh-ch-4037836",
@@ -24927,7 +26713,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH157BL48",
+    "k": "NjM4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-snaiperska-hvyntivka-u-tru-4037868",
@@ -24956,7 +26744,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH165BL48",
+    "k": "ODY4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-na-pliazhi-heliko-4037856",
@@ -24985,7 +26775,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH162BL48",
+    "k": "NjU4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-skelet-na-troni-dzhunhli-c-4037860",
@@ -25014,7 +26806,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH163BL48",
+    "k": "MDY4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-kali-indiiska-cho-4037852",
@@ -25043,7 +26837,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH161BL48",
+    "k": "MjU4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-ne-biisia-art-chornyi-4037864",
@@ -25072,7 +26868,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH164BL48",
+    "k": "NDY4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-minomet-u-truni-z-troianda-4037872",
@@ -25101,7 +26899,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH166BL48",
+    "k": "Mjc4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-borodatyi-skelet-na-foni-v-4037885",
@@ -25130,7 +26930,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH169BL48",
+    "k": "NTg4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-reid-na-zakhodi-s-4037876",
@@ -25159,7 +26961,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH167BL48",
+    "k": "Njc4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-skelet-zakhid-sontsia-heli-4037881",
@@ -25188,7 +26992,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH168BL48",
+    "k": "MTg4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-vinok-z-cherepamy-4037889",
@@ -25217,7 +27023,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH170BL48",
+    "k": "OTg4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-morska-pikhota-prytsil-pal-4037893",
@@ -25246,7 +27054,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH171BL48",
+    "k": "Mzk4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-ta-skelet-chornyi-4037897",
@@ -25275,7 +27085,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH172BL48",
+    "k": "Nzk4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-death-never-waits-karta-sk-4037901",
@@ -25304,7 +27116,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH173BL48",
+    "k": "MTA5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-karta-taro-memento-mori-sk-4037905",
@@ -25333,7 +27147,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH174BL48",
+    "k": "NTA5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-palaiut-palmy-hel-4037913",
@@ -25362,7 +27178,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH176BL48",
+    "k": "MzE5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-avto-palmy-chorny-4037909",
@@ -25391,7 +27209,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH175BL48",
+    "k": "OTA5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-oni-katana-chorny-4037917",
@@ -25420,7 +27240,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH177BL48",
+    "k": "NzE5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-na-khmarakh-chorn-4037925",
@@ -25449,7 +27271,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH179BL48",
+    "k": "NTI5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-idu-na-vy-herb-vinok-vovk-chornyi-4037929",
@@ -25478,7 +27302,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH180BL48",
+    "k": "OTI5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-volia-tryzub-voron-chornyi-4037933",
@@ -25507,7 +27333,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH181BL48",
+    "k": "MzM5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-avto-politsii-dym-palaie-chornyi-4037941",
@@ -25536,7 +27364,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH183BL48",
+    "k": "MTQ5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-kozak-art-strashnyi-ukraina-chornyi-4037949",
@@ -25565,7 +27395,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH185BL48",
+    "k": "OTQ5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-idu-na-vy-vovk-chervona-luna-chornyi-4037957",
@@ -25594,7 +27426,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH187BL48",
+    "k": "NzU5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-ne-pry-zhenyi-a-kontuzhenyi-viiskovyi-s-4037945",
@@ -25623,7 +27457,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH184BL48",
+    "k": "NTQ5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-zavzhdy-pershi-herb-kryla-parashut-chor-4037979",
@@ -25652,7 +27488,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH192BL48",
+    "k": "OTc5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smertelnyi-kukhar-cherep-chornyi-4037683",
@@ -25681,7 +27519,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH119BL48",
+    "k": "Mzg2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-dron-posmishka-skydaie-minu-chornyi-4037983",
@@ -25710,7 +27550,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH193BL48",
+    "k": "Mzg5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-skelety-ta-drony-fpv-chornyi-4037687",
@@ -25739,7 +27581,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH120BL48",
+    "k": "Nzg2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-skelet-prytsil-opa-liant-chornyi-4037691",
@@ -25768,7 +27612,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH121BL48",
+    "k": "MTk2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-moia-liubov-zavzhdy-z-toboi-divchyna-ta-4037703",
@@ -25797,7 +27643,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH124BL48",
+    "k": "MzA3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-molodist-v-okopakh-viiskovyi-skelet-cho-4037707",
@@ -25826,7 +27674,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH125BL48",
+    "k": "NzA3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-my-dobrovilno-robymo-nemozhlyve-skelet--4037723",
@@ -25855,7 +27705,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH129BL48",
+    "k": "MzI3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-skelet-z-kulemetom-chornyi-4037715",
@@ -25884,7 +27736,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH127BL48",
+    "k": "NTE3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-himn-azov-molytva-ukrainskoho-natsional-4037711",
@@ -25913,7 +27767,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH126BL48",
+    "k": "MTE3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-my-ne-obyraly-viinu-skelet-viiskovyi-ch-4037719",
@@ -25942,7 +27798,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH128BL48",
+    "k": "OTE3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-cherep-v-dumkakh-i-v-serts-4037731",
@@ -25971,7 +27829,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH131BL48",
+    "k": "MTM3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-piatnytsia-chorny-4037736",
@@ -26000,7 +27860,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH132BL48",
+    "k": "NjM3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-truna-zakhid-sont-4037740",
@@ -26029,7 +27891,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH133BL48",
+    "k": "MDQ3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-never-hurried-skelet-tank--4037744",
@@ -26058,7 +27922,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH134BL48",
+    "k": "NDQ3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-minometnytsia-cho-4037748",
@@ -26087,7 +27953,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH135BL48",
+    "k": "ODQ3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-chornyi-4037752",
@@ -26116,7 +27984,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH136BL48",
+    "k": "MjU3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-karta-taro-smert-na-koni-c-4037756",
@@ -26145,7 +28015,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH137BL48",
+    "k": "NjU3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-skelet-snaiper-ta-troiandy-4037760",
@@ -26174,7 +28046,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH138BL48",
+    "k": "MDY3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-skelet-smert-na-kraiu-prir-4037764",
@@ -26203,7 +28077,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH139BL48",
+    "k": "NDY3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-stay-strapped-or-get-clapp-4037768",
@@ -26232,7 +28108,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH140BL48",
+    "k": "ODY3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-rodovid-povstannia-skelet--4037772",
@@ -26261,7 +28139,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH141BL48",
+    "k": "Mjc3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-donetska-oblast-stela-stella-fpv-chorny-4037987",
@@ -26290,7 +28170,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH194BL48",
+    "k": "Nzg5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-samurai-chornyi-4037776",
@@ -26319,7 +28201,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH142BL48",
+    "k": "Njc3NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-donetska-oblast-stela-skelet-helikopter-4037991",
@@ -26348,7 +28232,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH195BL48",
+    "k": "MTk5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-doverny-antenu-viiskovyi-drony-fpv-chor-4037995",
@@ -26377,7 +28263,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH196BL48",
+    "k": "NTk5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-cherep-teplovizor-chornyi-4038003",
@@ -26406,7 +28294,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH198BL48",
+    "k": "MzAwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-cherep-probytyi-kuleiu-kistka-chornyi-4038007",
@@ -26435,7 +28325,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH199BL48",
+    "k": "NzAwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-skout-skelet-viiskovyi-avtomat-zori-cho-4038011",
@@ -26464,7 +28356,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH200BL48",
+    "k": "MTEwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-viiskovyi-v-teplovizori-z-hvyntivkoiu-c-4038015",
@@ -26493,7 +28387,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH201BL48",
+    "k": "NTEwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-borotba-zi-smertiu-brosok-cherez-sebe-s-4038027",
@@ -26522,7 +28418,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH204BL48",
+    "k": "NzIwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-z-avtomatom-pid-p-4038031",
@@ -26551,7 +28449,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH205BL48",
+    "k": "MTMwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-combat-medic-viiskovyi-medyk-aptechka-m-4038035",
@@ -26580,7 +28480,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH206BL48",
+    "k": "NTMwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-bombastik-molytva-na-vdachu-miny-letiat-4038043",
@@ -26609,7 +28511,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH208BL48",
+    "k": "MzQwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-viiskova-divchyna-z-mikrof-4038051",
@@ -26638,7 +28542,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH210BL48",
+    "k": "MTUwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-voron-rozkryv-kryla-kolo-iz-run-chornyi-4038047",
@@ -26667,7 +28573,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH209BL48",
+    "k": "NzQwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-zachekaie-karta-vidobrazhennia-vi-4038055",
@@ -26696,7 +28604,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH211BL48",
+    "k": "NTUwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-borotba-skeletiv-brosok-cherez-stehno-c-4038059",
@@ -26725,7 +28635,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH212BL48",
+    "k": "OTUwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-llie-viinu-na-zemliu-chornyi-4038063",
@@ -26754,7 +28666,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH213BL48",
+    "k": "MzYwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-dambil-bambas-2014-skelet-na-zaliznomu--4038075",
@@ -26783,7 +28697,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH216BL48",
+    "k": "NTcwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-cherep-tryzub-zhovto-blakytnyi-chornyi-4038083",
@@ -26812,7 +28728,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH218BL48",
+    "k": "MzgwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-diva-mariia-z-minamy-u-rukakh-chornyi-4038067",
@@ -26841,7 +28759,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH214BL48",
+    "k": "NzYwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-vona-ioho-chekaie-a-vin-riv-striliaie-a-4038091",
@@ -26870,7 +28790,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH220BL48",
+    "k": "MTkwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-vse-pid-kontrolem-vyi-napriamok-skelet--4038087",
@@ -26899,7 +28821,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH219BL48",
+    "k": "NzgwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-volia-do-peremohy-v-nashii-krovi-vikinh-4038095",
@@ -26928,7 +28852,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH221BL48",
+    "k": "NTkwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-vikinh-dovhyi-art-runy-chornyi-4038103",
@@ -26957,7 +28883,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH223BL48",
+    "k": "MzAxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-divchyna-ta-skelet-obiimy-kolir-versiia-4038115",
@@ -26986,7 +28914,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH226BL48",
+    "k": "NTExODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-v-tobi-tsentr-moho-vsesvitu-divchyna-ta-4038111",
@@ -27015,7 +28945,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH225BL48",
+    "k": "MTExODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-divchyna-ta-skelet-obiimy-ch-b-versiia--4038119",
@@ -27044,7 +28976,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH227BL48",
+    "k": "OTExODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-motanka-divchyna-vinok-z-chervonykh-mak-4038127",
@@ -27073,7 +29007,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH229BL48",
+    "k": "NzIxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-z-avtomatom-ta-dv-4038131",
@@ -27102,7 +29038,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH230BL48",
+    "k": "MTMxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-navkolo-letiat-ku-4038123",
@@ -27131,7 +29069,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH228BL48",
+    "k": "MzIxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-divchyna-ukrainka-z-avtomatom-vinok-mak-4038135",
@@ -27160,7 +29100,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH231BL48",
+    "k": "NTMxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-z-avtomatom-tatu--4038140",
@@ -27189,7 +29131,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH232BL48",
+    "k": "MDQxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-tatu-prykryvaie-h-4038144",
@@ -27218,7 +29162,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH233BL48",
+    "k": "NDQxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-z-pistoletom-zmii-4038152",
@@ -27247,7 +29193,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH235BL48",
+    "k": "MjUxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-artyleriia-ta-raketni-viiska-herb-chorn-4038168",
@@ -27276,7 +29224,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH239BL48",
+    "k": "ODYxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-artyleriia-bohy-viiny-cherep-chornyi-4038164",
@@ -27305,7 +29255,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH238BL48",
+    "k": "NDYxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-demonytsia-z-avtomatom-v-navushnykakh-p-4038172",
@@ -27334,7 +29286,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH240BL48",
+    "k": "MjcxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-azovstal-mariupol-azovstal-mariupol-vii-4038176",
@@ -27363,7 +29317,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH241BL48",
+    "k": "NjcxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-this-too-shall-pass-viisko-4038193",
@@ -27392,7 +29348,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH245BL48",
+    "k": "MzkxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-ahs-skelet-striliaie-chornyi-4038181",
@@ -27421,7 +29379,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH242BL48",
+    "k": "MTgxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-one-shot-one-kill-cherep-s-4038197",
@@ -27450,7 +29410,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH246BL48",
+    "k": "NzkxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-scumzilla-skelet-u-balakhoni-kolorovyi--4038205",
@@ -27479,7 +29441,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH248BL48",
+    "k": "NTAyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-machine-gunner-minometnyk-skelet-z-mino-4038225",
@@ -27508,7 +29472,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH253BL48",
+    "k": "NTIyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-medic-viiskovyi-medyk-skelet-vytiahaie--4038217",
@@ -27537,7 +29503,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH251BL48",
+    "k": "NzEyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-karta-taro-smert-z-minometom-tryzub-her-4038229",
@@ -27566,7 +29534,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH254BL48",
+    "k": "OTIyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-infantry-viiskovyi-v-balaklavi-z-avtoma-4038241",
@@ -27595,7 +29565,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH257BL48",
+    "k": "MTQyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-into-the-storm-morska-pikh-4038237",
@@ -27624,7 +29596,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH256BL48",
+    "k": "NzMyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-happy-tree-friends-try-skelety-tantsiui-4038245",
@@ -27653,7 +29627,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH258BL48",
+    "k": "NTQyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-boom-drone-pilot-fpv-dron-u-poloti-herb-4038257",
@@ -27682,7 +29658,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH261BL48",
+    "k": "NzUyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-karta-taro-minometnyk-postril-chornyi-4038249",
@@ -27711,7 +29689,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH259BL48",
+    "k": "OTQyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-for-the-boys-dlia-khloptsi-4038261",
@@ -27740,7 +29720,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH262BL48",
+    "k": "MTYyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-warrior-viiskovyi-runy-avtomat-hvyntivk-4038270",
@@ -27769,7 +29751,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH264BL48",
+    "k": "MDcyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-bohynia-spravedlyvosti-nem-4038265",
@@ -27798,7 +29782,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH263BL48",
+    "k": "NTYyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-drone-pilot-fpv-dron-z-hranatoiu-skyd-c-4038278",
@@ -27827,7 +29813,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH266BL48",
+    "k": "ODcyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-engineer-troops-skelet-z-minamy-tryzub--4038274",
@@ -27856,7 +29844,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH265BL48",
+    "k": "NDcyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-hraf-drakula-vladislav-dracula-art-chor-4038282",
@@ -27885,7 +29875,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH267BL48",
+    "k": "MjgyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskovyi-avtomat-teplovizor-chornyi-4064041",
@@ -27914,7 +29906,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI065",
+    "k": "MTQwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-karta-skelet-z-avtomatom-chornyi-4064053",
@@ -27943,7 +29937,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI129",
+    "k": "MzUwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-kombat-medyk-chornyi-4064068",
@@ -27972,7 +29968,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI209",
+    "k": "ODYwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-divchyna-viiskova-pid-lunoiu-chornyi-4064056",
@@ -28001,7 +29999,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI145",
+    "k": "NjUwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-divchyna-sanset-v-sholomi-chornyi-4064065",
@@ -28030,7 +30030,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI193",
+    "k": "NTYwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-nadiia-na-vdachu-miny-z-neba-chornyi-4064074",
@@ -28059,7 +30061,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI241",
+    "k": "NDcwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-borotba-skeletiv-chornyi-4064089",
@@ -28088,7 +30092,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI321",
+    "k": "OTgwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-laskavo-prosymo-do-pekla-chornyi-4064083",
@@ -28117,7 +30123,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI289",
+    "k": "MzgwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-minometnyk-chornyi-4064115",
@@ -28146,7 +30154,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI449",
+    "k": "NTExNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sekta-divchyna-na-stoli-chornyi-4064086",
@@ -28175,7 +30185,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI305",
+    "k": "NjgwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-bohynia-spravedlyvosti-z-terezamy-chornyi-4064130",
@@ -28204,7 +30216,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI529",
+    "k": "MDMxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-tanok-zi-smert-chornyi-4064133",
@@ -28233,7 +30247,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI545",
+    "k": "MzMxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-shadow-team-skelet-smert-na-kladovyshch-4038302",
@@ -28262,7 +30278,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH272BL48",
+    "k": "MjAzODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-donbas-porozhniak-ne-zhene-cherep-z-kos-4038290",
@@ -28291,7 +30309,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH269BL48",
+    "k": "MDkyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-iukreinian-sammer-chornyi-4064136",
@@ -28320,7 +30340,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI561",
+    "k": "NjMxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-dead-soul-mertva-dusha-skelet-na-zalizn-4038298",
@@ -28349,7 +30371,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH271BL48",
+    "k": "ODkyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-divchyna-ta-skelet-volnovakha-chornyi-4064139",
@@ -28378,7 +30402,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI577",
+    "k": "OTMxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-maska-oni-ta-mechi-chornyi-4064151",
@@ -28407,7 +30433,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI641",
+    "k": "MTUxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-bro-viiskovyi-skelet-krapli-chornyi-4038310",
@@ -28436,7 +30464,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH274BL48",
+    "k": "MDEzODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-bombass-viiskovyi-skelet-z-hvyntivkoiu--4038314",
@@ -28465,7 +30495,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH275BL48",
+    "k": "NDEzODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-better-to-die-than-to-be-a-coward-skele-4038323",
@@ -28494,7 +30526,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH277BL48",
+    "k": "MzIzODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-zachekaie-vidobrazhennia-karty-sk-4038318",
@@ -28523,7 +30557,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH276BL48",
+    "k": "ODEzODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-lyman-smert-z-avtomatom-chornyi-4064175",
@@ -28552,7 +30588,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI769",
+    "k": "NTcxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-odyn-postril-odyn-vbytyi-chornyi-4064163",
@@ -28581,7 +30619,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI705",
+    "k": "MzYxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-tinova-komanda-skelet-chornyi-4064178",
@@ -28610,7 +30650,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI785",
+    "k": "ODcxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-kartyna-vladyslav-drakula-chornyi-4064190",
@@ -28639,7 +30681,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI849",
+    "k": "MDkxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-chill-helikopter-chornyi-4064217",
@@ -28668,7 +30712,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1025",
+    "k": "NzEyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-z-pitbulem-chornyi-4064228",
@@ -28697,7 +30743,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1073",
+    "k": "ODIyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-fpv-fpv-dron-v-koli-chornyi-4064243",
@@ -28726,7 +30774,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1153",
+    "k": "MzQyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-indianets-z-toporamy-chornyi-4064258",
@@ -28755,7 +30805,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1233",
+    "k": "ODUyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-z-kosoiu-avtomatom-chornyi-4064223",
@@ -28784,7 +30836,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1057",
+    "k": "MzIyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-korol-bytv-sanset-king-of-battle-sunset-cho-4064261",
@@ -28813,7 +30867,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1249",
+    "k": "MTYyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-nizh-ta-maska-oni-chornyi-4064264",
@@ -28842,7 +30898,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1265",
+    "k": "NDYyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-voin-z-avtomatom-chervona-luna-chorn-4064275",
@@ -28871,7 +30929,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1313",
+    "k": "NTcyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-maska-oni-z-rohamy-chornyi-4064278",
@@ -28900,7 +30960,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1329",
+    "k": "ODcyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-v-plashchi-pobratym-chornyi-4064281",
@@ -28929,7 +30991,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1345",
+    "k": "MTgyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-santa-kruz-chornyi-4064284",
@@ -28958,7 +31022,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1361",
+    "k": "NDgyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-tysha-povna-luna-chornyi-4064290",
@@ -28987,7 +31053,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1393",
+    "k": "MDkyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-cherep-v-kastsi-voron-nizh-chornyi-4064296",
@@ -29016,7 +31084,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1425",
+    "k": "NjkyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskovyi-pikhotynets-povna-luna-chornyi-4064302",
@@ -29045,7 +31115,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1457",
+    "k": "MjAzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-spohliadannia-zirky-chornyi-4064305",
@@ -29074,7 +31146,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1473",
+    "k": "NTAzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-chornyi-4064311",
@@ -29103,7 +31177,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1505",
+    "k": "MTEzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-ta-vynyshchuvachi-cho-4064315",
@@ -29132,7 +31208,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1521",
+    "k": "NTEzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-divchyna-z-avtomatom-u-vinku-z-troiand-chor-4064318",
@@ -29161,7 +31239,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1537",
+    "k": "ODEzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-cherep-z-krylamy-zbroia-chornyi-4064329",
@@ -29190,7 +31270,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1585",
+    "k": "OTIzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-divchyna-viiskova-v-sholomi-z-troiandoiu-ch-4064321",
@@ -29219,7 +31301,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1553",
+    "k": "MTIzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-aptechka-ta-zbroia-chornyi-4064325",
@@ -29248,7 +31332,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1569",
+    "k": "NTIzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-taktychnyi-cherep-chornyi-4064332",
@@ -29277,7 +31363,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1601",
+    "k": "MjMzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskovi-pobratymy-chornyi-4064335",
@@ -29306,7 +31394,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1617",
+    "k": "NTMzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-soniachne-nebo-skelet-helikopt-4064338",
@@ -29335,7 +31425,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1633",
+    "k": "ODMzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-zapeklyk-vohon-ne-peche-chornyi-4064350",
@@ -29364,7 +31456,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1697",
+    "k": "MDUzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-divchyna-z-pistoletamy-chornyi-4064359",
@@ -29393,7 +31487,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1745",
+    "k": "OTUzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-divchyna-v-mastsi-skelet-vampir-chornyi-4064356",
@@ -29422,7 +31518,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1729",
+    "k": "NjUzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-usmishka-skelet-z-avtomatom-chornyi-4064368",
@@ -29451,7 +31549,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1793",
+    "k": "ODYzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-u-viiskovii-formi-palyt-chornyi-4064365",
@@ -29480,7 +31580,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1777",
+    "k": "NTYzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-snaiper-chornyi-4064380",
@@ -29509,7 +31611,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1857",
+    "k": "MDgzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-z-avtomatychnoiu-kosoiu-chornyi-4064377",
@@ -29538,7 +31642,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1841",
+    "k": "NzczNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-intelekt-intelligence-chornyi-4064362",
@@ -29567,7 +31673,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1761",
+    "k": "MjYzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-nichnyi-viiskovyi-chornyi-4064383",
@@ -29596,7 +31704,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1873",
+    "k": "MzgzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskovyi-skelet-chervona-luna-chornyi-4064386",
@@ -29625,7 +31735,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1889",
+    "k": "NjgzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-blakytni-tatu-chornyi-4064392",
@@ -29654,7 +31766,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1921",
+    "k": "MjkzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-na-pliazhi-chornyi-4064395",
@@ -29683,7 +31797,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1937",
+    "k": "NTkzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-ta-avto-chornyi-4064414",
@@ -29712,7 +31828,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2033",
+    "k": "NDE0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-my-chill-ne-vbyvaite-mii-chill-4064398",
@@ -29741,7 +31859,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1953",
+    "k": "ODkzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-na-serfi-serfinh-chor-4064404",
@@ -29770,7 +31890,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1985",
+    "k": "NDA0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-send-noods-divchyna-spahetti-c-4064420",
@@ -29799,7 +31921,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2065",
+    "k": "MDI0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-na-foni-sontsia-chorn-4064424",
@@ -29828,7 +31952,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2081",
+    "k": "NDI0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-zavzhdy-v-moii-holovi-chornyi-4064427",
@@ -29857,7 +31983,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2097",
+    "k": "NzI0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-d-ont-smoke-ne-khochesh-palyty-4064430",
@@ -29886,7 +32014,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2113",
+    "k": "MDM0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-z-kosoiu-na-pliazhi-c-4064433",
@@ -29915,7 +32045,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2129",
+    "k": "MzM0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-for-the-boys-dlia-khloptsiv-ch-4064436",
@@ -29944,7 +32076,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2145",
+    "k": "NjM0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-chervona-luna-chornyi-4064440",
@@ -29973,7 +32107,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2161",
+    "k": "MDQ0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-tears-from-the-sun-slozy-vid-s-4064443",
@@ -30002,7 +32138,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2177",
+    "k": "MzQ0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-cherep-robot-chornyi-4064453",
@@ -30031,7 +32169,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2225",
+    "k": "MzU0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-zelenyi-cherep-v-teplovizori-c-4064456",
@@ -30060,7 +32200,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2241",
+    "k": "NjU0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-avto-more-pliazh-chor-4064459",
@@ -30089,7 +32231,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2257",
+    "k": "OTU0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-luck-vira-u-vdachu-na-foni-voh-4064462",
@@ -30118,7 +32262,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2274",
+    "k": "MjY0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-rebellion-bloodline-rodovid-povstannia-chor-4064465",
@@ -30147,7 +32293,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2289",
+    "k": "NTY0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-cherep-prapor-ukrainy-tryzub-chornyi-4064573",
@@ -30176,7 +32324,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2865",
+    "k": "Mzc1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-demon-pid-maskoiu-divchyny-cho-4064567",
@@ -30205,7 +32355,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2833",
+    "k": "NzY1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-stay-rad-zalyshaisia-shchaslyv-4064579",
@@ -30234,7 +32386,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2897",
+    "k": "OTc1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-ne-pomyrai-chervonyi-ta-synii--4064588",
@@ -30263,7 +32417,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2945",
+    "k": "ODg1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-z-kuliamy-chornyi-4064582",
@@ -30292,7 +32448,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2913",
+    "k": "Mjg1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-cherep-vybyti-zuby-chornyi-4064606",
@@ -30321,7 +32479,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3041",
+    "k": "NjA2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-ne-pomyrai-z-troiandoiu-chorny-4064594",
@@ -30350,7 +32510,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2977",
+    "k": "NDk1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-ahs-chornyi-4064631",
@@ -30379,7 +32541,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3169",
+    "k": "MTM2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-ride-or-die-id-abo-pomry-chorn-4064591",
@@ -30408,7 +32572,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2961",
+    "k": "MTk1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-ta-zlyi-pes-chornyi-4064643",
@@ -30437,7 +32603,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3233",
+    "k": "MzQ2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-narechena-smerti-chornyi-4064646",
@@ -30466,7 +32634,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3249",
+    "k": "NjQ2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-oblyzuie-minomet-chor-4064652",
@@ -30495,7 +32665,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3281",
+    "k": "MjU2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-diva-mariia-na-foni-vynyshchuv-4064658",
@@ -30524,7 +32696,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3313",
+    "k": "ODU2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-kartyna-motanka-chornyi-4064661",
@@ -30553,7 +32727,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3329",
+    "k": "MTY2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskova-divchyna-ukrainka-chornyi-4064649",
@@ -30582,7 +32758,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3265",
+    "k": "OTQ2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-smert-sydyt-na-misiatsi-chorny-4064673",
@@ -30611,7 +32789,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3393",
+    "k": "Mzc2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-monakhynia-chornyi-4064679",
@@ -30640,7 +32820,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3425",
+    "k": "OTc2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-ta-skelet-chornyi-4064664",
@@ -30669,7 +32851,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3345",
+    "k": "NDY2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-memento-mori-divchyna-ta-kuli--4064700",
@@ -30698,7 +32882,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3537",
+    "k": "MDA3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-karta-taro-chaklun-chornyi-4064682",
@@ -30727,7 +32913,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3441",
+    "k": "Mjg2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-ta-skelet-obiimy-kolo-4064691",
@@ -30756,7 +32944,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3489",
+    "k": "MTk2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-ta-skelet-memento-mor-4064706",
@@ -30785,7 +32975,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3569",
+    "k": "NjA3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-ta-skelet-v-kvadrati--4064709",
@@ -30814,7 +33006,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3585",
+    "k": "OTA3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-idu-na-vy-vovk-chornyi-4064715",
@@ -30843,7 +33037,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3617",
+    "k": "NTE3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-dron-na-shchyti-chornyi-4064724",
@@ -30872,7 +33068,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3665",
+    "k": "NDI3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-vikinh-u-sholomi-chornyi-4064731",
@@ -30901,7 +33099,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3697",
+    "k": "MTM3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-zakhysnyk-neba-chornyi-4064741",
@@ -30930,7 +33130,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3745",
+    "k": "MTQ3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-karta-taro-diva-mariia-v-teplo-4064762",
@@ -30959,7 +33161,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3857",
+    "k": "MjY3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-vovk-ta-cherep-chornyi-4064768",
@@ -30988,7 +33192,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3889",
+    "k": "ODY3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-diva-mariia-z-minamy-v-rukakh--4064771",
@@ -31017,7 +33223,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3905",
+    "k": "MTc3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-smert-na-kraiu-prirvy-chornyi-4064468",
@@ -31046,7 +33254,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2305",
+    "k": "ODY0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-minomet-na-truni-z-troiandamy--4064474",
@@ -31075,7 +33285,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2337",
+    "k": "NDc0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-avtomat-na-truni-z-troiandamy--4064471",
@@ -31104,7 +33316,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2321",
+    "k": "MTc0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-smert-na-rivni-zemli-divchyna--4064477",
@@ -31133,7 +33347,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2353",
+    "k": "Nzc0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-we-raid-reid-na-zakhodi-sontsi-4064480",
@@ -31162,7 +33378,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2369",
+    "k": "MDg0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-z-hranatoiu-chornyi-4064492",
@@ -31191,7 +33409,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2433",
+    "k": "Mjk0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-skulls-souls-smert-biliard-cho-4064495",
@@ -31220,7 +33440,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2449",
+    "k": "NTk0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-skelet-na-foni-vybukhu-chornyi-4064498",
@@ -31249,7 +33471,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2465",
+    "k": "ODk0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-life-is-too-damn-good-zhyttia--4064501",
@@ -31278,7 +33502,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2481",
+    "k": "MTA1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-for-the-boys-dlia-khloptsiv-sn-4064504",
@@ -31307,7 +33533,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2497",
+    "k": "NDA1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-just-d-ont-suck-ne-smokchy-cho-4064507",
@@ -31336,7 +33564,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2513",
+    "k": "NzA1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-samurai-mechi-chornyi-4064510",
@@ -31365,7 +33595,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2529",
+    "k": "MDE1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-smert-u-maskuvanni-chornyi-4064513",
@@ -31394,7 +33626,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2545",
+    "k": "MzE1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-target-acquisition-zakhoplenni-4064516",
@@ -31423,7 +33657,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2561",
+    "k": "NjE1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-smert-nikoly-ne-bula-vyborom-c-4064522",
@@ -31452,7 +33688,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2593",
+    "k": "MjI1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-kali-z-cherepamy-chornyi-4064519",
@@ -31481,7 +33719,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2577",
+    "k": "OTE1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-na-raketi-chornyi-4064525",
@@ -31510,7 +33750,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2609",
+    "k": "NTI1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-memento-vivere-pamiatai-shcho--4064531",
@@ -31539,7 +33781,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2641",
+    "k": "MTM1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-z-blakytnym-volossiam-4064528",
@@ -31568,7 +33812,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2625",
+    "k": "ODI1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-na-snaiperskii-hvynti-4064537",
@@ -31597,7 +33843,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2673",
+    "k": "NzM1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-ta-ianhol-smerti-chor-4064534",
@@ -31626,7 +33874,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2657",
+    "k": "NDM1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-minometnytsia-chornyi-4064540",
@@ -31655,7 +33905,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2689",
+    "k": "MDQ1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-nvr-hurried-nikoly-ne-pospisha-4064546",
@@ -31684,7 +33936,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2721",
+    "k": "NjQ1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-karta-smert-na-koni-chornyi-4064549",
@@ -31713,7 +33967,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2737",
+    "k": "OTQ1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-skelet-dron-povnyi-misiats-cho-4064552",
@@ -31742,7 +33998,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2753",
+    "k": "MjU1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-cherep-z-kosamy-chornyi-4064558",
@@ -31771,7 +34029,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2785",
+    "k": "ODU1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-voron-sydyt-na-cherepi-chornyi-4064774",
@@ -31800,7 +34060,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3921",
+    "k": "NDc3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-z-kynzhalamy-chornyi-4064780",
@@ -31829,7 +34091,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3953",
+    "k": "MDg3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-idu-na-vy-vovk-lavrovyi-vinok-ta-tryzub-cho-4064786",
@@ -31858,7 +34122,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3985",
+    "k": "Njg3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-kozak-volia-abo-smert-chornyi-4064792",
@@ -31887,7 +34153,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4017",
+    "k": "Mjk3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-mekhvod-chornyi-4064831",
@@ -31916,7 +34184,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4225",
+    "k": "MTM4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-molodist-v-okopakh-skelet-chornyi-4064801",
@@ -31945,7 +34215,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4065",
+    "k": "MTA4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-kozak-strashne-oblychchia-chornyi-4064840",
@@ -31974,7 +34246,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4273",
+    "k": "MDQ4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-serebrianskyi-lis-lis-chudes-chornyi-4064834",
@@ -32003,7 +34277,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4241",
+    "k": "NDM4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-azovstal-mariupol-chornyi-4064849",
@@ -32032,7 +34308,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4321",
+    "k": "OTQ4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sso-zsu-chornyi-4064858",
@@ -32061,7 +34339,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4369",
+    "k": "ODU4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-tank-traky-syla-chornyi-4064867",
@@ -32090,7 +34370,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4417",
+    "k": "NzY4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-tankovi-viiska-chornyi-4064879",
@@ -32119,7 +34401,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4481",
+    "k": "OTc4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-karta-taro-snaiper-chornyi-4064876",
@@ -32148,7 +34432,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4465",
+    "k": "Njc4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-artyleriia-zolotyi-herb-chornyi-4064882",
@@ -32177,7 +34463,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4497",
+    "k": "Mjg4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-boiovyi-khomiak-ukraina-chornyi-4064891",
@@ -32206,7 +34494,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4545",
+    "k": "MTk4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-cherep-u-vohni-chornyi-4064894",
@@ -32235,7 +34525,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4561",
+    "k": "NDk4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-cherep-ta-kynzhal-chornyi-4064897",
@@ -32264,7 +34556,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4577",
+    "k": "Nzk4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-zachekaie-styl-santa-kruz-chornyi-4064900",
@@ -32293,7 +34587,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4593",
+    "k": "MDA5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-cherep-teplovizor-chorno-bilyi-chornyi-4064906",
@@ -32322,7 +34618,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4625",
+    "k": "NjA5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-multiashna-smert-z-tsyharkoiu-chornyi-4064909",
@@ -32351,7 +34649,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4641",
+    "k": "OTA5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-u-truni-chornyi-4064918",
@@ -32380,7 +34680,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4689",
+    "k": "ODE5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-cherep-viiskovyi-miazy-chornyi-4064915",
@@ -32409,7 +34711,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4673",
+    "k": "NTE5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-borodatyi-skelet-u-truni-chornyi-4064921",
@@ -32438,7 +34742,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4705",
+    "k": "MTI5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-snaiper-u-rombi-chornyi-4064924",
@@ -32467,7 +34773,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4721",
+    "k": "NDI5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-dshv-chornyi-4064930",
@@ -32496,7 +34804,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4753",
+    "k": "MDM5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-z-rohamy-v-kozhanii-kurttsi-chornyi-4064979",
@@ -32525,7 +34835,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5009",
+    "k": "OTc5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smertelnyi-cherep-z-avtomatamy-ta-kosamy-ch-4064943",
@@ -32554,7 +34866,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4817",
+    "k": "MzQ5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-z-dzhavelinom-chornyi-4064991",
@@ -32583,7 +34897,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5073",
+    "k": "MTk5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-okop-de-zhaneiro-rio-de-posadka-chornyi-4064988",
@@ -32612,7 +34928,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5057",
+    "k": "ODg5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-z-sokyroiu-ta-vynyshchuvach-bombardu-4065000",
@@ -32641,7 +34959,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5121",
+    "k": "MDAwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-chaklun-minometnyk-miny-chornyi-4065003",
@@ -32670,7 +34990,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5137",
+    "k": "MzAwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-snaiper-na-nebesakh-chornyi-4065006",
@@ -32699,7 +35021,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5153",
+    "k": "NjAwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-z-minoiu-u-truni-ch-b-chornyi-4065016",
@@ -32728,7 +35052,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5201",
+    "k": "NjEwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-povitriana-rozvidka-skelet-z-krylamy-chorny-4065009",
@@ -32757,7 +35083,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5169",
+    "k": "OTAwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskovyi-skelet-u-dymu-chornyi-4065012",
@@ -32786,7 +35114,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5185",
+    "k": "MjEwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-ianhol-z-krylamy-ta-prapor-ukrainy-c-4065022",
@@ -32815,7 +35145,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5233",
+    "k": "MjIwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-saper-bez-prava-na-pomylku-chornyi-4065019",
@@ -32844,7 +35176,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5217",
+    "k": "OTEwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-opa-khyliant-pid-dulom-chornyi-4065037",
@@ -32873,7 +35207,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5313",
+    "k": "NzMwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-dyvitsia-smerti-v-ochi-skelet-chornyi-4065028",
@@ -32902,7 +35238,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5265",
+    "k": "ODIwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-donbas-skelet-bilia-vohnyshcha-4065043",
@@ -32931,7 +35269,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5345",
+    "k": "MzQwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-boiovyi-enot-kursk-prapor-ukrainy-chornyi-4065049",
@@ -32960,7 +35300,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5377",
+    "k": "OTQwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-tankist-skelet-chornyi-4065058",
@@ -32989,7 +35331,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5425",
+    "k": "ODUwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-snaiper-karta-taro-chornyi-4068378",
@@ -33018,7 +35362,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH155",
+    "k": "ODczODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskovyi-z-praporom-ukrainy-na-zruinovanom-4065061",
@@ -33047,7 +35393,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5441",
+    "k": "MTYwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-khto-bizhyt-vid-smerti-toi-bizhyt-ii-nazust-4065070",
@@ -33076,7 +35424,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5489",
+    "k": "MDcwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-snaiper-u-truni-chornyi-4068382",
@@ -33105,7 +35455,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH177",
+    "k": "MjgzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-krashche-pomerty-stoiachy-nizh-zhyty-na-kol-4065073",
@@ -33134,7 +35486,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5505",
+    "k": "MzcwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-zachekaie-skelet-sobaka-runy-chornyi-4068384",
@@ -33163,7 +35517,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH188",
+    "k": "NDgzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-minometnyi-doshch-welcome-to-hell-chorn-4068386",
@@ -33192,7 +35548,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH199",
+    "k": "NjgzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-zachekaie-skelet-z-hvyntivkoiu-chornyi-4068390",
@@ -33221,7 +35579,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH221",
+    "k": "MDkzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-viiskovyi-skelet-hvyntivka-teplovizor-chornyi-4068392",
@@ -33250,7 +35610,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH232",
+    "k": "MjkzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-snaiper-na-kladovyshchi-chornyi-4068394",
@@ -33279,7 +35641,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH243",
+    "k": "NDkzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-snaiper-bez-prava-na-pomylku-chornyi-4068398",
@@ -33308,7 +35672,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH265",
+    "k": "ODkzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-viiskovyi-skelet-ta-vynyshchuvach-chornyi-4068404",
@@ -33337,7 +35703,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH298",
+    "k": "NDA0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-artyleriia-zolotyi-herb-chornyi-4068406",
@@ -33366,7 +35734,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH309",
+    "k": "NjA0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-ne-ssy-vyvezu-vodii-skelet-chornyi-4068408",
@@ -33395,7 +35765,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH320",
+    "k": "ODA0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-moia-liubov-zavzhdy-z-toboiu-divchyna-skelet--4068412",
@@ -33424,7 +35796,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH342",
+    "k": "MjE0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-my-vse-bachymo-divchyna-dron-chornyi-4068414",
@@ -33453,7 +35827,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH353",
+    "k": "NDE0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-mekhvod-cherep-kryla-chornyi-4068416",
@@ -33482,7 +35858,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH364",
+    "k": "NjE0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-krynky-viiskovyi-skelet-krapli-chornyi-4068418",
@@ -33511,7 +35889,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH375",
+    "k": "ODE0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-karta-taro-diva-mariia-teplovizor-sunset-goon-4068420",
@@ -33540,7 +35920,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH386",
+    "k": "MDI0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-zhyttia-batkivshchyni-chest-nikomu-skelet-run-4068424",
@@ -33569,7 +35951,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH408",
+    "k": "NDI0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-voron-na-cherepi-chornyi-4068434",
@@ -33598,7 +35982,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH463",
+    "k": "NDM0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-karta-taro-chaklun-wizard-chornyi-4068442",
@@ -33627,7 +36013,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH507",
+    "k": "MjQ0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-intelekt-cherep-robot-vovk-chornyi-4068440",
@@ -33656,7 +36044,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH496",
+    "k": "MDQ0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-bafomet-pentohrama-chornyi-4068446",
@@ -33685,7 +36075,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH529",
+    "k": "NjQ0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-tsinui-kozhen-moment-divchyna-skelet-ch-b-ver-4068452",
@@ -33714,7 +36106,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH562",
+    "k": "MjU0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-dambitelnitsa-bambasa-skelet-sobaka-chornyi-4068448",
@@ -33743,7 +36137,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH540",
+    "k": "ODQ0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-monashka-z-dzhavelinom-chornyi-4068456",
@@ -33772,7 +36168,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH584",
+    "k": "NjU0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-skelet-u-plashchi-chornyi-4068562",
@@ -33801,7 +36199,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1156",
+    "k": "MjY1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-skelet-zi-snaiperskoiu-hvyntivkoiu-na-foni-ru-4068566",
@@ -33830,7 +36230,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1178",
+    "k": "NjY1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-viiskovyi-skelet-u-panami-chervona-luna-chorn-4068568",
@@ -33859,7 +36261,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1189",
+    "k": "ODY1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-pokazuie-paltsem-chervona-luna-chornyi-4068571",
@@ -33888,7 +36292,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1200",
+    "k": "MTc1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-rubizh-herb-chornyi-4068575",
@@ -33917,7 +36323,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1222",
+    "k": "NTc1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-robymo-nemozhlyve-dlia-nevdiachnykh-skelet-ts-4068577",
@@ -33946,7 +36354,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1233",
+    "k": "Nzc1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-lytsar-na-chornomu-koni-viisko-skeletiv-chorn-4068573",
@@ -33975,7 +36385,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1211",
+    "k": "Mzc1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-z-hvyntivkoiu-u-rombi-skelet-chornyi-4068579",
@@ -34004,7 +36416,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1244",
+    "k": "OTc1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-viiskovyi-u-tini-chornyi-4068584",
@@ -34033,7 +36447,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1266",
+    "k": "NDg1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-zapobihty-vriatuvaty-dopomohty-medyk-chornyi-4068587",
@@ -34062,7 +36478,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1277",
+    "k": "Nzg1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smertelnyi-kukhar-cherep-chornyi-4068591",
@@ -34091,7 +36509,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1299",
+    "k": "MTk1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-viiskovyi-medyk-maska-chuma-chornyi-4068599",
@@ -34120,7 +36540,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1343",
+    "k": "OTk1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-molodist-v-okopakh-viiskovyi-skelet-chornyi-4068603",
@@ -34149,7 +36571,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1365",
+    "k": "MzA2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-skelet-z-kulemetom-chornyi-4068607",
@@ -34178,7 +36602,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1387",
+    "k": "NzA2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-my-ne-obyraly-viinu-skelet-viiskovyi-chornyi-4068609",
@@ -34207,7 +36633,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1398",
+    "k": "OTA2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-skelet-z-sobakoiu-tryzub-chornyi-4068597",
@@ -34236,7 +36664,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1332",
+    "k": "Nzk1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-cherep-v-dumkakh-i-v-sertsi-chor-4068616",
@@ -34265,7 +36695,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1431",
+    "k": "NjE2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-piatnytsia-chornyi-4068618",
@@ -34294,7 +36726,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1442",
+    "k": "ODE2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-minometnytsia-chornyi-4068624",
@@ -34323,7 +36757,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1475",
+    "k": "NDI2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-truna-zakhid-sontsia-ch-4068620",
@@ -34352,7 +36788,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1453",
+    "k": "MDI2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-never-hurried-skelet-tank-chorny-4068622",
@@ -34381,7 +36819,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1464",
+    "k": "MjI2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-chornyi-4068626",
@@ -34410,7 +36850,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1486",
+    "k": "NjI2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-karta-taro-smert-na-koni-chornyi-4068628",
@@ -34439,7 +36881,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1497",
+    "k": "ODI2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-skelet-snaiper-ta-troiandy-chorn-4068630",
@@ -34468,7 +36912,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1508",
+    "k": "MDM2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-stay-strapped-or-get-clapped-ske-4068634",
@@ -34497,7 +36943,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1530",
+    "k": "NDM2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-rodovid-povstannia-skelet-z-avto-4068636",
@@ -34526,7 +36974,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1541",
+    "k": "NjM2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-skelet-smert-na-kraiu-prirvy-cho-4068632",
@@ -34555,7 +37005,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1519",
+    "k": "MjM2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-sontse-poluden-chornyi-4068642",
@@ -34584,7 +37036,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1574",
+    "k": "MjQ2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-samurai-chornyi-4068638",
@@ -34613,7 +37067,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1552",
+    "k": "ODM2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-z-synim-volossiam-chorn-4068640",
@@ -34642,7 +37098,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1563",
+    "k": "MDQ2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-skelet-zi-skeitom-chornyi-4068644",
@@ -34671,7 +37129,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1585",
+    "k": "NDQ2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-na-serfinhu-chornyi-4068646",
@@ -34700,7 +37160,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1596",
+    "k": "NjQ2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-viiskova-divchyna-chervona-luna--4068648",
@@ -34729,7 +37191,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1607",
+    "k": "ODQ2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-ta-sobaka-ne-khochesh-p-4068650",
@@ -34758,7 +37222,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1618",
+    "k": "MDU2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-na-mini-memento-mori-ch-4068654",
@@ -34787,7 +37253,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1640",
+    "k": "NDU2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-cherep-kosy-teplovizor-chornyi-4068652",
@@ -34816,7 +37284,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1629",
+    "k": "MjU2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-smert-hraie-na-biliardi-chornyi-4068656",
@@ -34845,7 +37315,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1651",
+    "k": "NjU2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-z-binoklem-chornyi-4068664",
@@ -34874,7 +37346,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1695",
+    "k": "NDY2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-zelenyi-cherep-z-teplovizorom-ch-4068666",
@@ -34903,7 +37377,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1706",
+    "k": "NjY2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-vira-u-vdachu-vohon-skelet-miny--4068670",
@@ -34932,7 +37408,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1728",
+    "k": "MDc2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-mashyna-pliazh-chornyi-4068668",
@@ -34961,7 +37439,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1717",
+    "k": "ODY2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-zhovti-tatu-avtomat-cho-4068672",
@@ -34990,7 +37470,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1739",
+    "k": "Mjc2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchata-iashchyk-snariadiv-plia-4068674",
@@ -35019,7 +37501,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1750",
+    "k": "NDc2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-kali-indiiska-chornyi-4068676",
@@ -35048,7 +37532,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1761",
+    "k": "Njc2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-na-pliazhi-helikopter-v-4068678",
@@ -35077,7 +37563,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1772",
+    "k": "ODc2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-ne-biisia-art-chornyi-4068682",
@@ -35106,7 +37594,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1794",
+    "k": "Mjg2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-skelet-na-troni-dzhunhli-chornyi-4068680",
@@ -35135,7 +37625,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1783",
+    "k": "MDg2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-snaiperska-hvyntivka-u-truni-z-t-4068684",
@@ -35164,7 +37656,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1805",
+    "k": "NDg2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-minomet-u-truni-z-troiandamy-cho-4068686",
@@ -35193,7 +37687,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1816",
+    "k": "Njg2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-skelet-zakhid-sontsia-helikopter-4068690",
@@ -35222,7 +37718,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1838",
+    "k": "MDk2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-reid-na-zakhodi-sontsia-4068688",
@@ -35251,7 +37749,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1827",
+    "k": "ODg2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-borodatyi-skelet-na-foni-vybukhu-4068692",
@@ -35280,7 +37780,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1849",
+    "k": "Mjk2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-vinok-z-cherepamy-chorn-4068694",
@@ -35309,7 +37811,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1860",
+    "k": "NDk2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-morska-pikhota-prytsil-palmy-cho-4068696",
@@ -35338,7 +37842,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1871",
+    "k": "Njk2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-ta-skelet-chornyi-4068698",
@@ -35367,7 +37873,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1882",
+    "k": "ODk2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-karta-taro-memento-mori-skelet-s-4068702",
@@ -35396,7 +37904,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1904",
+    "k": "MjA3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-avto-palmy-chornyi-4068704",
@@ -35425,7 +37935,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1915",
+    "k": "NDA3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-oni-katana-chornyi-4068708",
@@ -35454,7 +37966,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1937",
+    "k": "ODA3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-palaiut-palmy-helikopte-4068706",
@@ -35483,7 +37997,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1926",
+    "k": "NjA3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-faith-in-luck-skelet-miny-chorny-4068710",
@@ -35512,7 +38028,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1948",
+    "k": "MDE3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-na-khmarakh-chornyi-4068712",
@@ -35541,7 +38059,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1959",
+    "k": "MjE3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-avto-politsii-dym-palaie-chornyi-4068720",
@@ -35570,7 +38090,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2003",
+    "k": "MDI3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-kozak-art-strashnyi-ukraina-chornyi-4068724",
@@ -35599,7 +38121,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2025",
+    "k": "NDI3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-dron-posmishka-skydaie-minu-chornyi-4068740",
@@ -35628,7 +38152,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2113",
+    "k": "MDQ3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-idu-na-vy-vovk-chervona-luna-chornyi-4068728",
@@ -35657,7 +38183,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2047",
+    "k": "ODI3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-idu-na-vy-herb-vinok-vovk-chornyi-4068714",
@@ -35686,7 +38214,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1970",
+    "k": "NDE3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-cherep-probytyi-kuleiu-kistka-chornyi-4068752",
@@ -35715,7 +38245,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2179",
+    "k": "MjU3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-cherep-teplovizor-chornyi-4068750",
@@ -35744,7 +38276,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2168",
+    "k": "MDU3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-viiskovyi-v-teplovizori-z-hvyntivkoiu-chornyi-4068756",
@@ -35773,7 +38307,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2201",
+    "k": "NjU3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-zavzhdy-pershi-herb-kryla-chornyi-4068734",
@@ -35802,7 +38338,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2080",
+    "k": "NDM3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-viiskovyi-skelet-rushnytsia-dron-fpv-rozvidka-4068760",
@@ -35831,7 +38369,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2223",
+    "k": "MDY3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-izh-slabkykh-kit-z-mysheiu-v-zubakh-cherep-ch-4068768",
@@ -35860,7 +38400,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2267",
+    "k": "ODY3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-bombastik-molytva-na-vdachu-miny-letiat-skele-4068770",
@@ -35889,7 +38431,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2278",
+    "k": "MDc3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-voron-rozkryv-kryla-kolo-iz-run-chornyi-4068772",
@@ -35918,7 +38462,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2289",
+    "k": "Mjc3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-zachekaie-karta-vidobrazhennia-viiskovy-4068776",
@@ -35947,7 +38493,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2311",
+    "k": "Njc3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-viiskova-divchyna-z-mikrofonom-t-4068774",
@@ -35976,7 +38524,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2300",
+    "k": "NDc3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-borotba-skeletiv-brosok-cherez-stehno-chornyi-4068778",
@@ -36005,7 +38555,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2322",
+    "k": "ODc3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-llie-viinu-na-zemliu-chornyi-4068780",
@@ -36034,7 +38586,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2333",
+    "k": "MDg3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-vse-pid-kontrolem-vyi-napriamok-skelet-palyt--4068792",
@@ -36063,7 +38617,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2399",
+    "k": "Mjk3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-diva-mariia-z-minamy-u-rukakh-chornyi-4068782",
@@ -36092,7 +38648,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2344",
+    "k": "Mjg3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-volia-do-peremohy-v-nashii-krovi-vikinh-z-top-4068796",
@@ -36121,7 +38679,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2421",
+    "k": "Njk3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-divchyna-ta-skelet-obiimy-kolir-versiia-1-cho-4068806",
@@ -36150,7 +38710,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2476",
+    "k": "NjA4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-divchyna-ta-skelet-obiimy-ch-b-versiia-1-chor-4068808",
@@ -36179,7 +38741,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2487",
+    "k": "ODA4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-navkolo-letiat-kuli-cho-4068810",
@@ -36208,7 +38772,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2498",
+    "k": "MDE4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-motanka-divchyna-vinok-z-chervonykh-makiv-cho-4068812",
@@ -36237,7 +38803,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2509",
+    "k": "MjE4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-tatu-prykryvaie-hrudy-c-4068820",
@@ -36266,7 +38834,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2553",
+    "k": "MDI4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-divchyna-ukrainka-z-avtomatom-vinok-maky-pole-4068816",
@@ -36295,7 +38865,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2531",
+    "k": "NjE4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-artyleriia-bohy-viiny-cherep-chornyi-4068830",
@@ -36324,7 +38896,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2608",
+    "k": "MDM4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-azovstal-mariupol-azovstal-mariupol-viiskovi--4068836",
@@ -36353,7 +38927,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2641",
+    "k": "NjM4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-this-too-shall-pass-viiskovyi-sk-4068844",
@@ -36382,7 +38958,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2685",
+    "k": "NDQ4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-maska-oni-z-rohamy-mechi-katana-kvity-chornyi-4068848",
@@ -36411,7 +38989,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2707",
+    "k": "ODQ4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-one-shot-one-kill-cherep-snaiper-4068846",
@@ -36440,7 +39020,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2696",
+    "k": "NjQ4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-scumzilla-skelet-u-balakhoni-kolorovyi-art-ch-4068850",
@@ -36469,7 +39051,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2718",
+    "k": "MDU4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-save-ukraine-kill-sian-viiskovyi-prapor-ukrai-4068852",
@@ -36498,7 +39082,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2729",
+    "k": "MjU4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-machine-gunner-minometnyk-skelet-z-minometom--4068860",
@@ -36527,7 +39113,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2774",
+    "k": "MDY4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-ready-to-act-viiskovyi-skelet-ta-sobaka-pes-c-4068854",
@@ -36556,7 +39144,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2740",
+    "k": "NDU4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-karta-taro-smert-z-minometom-tryzub-herb-chor-4068862",
@@ -36585,7 +39175,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2784",
+    "k": "MjY4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-divchyna-z-hvyntivkoiu-ta-zelenymy-tatu-sunse-4068460",
@@ -36614,7 +39206,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH606",
+    "k": "MDY0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-divchyna-z-hvyntivkoiu-ta-chervonymy-tatu-sun-4068458",
@@ -36643,7 +39237,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH595",
+    "k": "ODU0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-divchyna-tantsiuie-zi-smertiu-chornyi-4068467",
@@ -36672,7 +39268,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH639",
+    "k": "NzY0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-divchyna-ta-skelet-obiimy-ch-b-chornyi-4068469",
@@ -36701,7 +39299,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH650",
+    "k": "OTY0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-iazyk-tatu-chornyi-4068471",
@@ -36730,7 +39330,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH661",
+    "k": "MTc0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-demon-z-khvostom-chorny-4068473",
@@ -36759,7 +39361,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH672",
+    "k": "Mzc0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-na-misiatsi-sertse-kosa-4068478",
@@ -36788,7 +39392,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH694",
+    "k": "ODc0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-sviata-teplovizor-chorn-4068476",
@@ -36817,7 +39423,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH683",
+    "k": "Njc0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-z-minometom-helikopter--4068484",
@@ -36846,7 +39454,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH727",
+    "k": "NDg0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-z-hvyntivkoiu-ta-teplov-4068486",
@@ -36875,7 +39485,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH738",
+    "k": "Njg0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-zhertva-sekta-skelety-chornyi-4068488",
@@ -36904,7 +39516,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH749",
+    "k": "ODg0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-skelet-ta-divchyna-pid-misiatsem-4068490",
@@ -36933,7 +39547,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH760",
+    "k": "MDk0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-viiskova-zsu-chornyi-4068492",
@@ -36962,7 +39578,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH771",
+    "k": "Mjk0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-skelet-teplovizor-welcome-to-hell-chornyi-4068500",
@@ -36991,7 +39609,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH815",
+    "k": "MDA1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-karta-taro-artyleryst-miny-smert-chornyi-4068496",
@@ -37020,7 +39640,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH793",
+    "k": "Njk0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-skelet-vovchansk-memento-mori-chornyi-4068502",
@@ -37049,7 +39671,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH826",
+    "k": "MjA1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-v-valhalla-valhalla-chornyi-4068506",
@@ -37078,7 +39702,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH848",
+    "k": "NjA1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-memento-skelet-na-kolinakh-runy-memento-mori--4068512",
@@ -37107,7 +39733,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH881",
+    "k": "MjE1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-never-lose-your-smile-ne-vtrachai-posmishku-c-4068510",
@@ -37136,7 +39764,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH870",
+    "k": "MDE1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-khrest-paramedyk-cherep-chornyi-4068508",
@@ -37165,7 +39795,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH859",
+    "k": "ODA1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-move-to-kill-smert-z-kosoiu-misiats-chornyi-4068514",
@@ -37194,7 +39826,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH892",
+    "k": "NDE1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-lyman-smert-z-kosoiu-rushnytseiu-chornyi-4068516",
@@ -37223,7 +39857,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH903",
+    "k": "NjE1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-kupiansk-skelet-chornyi-4068520",
@@ -37252,7 +39888,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH925",
+    "k": "MDI1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-bakhmut-skelet-z-kosoiu-chornyi-4068526",
@@ -37281,7 +39919,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH958",
+    "k": "NjI1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-death-from-above-smert-skydaie-miny-chornyi-4068524",
@@ -37310,7 +39950,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH947",
+    "k": "NDI1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-tserber-art-skelet-chornyi-4068528",
@@ -37339,7 +39981,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH969",
+    "k": "ODI1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-iakyi-sens-boiatys-smerti-skelet-z-krylamy-pr-4068532",
@@ -37368,7 +40012,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH991",
+    "k": "MjM1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-iakyi-sens-boiatys-smerti-skelet-z-krylamy-ch-4068530",
@@ -37397,7 +40043,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH980",
+    "k": "MDM1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-hladiator-shchyt-chornyi-4068534",
@@ -37426,7 +40074,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1002",
+    "k": "NDM1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-tsinui-kozhen-moment-obiimy-skelet-ta-divchyn-4068540",
@@ -37455,7 +40105,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1035",
+    "k": "MDQ1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-pekelnyi-kukhar-cherep-nozhi-chornyi-4068536",
@@ -37484,7 +40136,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1013",
+    "k": "NjM1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-cherep-ta-kobra-chornyi-4068538",
@@ -37513,7 +40167,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1024",
+    "k": "ODM1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-boiovyi-khomiak-prapor-chornyi-4068544",
@@ -37542,7 +40198,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1057",
+    "k": "NDQ1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-khto-ne-zhyv-posered-buri-viiskovyi-skelet-pr-4068542",
@@ -37571,7 +40229,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1046",
+    "k": "MjQ1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-z-hvyntivkoiu-na-troni-chornyi-4068546",
@@ -37600,7 +40260,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1068",
+    "k": "NjQ1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-tin-u-plashchi-shadow-chornyi-4068548",
@@ -37629,7 +40291,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1079",
+    "k": "ODQ1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-skelet-ta-sobaka-drony-chornyi-4068554",
@@ -37658,7 +40322,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1112",
+    "k": "NDU1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-karta-taro-viiskovyi-snaiper-rozvidka-chornyi-4068552",
@@ -37687,7 +40353,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1101",
+    "k": "MjU1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-into-the-storm-morska-pikhota-sk-4068866",
@@ -37716,7 +40384,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2806",
+    "k": "NjY4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-skydaie-miny-chornyi-4068556",
@@ -37745,7 +40415,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1123",
+    "k": "NjU1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-infantry-viiskovyi-v-balaklavi-z-avtomatom-ch-4068868",
@@ -37774,7 +40446,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2817",
+    "k": "ODY4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-boom-drone-pilot-fpv-dron-u-poloti-herb-chorn-4068876",
@@ -37803,7 +40477,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2861",
+    "k": "Njc4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-happy-tree-friends-try-skelety-tantsiuiut-cho-4068870",
@@ -37832,7 +40508,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2828",
+    "k": "MDc4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-bohynia-spravedlyvosti-nemezyda--4068880",
@@ -37861,7 +40539,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2883",
+    "k": "MDg4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-warrior-viiskovyi-runy-avtomat-hvyntivka-chor-4068882",
@@ -37890,7 +40570,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2894",
+    "k": "Mjg4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-drone-pilot-fpv-dron-z-hranatoiu-skyd-chornyi-4068886",
@@ -37919,7 +40601,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2916",
+    "k": "Njg4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-donbas-porozhniak-ne-zhene-cherep-z-kosamy-ch-4068892",
@@ -37948,7 +40632,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2949",
+    "k": "Mjk4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-shadow-team-skelet-smert-na-kladovyshchi-chor-4068898",
@@ -37977,7 +40663,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2982",
+    "k": "ODk4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-combat-medic-cherep-herb-medytsyny-chornyi-4068900",
@@ -38006,7 +40694,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2993",
+    "k": "MDA5ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-bro-viiskovyi-skelet-krapli-chornyi-4068902",
@@ -38035,7 +40725,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH3004",
+    "k": "MjA5ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-zachekaie-vidobrazhennia-karty-skelety--4068906",
@@ -38064,7 +40756,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH3026",
+    "k": "NjA5ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-jds-sg-chornyi-4320310",
@@ -38093,7 +40787,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH999",
+    "k": "MDEzMDIzNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-shchob-ne-stalosia-ia-zavzhdy-poruch-skelet-t-4068360",
@@ -38122,7 +40818,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH056",
+    "k": "MDYzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-dambil-bambas-skelet-na-zaliznomu-troni--4035242",
@@ -38151,7 +40849,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ041BL48",
+    "k": "MjQyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-skelet-ta-sobaka-na-khammeri-chornyi-4035083",
@@ -38180,7 +40880,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ003BL48",
+    "k": "MzgwNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-volia-bahatstvo-skelety-viiskovi-chornyi-4068358",
@@ -38209,7 +40911,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH045",
+    "k": "ODUzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-khto-ide-na-smert-bezsmertnyi-skelet-chornyi-4068372",
@@ -38238,7 +40942,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH122",
+    "k": "MjczODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-skelet-zi-snaiperskoiu-hvyntivkoiu-na-fo-4035527",
@@ -38267,7 +40973,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ108BL48",
+    "k": "NzI1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-z-avtomatom-tereza-4035346",
@@ -38296,7 +41004,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ066BL48",
+    "k": "NjQzNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-ligibus-tuis-non-parebo-ne-korius-zakona-4035100",
@@ -38325,7 +41035,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ007BL48",
+    "k": "MDAxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-karta-taro-artyleryst-miny-smert-chornyi-4035376",
@@ -38354,7 +41066,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ073BL48",
+    "k": "NjczNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-viiskovyi-u-tini-chornyi-4035560",
@@ -38383,7 +41097,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ116BL48",
+    "k": "MDY1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-moia-liubov-zavzhdy-z-toboi-divchyna-ta--4035596",
@@ -38412,7 +41128,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ124BL48",
+    "k": "Njk1NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-my-dobrovilno-robymo-nemozhlyve-skelet-p-4035622",
@@ -38441,7 +41159,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ129BL48",
+    "k": "MjI2NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-v-tobi-tsentr-moho-vsesvitu-divchyna-ta--4036028",
@@ -38470,7 +41190,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ225BL48",
+    "k": "ODIwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-zavzhdy-pershi-herb-kryla-parashut-chorn-4035890",
@@ -38499,7 +41221,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ192BL48",
+    "k": "MDk4NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-divchyna-chervoni-tatu-avto-4036076",
@@ -38528,7 +41252,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ237BL48",
+    "k": "NjcwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-v-tobi-tsentr-moho-vsesvitu-divchyna-ta--4036024",
@@ -38557,7 +41283,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ224BL48",
+    "k": "NDIwNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-weapon-dealer-torhovets-zbroieiu-skelety-4036101",
@@ -38586,7 +41314,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ243BL48",
+    "k": "MTAxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-donetska-oblast-stela-skelet-helikopter--4035903",
@@ -38615,7 +41345,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ195BL48",
+    "k": "MzA5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-karta-taro-smert-z-minometom-tryzub-herb-4036147",
@@ -38644,7 +41376,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ254BL48",
+    "k": "NzQxNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-doverny-antenu-viiskovyi-drony-fpv-chorn-4035907",
@@ -38673,7 +41407,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ196BL48",
+    "k": "NzA5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-zachekaie-skelet-sobaka-runy-chor-4037277",
@@ -38702,7 +41438,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH018BL48",
+    "k": "NzcyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-viiskovyi-drony-armiia-fpv-chornyi-4035911",
@@ -38731,7 +41469,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ197BL48",
+    "k": "MTE5NTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-snaiper-bez-prava-na-pomylku-chornyi-4037305",
@@ -38760,7 +41500,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH025BL48",
+    "k": "NTAzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-moia-liubov-zavzhdy-z-toboiu-divchyna-s-4037334",
@@ -38789,7 +41531,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH032BL48",
+    "k": "NDMzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-varangian-way-shchyt-chornyi-4037208",
@@ -38818,7 +41562,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH001BL48",
+    "k": "ODAyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-voron-ta-runy-priama-chornyi-4037309",
@@ -38847,7 +41593,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH026BL48",
+    "k": "OTAzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-my-vse-bachymo-divchyna-dron-chornyi-4037338",
@@ -38876,7 +41624,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH033BL48",
+    "k": "ODMzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-shchob-ne-stalosia-ia-zavzhdy-poruch-sk-4037228",
@@ -38905,7 +41655,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH006BL48",
+    "k": "ODIyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-shchob-ne-stalosia-ia-zavzhdy-poruch-sk-4037241",
@@ -38934,7 +41686,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH009BL48",
+    "k": "MTQyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-tsinui-kozhen-moment-poky-ne-stav-spoha-4037249",
@@ -38963,7 +41717,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH011BL48",
+    "k": "OTQyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-volia-abo-smert-skelety-taiemna-vecheri-4037386",
@@ -38992,7 +41748,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH045BL48",
+    "k": "NjgzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-bafomet-pentohrama-chornyi-4037402",
@@ -39021,7 +41779,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH049BL48",
+    "k": "MjA0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-ia-zavzhdy-poruch-skelet-ta-divchyna-ko-4037410",
@@ -39050,7 +41810,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH051BL48",
+    "k": "MDE0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-monashka-z-dzhavelinom-chornyi-4037422",
@@ -39079,7 +41841,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH054BL48",
+    "k": "MjI0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-skelet-vovchansk-memento-mori-chornyi-4037510",
@@ -39108,7 +41872,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH076BL48",
+    "k": "MDE1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-kill-to-ru-an-khlopets-z-nozhem-i-holov-4037550",
@@ -39137,7 +41903,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH086BL48",
+    "k": "MDU1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-death-from-above-smert-skydaie-miny-cho-4037554",
@@ -39166,7 +41934,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH087BL48",
+    "k": "NDU1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-iakyi-sens-boiatys-smerti-skelet-z-kryl-4037566",
@@ -39195,7 +41965,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH090BL48",
+    "k": "NjY1NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-zakhysnyk-neba-ppo-pvo-chornyi-4037965",
@@ -39224,7 +41996,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH189BL48",
+    "k": "NTY5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-smert-zachekaie-skelet-runy-chornyi-4037622",
@@ -39253,7 +42027,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH104BL48",
+    "k": "MjI2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-zhovti-tatu-avtom-4037844",
@@ -39282,7 +42058,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH159BL48",
+    "k": "NDQ4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-vyhnannia-zla-palaie-ru-nia-chornyi-4037679",
@@ -39311,7 +42089,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH118BL48",
+    "k": "OTc2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-zavzhdy-pershi-herb-kryla-chornyi-4037969",
@@ -39340,7 +42120,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH190BL48",
+    "k": "OTY5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-viiskovyi-medyk-maska-chuma-chornyi-4037699",
@@ -39369,7 +42151,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH123BL48",
+    "k": "OTk2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-skelet-z-sobakoiu-tryzub-chornyi-4037695",
@@ -39398,7 +42182,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH122BL48",
+    "k": "NTk2NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-viiskovyi-skelet-rushnytsia-dron-fpv-ro-4038023",
@@ -39427,7 +42213,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH203BL48",
+    "k": "MzIwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-cherepy-tatu-chor-4038019",
@@ -39456,7 +42244,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH202BL48",
+    "k": "OTEwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-politsiia-palaie-u-vohni-dym-mashyna-ch-4038071",
@@ -39485,7 +42275,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH215BL48",
+    "k": "MTcwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-izh-slabkyi-kit-z-mysheiu-v-zubakh-cher-4038039",
@@ -39514,7 +42306,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH207BL48",
+    "k": "OTMwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-dali-boha-nemaie-skelet-donetska-stela--4038079",
@@ -39543,7 +42337,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH217BL48",
+    "k": "OTcwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-ne-ssy-vyvezu-vodii-kolorovyi-art-chorn-4038099",
@@ -39572,7 +42368,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH222BL48",
+    "k": "OTkwODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-v-tobi-tsentr-moho-vsesvitu-divchyna-ta-4038107",
@@ -39601,7 +42399,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH224BL48",
+    "k": "NzAxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-zeleni-tatu-v-ram-4038156",
@@ -39630,7 +42430,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH236BL48",
+    "k": "NjUxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-divchyna-chervoni-tatu-avt-4038160",
@@ -39659,7 +42461,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH237BL48",
+    "k": "MDYxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-maska-oni-z-rohamy-mechi-katana-kvity-c-4038201",
@@ -39688,7 +42492,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH247BL48",
+    "k": "MTAyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-save-ukraine-kill-sian-viiskovyi-prapor-4038209",
@@ -39717,7 +42523,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH249BL48",
+    "k": "OTAyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-ready-to-act-viiskovyi-skelet-ta-sobaka-4038213",
@@ -39746,7 +42554,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH250BL48",
+    "k": "MzEyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-donbas-skelety-v-avtobusi--4038286",
@@ -39775,7 +42585,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH268BL48",
+    "k": "NjgyODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-viiskovyi-z-dronom-chornyi-4064047",
@@ -39804,7 +42616,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI097",
+    "k": "NzQwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-izh-slabkykh-chornyi-4064077",
@@ -39833,7 +42647,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI257",
+    "k": "NzcwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-llie-viinu-na-zemliu-chornyi-4064095",
@@ -39862,7 +42678,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI353",
+    "k": "NTkwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-karta-laskavo-prosymo-do-pekla-chornyi-4064145",
@@ -39891,7 +42709,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI609",
+    "k": "NTQxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-combat-medic-cherep-herb-medytsyny-chor-4038306",
@@ -39920,7 +42740,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH273BL48",
+    "k": "NjAzODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-z-kosoiu-bakhmut-chornyi-4064154",
@@ -39949,7 +42771,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI657",
+    "k": "NDUxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-nikoly-ne-vtrachai-posmishku-chornyi-4064157",
@@ -39978,7 +42802,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI673",
+    "k": "NzUxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-vriatui-ukrainu-vbyvai-siian-chornyi-4064160",
@@ -40007,7 +42833,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI689",
+    "k": "MDYxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-zruinovane-misto-skelet-z-dronom-chornyi-4064208",
@@ -40036,7 +42864,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI977",
+    "k": "ODAyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-hotovyi-pidtverdyty-viiskovyi-z-sobakoiu-ch-4064166",
@@ -40065,7 +42895,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI721",
+    "k": "NjYxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-kupiansk-skelet-chornyi-4064172",
@@ -40094,7 +42926,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI753",
+    "k": "MjcxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-smert-zachekaie-vidobrazhennia-chorn-4064196",
@@ -40123,7 +42957,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI881",
+    "k": "NjkxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-machine-gunner-minometnyk-chornyi-4064187",
@@ -40152,7 +42988,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI833",
+    "k": "NzgxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-karta-taro-myslyvets-hunter-chornyi-4064211",
@@ -40181,7 +43019,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI993",
+    "k": "MTEyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-fpv-fpv-dron-batko-droniv-chornyi-4064246",
@@ -40210,7 +43050,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1169",
+    "k": "NjQyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-dyiavol-v-protyhazi-chornyi-4064237",
@@ -40239,7 +43081,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1121",
+    "k": "NzMyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-potsilunok-zi-smertiu-chornyi-4064214",
@@ -40268,7 +43112,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1009",
+    "k": "NDEyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-dron-fpv-fpv-chornyi-4064252",
@@ -40297,7 +43143,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1201",
+    "k": "MjUyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskovyi-nichne-bachennia-chornyi-4064255",
@@ -40326,7 +43174,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1217",
+    "k": "NTUyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-kinets-epokhy-end-of-the-era-sunset-chornyi-4064249",
@@ -40355,7 +43205,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1185",
+    "k": "OTQyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskovyi-tin-chornyi-4064287",
@@ -40384,7 +43236,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1377",
+    "k": "NzgyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-buty-voinom-zhyty-vichno-chornyi-4064268",
@@ -40413,7 +43267,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1281",
+    "k": "ODYyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-cherep-posmishka-chornyi-4064293",
@@ -40442,7 +43298,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1409",
+    "k": "MzkyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-we-raid-divchyna-sanset-chorny-4064347",
@@ -40471,7 +43329,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1681",
+    "k": "NzQzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskovyi-v-balaklavi-chornyi-4064353",
@@ -40500,7 +43360,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1713",
+    "k": "MzUzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskovyi-ukraina-tryzubets-herb-chornyi-4064341",
@@ -40529,7 +43391,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1649",
+    "k": "MTQzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-cherep-skelet-v-teplovizori-z-tsyharkoiu-ch-4064389",
@@ -40558,7 +43422,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1905",
+    "k": "OTgzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-na-skeiti-chornyi-4064371",
@@ -40587,7 +43453,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1809",
+    "k": "MTczNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-zi-snoubordom-chornyi-4064446",
@@ -40616,7 +43484,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2193",
+    "k": "NjQ0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-ne-ssykui-chornyi-4064585",
@@ -40645,7 +43515,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2929",
+    "k": "NTg1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-d-ont-get-dead-ne-vmyrai-chorn-4064576",
@@ -40674,7 +43546,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2881",
+    "k": "Njc1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-z-zelenymy-tatu-chorn-4064600",
@@ -40703,7 +43577,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3009",
+    "k": "MDA2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-snaiper-z-chervonymy--4064597",
@@ -40732,7 +43608,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2993",
+    "k": "Nzk1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-hitara-pokhid-bilia-bahattia-c-4064570",
@@ -40761,7 +43639,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2849",
+    "k": "MDc1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-zsu-chornyi-4064609",
@@ -40790,7 +43670,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3057",
+    "k": "OTA2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-spynoiu-zeleni-tatu-c-4064622",
@@ -40819,7 +43701,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3121",
+    "k": "MjI2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-z-cherepamy-i-tatu-ch-4064640",
@@ -40848,7 +43732,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3217",
+    "k": "MDQ2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-demonytsia-z-krylamy-ta-khvost-4064667",
@@ -40877,7 +43763,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3361",
+    "k": "NzY2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-bohynia-spravedlyvosti-na-foni-4064676",
@@ -40906,7 +43794,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3409",
+    "k": "Njc2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-ta-koliuchi-troiandy--4064688",
@@ -40935,7 +43825,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3473",
+    "k": "ODg2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-ta-skelet-obiimy-chor-4064694",
@@ -40964,7 +43856,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3505",
+    "k": "NDk2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-memento-mori-divchyna-ta-kuli--4064697",
@@ -40993,7 +43887,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3521",
+    "k": "Nzk2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-tsinui-kozhen-moment-chorno-bi-4064703",
@@ -41022,7 +43918,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3553",
+    "k": "MzA3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-zsu-v-formi-tryzubtsia-chornyi-4064759",
@@ -41051,7 +43949,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3841",
+    "k": "OTU3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-morska-pikhota-iakir-kryla-chornyi-4064727",
@@ -41080,7 +43980,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3681",
+    "k": "NzI3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-shall-pass-tse-vse-myne-chorny-4064483",
@@ -41109,7 +44011,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2385",
+    "k": "Mzg0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-memento-mori-smert-chornyi-4064489",
@@ -41138,7 +44042,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2417",
+    "k": "OTg0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-almost-friday-maizhe-piatnytsi-4064543",
@@ -41167,7 +44073,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2705",
+    "k": "MzQ1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-amor-fati-liubov-doli-chornyi-4064561",
@@ -41196,7 +44104,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2801",
+    "k": "MTY1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-end-of-an-era-zakinchennia-epo-4064555",
@@ -41225,7 +44135,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2769",
+    "k": "NTU1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-reap-what-you-sow-shcho-posiia-4064564",
@@ -41254,7 +44166,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2817",
+    "k": "NDY1NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-morska-pikhota-chorno-bilyi-lohotyp-chornyi-4064789",
@@ -41283,7 +44197,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4001",
+    "k": "OTg3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-robymo-nemozhlyve-dlia-nevdiachnykh-skelet--4064795",
@@ -41312,7 +44228,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4033",
+    "k": "NTk3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-mii-oberih-divchyna-ta-skelet-chornyi-4064807",
@@ -41341,7 +44259,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4097",
+    "k": "NzA4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-krapli-chornyi-4064825",
@@ -41370,7 +44290,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4193",
+    "k": "NTI4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-zorianyi-minomet-chornyi-4064828",
@@ -41399,7 +44321,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4209",
+    "k": "ODI4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-monakhynia-chorno-bila-chornyi-4064810",
@@ -41428,7 +44352,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4113",
+    "k": "MDE4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-kholodnyi-iar-chornyi-4064870",
@@ -41457,7 +44383,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4433",
+    "k": "MDc4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-stomlenyi-soldat-prapor-ukrainy-chornyi-4064864",
@@ -41486,7 +44414,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4401",
+    "k": "NDY4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-artyleriia-chorno-bilyi-herb-chornyi-4064885",
@@ -41515,7 +44445,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4513",
+    "k": "NTg4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-cherep-art-chornyi-4064903",
@@ -41544,7 +44476,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4609",
+    "k": "MzA5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-karta-taro-smert-nichnyi-snaiper-chornyi-4064888",
@@ -41573,7 +44507,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4529",
+    "k": "ODg4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-ligibus-tuis-non-parebo-ne-korius-vashym-za-4064976",
@@ -41602,7 +44538,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4993",
+    "k": "Njc5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-zapobihaty-vriatuvaty-dopomohty-chornyi-4064958",
@@ -41631,7 +44569,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4897",
+    "k": "ODU5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-khto-ide-na-smert-bezsmertnyi-chornyi-4064982",
@@ -41660,7 +44600,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5025",
+    "k": "Mjg5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-skelet-pokazuie-shcho-v-tebe-malenkyi-chornyi-4068396",
@@ -41689,7 +44631,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH254",
+    "k": "NjkzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-zachekaie-runy-skelet-z-sobakoiu-chor-4065031",
@@ -41718,7 +44662,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5281",
+    "k": "MTMwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-snaiper-u-dymu-skelet-rozvidka-chornyi-4068380",
@@ -41747,7 +44693,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH166",
+    "k": "MDgzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-zachekaie-runy-chornyi-4068402",
@@ -41776,7 +44724,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH287",
+    "k": "MjA0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-tank-chorne-sontse-chornyi-4065064",
@@ -41805,7 +44755,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5457",
+    "k": "NDYwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-ilovaisk-voin-pole-soniashnykiv-chornyi-4065052",
@@ -41834,7 +44786,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5393",
+    "k": "MjUwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-ia-zavzhdy-poruch-skelet-ta-divchyna-kolir-ar-4068450",
@@ -41863,7 +44817,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH551",
+    "k": "MDU0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-zhyttiv-deviat-smert-odna-koty-chornyi-4068426",
@@ -41892,7 +44848,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH419",
+    "k": "NjI0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-dambil-bambas-skelet-na-zaliznomu-troni-chorn-4068430",
@@ -41921,7 +44879,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH441",
+    "k": "MDM0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-divchyna-z-minometom-romb-sunset-goons-chorny-4068454",
@@ -41950,7 +44910,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH573",
+    "k": "NDU0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-vtomlenyi-skelet-bilia-stiny-tsyharka-chornyi-4068564",
@@ -41979,7 +44941,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1167",
+    "k": "NDY1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-tilky-vdvokh-skelet-ta-sobaka-chornyi-4068560",
@@ -42008,7 +44972,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1145",
+    "k": "MDY1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-vyhnannia-zla-palaie-ru-nia-chornyi-4068589",
@@ -42037,7 +45003,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1288",
+    "k": "OTg1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-skelet-prytsil-opa-liant-chornyi-4068595",
@@ -42066,7 +45034,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1321",
+    "k": "NTk1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-po-i-na-smert-skelet-na-mini-chornyi-4068581",
@@ -42095,7 +45065,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1255",
+    "k": "MTg1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-ta-skelet-ianhol-chorny-4068658",
@@ -42124,7 +45096,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1662",
+    "k": "ODU2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-moia-liubov-zavzhdy-z-toboi-divchyna-ta-skele-4068601",
@@ -42153,7 +45127,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1354",
+    "k": "MTA2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-himn-azov-molytva-ukrainskoho-natsionalista-c-4068605",
@@ -42182,7 +45158,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1376",
+    "k": "NTA2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-rio-de-posadka-skelet-rio-de-pos-4068662",
@@ -42211,7 +45189,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1684",
+    "k": "MjY2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-boh-pishov-skelety-bilia-vohnysh-4068660",
@@ -42240,7 +45220,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1673",
+    "k": "MDY2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-death-never-waits-karta-skelet-c-4068700",
@@ -42269,7 +45251,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1893",
+    "k": "MDA3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-volia-tryzub-voron-chornyi-4068716",
@@ -42298,7 +45282,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1981",
+    "k": "NjE3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-zakhysnyk-neba-ppo-pvo-chornyi-4068732",
@@ -42327,7 +45313,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2069",
+    "k": "MjM3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-zavzhdy-pershi-herb-kryla-parashut-chornyi-4068738",
@@ -42356,7 +45344,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2102",
+    "k": "ODM3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-donetska-oblast-stela-stella-fpv-chornyi-4068742",
@@ -42385,7 +45375,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2124",
+    "k": "MjQ3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-skout-skelet-viiskovyi-avtomat-zori-chornyi-4068754",
@@ -42414,7 +45406,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2190",
+    "k": "NDU3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-z-avtomatom-pid-povnym--4068764",
@@ -42443,7 +45437,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2245",
+    "k": "NDY3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-cherepy-tatu-chornyi-4068758",
@@ -42472,7 +45468,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2212",
+    "k": "ODU3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-dambil-bambas-2014-skelet-na-zaliznomu-troni--4068786",
@@ -42501,7 +45499,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2366",
+    "k": "Njg3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-combat-medic-viiskovyi-medyk-aptechka-maska-c-4068766",
@@ -42530,7 +45530,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2256",
+    "k": "NjY3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-cherep-tryzub-zhovto-blakytnyi-chornyi-4068790",
@@ -42559,7 +45561,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2388",
+    "k": "MDk3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-z-pistoletom-zmiia-hadi-4068824",
@@ -42588,7 +45592,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2575",
+    "k": "NDI4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-vona-ioho-chekaie-a-vin-riv-striliaie-art-kol-4068794",
@@ -42617,7 +45623,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2410",
+    "k": "NDk3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-vikinh-dovhyi-art-runy-chornyi-4068800",
@@ -42646,7 +45654,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2443",
+    "k": "MDA4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-zeleni-tatu-v-ramtsi-ch-4068826",
@@ -42675,7 +45685,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2586",
+    "k": "NjI4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-artyleriia-ta-raketni-viiska-herb-chorno-bily-4068832",
@@ -42704,7 +45716,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2619",
+    "k": "MjM4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-velkam-tu-khell-chornyi-4068498",
@@ -42733,7 +45747,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH804",
+    "k": "ODk0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-z-avtomatom-terezamy-bo-4068482",
@@ -42762,7 +45778,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH716",
+    "k": "Mjg0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-demonytsia-z-avtomatom-v-navushnykakh-palaie--4068834",
@@ -42791,7 +45809,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2630",
+    "k": "NDM4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-ahs-skelet-striliaie-chornyi-4068838",
@@ -42820,7 +45840,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2652",
+    "k": "ODM4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-traky-syla-tank-ta-skelet-chornyi-4068550",
@@ -42849,7 +45871,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1090",
+    "k": "MDU1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-lilit-divchyna-viiskova-rohy-chornyi-4068518",
@@ -42878,7 +45902,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH914",
+    "k": "ODE1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-karta-taro-minometnyk-postril-chornyi-4068872",
@@ -42907,7 +45933,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2839",
+    "k": "Mjc4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-for-the-boys-dlia-khloptsiv-skel-4068878",
@@ -42936,7 +45964,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2872",
+    "k": "ODc4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-engineer-troops-skelet-z-minamy-tryzub-prapor-4068884",
@@ -42965,7 +45995,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2905",
+    "k": "NDg4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-hraf-drakula-vladislav-dracula-art-chornyi-4068888",
@@ -42994,7 +46026,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2927",
+    "k": "ODg4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-better-to-die-than-to-be-a-coward-skelet-z-hv-4068908",
@@ -43023,7 +46057,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH3037",
+    "k": "ODA5ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-dead-soul-mertva-dusha-skelet-na-zaliznomu-tr-4068896",
@@ -43052,7 +46088,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2971",
+    "k": "Njk4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-ne-ssy-vyvezu-vodii-skelet-chornyi-4035196",
@@ -43081,7 +46119,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ030BL48",
+    "k": "NjkxNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-skelet-pokazuie-shcho-v-tebe-malenkyi-c-4037301",
@@ -43110,7 +46150,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH024BL48",
+    "k": "MTAzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-ne-ssy-vyvezu-vodii-skelet-chornyi-4037325",
@@ -43139,7 +46181,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH030BL48",
+    "k": "NTIzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-sunset-goons-donbas-skelety-v-avtobusi-d-4036205",
@@ -43168,7 +46212,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ268BL48",
+    "k": "NTAyNjMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-daster-ne-ide-dym-mashyna-chornyi-4037366",
@@ -43197,7 +46243,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH040BL48",
+    "k": "NjYzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-vona-ioho-chekaie-a-vin-riv-striliaie-s-4037382",
@@ -43226,7 +46274,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH044BL48",
+    "k": "MjgzNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-divchyna-z-chervonymy-tatu-u-sholomi-su-4037434",
@@ -43255,7 +46305,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH057BL48",
+    "k": "NDM0NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-viiskovyi-drony-armiia-fpv-chornyi-4037999",
@@ -43284,7 +46336,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH197BL48",
+    "k": "OTk5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-faith-in-luck-skelet-miny--4037921",
@@ -43313,7 +46367,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH178BL48",
+    "k": "MTI5NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskovyi-medyk-maska-chuma-chornyi-4064071",
@@ -43342,7 +46398,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI225",
+    "k": "MTcwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-ataka-tytaniv-kryla-chornyi-4064220",
@@ -43371,7 +46429,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1041",
+    "k": "MDIyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-maska-dyiavol-ta-cherep-chornyi-4064234",
@@ -43400,7 +46460,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1105",
+    "k": "NDMyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-diva-mariia-sanset-chornyi-4064124",
@@ -43429,7 +46491,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI497",
+    "k": "NDIxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-zachekaie-chornyi-4064102",
@@ -43458,7 +46522,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI385",
+    "k": "MjAxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-donbas-bombas-skelet-z-avtomatom-chornyi-4064184",
@@ -43487,7 +46553,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI817",
+    "k": "NDgxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-fpv-fpv-dron-chotyrykutnyi-batko-chornyi-4064240",
@@ -43516,7 +46584,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1137",
+    "k": "MDQyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-cherep-v-kastsi-z-teplovizorom-chornyi-4064299",
@@ -43545,7 +46615,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1441",
+    "k": "OTkyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-zakolot-bank-povstannia-chornyi-4064308",
@@ -43574,7 +46646,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1489",
+    "k": "ODAzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-vikinh-na-cherepakh-chornyi-4064344",
@@ -43603,7 +46677,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1665",
+    "k": "NDQzNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-death-never-waits-smert-nikoly-4064486",
@@ -43632,7 +46708,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2401",
+    "k": "Njg0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-z-iazykom-chornyi-4064685",
@@ -43661,7 +46739,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3457",
+    "k": "NTg2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-ne-pry-zhena-a-kontuzhena-chor-4064783",
@@ -43690,7 +46770,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3969",
+    "k": "Mzg3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-my-vse-bachymo-drony-chornyi-4064837",
@@ -43719,7 +46801,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4257",
+    "k": "NzM4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-dobrovilno-robymo-nemozhlyve-skelet-ukraina-4064798",
@@ -43748,7 +46832,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4049",
+    "k": "ODk3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-himn-azov-molytva-ukrainskoho-natsionalista-4064804",
@@ -43777,7 +46863,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4081",
+    "k": "NDA4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-modzhakhed-vendetta-memento-mori-chornyi-4064961",
@@ -43806,7 +46894,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4913",
+    "k": "MTY5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-tsinui-kozhen-moment-art-kolor-chornyi-4064933",
@@ -43835,7 +46925,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4769",
+    "k": "MzM5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-pekelnyi-kukhar-povar-z-nozhamy-chornyi-4064964",
@@ -43864,7 +46956,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4929",
+    "k": "NDY5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-pokazuie-shcho-v-tebe-malenkyi-chorn-4065040",
@@ -43893,7 +46987,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5329",
+    "k": "MDQwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskovyi-medyk-na-varti-zhyttia-chornyi-4064994",
@@ -43922,7 +47018,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5089",
+    "k": "NDk5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-slipkton-slipknot-chornyi-4065076",
@@ -43951,7 +47049,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5521",
+    "k": "NjcwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-voron-ta-runy-priama-chornyi-4068400",
@@ -43980,7 +47080,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH276",
+    "k": "MDA0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-okop-de-zhaneiro-rio-de-posadka-skelet-chorny-4068410",
@@ -44009,7 +47111,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH331",
+    "k": "MDE0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-morska-pikhota-zolotyi-herb-iakir-kryla-chorn-4068432",
@@ -44038,7 +47142,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH452",
+    "k": "MjM0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-viiskovyi-skelet-z-klykamy-chornyi-4068422",
@@ -44067,7 +47173,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH397",
+    "k": "MjI0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-my-dobrovilno-robymo-nemozhlyve-skelet-palyt--4068611",
@@ -44096,7 +47204,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1409",
+    "k": "MTE2ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-tank-chorne-sontse-chornyi-4068444",
@@ -44125,7 +47235,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH518",
+    "k": "NDQ0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-ne-pry-zhenyi-a-kontuzhenyi-viiskovyi-skelet--4068722",
@@ -44154,7 +47266,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2014",
+    "k": "MjI3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-politsiia-palaie-u-vohni-dym-mashyna-chornyi-4068784",
@@ -44183,7 +47297,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2355",
+    "k": "NDg3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-borotba-zi-smertiu-brosok-cherez-sebe-skelet--4068762",
@@ -44212,7 +47328,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2234",
+    "k": "MjY3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-v-tobi-tsentr-moho-vsesvitu-divchyna-ta-skele-4068804",
@@ -44241,7 +47359,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2465",
+    "k": "NDA4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-z-avtomatom-ta-dvoma-ch-4068814",
@@ -44270,7 +47390,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2520",
+    "k": "NDE4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-viiskova-divchyna-z-kosoiu-chorn-4068480",
@@ -44299,7 +47421,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH705",
+    "k": "MDg0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-kolo-runy-chornyi-4068504",
@@ -44328,7 +47452,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH837",
+    "k": "NDA1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-smert-zachekaie-skelet-runy-chornyi-4068558",
@@ -44357,7 +47483,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1134",
+    "k": "ODU1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-donbas-skelety-v-avtobusi-donets-4068890",
@@ -44386,7 +47514,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2938",
+    "k": "MDk4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-tsinui-kozhen-moment-poky-ne-stav-spohadom-sk-4068370",
@@ -44415,7 +47545,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH111",
+    "k": "MDczODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-vona-ioho-chekaie-a-vin-riv-striliaie-sk-4035254",
@@ -44444,7 +47576,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ044BL48",
+    "k": "NDUyNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-bombass-viiskovyi-skelet-z-hvyntivkoiu-chorny-4068904",
@@ -44473,7 +47607,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH3015",
+    "k": "NDA5ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-sunset-goons-boh-pishov-skelety-bilia-v-4037820",
@@ -44502,7 +47638,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH153BL48",
+    "k": "MDI4NzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-weapon-dealer-torhovets-zbroieiu-skelet-4038185",
@@ -44531,7 +47669,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH243BL48",
+    "k": "NTgxODMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-cherep-chornyi-4064032",
@@ -44560,7 +47700,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI017",
+    "k": "MjMwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-divchyna-v-teplovizori-z-avtomatom-chornyi-4064059",
@@ -44589,7 +47731,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI161",
+    "k": "OTUwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-chornyi-4064044",
@@ -44618,7 +47762,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI081",
+    "k": "NDQwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-divchyna-z-minometom-chornyi-4064062",
@@ -44647,7 +47793,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI177",
+    "k": "MjYwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-divchyna-sanset-snaiper-chornyi-4064098",
@@ -44676,7 +47824,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI369",
+    "k": "ODkwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-memento-mori-chornyi-4064148",
@@ -44705,7 +47855,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI625",
+    "k": "ODQxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-zverkhu-miny-vohon-chornyi-4064199",
@@ -44734,7 +47886,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI897",
+    "k": "OTkxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-chervoni-tatu-avtomat-4064612",
@@ -44763,7 +47917,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3073",
+    "k": "MjE2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-vona-ioho-chekaie-a-vin-v-striliaie-chornyi-4064756",
@@ -44792,7 +47948,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3825",
+    "k": "NjU3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-zhovto-synii-cherep-herb-tryzub-chornyi-4064721",
@@ -44821,7 +47979,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3649",
+    "k": "MTI3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-dron-fpv-fpv-skydaie-minu-chornyi-4064747",
@@ -44850,7 +48010,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3777",
+    "k": "NzQ3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-divchyna-hadiuka-chornyi-4064637",
@@ -44879,7 +48041,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3201",
+    "k": "NzM2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-bafomet-pentohrama-chornyi-4064822",
@@ -44908,7 +48072,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4177",
+    "k": "MjI4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-vampir-viiskovyi-chornyi-4064846",
@@ -44937,7 +48103,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4305",
+    "k": "NjQ4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskovyi-v-panami-chervona-luna-chornyi-4064912",
@@ -44966,7 +48134,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4657",
+    "k": "MjE5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskovyi-skelet-runy-chornyi-4064855",
@@ -44995,7 +48165,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4353",
+    "k": "NTU4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-rubizh-herb-chornyi-4064946",
@@ -45024,7 +48196,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4833",
+    "k": "NjQ5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-ne-kontuzhenyi-a-kokhanyi-chornyi-4064927",
@@ -45053,7 +48227,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4737",
+    "k": "NzI5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-ia-zavzhdy-poruch-art-v-kvadrati-obiimy-cho-4064967",
@@ -45082,7 +48258,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4945",
+    "k": "NzY5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-viiskovyi-skelet-krov-chornyi-4068388",
@@ -45111,7 +48289,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH210",
+    "k": "ODgzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-tsinui-kozhen-moment-poky-vin-ne-stav-spoha-4064970",
@@ -45140,7 +48320,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4961",
+    "k": "MDc5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-iakyi-sens-boiatys-smerti-iakshcho-ii-ne-un-4064985",
@@ -45169,7 +48351,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5041",
+    "k": "NTg5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-tilky-vdvokh-skelet-ta-sobaka-skelet-chorny-4065025",
@@ -45198,7 +48382,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5249",
+    "k": "NTIwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-dron-skyd-smert-chornyi-4065055",
@@ -45227,7 +48413,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5409",
+    "k": "NTUwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-vona-ioho-chekaie-a-vin-riv-striliaie-skelet--4068436",
@@ -45256,7 +48444,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH474",
+    "k": "NjM0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-v-tobi-tsentr-moho-vsesvitu-divchyna-ta-viisk-4068802",
@@ -45285,7 +48475,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2454",
+    "k": "MjA4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-dali-boha-nemaie-skelet-donetska-stela-chorny-4068788",
@@ -45314,7 +48506,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2377",
+    "k": "ODg3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-ne-ssy-vyvezu-vodii-kolorovyi-art-chornyi-4068798",
@@ -45343,7 +48537,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2432",
+    "k": "ODk3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-chervoni-tatu-avtomat-s-4068828",
@@ -45372,7 +48568,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2597",
+    "k": "ODI4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-pereat-mundus-et-fiat-justitia-spravedlyvost--4068352",
@@ -45401,7 +48599,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH012",
+    "k": "MjUzODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-cherep-probytyi-kuleiu-chornyi-4064035",
@@ -45430,7 +48630,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI033",
+    "k": "NTMwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-burn-the-ships-spalyty-korabli-4064401",
@@ -45459,7 +48661,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1969",
+    "k": "MTA0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-faith-in-luck-vira-v-udachu-pr-4064417",
@@ -45488,7 +48692,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2049",
+    "k": "NzE0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-tatu-hrudy-chornyi-4064670",
@@ -45517,7 +48723,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3377",
+    "k": "MDc2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-zhyttiv-deviat-smert-odna-z-ko-4064765",
@@ -45546,7 +48754,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3873",
+    "k": "NTY3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-khartiia-chornyi-4064873",
@@ -45575,7 +48785,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4449",
+    "k": "Mzc4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-donbas-porozhniak-chornyi-4064193",
@@ -45604,7 +48816,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI865",
+    "k": "MzkxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-ia-ioho-chekaie-a-vin-p-riv-striliaie-chorn-4064955",
@@ -45633,7 +48847,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4881",
+    "k": "NTU5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-volia-abo-smert-skelety-taiemna-vecheria-chor-4068438",
@@ -45662,7 +48878,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH485",
+    "k": "ODM0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-skelety-ta-drony-fpv-chornyi-4068593",
@@ -45691,7 +48909,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH1310",
+    "k": "Mzk1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskovyi-skelet-ta-krapli-krovi-chornyi-4065034",
@@ -45720,7 +48940,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5297",
+    "k": "NDMwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-divchyna-z-avtomatom-4813722",
@@ -45749,7 +48971,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH900448792",
+    "k": "MjI3MzE4NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-viiskovyi-drony-armiia-fpv-chornyi-4068748",
@@ -45778,7 +49002,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2157",
+    "k": "ODQ3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-ty-ia-minomet-i-ram-privet-skelety-chor-4037245",
@@ -45807,7 +49033,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH010BL48",
+    "k": "NTQyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-borotba-zi-smertiu-chornyi-4064050",
@@ -45836,7 +49064,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI113",
+    "k": "MDUwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-vodii-ne-ssy-vyvezu-chornyi-4064750",
@@ -45865,7 +49095,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3793",
+    "k": "MDU3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-moia-liubov-zavzhdy-z-toboiu-divchyna-ta-sk-4064813",
@@ -45894,7 +49126,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4129",
+    "k": "MzE4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-dron-ta-skelet-chotyry-ruky-chornyi-4065067",
@@ -45923,7 +49157,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5473",
+    "k": "NzYwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-donetska-oblast-stela-skelet-helikopter-chorn-4068744",
@@ -45952,7 +49188,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2135",
+    "k": "NDQ3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-z-avtomatom-tatu-chorno-4068818",
@@ -45981,7 +49219,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2542",
+    "k": "ODE4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-sunset-goons-divchyna-chervoni-tatu-chornyi-4068494",
@@ -46010,7 +49250,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH782",
+    "k": "NDk0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-donbas-porozhniak-cherep-z-teplovizorom-cho-4064202",
@@ -46039,7 +49281,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI945",
+    "k": "MjAyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-ne-ssy-vyvezu-vodila-vodii-chornyi-4064937",
@@ -46068,7 +49312,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4785",
+    "k": "NzM5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-harna-divchyna-chornyi-4064603",
@@ -46097,7 +49343,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3025",
+    "k": "MzA2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-ia-zavzhdy-poruch-kolir-art-obiimy-chornyi-4064952",
@@ -46126,7 +49374,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4865",
+    "k": "MjU5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-medic-viiskovyi-medyk-skelet-vytiahaie-porane-4068856",
@@ -46155,7 +49405,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2751",
+    "k": "NjU4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-kulemetnyk-machine-gunner-chornyi-4779773",
@@ -46184,7 +49436,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "HMCH002",
+    "k": "Mzc3OTc3NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-voron-runy-chornyi-4064092",
@@ -46213,7 +49467,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI337",
+    "k": "MjkwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-pahorby-pid-lunoiu-divchyna-sanset-chornyi-4064112",
@@ -46242,7 +49498,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI433",
+    "k": "MjExNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-v-tobi-tsentr-moho-vsesvitu-skelet-ta-divch-4064737",
@@ -46271,7 +49529,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3729",
+    "k": "NzM3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-divchyna-sanset-z-chervonymy-tatu-chornyi-4064205",
@@ -46300,7 +49560,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI961",
+    "k": "NTAyNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-rio-de-posadka-rio-chornyi-4064407",
@@ -46329,7 +49591,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2001",
+    "k": "NzA0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-dali-boha-nemaie-skelet-donetsk-chornyi-4064734",
@@ -46358,7 +49622,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3713",
+    "k": "NDM3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-ia-zavzhdy-poruch-ch-b-art-obiimy-chornyi-4064949",
@@ -46387,7 +49653,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4849",
+    "k": "OTQ5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-artyleriia-bohy-viiny-chornyi-4064625",
@@ -46416,7 +49684,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3137",
+    "k": "NTI2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-u-samuraia-nema-drona-tilky-pult-chornyi-4064997",
@@ -46445,7 +49715,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5105",
+    "k": "Nzk5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-kill-to-ru-an-khlopets-z-nozhem-i-holovoiu-ch-4068522",
@@ -46474,7 +49746,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH936",
+    "k": "MjI1ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-stella-stela-donetska-oblast-chornyi-4064718",
@@ -46503,7 +49777,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3633",
+    "k": "ODE3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-weapon-dealer-torhovets-zbroieiu-skelety-za-s-4068840",
@@ -46532,7 +49808,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2663",
+    "k": "MDQ4ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-doverny-antenu-viiskovyi-drony-fpv-chornyi-4068746",
@@ -46561,7 +49839,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH2146",
+    "k": "NjQ3ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-mashyna-horyt-politsiia-chornyi-4064777",
@@ -46590,7 +49870,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3937",
+    "k": "Nzc3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-ity-do-kintsia-go-to-the-end-4449591",
@@ -46619,7 +49901,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH9069915",
+    "k": "MTk1OTQ0NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-zavzhdy-pershi-dshv-desantno-shturmovi-viis-4064744",
@@ -46648,7 +49932,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3761",
+    "k": "NDQ3NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-spynoiu-chornyi-4064615",
@@ -46677,7 +49963,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3089",
+    "k": "NTE2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-divchyna-sanset-viiskova-z-minometom-chorny-4064108",
@@ -46706,7 +49994,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI417",
+    "k": "ODAxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-v-plashchi-z-kosoiu-s-4064655",
@@ -46735,7 +50025,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3297",
+    "k": "NTU2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-ne-pry-dzhenyi-a-kontuzhenyi-chornyi-4064843",
@@ -46764,7 +50056,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4289",
+    "k": "MzQ4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-ty-ia-posadka-dva-skelety-chornyi-4065046",
@@ -46793,7 +50087,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI5361",
+    "k": "NjQwNTYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-god-is-gone-boh-pishov-donetsk-4064410",
@@ -46822,7 +50118,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI2017",
+    "k": "MDE0NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-divchyna-z-chervonymy-tatu-u-sholomi-sunset-g-4068462",
@@ -46851,7 +50149,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH617",
+    "k": "MjY0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-smert-zachekaie-viiskovyi-chornyi-4064852",
@@ -46880,7 +50180,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4337",
+    "k": "MjU4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-zlyi-cherep-z-teplovizorom-chornyi-4064029",
@@ -46909,7 +50211,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI001",
+    "k": "OTIwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-volia-abo-smert-chornyi-4064105",
@@ -46938,7 +50242,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI401",
+    "k": "NTAxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-khto-ne-zhyv-posered-buri-chornyi-4064861",
@@ -46967,7 +50273,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4385",
+    "k": "MTY4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-skelet-na-zaliznomu-troni-chornyi-4064118",
@@ -46996,7 +50304,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI465",
+    "k": "ODExNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-vyhnannia-zla-horyt-okupant-chornyi-4064940",
@@ -47025,7 +50335,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4801",
+    "k": "MDQ5NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-lehkyi-khudi-z-pryntom-daster-ne-ide-dym-mashyna-chornyi-4068428",
@@ -47054,7 +50366,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGPETLH430",
+    "k": "ODI0ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-divchyna-tatu-minomet-chornyi-4064121",
@@ -47083,7 +50397,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI481",
+    "k": "MTIxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-viiskovyi-skelet-skout-chornyi-4064038",
@@ -47112,7 +50428,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI049",
+    "k": "ODMwNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-torhovets-zbroieiu-dyler-chornyi-4064142",
@@ -47141,7 +50459,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI593",
+    "k": "MjQxNDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-armiia-droniv-chornyi-4138044",
@@ -47170,7 +50490,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI18746",
+    "k": "NDQwODMxNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-horyt-mashyna-politsii-2-versiia-chornyi-4064816",
@@ -47199,7 +50521,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI4145",
+    "k": "NjE4NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-weapon-skelet-khaki-4843457",
@@ -47228,7 +50552,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI11450",
+    "k": "NzU0MzQ4NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-spynoiu-chervoni-tatu-4064618",
@@ -47257,7 +50583,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI3105",
+    "k": "ODE2NDYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-doverny-antenu-viiskovyi-drony-fpv-khaki-4843474",
@@ -47286,7 +50614,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI1993",
+    "k": "NDc0MzQ4NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-weapon-deale-torhovets-zbroieiu-khaki-4815171",
@@ -47315,7 +50645,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI19981",
+    "k": "MTcxNTE4NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-sunset-goons-divchyna-z-avtomatom-tatu-chor-4843467",
@@ -47344,7 +50676,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI111103",
+    "k": "NzY0MzQ4NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-z-pryntom-pereat-mundus-et-fiat-justitia-spravedly-4035081",
@@ -47372,7 +50706,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MSVZ002GR50",
+    "k": "MTgwNTMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-zip-khudi-na-flisi-z-pryntom-pereat-mundus-et-fiat-justitia-spravedl-4037214",
@@ -47400,7 +50736,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MZIPH002GR50",
+    "k": "NDEyNzMwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-weapon-dealer-torhovets-zbroieiu-koiot-4843460",
@@ -47428,7 +50766,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI19988",
+    "k": "MDY0MzQ4NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-divchyna-z-avtomatom-koiot-4813723",
@@ -47456,7 +50796,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI19988",
+    "k": "MzI3MzE4NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "khudi-cholovichyi-na-flisi-z-pryntom-daster-ne-ide-dym-mashyna-chornyi-4843475",
@@ -47484,7 +50826,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "SGHUDI19087",
+    "k": "NTc0MzQ4NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichi-tepli-chorni-shtany-4068926",
@@ -47512,7 +50856,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TEPLYSHTANY001",
+    "k": "NjI5ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichi-tepli-khaki-shtany-4068927",
@@ -47540,7 +50886,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TEPLYSHTANY002",
+    "k": "NzI5ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichi-tepli-koiot-shtany-4068929",
@@ -47568,7 +50916,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TEPLYSHTANY003",
+    "k": "OTI5ODYwNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zhinochyi-kostium-poncho-siryi-4232448",
@@ -47595,7 +50945,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Poncho2",
+    "k": "ODQ0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zhinochyi-kostium-zamsh-tvin-chornyi-4232451",
@@ -47622,7 +50974,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Tvin1",
+    "k": "MTU0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zhinochi-dzhohery-eko-shkira-venice-chornyi-4232469",
@@ -47650,7 +51004,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Venice",
+    "k": "OTY0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zhinochyi-kostium-zamsh-kross-siryi-4232454",
@@ -47677,7 +51033,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Kross1",
+    "k": "NDU0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zhinochi-shtany-z-kostiumky-miledi-chornyi-4232466",
@@ -47704,7 +51062,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Miledi1",
+    "k": "NjY0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zhinochyi-kostium-couture-chornyi-4232439",
@@ -47731,7 +51091,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Couture",
+    "k": "OTM0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zhinochyi-kostium-amour-chornyi-4232436",
@@ -47758,7 +51120,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Amour1",
+    "k": "NjM0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "teplyi-zhinochyi-kostium-line-siryi-4232459",
@@ -47785,7 +51149,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Line",
+    "k": "OTU0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zip-khudi-na-flisi-kherson-kherson-5662341",
@@ -47814,7 +51180,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TZPHR26",
+    "k": "MTQzMjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zip-khudi-na-flisi-lviv-lviv-5662321",
@@ -47843,7 +51211,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TZPHR24",
+    "k": "MTIzMjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zip-khudi-na-flisi-odesa-odesa-5662304",
@@ -47872,7 +51242,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TZPHR20",
+    "k": "NDAzMjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zip-khudi-na-flisi-ivano-frankivsk-ivano-frankivsk-5662274",
@@ -47901,7 +51273,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TZPHR12",
+    "k": "NDcyMjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zip-khudi-na-flisi-kharkiv-kharkiv-5662288",
@@ -47930,7 +51304,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TZPHR15",
+    "k": "ODgyMjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zip-khudi-na-flisi-chernitsi-chernivtsi-5662247",
@@ -47959,7 +51335,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TZPHR08",
+    "k": "NzQyMjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zip-khudi-na-flisi-sloviansk-sloviansk-5711953",
@@ -47988,7 +51366,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TZPHR1033",
+    "k": "MzU5MTE3NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zip-khudi-na-flisi-zaporizhzhia-zaporizhzhia-5662234",
@@ -48017,7 +51397,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TZPHR04",
+    "k": "NDMyMjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zip-khudi-na-flisi-melitopol-melitopol-5662553",
@@ -48046,7 +51428,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TZPHR48",
+    "k": "MzU1MjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zip-khudi-na-flisi-kramatorsk-kramatorsk-5662549",
@@ -48075,7 +51459,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TZPHR44",
+    "k": "OTQ1MjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zip-khudi-na-flisi-dnipro-dnipro-5662558",
@@ -48104,7 +51490,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TZPHR52",
+    "k": "ODU1MjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zip-khudi-na-flisi-avdiivka-avdiivka-5662470",
@@ -48133,7 +51521,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TZPHR40",
+    "k": "MDc0MjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zip-khudi-na-flisi-kyiv-kyiv-5662460",
@@ -48162,7 +51552,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TZPHR36",
+    "k": "MDY0MjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zip-khudi-na-flisi-mariupol-mariupol-5662369",
@@ -48191,7 +51583,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "TZPHR32",
+    "k": "OTYzMjY2NS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichyi-svitshot-na-flisi-peaceful-hooligan-3229309",
@@ -48220,7 +51614,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MST0001750",
+    "k": "OTAzOTIyMy9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "chorne-khudi-z-vyshyvkoiu-4417881",
@@ -48249,7 +51645,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "VS0014",
+    "k": "MTg4NzE0NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "cholovichi-svitshoty-na-flisi-z-herbom-ukrainy-3276646",
@@ -48278,7 +51676,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "MST0001871",
+    "k": "NjQ2NjcyMy9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zhinochyi-kostium-angora-siryi-4232460",
@@ -48304,7 +51704,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Angora1",
+    "k": "MDY0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "zhinochyi-kostium-zamsh-monika-chornyi-4232449",
@@ -48330,7 +51732,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "Monika1",
+    "k": "OTQ0MjMyNC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "tepli-chorni-karho-shtany-chorni-5215916",
@@ -48358,7 +51762,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "BZK01",
+    "k": "NjE5NTEyNS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "tepli-chorni-oversaiz-shtany-koiot-5215905",
@@ -48386,7 +51792,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "BZH2",
+    "k": "NTA5NTEyNS9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "tepli-chorni-oversaiz-shtany-chorni-4689290",
@@ -48414,7 +51822,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "BZH1",
+    "k": "MDkyOTg2NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "bazovyi-oversai-kostium-4689078",
@@ -48441,7 +51851,9 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "BZK1",
+    "k": "ODcwOTg2NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   },
   {
     "slug": "teple-chorne-oversaiz-khudi-4689285",
@@ -48468,6 +51880,8 @@ window.PRODUCTS = [
     "seasons": [
       "winter",
       "demi"
-    ]
+    ],
+    "vsku": "BZH1",
+    "k": "NTgyOTg2NC9wL29nb3IvYXUubW9jLnBvcmR5bS8vOnNwdHRo"
   }
 ];

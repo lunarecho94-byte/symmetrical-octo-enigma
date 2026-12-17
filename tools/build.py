@@ -222,7 +222,7 @@ def page(p):
     s = s.replace('<a href="#orderForm" class="cta-pulse flex-1 inline-flex', '<a href="#orderForm" class="js-need-size cta-pulse flex-1 inline-flex')
     # Дані сторінки
     gallery = [[img(p, i), f'{p["name"]} — фото {i}'] for i in range(1, NIMG.get(p['id'], 1) + 1)]
-    data = {'PRODUCT': {'name': p['name'], 'sku': p['sku'], 'price': p['price'], 'oldPrice': None, 'sizes': p['sizes']},
+    data = {'PRODUCT': {'name': p['name'], 'sku': p['sku'], 'price': p['price'], 'oldPrice': None, 'sizes': p['sizes'], 'vsku': vsku(p), 'k': src_key(p)},
             'REVIEWS': [], 'BENEFITS': benefits(p), 'GALLERY': gallery, 'USE_CASES': use_cases(p), 'SPECS': specs(p), 'FAQ': faq(p)}
     for k, v in data.items():
         s = re.sub(rf'const {k} = [\[{{].*?\n *[\]}}];', lambda m, k=k, v=v: js_block(k, v), s, count=1, flags=re.S)
@@ -252,13 +252,27 @@ def seasons(p):
     out = (['winter'] if re.search(r'зим|фліс', t) else []) + (['demi'] if re.search(r'демі|осін|весн', t) else [])
     return out or ['demi']
 
+_SLUGS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'mydrop_slugs.json'), encoding='utf-8'))['slugs']
+
+def src_key(p):
+    """Посилання на товар у MyDrop для замовлення в Telegram (закодоване, щоб у коді сайту не читалося відкритим текстом)."""
+    import base64
+    sl = _SLUGS.get(p.get('supplier') or '')
+    if not sl or not str(p.get('id', '')).isdigit():
+        return None
+    return base64.b64encode(f"https://mydrop.com.ua/{sl}/p/{p['id']}"[::-1].encode()).decode()
+
+def vsku(p):
+    v = str(p.get('vsku') or '').strip()
+    return v if v and v != str(p['id']) else None
+
 def products_js():
     items = []
     for p in SHOWN:
         items.append({'slug': p['slug'], 'sku': p['sku'], 'name': p['name'], 'short': short(p), 'price': p['price'], 'oldPrice': None,
                       'badge': p['badge'], 'cat': p['cat'], 'sizes': p['sizes'], 'image': img(p), 'image2': img(p, 2) if NIMG.get(p['id'], 1) > 1 else None, 'url': f'/products/{p["slug"]}/',
                       'brand': p.get('brand'), 'brandName': BR.name(p.get('brand')), 'origin': p.get('origin'),
-                      'isNew': is_new(p), 'seasons': seasons(p)})
+                      'isNew': is_new(p), 'seasons': seasons(p), 'vsku': vsku(p), 'k': src_key(p)})
     head = '''/* ==========================================================
    КАТАЛОГ ТОВАРІВ URBAN (зимовий одяг)
    Один блок = один товар. З цього списку автоматично будуються
@@ -329,6 +343,7 @@ def page2(p):
     import page as PG
     faq_items = [[q, a] for q, a in faq(p)]
     import sizes as SZ
+    p['_k'], p['_vsku'] = src_key(p), vsku(p)
     return PG.head(TPL, p, VER, img, CATS, short(p)) + PG.body(p, NIMG.get(p['id'], 1), img, CATS, specs(p), faq_items, SZ.chart(p))
 
 BRAND_ABOUT = {

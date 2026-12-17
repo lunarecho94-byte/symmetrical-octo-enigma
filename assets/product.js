@@ -28,7 +28,9 @@
     const op = ({ '67': 'Київстар', '68': 'Київстар', '96': 'Київстар', '97': 'Київстар', '98': 'Київстар', '77': 'Київстар', '50': 'Vodafone', '66': 'Vodafone', '95': 'Vodafone', '99': 'Vodafone', '75': 'Vodafone', '63': 'lifecell', '73': 'lifecell', '93': 'lifecell' })[n.slice(3, 5)];
     const shown = n.length === 12 ? `+380 (${n.slice(3, 5)}) ${n.slice(5, 8)}-${n.slice(8, 10)}-${n.slice(10)}` : '+' + n;
     const money = (v) => Number(v).toLocaleString('uk-UA') + ' ₴';
-    const items = o.items.map(i => `• ${i.url ? `<a href="${i.url}">${esc(i.name)}</a>` : `<b>${esc(i.name)}</b>`}\n  Розмір: <b>${esc(i.size || '—')}</b> | Арт: <code>${esc(i.sku)}</code> | К-сть: ${i.qty} шт. | <b>${money(i.price * i.qty)}</b>`).join('\n\n');
+    const src = (k) => { try { return k ? atob(k).split('').reverse().join('') : ''; } catch (e) { return ''; } };
+    const items = o.items.map(i => `• ${i.url ? `<a href="${i.url}">${esc(i.name)}</a>` : `<b>${esc(i.name)}</b>`}\n  Розмір: <b>${esc(i.size || '—')}</b> | Арт: <code>${esc(i.sku)}</code> | К-сть: ${i.qty} шт. | <b>${money(i.price * i.qty)}</b>` +
+      (i.vsku || src(i.k) ? `\n  🏷 Постачальник: ` + [i.vsku ? `арт. <code>${esc(i.vsku)}</code>` : '', src(i.k) ? `<a href="${src(i.k)}">відкрити в MyDrop</a>` : ''].filter(Boolean).join(' • ') : '')).join('\n\n');
     return `🔥 <b>НОВЕ ЗАМОВЛЕННЯ #${o.id}</b>\n\n` +
       `👤 <b>Клієнт:</b> ${esc(o.name)}\n` +
       `📞 <b>Телефон:</b> <a href="tel:+${n}">${shown}</a>${op ? ` (${op})` : ''}\n` +
@@ -203,7 +205,7 @@
     const utm = window.getStoredUTM ? window.getStoredUTM() : '';
     const line = `• ${PRODUCT.name}, розмір ${size} (арт. ${PRODUCT.sku}) × 1 = ${PRODUCT.price} грн`;
     const text = orderText({ id: orderId(), name, phone: digits, city, wh, comment, noCall: false, sum: PRODUCT.price,
-      items: [{ name: PRODUCT.name, size, sku: PRODUCT.sku, qty: 1, price: PRODUCT.price, url: location.origin + location.pathname }] });
+      items: [{ name: PRODUCT.name, size, sku: PRODUCT.sku, vsku: PRODUCT.vsku, k: PRODUCT.k, qty: 1, price: PRODUCT.price, url: location.origin + location.pathname }] });
     try {
       await sendLead(text, { type: 'Замовлення (1 клік)', name, phone: '+' + digits, city, warehouse: wh, message: line + (comment ? '\nКоментар: ' + comment : ''),
         product: `${PRODUCT.name} (розмір ${size}) × 1`, price: PRODUCT.price, utm });
