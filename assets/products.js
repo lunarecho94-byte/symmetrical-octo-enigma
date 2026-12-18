@@ -22,7 +22,8 @@ window.CATEGORIES = {
   "leather": "Шкіра й дублянки",
   "women": "Жінкам",
   "vests": "Жилети",
-  "knit": "Костюми й кофти",
+  "knit": "Костюми",
+  "sweaters": "Светри й кофти",
   "pants": "Утеплені штани",
   "hoodies": "Худі й світшоти",
   "acc": "Аксесуари"
@@ -2049,7 +2050,7 @@ window.PRODUCTS = [
     "price": 1200,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -2321,7 +2322,7 @@ window.PRODUCTS = [
     "price": 1370,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "2XL",
       "3XL",
@@ -2771,7 +2772,7 @@ window.PRODUCTS = [
     "price": 820,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "S",
       "M",
@@ -2862,7 +2863,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "S",
       "M",
@@ -3919,7 +3920,7 @@ window.PRODUCTS = [
     "price": 820,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "S",
       "M",
@@ -4008,7 +4009,7 @@ window.PRODUCTS = [
     "price": 820,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "S",
       "M",
@@ -4040,7 +4041,7 @@ window.PRODUCTS = [
     "price": 1370,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "2XL",
       "3XL",
@@ -4188,7 +4189,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -4216,7 +4217,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "S",
       "M",
@@ -4276,7 +4277,7 @@ window.PRODUCTS = [
     "price": 1370,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "3XL",
       "4XL",
@@ -4543,7 +4544,7 @@ window.PRODUCTS = [
     "price": 820,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "S",
       "M",
@@ -4779,7 +4780,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "S",
       "M",
@@ -4953,7 +4954,7 @@ window.PRODUCTS = [
     "price": 1370,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "2XL",
       "3XL",
@@ -5209,7 +5210,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "S",
       "M",
@@ -5321,7 +5322,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -5671,7 +5672,7 @@ window.PRODUCTS = [
     "price": 900,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "S",
       "L",
@@ -5700,7 +5701,7 @@ window.PRODUCTS = [
     "price": 1280,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -5759,7 +5760,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -5789,7 +5790,7 @@ window.PRODUCTS = [
     "price": 1280,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -5848,7 +5849,7 @@ window.PRODUCTS = [
     "price": 1280,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -5877,7 +5878,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -5937,7 +5938,7 @@ window.PRODUCTS = [
     "price": 1280,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -6027,7 +6028,7 @@ window.PRODUCTS = [
     "price": 1280,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -6086,7 +6087,7 @@ window.PRODUCTS = [
     "price": 900,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "S",
       "M",
@@ -6294,7 +6295,7 @@ window.PRODUCTS = [
     "price": 1280,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -6566,7 +6567,7 @@ window.PRODUCTS = [
     "price": 870,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "S",
       "M",
@@ -6625,7 +6626,7 @@ window.PRODUCTS = [
     "price": 1280,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -6834,7 +6835,7 @@ window.PRODUCTS = [
     "price": 1250,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -7074,7 +7075,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -7226,7 +7227,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -7492,7 +7493,7 @@ window.PRODUCTS = [
     "price": 1000,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -7521,7 +7522,7 @@ window.PRODUCTS = [
     "price": 1280,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -7728,7 +7729,7 @@ window.PRODUCTS = [
     "price": 1200,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -7757,7 +7758,7 @@ window.PRODUCTS = [
     "price": 1280,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -8087,7 +8088,7 @@ window.PRODUCTS = [
     "price": 1350,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "S",
       "M",
@@ -8116,7 +8117,7 @@ window.PRODUCTS = [
     "price": 1000,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -8174,7 +8175,7 @@ window.PRODUCTS = [
     "price": 1200,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -8525,7 +8526,7 @@ window.PRODUCTS = [
     "price": 1350,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -8733,7 +8734,7 @@ window.PRODUCTS = [
     "price": 1200,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -8820,7 +8821,7 @@ window.PRODUCTS = [
     "price": 1470,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -8848,7 +8849,7 @@ window.PRODUCTS = [
     "price": 1260,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -9116,7 +9117,7 @@ window.PRODUCTS = [
     "price": 1470,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -9203,7 +9204,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -9233,7 +9234,7 @@ window.PRODUCTS = [
     "price": 1330,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "L",
       "XL",
@@ -9553,7 +9554,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -9581,7 +9582,7 @@ window.PRODUCTS = [
     "price": 1000,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "XL",
@@ -9696,7 +9697,7 @@ window.PRODUCTS = [
     "price": 1260,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -9784,7 +9785,7 @@ window.PRODUCTS = [
     "price": 1330,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "XL",
       "2XL",
@@ -9986,7 +9987,7 @@ window.PRODUCTS = [
     "price": 1470,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -10014,7 +10015,7 @@ window.PRODUCTS = [
     "price": 1250,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -10185,7 +10186,7 @@ window.PRODUCTS = [
     "price": 1350,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -10445,7 +10446,7 @@ window.PRODUCTS = [
     "price": 1200,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "XL",
@@ -10503,7 +10504,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -10531,7 +10532,7 @@ window.PRODUCTS = [
     "price": 1350,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -10618,7 +10619,7 @@ window.PRODUCTS = [
     "price": 1550,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -10844,7 +10845,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -10872,7 +10873,7 @@ window.PRODUCTS = [
     "price": 1470,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -10958,7 +10959,7 @@ window.PRODUCTS = [
     "price": 1250,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -11043,7 +11044,7 @@ window.PRODUCTS = [
     "price": 1470,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -11182,7 +11183,7 @@ window.PRODUCTS = [
     "price": 1330,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "L",
       "XL",
@@ -11525,7 +11526,7 @@ window.PRODUCTS = [
     "price": 1470,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -11582,7 +11583,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -11639,7 +11640,7 @@ window.PRODUCTS = [
     "price": 1470,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -11866,7 +11867,7 @@ window.PRODUCTS = [
     "price": 1000,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -11955,7 +11956,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -12011,7 +12012,7 @@ window.PRODUCTS = [
     "price": 1200,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "L",
       "XL",
@@ -12039,7 +12040,7 @@ window.PRODUCTS = [
     "price": 1200,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "XL",
@@ -12356,7 +12357,7 @@ window.PRODUCTS = [
     "price": 1600,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "S",
       "M",
@@ -12468,7 +12469,7 @@ window.PRODUCTS = [
     "price": 1000,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -12835,7 +12836,7 @@ window.PRODUCTS = [
     "price": 1600,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "S",
       "M",
@@ -12974,7 +12975,7 @@ window.PRODUCTS = [
     "price": 1200,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "L",
       "XL",
@@ -13032,7 +13033,7 @@ window.PRODUCTS = [
     "price": 1000,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "L",
       "XL",
@@ -13060,7 +13061,7 @@ window.PRODUCTS = [
     "price": 1000,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -13229,7 +13230,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -13838,7 +13839,7 @@ window.PRODUCTS = [
     "price": 1550,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "S",
       "L",
@@ -14400,7 +14401,7 @@ window.PRODUCTS = [
     "price": 1060,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -14454,7 +14455,7 @@ window.PRODUCTS = [
     "price": 2690,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "S",
       "M",
@@ -15117,7 +15118,7 @@ window.PRODUCTS = [
     "price": 1250,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "M",
       "L",
@@ -15201,7 +15202,7 @@ window.PRODUCTS = [
     "price": 1050,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "knit",
+    "cat": "sweaters",
     "sizes": [
       "L",
       "XL",
