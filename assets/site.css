@@ -1442,3 +1442,9 @@ html body .u-nav .u-nav-time { display: none; }
 .u-szimg { margin: 0 0 .75rem; }
 .u-szimg img { display: block; width: 100%; height: auto; border: 1px solid var(--u-line, #e4e4e4); background: #fff; cursor: zoom-in; }
 .u-szimg figcaption { margin-top: .4rem; font-size: .72rem; color: var(--u-muted, #6f6f6f); }
+
+/* ===== ПЕРЕДОПЛАТА 150 ГРН (18.12.2026) ===== */
+.u-prepay{background:#fff4f3;border:1px solid #f3c5c3;border-left:3px solid #C92B29;padding:10px 12px;font-size:13px;line-height:1.45;color:#3a3a3a}
+.u-prepay b{color:#C92B29}
+.u-check{display:flex!important;align-items:flex-start;gap:10px;cursor:pointer;font-size:14px;line-height:1.4}
+.u-check input{width:20px;height:20px;flex:0 0 20px;margin-top:1px;accent-color:#C92B29}

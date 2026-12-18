@@ -41,7 +41,7 @@
       (o.comment ? `💬 <b>Коментар:</b> <i>${esc(o.comment)}</i>\n` : '') +
       `\n🛒 <b>Товари (${o.items.length}):</b>\n${items}\n\n` +
       `💰 <b>РАЗОМ ДО СПЛАТИ:</b> <b>${money(o.sum)}</b>\n` +
-      `💳 <b>Спосіб оплати:</b> Накладений платіж (при отриманні)\n` +
+      `💳 <b>Спосіб оплати:</b> <b>Передоплата 150 ₴</b> (обовʼязково, реквізити надіслати клієнту) + накладений платіж ${money(Math.max(0, o.sum - 150))} при отриманні\n` +
       `🕒 <b>Час:</b> ${new Date().toLocaleString('uk-UA', { timeZone: 'Europe/Kyiv' })}`;
   };
   const orderId = () => 'UG-' + Date.now().toString().slice(-6);
@@ -199,6 +199,7 @@
     if (digits.length !== 12 || !digits.startsWith('380') || !CODES.includes(digits.slice(2, 5))) showErr('phone');
     const city = npCity.value.trim(), wh = npWh.value.trim();
     if (!city || !wh) showErr('npCity');
+    if (!$('#fPrepay')?.checked) showErr('prepay');
     if (!valid) return;
     const btn = $('#submitBtn'); btn.disabled = true; $('.btn-text', btn).classList.add('hidden'); $('.btn-loader', btn).classList.remove('hidden');
     const comment = $('#fComment').value.trim();
@@ -207,7 +208,7 @@
     const text = orderText({ id: orderId(), name, phone: digits, city, wh, comment, noCall: false, sum: PRODUCT.price,
       items: [{ name: PRODUCT.name, size, sku: PRODUCT.sku, art: PRODUCT.art, k: PRODUCT.k, qty: 1, price: PRODUCT.price, url: location.origin + location.pathname }] });
     try {
-      await sendLead(text, { type: 'Замовлення (1 клік)', name, phone: '+' + digits, city, warehouse: wh, message: line + (comment ? '\nКоментар: ' + comment : ''),
+      await sendLead(text, { type: 'Замовлення (1 клік)', name, phone: '+' + digits, city, warehouse: wh, message: line + '\nПередоплата 150 грн (обовʼязково), решта ' + Math.max(0, PRODUCT.price - 150) + ' грн при отриманні' + (comment ? '\nКоментар: ' + comment : ''),
         product: `${PRODUCT.name} (розмір ${size}) × 1`, price: PRODUCT.price, utm });
       if (typeof fbq === 'function') {
         const eid = 'oneclick_' + Date.now();

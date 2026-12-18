@@ -126,13 +126,13 @@ def hero(p):
             <p class="js-size-error hidden text-sm text-red-600 mt-2">Будь ласка, оберіть розмір</p>
             <div class="mt-5 flex items-end gap-3 flex-wrap">
               <span class="font-display font-extrabold text-4xl text-fire-600">{fmt(p['price'])} грн</span>
-              <span class="text-xs font-bold bg-buy-600/10 text-buy-700 px-2 py-1 rounded-md">Без передоплати</span>
+              <span class="text-xs font-bold bg-buy-600/10 text-buy-700 px-2 py-1 rounded-md">Передоплата 150 грн</span>
             </div>
             <a href="#orderForm" class="js-need-size cta-pulse mt-5 flex items-center justify-center gap-2 w-full bg-buy-600 hover:bg-buy-700 text-white font-bold text-base sm:text-lg leading-tight text-center px-4 py-4 rounded-xl transition">
               <i data-lucide="zap" class="w-5 h-5"></i> Замовити зараз
             </a>
             <button type="button" data-add-to-cart="{e(p['slug'])}" class="mt-3 flex items-center justify-center gap-2 w-full min-h-[52px] rounded-xl border-2 border-slate-200 text-graphite font-bold hover:border-fire-500 hover:text-fire-600 transition"><i data-lucide="shopping-cart" class="w-5 h-5"></i> Додати в кошик</button>
-            <p class="mt-3 text-center text-sm text-slate-500">Примірка у відділенні • Оплата при отриманні • Обмін 14 днів</p>
+            <p class="mt-3 text-center text-sm text-slate-500">Передоплата 150 грн • Решта при отриманні • Обмін 14 днів</p>
           </div>
         </div>
       </div>
@@ -145,7 +145,7 @@ def page(p):
     s = TPL
     old_slug = 'nastilnyy-hodynnyk-meteostantsiya-z-proektsiyeyu-chasu-ds-8190'
     url = f'https://urbangrid.com.ua/products/{p["slug"]}/'
-    desc = f'{p["name"]}. {p["material"]}. Утеплювач: {p["fill"]}. {fmt(p["price"])} грн, примірка та оплата при отриманні, доставка Новою Поштою.'
+    desc = f'{p["name"]}. {p["material"]}. Утеплювач: {p["fill"]}. {fmt(p["price"])} грн, передоплата 150 грн, решта при отриманні, доставка Новою Поштою.'
     s = re.sub(r'<title>.*?</title>', f'<title>{e(p["name"])} — {fmt(p["price"])} грн | URBAN</title>', s)
     s = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{e(desc)}">', s)
     s = s.replace('<meta name="theme-color" content="#1D4ED8">', '<meta name="theme-color" content="#0F172A">')
