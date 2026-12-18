@@ -1506,3 +1506,8 @@ html body .u-tag, html body .u-card .u-tags span { font-family: Manrope, Arial, 
 .u-pay-home{max-width:760px;margin:28px auto 0;padding:18px 20px;gap:10px}
 .u-pay-home .u-pay-txt{font-size:15px}
 .u-pay-home .u-pay-g{font-size:14px}
+
+/* AI-менеджер: блок «Підтвердіть замовлення в месенджері» після оформлення (19.12.2026) */
+.u-ai{margin-top:14px;padding:12px 14px;border:1px solid #e5e5e5;background:#fafafa;text-align:left}
+.u-ai p{margin:0;font-size:14px;line-height:1.45;color:#222}
+.u-ai-btn{margin-top:10px;min-height:48px}

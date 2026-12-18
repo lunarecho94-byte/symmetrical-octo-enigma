@@ -12,3 +12,4 @@ __pycache__
 tools
 .catalog.lock
 .secrets
+ai-manager

@@ -222,6 +222,9 @@
       form.reset(); cityRef = ''; npWh.disabled = true; npWh.placeholder = 'Спершу оберіть місто';
       const sp = $('#successPay'); if (sp) sp.innerHTML = window.UrbanPay.doneHtml(pay, PRODUCT.price, oid);
       openModal('#successModal');
+      if (window.UrbanAI) window.UrbanAI.send({ order_id: oid, name, phone: '+' + digits, city, warehouse: wh, comment, utm, page: location.href,
+        items: [{ slug: PRODUCT.slug, name: PRODUCT.name, article: PRODUCT.art || PRODUCT.sku, size, qty: 1, price: PRODUCT.price }] })
+        .then(res => { const h = window.UrbanAI.html(res); if (h && sp) sp.insertAdjacentHTML('beforeend', h); });
     } catch (err) { console.error(err); alert('Не вдалося надіслати замовлення. Спробуйте ще раз або зателефонуйте нам: +38 (097) 452-44-35'); }
     finally { btn.disabled = false; $('.btn-text', btn).classList.remove('hidden'); $('.btn-loader', btn).classList.add('hidden'); }
   });

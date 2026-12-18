@@ -11,6 +11,23 @@
      (18.12.2026 варіант «товар онлайн» прибрано за рішенням власника — лишилась тільки передоплата.) Налаштування — settings.json: prepay, pay_jar */
   const cfg = window.URBAN_PAY || { prepay: 150, jar: '' };
   const money = (v) => Number(v).toLocaleString('uk-UA').replace(/\s/g, ' ');
+  /* AI-менеджер URBAN (19.12.2026): після успішного замовлення сайт передає його серверу AI-менеджера (/api/ai/process-order).
+     Сервер повертає посилання на Telegram-бота (або пише клієнту сам, якщо месенджер уже підключено).
+     Не блокує оформлення: якщо сервер AI недоступний — покупець бачить звичайне «Дякуємо», як і раніше. */
+  const escA = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  window.UrbanAI = {
+    send: (order) => { try { const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 6000);
+      return fetch('/api/ai/process-order', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(order), signal: ctl.signal })
+        .then(r => r.ok ? r.json() : null).catch(() => null).finally(() => clearTimeout(t)); } catch (e) { return Promise.resolve(null); } },
+    html: (res) => {
+      if (!res || !res.ok) return '';
+      if (res.contacted_via) return `<div class="u-ai"><p>Ми вже написали вам у ${res.contacted_via === 'viber' ? 'Viber' : 'Telegram'} — підтвердіть замовлення там 💬</p></div>`;
+      const l = res.links || {}; if (!l.telegram && !l.viber) return '';
+      return `<div class="u-ai"><p><b>Підтвердіть замовлення в месенджері</b> — там же отримаєте реквізити для оплати доставки, номер ТТН і відповіді на питання.</p>` +
+        (l.viber ? `<a class="u-btn-main u-ai-btn u-ai-vb" href="${escA(l.viber)}">Підтвердити у Viber</a>` : '') +
+        (l.telegram ? `<a class="u-btn-main u-ai-btn u-ai-tg" href="${escA(l.telegram)}" target="_blank" rel="noopener">Підтвердити в Telegram</a>` : '') + `</div>`;
+    },
+  };
   window.UrbanPay = {
     prepay: cfg.prepay,
     amount: (mode, sum) => mode === 'full' ? sum : cfg.prepay,
@@ -346,6 +363,9 @@
       items = []; save(); form.reset(); cityRef = ''; whPicked = false; form.warehouse.disabled = npOk;
       $('#cartDoneText').innerHTML = 'Замовлення прийнято' + (noCall ? ', номер ТТН надійде в SMS від Нової Пошти.' : '. Менеджер звʼяжеться з вами найближчим часом.') + window.UrbanPay.doneHtml(pay, sum, oid);
       render(); show('done');
+      window.UrbanAI.send({ order_id: oid, name, phone, city, warehouse: wh, no_call: noCall, utm, page: location.href, website: form.website.value,
+        items: ls.map(i => ({ slug: i.slug, name: i.p.name, article: i.p.art || i.p.sku, size: i.size, qty: i.qty, price: i.p.price })) })
+        .then(res => { const h = window.UrbanAI.html(res); if (h) $('#cartDoneText').insertAdjacentHTML('beforeend', h); });
     } catch (e2) { console.error(e2); $('.c-form-err', form).classList.remove('hidden'); }
     finally { setTimeout(() => { busy = false; btn.disabled = false; lbl.innerHTML = orig; $$('.js-cart-total').forEach(el => el.textContent = fmt(total())); window.UrbanPay.fill(document, total()); }, 1200); }
   });

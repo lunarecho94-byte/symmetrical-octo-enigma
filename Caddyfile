@@ -13,6 +13,23 @@
 	header @not_assets_js_css Cache-Control "public, max-age=0, must-revalidate"
 
 	route {
+		# AI-менеджер (19.12.2026): структуроване замовлення -> окремий сервіс Railway (змінна AI_URL, напр.
+		# http://ai-manager.railway.internal:8080). Без AI_URL маршрут відповідає помилкою, а сайт працює як раніше.
+		@ai_order {
+			path /api/ai/process-order
+			method POST
+		}
+		handle @ai_order {
+			request_body {
+				max_size 32KB
+			}
+			reverse_proxy {$AI_URL:http://127.0.0.1:9} {
+				header_up Host {upstream_hostport}
+				header_up X-Forwarded-For {http.request.header.X-Forwarded-For}
+				header_up -Cookie
+			}
+		}
+
 		# Замовлення в Telegram: сайт шле текст на /api/tg, сервер додає ключ бота і чат
 		# зі змінних Railway TG_BOT_TOKEN і TG_CHAT_ID (у коді їх немає — репозиторій публічний).
 		@tg {

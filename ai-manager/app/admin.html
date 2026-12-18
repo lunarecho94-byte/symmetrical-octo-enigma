@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>URBAN — AI-менеджер</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f4f2;color:#1b1b1b}
+header{background:#fff;border-bottom:1px solid #e5e5e5;padding:12px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+h1{font-size:17px;margin:0 auto 0 0}h1 b{color:#C92B29}
+button,select,input,textarea{font:inherit}button{border:1px solid #d5d5d5;background:#fff;padding:7px 12px;cursor:pointer}
+button.main{background:#C92B29;color:#fff;border-color:#C92B29}button.warn{color:#C92B29}button:disabled{opacity:.5}
+input,select,textarea{border:1px solid #d5d5d5;padding:7px 9px;background:#fff;max-width:100%}
+nav{display:flex;gap:4px;padding:10px 16px 0;flex-wrap:wrap}nav button.on{background:#1b1b1b;color:#fff;border-color:#1b1b1b}
+main{padding:12px 16px 40px;max-width:1200px;margin:0 auto}.card{background:#fff;border:1px solid #e5e5e5;padding:12px;margin-bottom:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.muted{color:#777;font-size:13px}.pill{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;background:#eee}
+.ok{background:#e3f4e6;color:#1d6b2c}.bad{background:#fde7e6;color:#a11d1b}.mid{background:#fff3d6;color:#7a5600}
+.list .o{cursor:pointer}.list .o:hover{border-color:#999}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:800px){.grid{grid-template-columns:1fr}}
+.msg{padding:6px 9px;margin:4px 0;max-width:85%;white-space:pre-wrap;border:1px solid #eee}.in{background:#fff}.out{background:#eef6ff;margin-left:auto}.sys{background:#fafafa;color:#777;font-size:12px;margin:2px auto;text-align:center}
+.chat{display:flex;flex-direction:column;max-height:480px;overflow:auto;background:#f9f9f9;padding:8px}
+#login{max-width:340px;margin:80px auto}.hidden{display:none!important}table{border-collapse:collapse;width:100%}td{border-top:1px solid #eee;padding:5px;vertical-align:top;font-size:13px}
+</style>
+</head>
+<body>
+<div id="login" class="card hidden">
+  <h1>URBAN · <b>AI-менеджер</b></h1>
+  <p class="muted">Вхід для власника</p>
+  <form id="lf" class="row"><input id="pw" type="password" placeholder="Пароль" autocomplete="current-password" required style="flex:1"><button class="main">Увійти</button></form>
+  <p id="lerr" class="muted"></p>
+</div>
+<div id="app" class="hidden">
+<header>
+  <h1>URBAN · <b>AI-менеджер</b></h1>
+  <label class="row"><input type="checkbox" id="aiOn"> AI відповідає покупцям</label>
+  <button id="hooks">Підключити вебхуки</button>
+  <button id="out">Вийти</button>
+</header>
+<div id="integr" class="row" style="padding:8px 16px 0"></div>
+<nav id="tabs"><button data-t="orders" class="on">Замовлення</button><button data-t="convs">Переписки</button><button data-t="pays">Оплати</button><button data-t="errors">Помилки</button><button data-t="test">Тест Claude</button></nav>
+<main>
+  <section id="t-orders">
+    <div class="row card"><select id="fStatus"><option value="">Усі статуси</option></select><input id="fQ" placeholder="Номер, телефон, імʼя, ТТН"><button id="fGo">Знайти</button></div>
+    <div class="grid"><div id="olist" class="list"></div><div id="odetail"></div></div>
+  </section>
+  <section id="t-convs" class="hidden"><div id="clist"></div></section>
+  <section id="t-pays" class="hidden"><div id="plist"></div></section>
+  <section id="t-errors" class="hidden"><div id="elist"></div></section>
+  <section id="t-test" class="hidden"><div class="card">
+    <p class="muted">Діалог з Claude від імені покупця. Нікому не надсилається. Номер замовлення — необовʼязково.</p>
+    <div class="row"><input id="tOrder" placeholder="UG-123456"><input id="tMsg" placeholder="Повідомлення покупця" style="flex:1"><button id="tGo" class="main">Надіслати</button></div>
+    <div id="tOut" class="chat" style="margin-top:8px"></div></div></section>
+</main>
+</div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const T={NEW:'Нове',WAITING_PHONE:'Чекаємо телефон',WAITING_CHANNEL_LINK:'Клієнт не відкрив бота',WAITING_CONFIRMATION:'Чекаємо підтвердження',CONFIRMED:'Підтверджено',WAITING_PAYMENT:'Чекаємо оплату',PAID:'Оплачено',PREPARING:'Готуємо',SHIPPED:'Відправлено',DELIVERED:'Доставлено',CANCELLED:'Скасовано',NEEDS_MANAGER:'Потрібен менеджер'};
+const cls=s=>['PAID','DELIVERED','CONFIRMED','SHIPPED','PREPARING'].includes(s)?'ok':['CANCELLED','NEEDS_MANAGER'].includes(s)?'bad':'mid';
+const dt=t=>t?new Date(t*1000).toLocaleString('uk-UA',{timeZone:'Europe/Kyiv',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'';
+async function api(path,body){const r=await fetch(path,{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json'}:{},body:body?JSON.stringify(body):undefined,credentials:'same-origin'});
+  if(r.status===401){show(false);throw new Error('auth')}const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||r.status);return j}
+function show(app){$('#login').classList.toggle('hidden',app);$('#app').classList.toggle('hidden',!app)}
+$('#lf').onsubmit=async e=>{e.preventDefault();try{await api('/api/admin/login',{password:$('#pw').value});show(true);boot()}catch(er){$('#lerr').textContent=er.message==='auth'?'Невірний пароль':er.message}};
+$('#out').onclick=async()=>{await api('/api/admin/logout',{});show(false)};
+$$('#tabs button').forEach(b=>b.onclick=()=>{$$('#tabs button').forEach(x=>x.classList.toggle('on',x===b));$$('main>section').forEach(s=>s.classList.toggle('hidden',s.id!=='t-'+b.dataset.t));({orders:loadOrders,convs:loadConvs,pays:loadPays,errors:loadErrors}[b.dataset.t]||(()=>{}))()});
+Object.entries(T).forEach(([k,v])=>$('#fStatus').insertAdjacentHTML('beforeend',`<option value="${k}">${v}</option>`));
+$('#fGo').onclick=()=>loadOrders();$('#fStatus').onchange=()=>loadOrders();
+async function loadStatus(){const s=await api('/api/ai/status');$('#aiOn').checked=s.ai_enabled;const i=s.integrations;
+  const it=(n,on,extra='')=>`<span class="pill ${on?'ok':'bad'}">${n}: ${on?'працює':'не налаштовано'}${extra}</span>`;
+  $('#integr').innerHTML=it('Claude',i.claude,i.claude?' ('+esc(i.claude_model)+')':'')+it('Telegram-бот',i.telegram,i.telegram_bot?' @'+esc(i.telegram_bot):'')+it('Viber',i.viber)+it('Monobank',i.monobank)+it('Посилання на банку',i.mono_jar_link)+it('Сповіщення власнику',i.owner_notifications)+
+  `<span class="pill ${s.catalog.count?'ok':'bad'}">Каталог: ${s.catalog.count} товарів</span><span class="pill">У черзі: ${s.outbox_pending}</span>`}
+$('#aiOn').onchange=async e=>{await api('/api/ai/settings',{ai_enabled:e.target.checked});loadStatus()};
+$('#hooks').onclick=async()=>{const r=await api('/api/ai/setup-webhooks',{});alert(Object.entries(r).map(([k,v])=>`${k}: ${v.ok?'підключено':(v.error||'помилка')}`).join('\n'))};
+let orders=[],cur=null;
+async function loadOrders(){const p=new URLSearchParams();if($('#fStatus').value)p.set('status',$('#fStatus').value);if($('#fQ').value)p.set('q',$('#fQ').value);
+  orders=(await api('/api/ai/orders?'+p)).orders;$('#olist').innerHTML=orders.map(o=>`<div class="card o" data-id="${esc(o.id)}"><div class="row"><b>#${esc(o.id)}</b><span class="pill ${cls(o.status)}">${T[o.status]||o.status}</span>${o.payment_status==='PAID'?'<span class="pill ok">оплачено</span>':''}<span class="muted" style="margin-left:auto">${dt(o.created_at)}</span></div>
+  <div>${esc(o.customer_name)} · ${esc(o.phone||'')} · <b>${o.total} грн</b></div><div class="muted">${o.channel?('💬 '+o.channel):'месенджер не підключено'} · ${esc(o.source)}${o.ttn?' · ТТН '+esc(o.ttn):''}</div></div>`).join('')||'<p class="muted">Замовлень немає</p>';
+  $$('#olist .o').forEach(e=>e.onclick=()=>openOrder(e.dataset.id));if(cur)openOrder(cur,true)}
+async function openOrder(id,quiet){cur=id;const o=orders.find(x=>x.id===id);if(!o)return;const c=await api('/api/ai/conversations?order_id='+encodeURIComponent(id));
+  $('#odetail').innerHTML=`<div class="card"><div class="row"><b>#${esc(o.id)}</b><span class="pill ${cls(o.status)}">${T[o.status]}</span><span class="pill">${esc(o.payment_status)}</span><span class="pill">${esc(o.delivery_status)}</span></div>
+  <p>${esc(o.customer_name)} · ${esc(o.phone||'')}<br>${esc(o.city)}, ${esc(o.warehouse)}</p>
+  ${o.items.map(i=>`<div>• ${esc(i.name)} · розмір <b>${esc(i.size||'—')}</b> · арт. ${esc(i.article||'')} · ${i.qty} шт × ${i.price} грн</div>`).join('')}
+  <p><b>Разом: ${o.total} грн</b>, передоплата ${o.prepay} грн${o.warnings?`<br><span class="pill bad">${esc(o.warnings)}</span>`:''}</p>
+  <p class="muted">Telegram: ${o.tg_chat_id?'привʼязано':'—'} · Viber: ${o.viber_user_id?'привʼязано':'—'} · AI для замовлення: ${o.ai_enabled?'увімк.':'вимк.'}${o.customer.auto_off?' · автоповідомлення клієнту вимкнено':''}${o.customer.unsubscribed?' · клієнт відписався':''}</p>
+  <div class="row"><select id="dSt">${Object.entries(T).map(([k,v])=>`<option value="${k}" ${k===o.status?'selected':''}>${v}</option>`).join('')}</select><button id="dStGo">Змінити статус</button></div>
+  <div class="row" style="margin-top:6px"><input id="dTtn" placeholder="ТТН (14 цифр)" value="${esc(o.ttn||'')}"><button id="dTtnGo">Зберегти ТТН і надіслати клієнту</button></div>
+  <div class="row" style="margin-top:6px"><button id="dPaid" ${o.payment_status==='PAID'?'disabled':''}>Позначити оплачено (вручну)</button><button id="dHand">Передати менеджеру</button><button id="dAi">${o.ai_enabled?'Вимкнути AI тут':'Увімкнути AI тут'}</button><button id="dAuto">${o.customer.auto_off?'Увімкнути автоповідомлення клієнту':'Вимкнути автоповідомлення клієнту'}</button><button id="dSum">Надіслати підсумок ще раз</button><button id="dCancel" class="warn">Скасувати</button></div>
+  </div><div class="card"><b>Переписка</b><div class="chat" id="dChat">${c.messages.map(m=>`<div class="msg ${m.direction==='in'?'in':m.direction==='out'?'out':'sys'}">${m.direction==='out'?`<span class="muted">${esc(m.role)}</span><br>`:''}${esc(m.text)}<div class="muted">${dt(m.created_at)}</div></div>`).join('')||'<p class="muted">Повідомлень ще немає</p>'}</div>
+  <div class="row" style="margin-top:6px"><input id="dMsg" placeholder="Написати клієнту від менеджера" style="flex:1"><button id="dMsgGo" class="main">Надіслати</button></div></div>
+  <div class="card"><b>Історія</b><table>${c.log.map(l=>`<tr><td>${dt(l.at)}</td><td>${esc(l.field)}</td><td>${esc(T[l.new]||l.new)}</td><td class="muted">${esc(l.by)} ${esc(l.note||'')}</td></tr>`).join('')}</table>
+  <b>Надсилання</b><table>${c.outbox.map(x=>`<tr><td>${dt(x.created_at)}</td><td>${esc(x.channel)} · ${esc(x.kind)}</td><td><span class="pill ${x.status==='sent'?'ok':x.status==='pending'?'mid':'bad'}">${esc(x.status)}</span></td><td class="muted">${esc(x.last_error||'')}</td></tr>`).join('')}</table></div>`;
+  const up=async b=>{try{await api('/api/ai/orders/update',Object.assign({order_id:o.id},b));await loadOrders()}catch(e){alert(e.message)}};
+  $('#dStGo').onclick=()=>up({status:$('#dSt').value});$('#dTtnGo').onclick=()=>up({ttn:$('#dTtn').value});
+  $('#dPaid').onclick=()=>confirm('Позначити оплату отриманою? Робіть це лише якщо бачите гроші в банку.')&&up({paid:true});
+  $('#dHand').onclick=()=>up({handoff:true,note:'передано вручну'});$('#dAi').onclick=()=>up({ai_enabled:!o.ai_enabled});$('#dAuto').onclick=()=>up({auto_off:!o.customer.auto_off});
+  $('#dSum').onclick=()=>up({resend_summary:true});$('#dMsgGo').onclick=()=>$('#dMsg').value&&up({message:$('#dMsg').value});
+  $('#dCancel').onclick=async()=>{const r=prompt('Причина скасування (необовʼязково)');if(r===null)return;await api('/api/ai/orders/cancel',{order_id:o.id,reason:r,notify_customer:true});loadOrders()};
+  const ch=$('#dChat');ch.scrollTop=ch.scrollHeight;if(!quiet)$('#odetail').scrollIntoView({behavior:'smooth'})}
+async function loadConvs(){const c=(await api('/api/ai/conversations')).conversations;$('#clist').innerHTML=c.map(x=>`<div class="card">${esc(x.channel)} · ${esc(x.name||'')} · ${esc(x.phone||'без телефону')} · ${x.n} повідомлень · ${dt(x.last_at)}</div>`).join('')||'<p class="muted">Переписок ще немає</p>'}
+async function loadPays(){const p=(await api('/api/ai/payments')).payments;$('#plist').innerHTML=p.map(x=>`<div class="card row"><b>${x.amount/100} грн</b><span>${esc(x.comment||'')}</span><span class="muted">${dt(x.time)}</span>${x.order_id?`<span class="pill ok">#${esc(x.order_id)}</span>`:`<input placeholder="UG-123456" data-p="${esc(x.id)}"><button data-a="${esc(x.id)}">Призначити</button>`}</div>`).join('')||'<p class="muted">Надходжень ще не було</p>';
+  $$('#plist button[data-a]').forEach(b=>b.onclick=async()=>{const id=b.dataset.a,v=document.querySelector(`input[data-p="${CSS.escape(id)}"]`).value.trim();try{await api('/api/ai/payments/assign',{payment_id:id,order_id:v});loadPays()}catch(e){alert(e.message)}})}
+async function loadErrors(){const e=(await api('/api/ai/errors')).errors;$('#elist').innerHTML='<table>'+e.map(x=>`<tr><td>${dt(x.at)}</td><td><b>${esc(x.area)}</b></td><td>${esc(x.message)}</td></tr>`).join('')+'</table>'||''}
+$('#tGo').onclick=async()=>{const m=$('#tMsg').value;if(!m)return;$('#tOut').insertAdjacentHTML('beforeend',`<div class="msg in">${esc(m)}</div>`);$('#tMsg').value='';
+  try{const r=await api('/api/ai/chat',{order_id:$('#tOrder').value||null,message:m});$('#tOut').insertAdjacentHTML('beforeend',`<div class="msg out">${esc(r.reply||r.error||'(без відповіді)')}${r.actions&&r.actions.length?'<div class="muted">дії: '+esc(r.actions.join(', '))+'</div>':''}</div>`)}catch(e){alert(e.message)}};
+async function boot(){await loadStatus();await loadOrders();setInterval(()=>{if(!document.hidden&&!$('#t-orders').classList.contains('hidden'))loadOrders()},30000)}
+api('/api/ai/status').then(()=>{show(true);boot()}).catch(()=>show(false));
+</script>
+</body>
+</html>
