@@ -32,7 +32,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flys-kostium-zmeika-ia-524102",
     "sku": "524102",
-    "name": "(п) Флис костюм змейка IA",
+    "name": "Флис костюм змейка IA",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1600,
     "oldPrice": null,
@@ -62,7 +62,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flys-komplekt-s-zhyletkoi-ander-zhyletka-kepka-shtan-262391",
     "sku": "262391",
-    "name": "(п) ФЛИС Комплект с жилеткой Андер (жилетка+кепка+штаны)",
+    "name": "ФЛИС Комплект с жилеткой Андер (жилетка+кепка+штаны)",
     "short": "Жилетка черная • ТОП качество, 1:1 с ориганалом",
     "price": 1900,
     "oldPrice": null,
@@ -92,7 +92,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flis-komplekt-s-vetrovkoiu-ander-khudi-na-zmeitsi-shtany-kepka-vetrovka-262420",
     "sku": "262420",
-    "name": "(п) ФЛІС Комплект с ветровкою Андер (худі на змейці+штани+кепка+ветровка)",
+    "name": "ФЛІС Комплект с ветровкою Андер (худі на змейці+штани+кепка+ветровка)",
     "short": "Висока якість рядків та манжетів. • Кепка бейсболка",
     "price": 2350,
     "oldPrice": null,
@@ -122,7 +122,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flys-komplekt-s-zhyletkoi-ander-khudy-na-zmeike-shtan-kepka-zhyletka-262392",
     "sku": "262392",
-    "name": "(п) ФЛИС Комплект с жилеткой Андер (худи на змейке+штаны+кепка+жилетка)",
+    "name": "ФЛИС Комплект с жилеткой Андер (худи на змейке+штаны+кепка+жилетка)",
     "short": "Жилетка черная • ТОП качество, 1:1 с ориганалом",
     "price": 2500,
     "oldPrice": null,
@@ -152,7 +152,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flis-komplekt-s-vetrovkoiu-ander-vetrovka-kepka-shtany-262462",
     "sku": "262462",
-    "name": "(п) ФЛІС Комплект с ветровкою Андер (ветровка+кепка+штани)",
+    "name": "ФЛІС Комплект с ветровкою Андер (ветровка+кепка+штани)",
     "short": "Висока якість рядків та манжетів. • Отвір для вентиляції.",
     "price": 1850,
     "oldPrice": null,
@@ -182,7 +182,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flys-kostium-khudy-542964",
     "sku": "542964",
-    "name": "(п) Флис Костюм Худи",
+    "name": "Флис Костюм Худи",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1600,
     "oldPrice": null,
@@ -242,7 +242,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flys-kostium-zmeika-bmw-268901",
     "sku": "268901",
-    "name": "(п) Флис костюм змейка BMW",
+    "name": "Флис костюм змейка BMW",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1600,
     "oldPrice": null,
@@ -302,7 +302,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flys-kostium-zmeika-283999",
     "sku": "283999",
-    "name": "(п) ФЛИС Костюм Змейка",
+    "name": "ФЛИС Костюм Змейка",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1600,
     "oldPrice": null,
@@ -332,7 +332,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flys-kostium-zmeika-amg-268900",
     "sku": "268900",
-    "name": "(п) Флис костюм змейка AMG",
+    "name": "Флис костюм змейка AMG",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1600,
     "oldPrice": null,
@@ -362,7 +362,7 @@ window.PRODUCTS = [
   {
     "slug": "p-kostium-ua-780139",
     "sku": "780139",
-    "name": "(П) Костюм UA",
+    "name": "Костюм UA",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1500,
     "oldPrice": null,
@@ -452,7 +452,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flys-komplekt-s-kurtkoi-khudy-na-zmeike-shtan-kepka-kurtka-572846",
     "sku": "572846",
-    "name": "(п) ФЛИС Комплект с курткой (худи на змейке+штаны+кепка+куртка)",
+    "name": "ФЛИС Комплект с курткой (худи на змейке+штаны+кепка+куртка)",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 2800,
     "oldPrice": null,
@@ -482,7 +482,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flys-komplekt-s-kurtkoi-kurtka-shtan-kepka-572851",
     "sku": "572851",
-    "name": "(п) ФЛИС Комплект с курткой (куртка+штаны+кепка)",
+    "name": "ФЛИС Комплект с курткой (куртка+штаны+кепка)",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1950,
     "oldPrice": null,
@@ -512,7 +512,7 @@ window.PRODUCTS = [
   {
     "slug": "p-kostium-khudy-283991",
     "sku": "283991",
-    "name": "(П) Костюм Худи",
+    "name": "Костюм Худи",
     "short": "Состав: 80% хлопок, 20% полиестер. • Зручна посадка",
     "price": 1500,
     "oldPrice": null,
@@ -602,7 +602,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flis-komplekt-5-v-1-baza-700216",
     "sku": "700216",
-    "name": "(П)ФЛІС Комплект 5 в 1 BAZA",
+    "name": "ФЛІС Комплект 5 в 1 BAZA",
     "short": "Кофта ЗК , Штани • Висока якість рядків та манжетів.",
     "price": 1900,
     "oldPrice": null,
@@ -692,7 +692,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flis-komplekt-5-v-1-ander-327442",
     "sku": "327442",
-    "name": "(П)ФЛІС Комплект 5 в 1 Андер",
+    "name": "ФЛІС Комплект 5 в 1 Андер",
     "short": "Кофта ЗК , Штани • Висока якість рядків та манжетів.",
     "price": 2000,
     "oldPrice": null,
@@ -722,7 +722,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flis-komplekt-5-v-1-fila-327450",
     "sku": "327450",
-    "name": "(П)ФЛІС Комплект 5 в 1 FILA",
+    "name": "ФЛІС Комплект 5 в 1 FILA",
     "short": "Кофта ЗК , Штани • Висока якість рядків та манжетів.",
     "price": 2000,
     "oldPrice": null,
@@ -752,7 +752,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flis-komplekt-5-v-1-palm-327468",
     "sku": "327468",
-    "name": "(П)ФЛІС Комплект 5 в 1 ПАЛМ",
+    "name": "ФЛІС Комплект 5 в 1 ПАЛМ",
     "short": "Кофта ЗК , Штани • Висока якість рядків та манжетів.",
     "price": 2000,
     "oldPrice": null,
@@ -843,7 +843,7 @@ window.PRODUCTS = [
   {
     "slug": "p-komplekt-s-zhyletkoi-ander-shtan-kepka-zhyletka-578240",
     "sku": "578240",
-    "name": "(п) Комплект с жилеткой Андер (штаны+кепка+жилетка)",
+    "name": "Комплект с жилеткой Андер (штаны+кепка+жилетка)",
     "short": "Жилетка Андер черная • ТОП качество, 1:1 с ориганалом",
     "price": 1850,
     "oldPrice": null,
@@ -873,7 +873,7 @@ window.PRODUCTS = [
   {
     "slug": "p-komplekt-s-zhyletkoi-ander-khudy-na-zmeike-shtan-kepka-zhyletka-578241",
     "sku": "578241",
-    "name": "(п) Комплект с жилеткой Андер (худи на змейке+штаны+кепка+жилетка)",
+    "name": "Комплект с жилеткой Андер (худи на змейке+штаны+кепка+жилетка)",
     "short": "Жилетка Андер черная • ТОП качество, 1:1 с ориганалом",
     "price": 2400,
     "oldPrice": null,
@@ -963,7 +963,7 @@ window.PRODUCTS = [
   {
     "slug": "p-kostium-zmeika-amg-542992",
     "sku": "542992",
-    "name": "(П) Костюм Змейка AMG",
+    "name": "Костюм Змейка AMG",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1500,
     "oldPrice": null,
@@ -993,7 +993,7 @@ window.PRODUCTS = [
   {
     "slug": "p-kostium-zmeika-bmw-542991",
     "sku": "542991",
-    "name": "(П) Костюм Змейка BMW",
+    "name": "Костюм Змейка BMW",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1500,
     "oldPrice": null,
@@ -1023,7 +1023,7 @@ window.PRODUCTS = [
   {
     "slug": "p-kostium-zmeika-284009",
     "sku": "284009",
-    "name": "(П) Костюм Змейка",
+    "name": "Костюм Змейка",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1500,
     "oldPrice": null,
@@ -1243,7 +1243,7 @@ window.PRODUCTS = [
   {
     "slug": "p-kostium-givenchi-275476",
     "sku": "275476",
-    "name": "(П) Костюм GIVENCHI",
+    "name": "Костюм GIVENCHI",
     "short": "Состав: 80% хлопок, 20% полиестер. • Зручна посадка",
     "price": 1500,
     "oldPrice": null,
@@ -1273,7 +1273,7 @@ window.PRODUCTS = [
   {
     "slug": "p-kostium-s-pryntom-564995",
     "sku": "564995",
-    "name": "(П) Костюм с принтом",
+    "name": "Костюм с принтом",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1500,
     "oldPrice": null,
@@ -1487,7 +1487,7 @@ window.PRODUCTS = [
   {
     "slug": "p-kostium-ia-523868",
     "sku": "523868",
-    "name": "(П) Костюм IA",
+    "name": "Костюм IA",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1500,
     "oldPrice": null,
@@ -1517,7 +1517,7 @@ window.PRODUCTS = [
   {
     "slug": "p-kostium-ufc-780135",
     "sku": "780135",
-    "name": "(П) Костюм UFC",
+    "name": "Костюм UFC",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1500,
     "oldPrice": null,
@@ -1663,7 +1663,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flys-kostium-fila-265329",
     "sku": "265329",
-    "name": "(п) ФЛИС Костюм Fila",
+    "name": "ФЛИС Костюм Fila",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1600,
     "oldPrice": null,
@@ -1722,7 +1722,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flys-khudy-zmeika-303694",
     "sku": "303694",
-    "name": "(п) ФЛИС Худи змейка",
+    "name": "ФЛИС Худи змейка",
     "short": "Made in Turkey • Зручна посадка",
     "price": 1100,
     "oldPrice": null,
@@ -1752,7 +1752,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flys-kostium-givenchi-275475",
     "sku": "275475",
-    "name": "(п) ФЛИС Костюм GIVENCHI",
+    "name": "ФЛИС Костюм GIVENCHI",
     "short": "Состав: 80% хлопок, 20% полиестер. • Зручна посадка",
     "price": 1600,
     "oldPrice": null,
@@ -1782,7 +1782,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flys-khudy-284020",
     "sku": "284020",
-    "name": "(п) ФЛИС Худи",
+    "name": "ФЛИС Худи",
     "short": "Made in Turkey • Зручна посадка",
     "price": 1100,
     "oldPrice": null,
@@ -2523,7 +2523,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flys-shtan-343696",
     "sku": "343696",
-    "name": "(П) ФЛИС Штаны",
+    "name": "ФЛИС Штаны",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1050,
     "oldPrice": null,
@@ -2583,7 +2583,7 @@ window.PRODUCTS = [
   {
     "slug": "p-flys-shtan-givenchi-276417",
     "sku": "276417",
-    "name": "(П) ФЛИС Штаны Givenchi",
+    "name": "ФЛИС Штаны Givenchi",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 1050,
     "oldPrice": null,
@@ -4660,7 +4660,7 @@ window.PRODUCTS = [
   {
     "slug": "p-kepka-5295383",
     "sku": "5295383",
-    "name": "(П) Кепка",
+    "name": "Кепка",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 780,
     "oldPrice": null,
@@ -5118,7 +5118,7 @@ window.PRODUCTS = [
   {
     "slug": "p-kepka-fila-269432",
     "sku": "269432",
-    "name": "(П) Кепка FILA",
+    "name": "Кепка FILA",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 780,
     "oldPrice": null,
@@ -5259,7 +5259,7 @@ window.PRODUCTS = [
   {
     "slug": "p-kepka-ander-269440",
     "sku": "269440",
-    "name": "(П) Кепка Андер",
+    "name": "Кепка Андер",
     "short": "Якісне пошиття • Зручна посадка",
     "price": 730,
     "oldPrice": null,
