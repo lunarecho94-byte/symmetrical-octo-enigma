@@ -1483,3 +1483,6 @@ html body .u-card-sizes, html body .u-card .u-sizes { font-family: Manrope, Aria
 html:not(.dark) body.u-theme button, .u-btn-main, .u-btn-line, html body .u-nav a { font-weight: 700; letter-spacing: .02em; }
 html body .u-tag, html body .u-card .u-tags span { font-family: Manrope, Arial, sans-serif !important; font-weight: 700; }
 .u-input, html:not(.dark) body.u-theme input, html:not(.dark) body.u-theme textarea { font-size: 16px; }
+/* Лише передоплата (18.12.2026): одна опція без перемикача */
+.u-pay-opt input[hidden]{display:none}
+.u-pay-opt:has(input[hidden]){cursor:default;border-color:#C92B29;background:#fff4f3}

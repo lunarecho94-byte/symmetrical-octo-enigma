@@ -8,7 +8,7 @@
    ========================================================== */
 (function () {
   /* Оплата (рішення власника 18.12.2026): передоплата prepay (150 грн) — це оплата ДОСТАВКИ, товар оплачується повністю на Новій Пошті;
-     або товар онлайн повністю, а доставка — окремо при отриманні за тарифом Нової Пошти. Налаштування — settings.json: prepay, pay_jar */
+     (18.12.2026 варіант «товар онлайн» прибрано за рішенням власника — лишилась тільки передоплата.) Налаштування — settings.json: prepay, pay_jar */
   const cfg = window.URBAN_PAY || { prepay: 150, jar: '' };
   const money = (v) => Number(v).toLocaleString('uk-UA').replace(/\s/g, ' ');
   window.UrbanPay = {
@@ -21,8 +21,7 @@
     /* блок вибору оплати у формі */
     choice: (name) => `<div class="u-pay" role="radiogroup" aria-label="Оплата">
       <span class="u-pay-h">Оплата <b>*</b></span>
-      <label class="u-pay-opt"><input type="radio" name="${name}" value="prepay" checked><span><b>Передоплата ${money(cfg.prepay)} грн за доставку</b><small>товар — <span class="js-pay-full">0</span> грн — оплачуєте при отриманні на Новій Пошті після огляду</small></span></label>
-      <label class="u-pay-opt"><input type="radio" name="${name}" value="full"><span><b>Оплатити товар онлайн — <span class="js-pay-full">0</span> грн</b><small>${cfg.jar ? 'карткою, Apple Pay або Google Pay' : 'реквізити надішле менеджер'}; доставку оплачуєте окремо при отриманні за тарифом Нової Пошти</small></span></label>
+      <label class="u-pay-opt"><input type="radio" name="${name}" value="prepay" checked hidden><span><b>Передоплата ${money(cfg.prepay)} грн за доставку</b><small>товар — <span class="js-pay-full">0</span> грн — оплачуєте при отриманні на Новій Пошті після огляду</small></span></label>
     </div>`,
     fill: (root, sum) => { root.querySelectorAll('.js-pay-full').forEach(e => e.textContent = money(sum)); },
     /* що показати після замовлення */
@@ -117,7 +116,7 @@
         <div id="cartFooter" class="shrink-0 border-t border-slate-200 px-5 py-4" style="padding-bottom:max(1rem,env(safe-area-inset-bottom))">
           <div class="flex items-end justify-between"><span class="text-slate-500">Разом</span><span class="font-display font-extrabold text-2xl text-fire-600"><span class="js-cart-total">0</span> грн</span></div>
           <button type="button" id="cartCheckout" class="mt-3 w-full min-h-[52px] rounded-xl bg-buy-600 hover:bg-buy-700 text-white font-bold text-lg transition">Оформити замовлення</button>
-          <p class="mt-2 text-center text-xs text-slate-500"><b class="text-fire-600">Передоплата 150 грн за доставку</b> або товар онлайн</p>
+          <p class="mt-2 text-center text-xs text-slate-500"><b class="text-fire-600">Передоплата 150 грн за доставку</b> • товар — при отриманні</p>
         </div>
       </div>
 
