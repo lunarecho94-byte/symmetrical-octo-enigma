@@ -15,6 +15,7 @@
    image    — головне фото
    url      — адреса сторінки товару
    ========================================================== */
+window.URBAN_PAY = {"prepay": 150, "jar": ""};
 window.BRANDS = {"nike": "Nike", "adidas": "Adidas", "puma": "Puma", "new-balance": "New Balance", "the-north-face": "The North Face", "columbia": "Columbia", "tommy-hilfiger": "Tommy Hilfiger", "calvin-klein": "Calvin Klein", "lacoste": "Lacoste", "hugo-boss": "Hugo Boss", "jordan": "Jordan", "reebok": "Reebok", "champion": "Champion", "ea7": "EA7"};
 window.CATEGORIES = {
   "men-jackets": "Чоловічі куртки",

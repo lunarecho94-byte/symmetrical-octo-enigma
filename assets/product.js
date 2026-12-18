@@ -41,7 +41,7 @@
       (o.comment ? `💬 <b>Коментар:</b> <i>${esc(o.comment)}</i>\n` : '') +
       `\n🛒 <b>Товари (${o.items.length}):</b>\n${items}\n\n` +
       `💰 <b>РАЗОМ ДО СПЛАТИ:</b> <b>${money(o.sum)}</b>\n` +
-      `💳 <b>Спосіб оплати:</b> <b>Передоплата 150 ₴</b> (обовʼязково, реквізити надіслати клієнту) + накладений платіж ${money(Math.max(0, o.sum - 150))} при отриманні\n` +
+      window.UrbanPay.tgLine(o.pay, o.sum, o.id) +
       `🕒 <b>Час:</b> ${new Date().toLocaleString('uk-UA', { timeZone: 'Europe/Kyiv' })}`;
   };
   const orderId = () => 'UG-' + Date.now().toString().slice(-6);
@@ -184,6 +184,7 @@
 
   /* ---------- Замовлення в 1 клік ---------- */
   const form = $('#orderFormEl');
+  const payBox = $('#payChoice1'); if (payBox && window.UrbanPay) { payBox.innerHTML = window.UrbanPay.choice('pay1'); window.UrbanPay.fill(payBox, PRODUCT.price); }
   form?.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (form.website && form.website.value) return;
@@ -199,16 +200,16 @@
     if (digits.length !== 12 || !digits.startsWith('380') || !CODES.includes(digits.slice(2, 5))) showErr('phone');
     const city = npCity.value.trim(), wh = npWh.value.trim();
     if (!city || !wh) showErr('npCity');
-    if (!$('#fPrepay')?.checked) showErr('prepay');
     if (!valid) return;
     const btn = $('#submitBtn'); btn.disabled = true; $('.btn-text', btn).classList.add('hidden'); $('.btn-loader', btn).classList.remove('hidden');
     const comment = $('#fComment').value.trim();
     const utm = window.getStoredUTM ? window.getStoredUTM() : '';
     const line = `• ${PRODUCT.name}, розмір ${size} (арт. ${PRODUCT.art || PRODUCT.sku}) × 1 = ${PRODUCT.price} грн`;
-    const text = orderText({ id: orderId(), name, phone: digits, city, wh, comment, noCall: false, sum: PRODUCT.price,
+    const pay = (form.querySelector('input[name=pay1]:checked') || {}).value || 'prepay', oid = orderId();
+    const text = orderText({ id: oid, pay, name, phone: digits, city, wh, comment, noCall: false, sum: PRODUCT.price,
       items: [{ name: PRODUCT.name, size, sku: PRODUCT.sku, art: PRODUCT.art, k: PRODUCT.k, qty: 1, price: PRODUCT.price, url: location.origin + location.pathname }] });
     try {
-      await sendLead(text, { type: 'Замовлення (1 клік)', name, phone: '+' + digits, city, warehouse: wh, message: line + '\nПередоплата 150 грн (обовʼязково), решта ' + Math.max(0, PRODUCT.price - 150) + ' грн при отриманні' + (comment ? '\nКоментар: ' + comment : ''),
+      await sendLead(text, { type: 'Замовлення (1 клік)', name, phone: '+' + digits, city, warehouse: wh, message: line + '\n' + (pay === 'full' ? 'ПОВНА ОПЛАТА ОНЛАЙН ' + PRODUCT.price + ' грн' : 'Передоплата ' + window.UrbanPay.prepay + ' грн, решта ' + Math.max(0, PRODUCT.price - window.UrbanPay.prepay) + ' грн при отриманні') + ' (' + oid + ')' + (comment ? '\nКоментар: ' + comment : ''),
         product: `${PRODUCT.name} (розмір ${size}) × 1`, price: PRODUCT.price, utm });
       if (typeof fbq === 'function') {
         const eid = 'oneclick_' + Date.now();
@@ -218,6 +219,7 @@
         fbq('track', 'Purchase', data, { eventID: 'purchase_' + eid });
       }
       form.reset(); cityRef = ''; npWh.disabled = true; npWh.placeholder = 'Спершу оберіть місто';
+      const sp = $('#successPay'); if (sp) sp.innerHTML = window.UrbanPay.doneHtml(pay, PRODUCT.price, oid);
       openModal('#successModal');
     } catch (err) { console.error(err); alert('Не вдалося надіслати замовлення. Спробуйте ще раз або зателефонуйте нам: +38 (097) 452-44-35'); }
     finally { btn.disabled = false; $('.btn-text', btn).classList.remove('hidden'); $('.btn-loader', btn).classList.add('hidden'); }

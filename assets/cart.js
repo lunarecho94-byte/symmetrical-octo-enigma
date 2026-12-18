@@ -7,6 +7,33 @@
    - оформлення надсилається в Google-таблицю + Telegram (той самий LEADS_URL)
    ========================================================== */
 (function () {
+  /* Оплата: передоплата або вся сума онлайн на банку Монобанку (налаштування — settings.json: prepay, pay_jar) */
+  const cfg = window.URBAN_PAY || { prepay: 150, jar: '' };
+  const money = (v) => Number(v).toLocaleString('uk-UA').replace(/\s/g, ' ');
+  window.UrbanPay = {
+    prepay: cfg.prepay,
+    amount: (mode, sum) => mode === 'full' ? sum : Math.min(cfg.prepay, sum),
+    link: (mode, sum, id) => cfg.jar ? `${cfg.jar}${cfg.jar.includes('?') ? '&' : '?'}a=${mode === 'full' ? sum : Math.min(cfg.prepay, sum)}&t=${encodeURIComponent('Замовлення ' + id)}` : '',
+    tgLine: (mode, sum, id) => mode === 'full'
+      ? `💳 <b>Спосіб оплати:</b> <b>ПОВНА ОПЛАТА ОНЛАЙН ${money(sum)} ₴</b> (банка, коментар «Замовлення ${id}») — без накладеного платежу\n⚠️ Відправляти лише після надходження оплати\n`
+      : `💳 <b>Спосіб оплати:</b> <b>Передоплата ${money(cfg.prepay)} ₴</b> (обовʼязково${cfg.jar ? `, банка, коментар «Замовлення ${id}»` : ', реквізити надіслати клієнту'}) + накладений платіж ${money(Math.max(0, sum - cfg.prepay))} ₴ при отриманні\n`,
+    /* блок вибору оплати у формі */
+    choice: (name) => `<div class="u-pay" role="radiogroup" aria-label="Оплата">
+      <span class="u-pay-h">Оплата <b>*</b></span>
+      <label class="u-pay-opt"><input type="radio" name="${name}" value="prepay" checked><span><b>Передоплата ${money(cfg.prepay)} грн</b><small>решта — <span class="js-pay-rest">0</span> грн — при отриманні на Новій Пошті після огляду</small></span></label>
+      <label class="u-pay-opt"><input type="radio" name="${name}" value="full"><span><b>Уся сума онлайн — <span class="js-pay-full">0</span> грн</b><small>${cfg.jar ? 'карткою, Apple Pay або Google Pay' : 'реквізити надішле менеджер'}; на пошті нічого не доплачуєте</small></span></label>
+    </div>`,
+    fill: (root, sum) => { root.querySelectorAll('.js-pay-rest').forEach(e => e.textContent = money(Math.max(0, sum - cfg.prepay))); root.querySelectorAll('.js-pay-full').forEach(e => e.textContent = money(sum)); },
+    /* що показати після замовлення */
+    doneHtml: (mode, sum, id) => {
+      const a = mode === 'full' ? sum : Math.min(cfg.prepay, sum), url = window.UrbanPay.link(mode, sum, id);
+      return `<span class="u-pay-done">Номер замовлення: <b>${id}</b></span>` + (url
+        ? `<a class="u-btn-main u-pay-btn" href="${url}" target="_blank" rel="noopener">Оплатити ${money(a)} грн онлайн</a><small class="u-pay-note">У коментарі до оплати залиште «Замовлення ${id}». Відправляємо після надходження оплати${mode === 'full' ? '' : ', решту — при отриманні'}.</small>`
+        : `<small class="u-pay-note">Менеджер надішле реквізити для оплати ${money(a)} грн. Відправляємо після надходження оплати${mode === 'full' ? '' : ', решту — при отриманні'}.</small>`);
+    },
+  };
+})();
+(function () {
   /* Копія заявки в Telegram власнику: через сервер сайту (/api/tg), ключ бота лише на сервері. Не блокує оформлення. */
   const toTelegram = (text) => { try { fetch('/api/tg', { method: 'POST', keepalive: true, body: new URLSearchParams({ text: String(text).slice(0, 4000) }) }).catch(() => {}); } catch (e) {} };
   const LEADS_URL = 'https://script.google.com/macros/s/AKfycbxV8jAtsjSV5_v5c-Ut88A3b4ymgJSWugq5SjGMv-I1SX_I65oECgysxCKZsab6ERq4/exec';
@@ -37,7 +64,7 @@
       (o.comment ? `💬 <b>Коментар:</b> <i>${esc(o.comment)}</i>\n` : '') +
       `\n🛒 <b>Товари (${o.items.length}):</b>\n${items}\n\n` +
       `💰 <b>РАЗОМ ДО СПЛАТИ:</b> <b>${money(o.sum)}</b>\n` +
-      `💳 <b>Спосіб оплати:</b> <b>Передоплата 150 ₴</b> (обовʼязково, реквізити надіслати клієнту) + накладений платіж ${money(Math.max(0, o.sum - 150))} при отриманні\n` +
+      window.UrbanPay.tgLine(o.pay, o.sum, o.id) +
       `🕒 <b>Час:</b> ${new Date().toLocaleString('uk-UA', { timeZone: 'Europe/Kyiv' })}`;
   };
   const orderId = () => 'UG-' + Date.now().toString().slice(-6);
@@ -87,7 +114,7 @@
         <div id="cartFooter" class="shrink-0 border-t border-slate-200 px-5 py-4" style="padding-bottom:max(1rem,env(safe-area-inset-bottom))">
           <div class="flex items-end justify-between"><span class="text-slate-500">Разом</span><span class="font-display font-extrabold text-2xl text-fire-600"><span class="js-cart-total">0</span> грн</span></div>
           <button type="button" id="cartCheckout" class="mt-3 w-full min-h-[52px] rounded-xl bg-buy-600 hover:bg-buy-700 text-white font-bold text-lg transition">Оформити замовлення</button>
-          <p class="mt-2 text-center text-xs text-slate-500"><b class="text-fire-600">Передоплата 150 грн обовʼязкова</b> • решта — при отриманні</p>
+          <p class="mt-2 text-center text-xs text-slate-500"><b class="text-fire-600">Передоплата 150 грн</b> або вся сума онлайн</p>
         </div>
       </div>
 
@@ -111,12 +138,7 @@
               <ul class="c-np hidden absolute z-10 left-0 right-0 mt-1 max-h-60 overflow-y-auto bg-white border border-slate-200 rounded-xl shadow-xl text-sm" data-for="warehouse"></ul></div>
             <span class="c-err hidden text-sm text-red-600" data-for="np">Оберіть місто та відділення</span>
           </div>
-          <div class="u-prepay mt-4"><b>Передоплата 150 грн — обовʼязкова.</b> Реквізити надішле менеджер після підтвердження замовлення. Решту суми — <span class="js-cart-rest">0</span> грн — оплачуєте у відділенні Нової Пошти після огляду.</div>
-          <label class="mt-3 flex items-start gap-3 cursor-pointer select-none">
-            <input type="checkbox" name="prepay" class="mt-0.5 w-5 h-5 shrink-0 rounded accent-fire-600">
-            <span class="text-sm text-slate-700 font-semibold">Погоджуюсь на передоплату 150 грн <span class="text-fire-600">*</span></span>
-          </label>
-          <span class="c-err hidden text-sm text-red-600" data-for="prepay">Без передоплати 150 грн замовлення не відправляємо</span>
+          <div class="mt-4">${window.UrbanPay.choice('pay')}</div>
           <label class="mt-4 flex items-start gap-3 cursor-pointer select-none">
             <input type="checkbox" name="noCall" class="mt-0.5 w-5 h-5 shrink-0 rounded accent-fire-600">
             <span class="text-sm text-slate-700 font-semibold">Можна мені не телефонувати</span>
@@ -175,7 +197,7 @@
     $('#cartItems').classList.toggle('hidden', empty);
     $('#cartFooter').classList.toggle('hidden', empty);
     $('#cartEmpty').classList.toggle('hidden', !empty);
-    $$('.js-cart-total').forEach(el => el.textContent = fmt(total())); $$('.js-cart-rest').forEach(el => el.textContent = fmt(Math.max(0, total() - 150)));
+    $$('.js-cart-total').forEach(el => el.textContent = fmt(total())); window.UrbanPay.fill(document, total());
     updateBadges();
     if (window.lucide) lucide.createIcons();
   }
@@ -283,21 +305,22 @@
   let busy = false;
   form.addEventListener('submit', async e => {
     e.preventDefault(); if (busy || form.website.value) return;
-    const firstName = form.firstName.value.trim(), lastName = form.lastName.value.trim(), name = `${firstName} ${lastName}`, phone = form.phone.value.trim(), city = form.city.value.trim(), wh = form.warehouse.value.trim(), noCall = form.noCall.checked;
-    const ok = { firstName: firstName.length >= 2, lastName: lastName.length >= 2, phone: phoneOk(phone), np: city.length >= 2 && wh.length >= 1 && (!npOk || (cityRef && whPicked)), prepay: form.prepay.checked };
+    const firstName = form.firstName.value.trim(), lastName = form.lastName.value.trim(), name = `${firstName} ${lastName}`, phone = form.phone.value.trim(), city = form.city.value.trim(), wh = form.warehouse.value.trim(), noCall = form.noCall.checked, pay = (form.querySelector('input[name=pay]:checked') || {}).value || 'prepay';
+    const ok = { firstName: firstName.length >= 2, lastName: lastName.length >= 2, phone: phoneOk(phone), np: city.length >= 2 && wh.length >= 1 && (!npOk || (cityRef && whPicked)) };
     Object.entries(ok).forEach(([k, v]) => err(k, !v));
-    if (!ok.firstName) return form.firstName.focus(); if (!ok.lastName) return form.lastName.focus(); if (!ok.phone) return form.phone.focus(); if (!ok.np) return (cityRef ? form.warehouse : form.city).focus(); if (!ok.prepay) return form.prepay.focus();
+    if (!ok.firstName) return form.firstName.focus(); if (!ok.lastName) return form.lastName.focus(); if (!ok.phone) return form.phone.focus(); if (!ok.np) return (cityRef ? form.warehouse : form.city).focus();
     const ls = lines(); if (!ls.length) return show('items');
     const sum = total();
     const list = ls.map(i => `• ${i.p.name}${i.size ? `, розмір ${i.size}` : ''} (арт. ${i.p.art || i.p.sku || i.slug}) × ${i.qty} = ${i.qty * i.p.price} грн`).join('\n');
     const utm = window.getStoredUTM();
-    const text = orderText({ id: orderId(), name, phone, city, wh, noCall, sum,
+    const oid = orderId();
+    const text = orderText({ id: oid, pay, name, phone, city, wh, noCall, sum,
       items: ls.map(i => ({ name: i.p.name, size: i.size, sku: i.p.sku || i.slug, art: i.p.art, k: i.p.k, qty: i.qty, price: i.p.price, url: `${location.origin}/products/${i.slug}/` })) });
     busy = true; const btn = $('#cartSubmit'), lbl = $('.c-btn', btn), orig = lbl.innerHTML;
     btn.disabled = true; lbl.textContent = 'Відправляємо...'; $('.c-form-err', form).classList.add('hidden');
     try {
       toTelegram(text);
-      const r = await fetch(LEADS_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ text, page: location.href, fields: { type: 'Замовлення (кошик)', name, phone, city, warehouse: wh, message: list + '\nПередоплата 150 грн (обовʼязково), решта ' + Math.max(0, sum - 150) + ' грн при отриманні' + (noCall ? '\nНе телефонувати — відправити без дзвінка' : ''), product: ls.map(i => `${i.p.name}${i.size ? ` (розмір ${i.size})` : ''} × ${i.qty}`).join('; '), price: sum, utm } }) });
+      const r = await fetch(LEADS_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ text, page: location.href, fields: { type: 'Замовлення (кошик)', name, phone, city, warehouse: wh, message: list + '\n' + (pay === 'full' ? 'ПОВНА ОПЛАТА ОНЛАЙН ' + sum + ' грн' : 'Передоплата ' + window.UrbanPay.prepay + ' грн, решта ' + Math.max(0, sum - window.UrbanPay.prepay) + ' грн при отриманні') + ' (' + oid + ')' + (noCall ? '\nНе телефонувати — відправити без дзвінка' : ''), product: ls.map(i => `${i.p.name}${i.size ? ` (розмір ${i.size})` : ''} × ${i.qty}`).join('; '), price: sum, utm } }) });
       const j = await r.json().catch(() => ({})); if (!r.ok || !j.ok) throw new Error(j.error || 'send');
       const eid = 'cart_' + Date.now();
       if (typeof fbq === 'function') {
@@ -306,10 +329,10 @@
         fbq('track', 'Purchase', data, { eventID: 'purchase_' + eid });
       }
       items = []; save(); form.reset(); cityRef = ''; whPicked = false; form.warehouse.disabled = npOk;
-      $('#cartDoneText').textContent = 'Замовлення прийнято. Менеджер надішле вам реквізити для передоплати 150 грн — після оплати відправимо посилку' + (noCall ? ', номер ТТН надійде в SMS від Нової Пошти.' : '.');
+      $('#cartDoneText').innerHTML = 'Замовлення прийнято' + (noCall ? ', номер ТТН надійде в SMS від Нової Пошти.' : '. Менеджер звʼяжеться з вами найближчим часом.') + window.UrbanPay.doneHtml(pay, sum, oid);
       render(); show('done');
     } catch (e2) { console.error(e2); $('.c-form-err', form).classList.remove('hidden'); }
-    finally { setTimeout(() => { busy = false; btn.disabled = false; lbl.innerHTML = orig; $$('.js-cart-total').forEach(el => el.textContent = fmt(total())); $$('.js-cart-rest').forEach(el => el.textContent = fmt(Math.max(0, total() - 150))); }, 1200); }
+    finally { setTimeout(() => { busy = false; btn.disabled = false; lbl.innerHTML = orig; $$('.js-cart-total').forEach(el => el.textContent = fmt(total())); window.UrbanPay.fill(document, total()); }, 1200); }
   });
 
   window.Cart = { add, open, close, count };

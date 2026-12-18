@@ -1448,3 +1448,14 @@ html body .u-nav .u-nav-time { display: none; }
 .u-prepay b{color:#C92B29}
 .u-check{display:flex!important;align-items:flex-start;gap:10px;cursor:pointer;font-size:14px;line-height:1.4}
 .u-check input{width:20px;height:20px;flex:0 0 20px;margin-top:1px;accent-color:#C92B29}
+/* ===== ВИБІР ОПЛАТИ / ОНЛАЙН-ОПЛАТА (18.12.2026) ===== */
+.u-pay{display:flex;flex-direction:column;gap:8px}
+.u-pay-h{font-size:13px;font-weight:700;color:#334155}.u-pay-h b{color:#C92B29}
+.u-pay-opt{display:flex!important;align-items:flex-start;gap:10px;border:1px solid #d6d6d6;padding:10px 12px;cursor:pointer;background:#fff}
+.u-pay-opt:has(input:checked){border-color:#C92B29;background:#fff4f3}
+.u-pay-opt input{width:18px;height:18px;flex:0 0 18px;margin-top:2px;accent-color:#C92B29}
+.u-pay-opt b{display:block;font-size:14px;color:#1f1f1f}.u-pay-opt small{display:block;font-size:12px;color:#64748b;line-height:1.35;margin-top:2px}
+.u-pay-done{display:block;margin-top:12px;font-size:14px}
+.u-pay-btn{display:flex!important;align-items:center;justify-content:center;margin-top:12px;min-height:50px;text-decoration:none;background:#C92B29;color:#fff;font-weight:700}
+.u-pay-note{display:block;margin-top:8px;font-size:12px;color:#64748b;line-height:1.4}
+.u-pay-btn{text-align:center;padding:10px 14px;font-size:15px;line-height:1.25}
