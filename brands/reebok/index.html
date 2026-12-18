@@ -65,17 +65,17 @@
 
   <!-- Стилі та скрипти з оновленою версією кешування -->
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v177">
+  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v178">
 
   <!-- Іконки Lucide -->
   <script>window.URBAN_BRAND = "reebok";
   window.URBAN_BRAND_EMPTY = function (total) { var b = document.getElementById('brandSoon'); if (!b || total) return; b.classList.remove('hidden'); document.getElementById('catalog').classList.add('hidden'); if (window.renderProducts) renderProducts(document.getElementById('brandSoonGrid'), { brand: 'none', limit: 12 }); };</script>
-  <script src="/assets/products.js?v=hn20261017-v177"></script>
-  <script src="/assets/shop.js?v=hn20261017-v177"></script>
-  <script src="/assets/icons.js?v=hn20261017-v177" defer></script>
-  <script src="/assets/cart.js?v=hn20261017-v177" defer></script>
+  <script src="/assets/products.js?v=hn20261017-v178"></script>
+  <script src="/assets/shop.js?v=hn20261017-v178"></script>
+  <script src="/assets/icons.js?v=hn20261017-v178" defer></script>
+  <script src="/assets/cart.js?v=hn20261017-v178" defer></script>
 
-  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v177">
+  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v178">
   <link rel="icon" type="image/png" href="/assets/img/favicon.png">
   <link rel="apple-touch-icon" href="/assets/img/favicon.png">
 </head>
@@ -175,6 +175,12 @@
       <div class="max-w-6xl mx-auto px-4">
         <h2 class="font-display font-extrabold text-2xl sm:text-3xl md:text-4xl text-center text-graphite">Доставка та оплата по Україні</h2>
         <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6" id="steps"></div>
+        <!-- Оплата без тиску (те саме, що у формі замовлення) — 18.12.2026 -->
+        <div class="u-pay-box u-pay-home">
+          <p class="u-pay-txt"><b>Доставку оплачуєте наперед</b> — так ми впевнені, що посилку заберуть, і можемо тримати низькі ціни. Реквізити надішле менеджер після підтвердження замовлення.</p>
+          <p class="u-pay-txt"><b>За товар платите тільки після огляду й примірки</b> у відділенні Нової Пошти.</p>
+          <ul class="u-pay-g"><li>Примірка перед оплатою</li><li>Обмін і повернення 14 днів</li><li>Менеджер у Telegram / Viber</li></ul>
+        </div>
       </div>
     </section>
 
@@ -381,7 +387,7 @@
   // Доставка
   const STEPS = [
     ['shopping-cart', 'Замовлення', 'Додаєте товари в кошик або замовляєте в 1 клік зі сторінки товару.'],
-    ['phone-call', 'Підтвердження', 'Якщо у вас залишились запитання, менеджер відповість у зручному для вас месенджері.'],
+    ['phone-call', 'Підтвердження', 'Менеджер підтвердить замовлення, надішле реквізити для оплати доставки й відповість на запитання в зручному месенджері.'],
     ['truck', 'Швидка відправка', 'Доставка Новою Поштою за 1–3 дні по всій Україні.'],
     ['wallet', 'Оплата після примірки', 'Доставку оплачуєте наперед, а за товар — тільки у відділенні Нової Пошти після огляду. Обмін та повернення — 14 днів.'],
   ];
