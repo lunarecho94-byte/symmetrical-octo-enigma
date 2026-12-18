@@ -23,7 +23,7 @@
       <input type="radio" name="${name}" value="prepay" checked hidden>
       <span class="u-pay-h">Як оплатити</span>
       <div class="u-pay-box">
-        <div class="u-pay-row"><span class="u-pay-n">1</span><span class="u-pay-t"><b>Доставка — ${money(cfg.prepay)} грн</b><small>платите зараз, після підтвердження замовлення. Реквізити надішле менеджер</small></span></div>
+        <div class="u-pay-row"><span class="u-pay-n">1</span><span class="u-pay-t"><b>Доставка — ${money(cfg.prepay)} грн</b><small>після підтвердження замовлення менеджер надішле реквізити</small></span></div>
         <div class="u-pay-row"><span class="u-pay-n">2</span><span class="u-pay-t"><b>Товар — <span class="js-pay-full">0</span> грн</b><small>платите на Новій Пошті, коли отримаєте посилку. Спершу можна оглянути й приміряти</small></span></div>
         <div class="u-pay-sum">Разом: <b><span class="js-pay-total">0</span> грн</b></div>
       </div>
