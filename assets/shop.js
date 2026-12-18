@@ -7,7 +7,7 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
 
   function productCard(p) {
     const discount = p.oldPrice && p.oldPrice > p.price ? Math.round((1 - p.price / p.oldPrice) * 100) : 0;
-    const tags = [p.isNew ? '<span class="u-tag u-tag-new">Новинка</span>' : '', p.badge ? `<span class="u-tag u-tag-cat">${esc(String(p.badge).replace(/^[^\p{L}\p{N}]+/u, ''))}</span>` : '', discount ? `<span class="u-tag u-tag-sale">-${discount}%</span>` : ''].join('');
+    const tags = [p.isNew ? '<span class="u-tag u-tag-new">Новинка</span>' : '', p.badge && !(p.isNew && /Новинка/.test(p.badge)) ? `<span class="u-tag u-tag-cat">${esc(String(p.badge).replace(/^[^\p{L}\p{N}]+/u, ''))}</span>` : '', discount ? `<span class="u-tag u-tag-sale">-${discount}%</span>` : ''].join('');
     return `
       <a href="${esc(p.url)}" class="u-card group">
         <span class="u-card-img">

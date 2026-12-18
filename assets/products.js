@@ -1845,7 +1845,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "knit",
+    "cat": "women",
     "sizes": [
       "S",
       "M",
@@ -1874,7 +1874,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "knit",
+    "cat": "women",
     "sizes": [
       "S",
       "M",
@@ -1932,7 +1932,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "knit",
+    "cat": "women",
     "sizes": [
       "S",
       "M",
@@ -1961,7 +1961,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "knit",
+    "cat": "women",
     "sizes": [
       "S",
       "M",
@@ -1990,7 +1990,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "knit",
+    "cat": "women",
     "sizes": [
       "S",
       "M",
@@ -2078,7 +2078,7 @@ window.PRODUCTS = [
     "price": 1200,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "knit",
+    "cat": "women",
     "sizes": [
       "S",
       "M",
@@ -2350,7 +2350,7 @@ window.PRODUCTS = [
     "price": 2200,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "women",
     "sizes": [
       "S",
       "M",
@@ -2379,7 +2379,7 @@ window.PRODUCTS = [
     "price": 2200,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "women",
     "sizes": [
       "S",
       "M",
@@ -4129,7 +4129,7 @@ window.PRODUCTS = [
     "price": 3900,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "men-jackets",
+    "cat": "women",
     "sizes": [
       "M",
       "L",
