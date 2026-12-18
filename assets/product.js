@@ -209,7 +209,7 @@
     const text = orderText({ id: oid, pay, name, phone: digits, city, wh, comment, noCall: false, sum: PRODUCT.price,
       items: [{ name: PRODUCT.name, size, sku: PRODUCT.sku, art: PRODUCT.art, k: PRODUCT.k, qty: 1, price: PRODUCT.price, url: location.origin + location.pathname }] });
     try {
-      await sendLead(text, { type: 'Замовлення (1 клік)', name, phone: '+' + digits, city, warehouse: wh, message: line + '\n' + (pay === 'full' ? 'ПОВНА ОПЛАТА ОНЛАЙН ' + PRODUCT.price + ' грн' : 'Передоплата ' + window.UrbanPay.prepay + ' грн, решта ' + Math.max(0, PRODUCT.price - window.UrbanPay.prepay) + ' грн при отриманні') + ' (' + oid + ')' + (comment ? '\nКоментар: ' + comment : ''),
+      await sendLead(text, { type: 'Замовлення (1 клік)', name, phone: '+' + digits, city, warehouse: wh, message: line + '\n' + (pay === 'full' ? 'ТОВАР ОНЛАЙН ' + PRODUCT.price + ' грн, доставка при отриманні' : 'Передоплата за доставку ' + window.UrbanPay.prepay + ' грн, товар ' + PRODUCT.price + ' грн при отриманні') + ' (' + oid + ')' + (comment ? '\nКоментар: ' + comment : ''),
         product: `${PRODUCT.name} (розмір ${size}) × 1`, price: PRODUCT.price, utm });
       if (typeof fbq === 'function') {
         const eid = 'oneclick_' + Date.now();

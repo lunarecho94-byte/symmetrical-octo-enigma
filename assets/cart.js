@@ -7,29 +7,32 @@
    - оформлення надсилається в Google-таблицю + Telegram (той самий LEADS_URL)
    ========================================================== */
 (function () {
-  /* Оплата: передоплата або вся сума онлайн на банку Монобанку (налаштування — settings.json: prepay, pay_jar) */
+  /* Оплата (рішення власника 18.12.2026): передоплата prepay (150 грн) — це оплата ДОСТАВКИ, товар оплачується повністю на Новій Пошті;
+     або товар онлайн повністю, а доставка — окремо при отриманні за тарифом Нової Пошти. Налаштування — settings.json: prepay, pay_jar */
   const cfg = window.URBAN_PAY || { prepay: 150, jar: '' };
   const money = (v) => Number(v).toLocaleString('uk-UA').replace(/\s/g, ' ');
   window.UrbanPay = {
     prepay: cfg.prepay,
-    amount: (mode, sum) => mode === 'full' ? sum : Math.min(cfg.prepay, sum),
-    link: (mode, sum, id) => cfg.jar ? `${cfg.jar}${cfg.jar.includes('?') ? '&' : '?'}a=${mode === 'full' ? sum : Math.min(cfg.prepay, sum)}&t=${encodeURIComponent('Замовлення ' + id)}` : '',
+    amount: (mode, sum) => mode === 'full' ? sum : cfg.prepay,
+    link: (mode, sum, id) => cfg.jar ? `${cfg.jar}${cfg.jar.includes('?') ? '&' : '?'}a=${mode === 'full' ? sum : cfg.prepay}&t=${encodeURIComponent('Замовлення ' + id)}` : '',
     tgLine: (mode, sum, id) => mode === 'full'
-      ? `💳 <b>Спосіб оплати:</b> <b>ПОВНА ОПЛАТА ОНЛАЙН ${money(sum)} ₴</b> (банка, коментар «Замовлення ${id}») — без накладеного платежу\n⚠️ Відправляти лише після надходження оплати\n`
-      : `💳 <b>Спосіб оплати:</b> <b>Передоплата ${money(cfg.prepay)} ₴</b> (обовʼязково${cfg.jar ? `, банка, коментар «Замовлення ${id}»` : ', реквізити надіслати клієнту'}) + накладений платіж ${money(Math.max(0, sum - cfg.prepay))} ₴ при отриманні\n`,
+      ? `💳 <b>Спосіб оплати:</b> <b>ТОВАР ОНЛАЙН ${money(sum)} ₴</b> (${cfg.jar ? `банка, коментар «Замовлення ${id}»` : 'реквізити надіслати клієнту'}) — без накладеного платежу, доставку клієнт оплачує на Новій Пошті\n⚠️ Відправляти лише після надходження оплати\n`
+      : `💳 <b>Спосіб оплати:</b> <b>Передоплата за доставку ${money(cfg.prepay)} ₴</b> (${cfg.jar ? `банка, коментар «Замовлення ${id}»` : 'реквізити надіслати клієнту'}) + накладений платіж ${money(sum)} ₴ за товар\n`,
     /* блок вибору оплати у формі */
     choice: (name) => `<div class="u-pay" role="radiogroup" aria-label="Оплата">
       <span class="u-pay-h">Оплата <b>*</b></span>
-      <label class="u-pay-opt"><input type="radio" name="${name}" value="prepay" checked><span><b>Передоплата ${money(cfg.prepay)} грн</b><small>решта — <span class="js-pay-rest">0</span> грн — при отриманні на Новій Пошті після огляду</small></span></label>
-      <label class="u-pay-opt"><input type="radio" name="${name}" value="full"><span><b>Уся сума онлайн — <span class="js-pay-full">0</span> грн</b><small>${cfg.jar ? 'карткою, Apple Pay або Google Pay' : 'реквізити надішле менеджер'}; на пошті нічого не доплачуєте</small></span></label>
+      <label class="u-pay-opt"><input type="radio" name="${name}" value="prepay" checked><span><b>Передоплата ${money(cfg.prepay)} грн за доставку</b><small>товар — <span class="js-pay-full">0</span> грн — оплачуєте при отриманні на Новій Пошті після огляду</small></span></label>
+      <label class="u-pay-opt"><input type="radio" name="${name}" value="full"><span><b>Оплатити товар онлайн — <span class="js-pay-full">0</span> грн</b><small>${cfg.jar ? 'карткою, Apple Pay або Google Pay' : 'реквізити надішле менеджер'}; доставку оплачуєте окремо при отриманні за тарифом Нової Пошти</small></span></label>
     </div>`,
-    fill: (root, sum) => { root.querySelectorAll('.js-pay-rest').forEach(e => e.textContent = money(Math.max(0, sum - cfg.prepay))); root.querySelectorAll('.js-pay-full').forEach(e => e.textContent = money(sum)); },
+    fill: (root, sum) => { root.querySelectorAll('.js-pay-full').forEach(e => e.textContent = money(sum)); },
     /* що показати після замовлення */
     doneHtml: (mode, sum, id) => {
-      const a = mode === 'full' ? sum : Math.min(cfg.prepay, sum), url = window.UrbanPay.link(mode, sum, id);
+      const a = mode === 'full' ? sum : cfg.prepay, url = window.UrbanPay.link(mode, sum, id);
+      const what = mode === 'full' ? `товару ${money(a)} грн` : `доставки ${money(a)} грн`;
+      const tail = mode === 'full' ? 'Доставку оплачуєте при отриманні за тарифом Нової Пошти.' : `За товар — ${money(sum)} грн — платите при отриманні.`;
       return `<span class="u-pay-done">Номер замовлення: <b>${id}</b></span>` + (url
-        ? `<a class="u-btn-main u-pay-btn" href="${url}" target="_blank" rel="noopener">Оплатити ${money(a)} грн онлайн</a><small class="u-pay-note">У коментарі до оплати залиште «Замовлення ${id}». Відправляємо після надходження оплати${mode === 'full' ? '' : ', решту — при отриманні'}.</small>`
-        : `<small class="u-pay-note">Менеджер надішле реквізити для оплати ${money(a)} грн. Відправляємо після надходження оплати${mode === 'full' ? '' : ', решту — при отриманні'}.</small>`);
+        ? `<a class="u-btn-main u-pay-btn" href="${url}" target="_blank" rel="noopener">Оплатити ${mode === 'full' ? 'товар' : 'доставку'} — ${money(a)} грн</a><small class="u-pay-note">У коментарі до оплати залиште «Замовлення ${id}». Відправляємо після надходження оплати. ${tail}</small>`
+        : `<small class="u-pay-note">Менеджер надішле реквізити для оплати ${what}. Відправляємо після надходження оплати. ${tail}</small>`);
     },
   };
 })();
@@ -114,7 +117,7 @@
         <div id="cartFooter" class="shrink-0 border-t border-slate-200 px-5 py-4" style="padding-bottom:max(1rem,env(safe-area-inset-bottom))">
           <div class="flex items-end justify-between"><span class="text-slate-500">Разом</span><span class="font-display font-extrabold text-2xl text-fire-600"><span class="js-cart-total">0</span> грн</span></div>
           <button type="button" id="cartCheckout" class="mt-3 w-full min-h-[52px] rounded-xl bg-buy-600 hover:bg-buy-700 text-white font-bold text-lg transition">Оформити замовлення</button>
-          <p class="mt-2 text-center text-xs text-slate-500"><b class="text-fire-600">Передоплата 150 грн</b> або вся сума онлайн</p>
+          <p class="mt-2 text-center text-xs text-slate-500"><b class="text-fire-600">Передоплата 150 грн за доставку</b> або товар онлайн</p>
         </div>
       </div>
 
@@ -320,7 +323,7 @@
     btn.disabled = true; lbl.textContent = 'Відправляємо...'; $('.c-form-err', form).classList.add('hidden');
     try {
       toTelegram(text);
-      const r = await fetch(LEADS_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ text, page: location.href, fields: { type: 'Замовлення (кошик)', name, phone, city, warehouse: wh, message: list + '\n' + (pay === 'full' ? 'ПОВНА ОПЛАТА ОНЛАЙН ' + sum + ' грн' : 'Передоплата ' + window.UrbanPay.prepay + ' грн, решта ' + Math.max(0, sum - window.UrbanPay.prepay) + ' грн при отриманні') + ' (' + oid + ')' + (noCall ? '\nНе телефонувати — відправити без дзвінка' : ''), product: ls.map(i => `${i.p.name}${i.size ? ` (розмір ${i.size})` : ''} × ${i.qty}`).join('; '), price: sum, utm } }) });
+      const r = await fetch(LEADS_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ text, page: location.href, fields: { type: 'Замовлення (кошик)', name, phone, city, warehouse: wh, message: list + '\n' + (pay === 'full' ? 'ТОВАР ОНЛАЙН ' + sum + ' грн, доставка при отриманні' : 'Передоплата за доставку ' + window.UrbanPay.prepay + ' грн, товар ' + sum + ' грн при отриманні') + ' (' + oid + ')' + (noCall ? '\nНе телефонувати — відправити без дзвінка' : ''), product: ls.map(i => `${i.p.name}${i.size ? ` (розмір ${i.size})` : ''} × ${i.qty}`).join('; '), price: sum, utm } }) });
       const j = await r.json().catch(() => ({})); if (!r.ok || !j.ok) throw new Error(j.error || 'send');
       const eid = 'cart_' + Date.now();
       if (typeof fbq === 'function') {
