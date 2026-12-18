@@ -1499,3 +1499,7 @@ html body .u-tag, html body .u-card .u-tags span { font-family: Manrope, Arial, 
 .u-prepay-ok{margin-top:4px}
 .u-prepay-err{color:#dc2626;font-size:13px;margin-top:4px}
 .u-prepay-err.hidden{display:none}
+/* Оплата без тиску (18.12.2026, 20:41) */
+.u-pay-txt{margin:0;font-size:13.5px;line-height:1.45;color:#444}.u-pay-txt b{color:#1a1a1a}
+.u-pay-g{list-style:none;margin:2px 0 0;padding:8px 0 0;border-top:1px dashed #e4b3b0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;font-weight:600;color:#333}
+.u-pay-g li{position:relative;padding-left:18px}.u-pay-g li::before{content:'✓';position:absolute;left:0;color:#2e9d4a;font-weight:800}

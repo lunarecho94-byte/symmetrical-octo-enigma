@@ -10,13 +10,13 @@ fmt = lambda n: f'{n:,}'.replace(',', ' ')
 def head(tpl, p, ver, img, cats, short):
     h = tpl[:tpl.index('<body')]
     url = f'https://urbangrid.com.ua/products/{p["slug"]}/'
-    desc = f'{p["name"]}. {p["material"]}. Утеплювач: {p["fill"]}. {fmt(p["price"])} грн, передоплата 150 грн за доставку, товар оплачуєте при отриманні, доставка Новою Поштою.'
+    desc = f'{p["name"]}. {p["material"]}. Утеплювач: {p["fill"]}. {fmt(p["price"])} грн, товар оплачуєте після примірки, доставка Новою Поштою.'
     h = re.sub(r'<title>.*?</title>', f'<title>{e(p["name"])} — {fmt(p["price"])} грн | URBAN</title>', h)
     h = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{e(desc)}">', h)
     h = h.replace('<meta name="theme-color" content="#1D4ED8">', '<meta name="theme-color" content="#111111">')
     h = re.sub(r'<link rel="canonical" href=".*?">', f'<link rel="canonical" href="{url}">', h)
     h = re.sub(r'<meta property="og:title" content=".*?">', f'<meta property="og:title" content="{e(p["name"])} — {fmt(p["price"])} грн">', h)
-    h = re.sub(r'<meta property="og:description" content=".*?">', f'<meta property="og:description" content="{e(short)}. Передоплата 150 грн за доставку, товар — при отриманні.">', h)
+    h = re.sub(r'<meta property="og:description" content=".*?">', f'<meta property="og:description" content="{e(short)}. Товар оплачуєте після примірки.">', h)
     h = re.sub(r'<meta property="og:image" content=".*?">', f'<meta property="og:image" content="https://urbangrid.com.ua{img(p)}">', h)
     h = re.sub(r'<meta property="og:url" content=".*?">', f'<meta property="og:url" content="{url}">', h)
     h = re.sub(r"fbq\('track', 'ViewContent', \{.*?\}\);",
@@ -108,7 +108,7 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
 
         {('<p class="u-origin"><i data-lucide="shield-check" class="w-5 h-5"></i><span><b>Оригінал ' + e(BR.name(p['brand'])) + '.</b> Походження підтверджено постачальником' + ((': ' + e(p['proof'].get('proof'))) if p.get('proof') and p['proof'].get('proof') else '') + '.</span></p>') if p.get('origin') == 'original' else ''}
         <ul class="u-perks">
-          <li><i data-lucide="wallet" class="w-5 h-5"></i><span><b>Передоплата 150 грн за доставку</b>, товар оплачуєте при отриманні після огляду й примірки</span></li>
+          <li><i data-lucide="wallet" class="w-5 h-5"></i><span><b>Оплата товару після примірки</b> — доставку оплачуєте наперед</span></li>
           <li><i data-lucide="truck" class="w-5 h-5"></i><span><b>Доставка 1–3 дні</b> по всій Україні, відправка в день замовлення</span></li>
           <li><i data-lucide="rotate-cw" class="w-5 h-5"></i><span><b>Обмін і повернення 14 днів</b>, якщо річ не підійшла</span></li>
         </ul>
@@ -117,7 +117,7 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
           {acc('Опис', f'<ul class="u-list">{feats}</ul><p>{e(p["material"])}. Сезон: {e(p["season"])}.</p>', True)}
           {acc('Характеристики', f'<table class="u-specs"><tbody id="specsTable">{spec_rows}</tbody></table>')}
           <details class="u-acc" id="sizeInfo"><summary>Таблиця розмірів<i data-lucide="plus" class="w-4 h-4"></i></summary><div class="u-acc-body">{size_table}{'' if p['fit'] == 'Стандартна розмірна сітка' else '<p><b>Посадка цієї моделі:</b> ' + e(p['fit']) + '.</p>'}<p>Не впевнені — напишіть свій зріст і вагу в <a class="u-link" href="https://t.me/+380974524435" target="_blank" rel="noopener">Telegram</a> або <a class="u-link" href="viber://chat?number=%2B380974524435">Viber</a>, підкажемо за кілька хвилин.</p></div></details>
-          {acc('Доставка та оплата', '<p>Відправляємо Новою Поштою в день замовлення або наступного дня, доставка 1–3 дні.</p><p><b>Оплата:</b> передоплата 150 грн за доставку, а за товар платите у відділенні Нової Пошти після огляду й примірки.</p>')}
+          {acc('Доставка та оплата', '<p>Відправляємо Новою Поштою в день замовлення або наступного дня, доставка 1–3 дні.</p><p><b>Оплата:</b> доставку (150 грн) оплачуєте наперед — так ми впевнені, що посилку заберуть, і можемо тримати низькі ціни. За товар платите тільки після огляду й примірки у відділенні Нової Пошти.</p>')}
           {acc('Обмін і повернення', '<p>Протягом 14 днів згідно із Законом «Про захист прав споживачів», якщо річ не була у вжитку і збережено бирки. Детальніше — <a href="#returnModal" class="js-open-modal u-link">умови повернення</a>.</p>')}
         </div>
       </div>
@@ -127,7 +127,7 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
     <section id="orderForm" class="u-order scroll-mt-16">
       <div class="u-order-box">
         <h2 class="u-h2">Купити в 1 клік</h2>
-        <p class="u-muted">Залиште контакти. Оплата: передоплата 150 грн за доставку, а за товар платите при отриманні.</p>
+        <p class="u-muted">Залиште контакти — менеджер підтвердить замовлення. За товар платите тільки після примірки.</p>
         <div class="u-order-item">
           <img src="{img(p)}" alt="{e(p['name'])}">
           <div><b>{e(p['name'])}</b><span>Арт. {e(p['art'])} • Розмір: <span class="js-size-label">не обрано</span></span></div>

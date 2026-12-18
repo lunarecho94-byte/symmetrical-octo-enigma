@@ -19,16 +19,16 @@
       ? `💳 <b>Спосіб оплати:</b> <b>ТОВАР ОНЛАЙН ${money(sum)} ₴</b> (${cfg.jar ? `банка, коментар «Замовлення ${id}»` : 'реквізити надіслати клієнту'}) — без накладеного платежу, доставку клієнт оплачує на Новій Пошті\n⚠️ Відправляти лише після надходження оплати\n`
       : `💳 <b>Спосіб оплати:</b> <b>Передоплата за доставку ${money(cfg.prepay)} ₴</b> (${cfg.jar ? `банка, коментар «Замовлення ${id}»` : 'реквізити надіслати клієнту'}) + накладений платіж ${money(sum)} ₴ за товар\n`,
     /* блок вибору оплати у формі */
-    /* Блок «Як оплатити» без цін (рішення власника 18.12.2026, 20:34) + обовʼязкова позначка згоди */
-    choice: (name) => `<div class="u-pay" aria-label="Як оплатити">
+    /* Оплата (рішення власника 18.12.2026, 20:41 — варіанти 1+2+3): пояснюємо, навіщо доставка наперед, мʼякий тон,
+       без позначки «Погоджуюсь» (згода — натискання «Підтвердити замовлення»), гарантії поруч. Без цін. */
+    choice: (name) => `<div class="u-pay" aria-label="Оплата">
       <input type="radio" name="${name}" value="prepay" checked hidden>
-      <span class="u-pay-h">Як оплатити</span>
+      <span class="u-pay-h">Оплата</span>
       <div class="u-pay-box">
-        <div class="u-pay-row"><span class="u-pay-n">1</span><span class="u-pay-t"><b>Передоплата за доставку</b><small>після підтвердження замовлення менеджер надішле реквізити</small></span></div>
-        <div class="u-pay-row"><span class="u-pay-n">2</span><span class="u-pay-t"><b>Оплата товару</b><small>на Новій Пошті, коли отримаєте посилку. Спершу можна оглянути й приміряти</small></span></div>
+        <p class="u-pay-txt"><b>Доставку оплачуєте наперед</b> — так ми впевнені, що посилку заберуть, і можемо тримати низькі ціни. Реквізити надішле менеджер після підтвердження замовлення.</p>
+        <p class="u-pay-txt"><b>За товар платите тільки після огляду й примірки</b> у відділенні Нової Пошти.</p>
+        <ul class="u-pay-g"><li>Примірка перед оплатою</li><li>Обмін і повернення 14 днів</li><li>Менеджер у Telegram / Viber</li></ul>
       </div>
-      <label class="u-check u-prepay-ok"><input type="checkbox" name="${name}Ok" class="js-prepay-ok"><span>Погоджуюсь на передоплату за доставку <b style="color:#C92B29">*</b></span></label>
-      <p class="u-prepay-err hidden" data-prepay-err>Без передоплати за доставку замовлення не відправляємо</p>
     </div>`,
     /* перевірка згоди: true — можна відправляти */
     agreed: (root) => { const c = root.querySelector('.js-prepay-ok'), e = root.querySelector('[data-prepay-err]'); const ok = !c || c.checked; if (e) e.classList.toggle('hidden', ok); if (!ok) c.focus(); return ok; },
@@ -40,7 +40,7 @@
       const tail = mode === 'full' ? 'Доставку оплачуєте при отриманні за тарифом Нової Пошти.' : `За товар — ${money(sum)} грн — платите при отриманні.`;
       return `<span class="u-pay-done">Номер замовлення: <b>${id}</b></span>` + (url
         ? `<a class="u-btn-main u-pay-btn" href="${url}" target="_blank" rel="noopener">Оплатити ${mode === 'full' ? 'товар' : 'доставку'} — ${money(a)} грн</a><small class="u-pay-note">У коментарі до оплати залиште «Замовлення ${id}». Відправляємо після надходження оплати. ${tail}</small>`
-        : `<small class="u-pay-note">Менеджер надішле реквізити для оплати ${what}. Відправляємо після надходження оплати. ${tail}</small>`);
+        : `<small class="u-pay-note">Менеджер надішле реквізити для оплати доставки — відправимо посилку одразу після оплати. За товар платите тільки після огляду й примірки на Новій Пошті.</small>`);
     },
   };
 })();
@@ -125,7 +125,7 @@
         <div id="cartFooter" class="shrink-0 border-t border-slate-200 px-5 py-4" style="padding-bottom:max(1rem,env(safe-area-inset-bottom))">
           <div class="flex items-end justify-between"><span class="text-slate-500">Разом</span><span class="font-display font-extrabold text-2xl text-fire-600"><span class="js-cart-total">0</span> грн</span></div>
           <button type="button" id="cartCheckout" class="mt-3 w-full min-h-[52px] rounded-xl bg-buy-600 hover:bg-buy-700 text-white font-bold text-lg transition">Оформити замовлення</button>
-          <p class="mt-2 text-center text-xs text-slate-500"><b class="text-fire-600">Передоплата 150 грн за доставку обовʼязкова</b> • товар — при отриманні</p>
+          <p class="mt-2 text-center text-xs text-slate-500">Доставку оплачуєте наперед • <b class="text-fire-600">товар — тільки після примірки</b></p>
         </div>
       </div>
 
