@@ -143,7 +143,7 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
           <div class="u-rel"><span class="u-label">Відділення Нової Пошти *</span><input type="text" id="fWarehouse" name="npWarehouse" autocomplete="off" disabled class="u-input" placeholder="Спершу оберіть місто"><ul class="np-list u-np hidden" data-for="npWarehouse"></ul><p class="js-error hidden u-err" data-for="npCity">Вкажіть місто та відділення (поштомати недоступні)</p></div>
           <div id="payChoice1"></div>
           <label><span class="u-label">Коментар</span><textarea id="fComment" name="comment" rows="2" class="u-input" placeholder="Побажання до замовлення"></textarea></label>
-          <button type="submit" id="submitBtn" class="u-btn-main"><span class="btn-text">Підтвердити замовлення — {fmt(p['price'])} грн</span><span class="btn-loader hidden">Відправляємо…</span></button>
+          <button type="submit" id="submitBtn" class="u-btn-main"><span class="btn-text">Підтвердити замовлення</span><span class="btn-loader hidden">Відправляємо…</span></button>
           <p class="u-muted u-center">Натискаючи кнопку, ви погоджуєтесь з <a href="#privacyModal" class="js-open-modal u-link">політикою конфіденційності</a></p>
         </form>
       </div>

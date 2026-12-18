@@ -19,11 +19,16 @@
       ? `💳 <b>Спосіб оплати:</b> <b>ТОВАР ОНЛАЙН ${money(sum)} ₴</b> (${cfg.jar ? `банка, коментар «Замовлення ${id}»` : 'реквізити надіслати клієнту'}) — без накладеного платежу, доставку клієнт оплачує на Новій Пошті\n⚠️ Відправляти лише після надходження оплати\n`
       : `💳 <b>Спосіб оплати:</b> <b>Передоплата за доставку ${money(cfg.prepay)} ₴</b> (${cfg.jar ? `банка, коментар «Замовлення ${id}»` : 'реквізити надіслати клієнту'}) + накладений платіж ${money(sum)} ₴ за товар\n`,
     /* блок вибору оплати у формі */
-    choice: (name) => `<div class="u-pay" role="radiogroup" aria-label="Оплата">
-      <span class="u-pay-h">Оплата <b>*</b></span>
-      <label class="u-pay-opt"><input type="radio" name="${name}" value="prepay" checked hidden><span><b>Передоплата ${money(cfg.prepay)} грн за доставку</b><small>товар — <span class="js-pay-full">0</span> грн — оплачуєте при отриманні на Новій Пошті після огляду</small></span></label>
+    choice: (name) => `<div class="u-pay" aria-label="Як оплатити">
+      <input type="radio" name="${name}" value="prepay" checked hidden>
+      <span class="u-pay-h">Як оплатити</span>
+      <div class="u-pay-box">
+        <div class="u-pay-row"><span class="u-pay-n">1</span><span class="u-pay-t"><b>Доставка — ${money(cfg.prepay)} грн</b><small>платите зараз, після підтвердження замовлення. Реквізити надішле менеджер</small></span></div>
+        <div class="u-pay-row"><span class="u-pay-n">2</span><span class="u-pay-t"><b>Товар — <span class="js-pay-full">0</span> грн</b><small>платите на Новій Пошті, коли отримаєте посилку. Спершу можна оглянути й приміряти</small></span></div>
+        <div class="u-pay-sum">Разом: <b><span class="js-pay-total">0</span> грн</b></div>
+      </div>
     </div>`,
-    fill: (root, sum) => { root.querySelectorAll('.js-pay-full').forEach(e => e.textContent = money(sum)); },
+    fill: (root, sum) => { root.querySelectorAll('.js-pay-full').forEach(e => e.textContent = money(sum)); root.querySelectorAll('.js-pay-total').forEach(e => e.textContent = money(sum + cfg.prepay)); },
     /* що показати після замовлення */
     doneHtml: (mode, sum, id) => {
       const a = mode === 'full' ? sum : cfg.prepay, url = window.UrbanPay.link(mode, sum, id);
@@ -147,7 +152,7 @@
           </label>
         </div>
         <div class="shrink-0 border-t border-slate-200 px-5 py-4" style="padding-bottom:max(1rem,env(safe-area-inset-bottom))">
-          <button type="submit" id="cartSubmit" class="w-full min-h-[52px] flex items-center justify-center gap-2 rounded-xl bg-buy-600 hover:bg-buy-700 disabled:opacity-70 text-white font-bold text-lg transition"><span class="c-btn">Підтвердити на <span class="js-cart-total">0</span> грн</span></button>
+          <button type="submit" id="cartSubmit" class="w-full min-h-[52px] flex items-center justify-center gap-2 rounded-xl bg-buy-600 hover:bg-buy-700 disabled:opacity-70 text-white font-bold text-lg transition"><span class="c-btn">Підтвердити замовлення</span></button>
           <p class="c-form-err hidden mt-2 text-center text-sm text-red-600">Не вдалося надіслати. Спробуйте ще раз або зателефонуйте: <a href="tel:+380974524435" class="underline">+38 (097) 452-44-35</a></p>
         </div>
       </form>

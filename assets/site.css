@@ -1486,3 +1486,11 @@ html body .u-tag, html body .u-card .u-tags span { font-family: Manrope, Arial, 
 /* Лише передоплата (18.12.2026): одна опція без перемикача */
 .u-pay-opt input[hidden]{display:none}
 .u-pay-opt:has(input[hidden]){cursor:default;border-color:#C92B29;background:#fff4f3}
+/* Блок «Як оплатити» (18.12.2026): два кроки + разом */
+.u-pay-box{border:1px solid #f3c5c3;background:#fff7f6;padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+.u-pay-row{display:flex;gap:10px;align-items:flex-start}
+.u-pay-n{flex:0 0 24px;height:24px;border-radius:50%;background:#C92B29;color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.u-pay-t b{display:block;font-size:15px;color:#1a1a1a}
+.u-pay-t small{display:block;font-size:13px;color:#555;line-height:1.4;margin-top:2px}
+.u-pay-sum{border-top:1px dashed #e4b3b0;padding-top:8px;font-size:14px;color:#333}
+.u-pay-sum b{color:#C92B29;font-size:15px}
