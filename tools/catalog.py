@@ -655,20 +655,18 @@ for _p in P:
 # Службова позначка постачальника «(п)» на початку назви (18.12.2026) — покупцям не показуємо. Адреса сторінки (slug) не змінюється.
 for _p in P:
     _p['name'] = _re.sub(r'^\s*\(\s*[пП]\s*\)\s*', '', _p.get('name', '')).strip()
-# Категорії (18.12.2026, рішення власника): комплекти одягу з кепкою («худі+штани+кепка+жилетка») — у «Костюми й кофти»,
-# а не в «Аксесуари»; худі/світшоти з принтом «у балаклаві» — у «Худі й світшоти». Те саме правило — у import_mydrop.category.
-_CLOTH = _re.compile(r'худі|худи|світшот|свитшот|зіп|зип|толстовк|кенгуру|штан|джинс|брюк|карго|джогер|жилет|безрукав|куртк|ветровк|вітрівк|пуховик|парк[аи]|бомбер|анорак|костюм|кофт|светр|гольф|лонгслів', _re.I)
-_WOMEN = _re.compile(r'жіноч|женск', _re.I)
+# Категорії (18.12.2026, рішення власника): кожен товар розкладається за назвою — правила в tools/categorize.py.
+# Виняток: She_dropShop — жіночий магазин, його речі без слова «жіночий» у назві лишаються в «Жінкам».
+import sys as _sys
+_sys.path.insert(0, _os.path.dirname(__file__))
+from categorize import guess as _guess
 for _p in P:
-    if _p.get('cat') != 'acc' and not _re.search(r'комплект|набір|набор|\d\s*в\s*1', _p.get('name', ''), _re.I):
+    _g = _guess(_p.get('name', ''))
+    if not _g or _g == _p.get('cat'):
         continue
-    _n = _p.get('name', '')
-    if not _CLOTH.search(_n):
+    if _p.get('cat') == 'women' and _p.get('supplier') == 'She_dropShop':
         continue
-    if _re.search(r'комплект|набір|набор|\d\s*в\s*1|\+', _n, _re.I):
-        _p['cat'] = 'women' if _WOMEN.search(_n) else 'knit'
-    elif _p.get('cat') == 'acc' and not _re.search(r'шапк|кепк|шарф|снуд|рукавич|рукавиц|перчат|мітенк|баф', _n, _re.I):
-        _p['cat'] = 'women' if _WOMEN.search(_n) else ('hoodies' if _re.search(r'худі|худи|світшот|свитшот|зіп|зип|толстовк|кенгуру', _n, _re.I) else 'knit')
+    _p['cat'] = _g
 # Мітка на картці слідує за новою категорією: колишній «Аксесуар» став одягом — мітка «На флісі»/«Зима»/«Новинка».
 for _p in P:
     if _p.get('cat') != 'acc' and 'Аксесуар' in str(_p.get('badge', '')):

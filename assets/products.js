@@ -217,7 +217,7 @@ window.PRODUCTS = [
     "price": 1200,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "pants",
     "sizes": [
       "S",
       "M",
@@ -787,7 +787,7 @@ window.PRODUCTS = [
     "price": 1000,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "pants",
     "sizes": [
       "S",
       "M",
@@ -1727,7 +1727,7 @@ window.PRODUCTS = [
     "price": 1100,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "hoodies",
     "sizes": [
       "S",
       "M",
@@ -1787,7 +1787,7 @@ window.PRODUCTS = [
     "price": 1100,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "hoodies",
     "sizes": [
       "S",
       "M",
@@ -1845,7 +1845,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "women",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -1874,7 +1874,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "women",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -1932,7 +1932,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "women",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -1961,7 +1961,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "women",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -1990,7 +1990,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "women",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -2019,7 +2019,7 @@ window.PRODUCTS = [
     "price": 1300,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -2078,7 +2078,7 @@ window.PRODUCTS = [
     "price": 1200,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "women",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -2107,7 +2107,7 @@ window.PRODUCTS = [
     "price": 1300,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -2290,7 +2290,7 @@ window.PRODUCTS = [
     "price": 900,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "pants",
     "sizes": [
       "S",
       "M",
@@ -2350,7 +2350,7 @@ window.PRODUCTS = [
     "price": 2200,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "women",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -2379,7 +2379,7 @@ window.PRODUCTS = [
     "price": 2200,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "women",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -2528,7 +2528,7 @@ window.PRODUCTS = [
     "price": 1050,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "pants",
     "sizes": [
       "S",
       "M",
@@ -2558,7 +2558,7 @@ window.PRODUCTS = [
     "price": 950,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "pants",
     "sizes": [
       "S",
       "M",
@@ -2588,7 +2588,7 @@ window.PRODUCTS = [
     "price": 1050,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "pants",
     "sizes": [
       "S",
       "M",
@@ -2802,7 +2802,7 @@ window.PRODUCTS = [
     "price": 1300,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -2952,7 +2952,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -2982,7 +2982,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3074,7 +3074,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3104,7 +3104,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3134,7 +3134,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3164,7 +3164,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3194,7 +3194,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3224,7 +3224,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3254,7 +3254,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3284,7 +3284,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3314,7 +3314,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3344,7 +3344,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3374,7 +3374,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3404,7 +3404,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3434,7 +3434,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3464,7 +3464,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3494,7 +3494,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3524,7 +3524,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3554,7 +3554,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3584,7 +3584,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3614,7 +3614,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3644,7 +3644,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3674,7 +3674,7 @@ window.PRODUCTS = [
     "price": 950,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "knit",
+    "cat": "pants",
     "sizes": [
       "S",
       "L",
@@ -3764,7 +3764,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -3950,7 +3950,7 @@ window.PRODUCTS = [
     "price": 900,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "pants",
     "sizes": [
       "S",
       "L",
@@ -4069,7 +4069,7 @@ window.PRODUCTS = [
     "price": 900,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "pants",
     "sizes": [
       "S",
       "M",
@@ -4099,7 +4099,7 @@ window.PRODUCTS = [
     "price": 1300,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -4129,7 +4129,7 @@ window.PRODUCTS = [
     "price": 3900,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "women",
+    "cat": "men-jackets",
     "sizes": [
       "M",
       "L",
@@ -4304,7 +4304,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -4334,7 +4334,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -4364,7 +4364,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -4394,7 +4394,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -4424,7 +4424,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -4454,7 +4454,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -4484,7 +4484,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -4606,7 +4606,7 @@ window.PRODUCTS = [
     "price": 1650,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "men-jackets",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -4691,7 +4691,7 @@ window.PRODUCTS = [
     "price": 1650,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "men-jackets",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -4721,7 +4721,7 @@ window.PRODUCTS = [
     "price": 1650,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "men-jackets",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -5550,7 +5550,7 @@ window.PRODUCTS = [
     "price": 900,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "pants",
     "sizes": [
       "S",
       "M",
@@ -6535,7 +6535,7 @@ window.PRODUCTS = [
     "price": 1130,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "women",
     "sizes": [
       "26",
       "27",
@@ -6984,7 +6984,7 @@ window.PRODUCTS = [
     "price": 2100,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "men-jackets",
+    "cat": "knit",
     "sizes": [
       "L",
       "XL",
@@ -7310,7 +7310,7 @@ window.PRODUCTS = [
     "price": 2100,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "men-jackets",
+    "cat": "knit",
     "sizes": [
       "M",
       "L",
@@ -8262,7 +8262,7 @@ window.PRODUCTS = [
     "price": 1400,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "women",
     "sizes": [
       "25",
       "26",
@@ -8613,7 +8613,7 @@ window.PRODUCTS = [
     "price": 1550,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "women",
     "sizes": [
       "28",
       "29",
@@ -8704,7 +8704,7 @@ window.PRODUCTS = [
     "price": 2100,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "men-jackets",
+    "cat": "knit",
     "sizes": [
       "M",
       "XL",
@@ -8762,7 +8762,7 @@ window.PRODUCTS = [
     "price": 900,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "pants",
     "sizes": [
       "S",
       "M",
@@ -9898,7 +9898,7 @@ window.PRODUCTS = [
     "price": 1550,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "women",
     "sizes": [
       "28",
       "29",
@@ -10387,7 +10387,7 @@ window.PRODUCTS = [
     "price": 1500,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "pants",
+    "cat": "women",
     "sizes": [
       "31",
       "32",
@@ -10900,7 +10900,7 @@ window.PRODUCTS = [
     "price": 2200,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "2XL",
       "3XL",
@@ -11126,7 +11126,7 @@ window.PRODUCTS = [
     "price": 1650,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "vests",
+    "cat": "men-jackets",
     "sizes": [
       "M",
       "L",
@@ -11296,7 +11296,7 @@ window.PRODUCTS = [
     "price": 1650,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "M",
       "L",
@@ -11355,7 +11355,7 @@ window.PRODUCTS = [
     "price": 1550,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "women",
     "sizes": [
       "28",
       "29",
@@ -12067,7 +12067,7 @@ window.PRODUCTS = [
     "price": 1700,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "men-jackets",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -12326,7 +12326,7 @@ window.PRODUCTS = [
     "price": 1650,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "M",
       "L",
@@ -12807,7 +12807,7 @@ window.PRODUCTS = [
     "price": 1650,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "L",
       "2XL",
@@ -12945,7 +12945,7 @@ window.PRODUCTS = [
     "price": 1550,
     "oldPrice": null,
     "badge": "❄️ Зима",
-    "cat": "pants",
+    "cat": "women",
     "sizes": [
       "25",
       "26",
@@ -13060,7 +13060,7 @@ window.PRODUCTS = [
     "price": 1000,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "M",
       "L",
@@ -13478,7 +13478,7 @@ window.PRODUCTS = [
     "price": 2050,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "women",
     "sizes": [
       "25",
       "26",
@@ -14065,7 +14065,7 @@ window.PRODUCTS = [
     "price": 1580,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "6XL",
       "7XL",
@@ -14094,7 +14094,7 @@ window.PRODUCTS = [
     "price": 2150,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "women",
     "sizes": [
       "27",
       "28",
@@ -14454,7 +14454,7 @@ window.PRODUCTS = [
     "price": 2690,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -14620,7 +14620,7 @@ window.PRODUCTS = [
     "price": 3500,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "men-jackets",
     "sizes": [
       "S",
       "M",
@@ -15201,7 +15201,7 @@ window.PRODUCTS = [
     "price": 1050,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "L",
       "XL",
@@ -51046,7 +51046,7 @@ window.PRODUCTS = [
     "price": 850,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "women",
     "sizes": [
       "S",
       "M",
@@ -51835,7 +51835,7 @@ window.PRODUCTS = [
     "price": 2509,
     "oldPrice": null,
     "badge": "🔥 На флісі",
-    "cat": "hoodies",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
