@@ -19,12 +19,16 @@
       ? `💳 <b>Спосіб оплати:</b> <b>ТОВАР ОНЛАЙН ${money(sum)} ₴</b> (${cfg.jar ? `банка, коментар «Замовлення ${id}»` : 'реквізити надіслати клієнту'}) — без накладеного платежу, доставку клієнт оплачує на Новій Пошті\n⚠️ Відправляти лише після надходження оплати\n`
       : `💳 <b>Спосіб оплати:</b> <b>Передоплата за доставку ${money(cfg.prepay)} ₴</b> (${cfg.jar ? `банка, коментар «Замовлення ${id}»` : 'реквізити надіслати клієнту'}) + накладений платіж ${money(sum)} ₴ за товар\n`,
     /* блок вибору оплати у формі */
-    /* Перший варіант (повернуто за рішенням власника 18.12.2026, 20:21): червоний блок + обовʼязкова позначка згоди */
-    choice: (name) => `<div class="u-pay">
+    /* Блок «Як оплатити» без цін (рішення власника 18.12.2026, 20:34) + обовʼязкова позначка згоди */
+    choice: (name) => `<div class="u-pay" aria-label="Як оплатити">
       <input type="radio" name="${name}" value="prepay" checked hidden>
-      <div class="u-prepay"><b>Передоплата 150 грн за доставку — обовʼязкова.</b> Реквізити надішле менеджер після підтвердження замовлення. За товар платите у відділенні Нової Пошти після огляду.</div>
-      <label class="u-check u-prepay-ok"><input type="checkbox" name="${name}Ok" class="js-prepay-ok"><span>Погоджуюсь на передоплату 150 грн <b style="color:#C92B29">*</b></span></label>
-      <p class="u-prepay-err hidden" data-prepay-err>Без передоплати 150 грн замовлення не відправляємо</p>
+      <span class="u-pay-h">Як оплатити</span>
+      <div class="u-pay-box">
+        <div class="u-pay-row"><span class="u-pay-n">1</span><span class="u-pay-t"><b>Передоплата за доставку</b><small>після підтвердження замовлення менеджер надішле реквізити</small></span></div>
+        <div class="u-pay-row"><span class="u-pay-n">2</span><span class="u-pay-t"><b>Оплата товару</b><small>на Новій Пошті, коли отримаєте посилку. Спершу можна оглянути й приміряти</small></span></div>
+      </div>
+      <label class="u-check u-prepay-ok"><input type="checkbox" name="${name}Ok" class="js-prepay-ok"><span>Погоджуюсь на передоплату за доставку <b style="color:#C92B29">*</b></span></label>
+      <p class="u-prepay-err hidden" data-prepay-err>Без передоплати за доставку замовлення не відправляємо</p>
     </div>`,
     /* перевірка згоди: true — можна відправляти */
     agreed: (root) => { const c = root.querySelector('.js-prepay-ok'), e = root.querySelector('[data-prepay-err]'); const ok = !c || c.checked; if (e) e.classList.toggle('hidden', ok); if (!ok) c.focus(); return ok; },
