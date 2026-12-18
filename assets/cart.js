@@ -139,7 +139,7 @@
               <ul class="c-np hidden absolute z-10 left-0 right-0 mt-1 max-h-60 overflow-y-auto bg-white border border-slate-200 rounded-xl shadow-xl text-sm" data-for="city"></ul></div>
             <div class="relative mt-2"><input type="text" name="warehouse" autocomplete="off" disabled class="${INP}" placeholder="Спершу оберіть місто">
               <ul class="c-np hidden absolute z-10 left-0 right-0 mt-1 max-h-60 overflow-y-auto bg-white border border-slate-200 rounded-xl shadow-xl text-sm" data-for="warehouse"></ul></div>
-            <span class="c-err hidden text-sm text-red-600" data-for="np">Оберіть місто та відділення</span>
+            <span class="c-err hidden text-sm text-red-600" data-for="np">Оберіть місто та відділення (поштомати недоступні)</span>
           </div>
           <div class="mt-4">${window.UrbanPay.choice('pay')}</div>
           <label class="mt-4 flex items-start gap-3 cursor-pointer select-none">
@@ -296,11 +296,12 @@
   auto(form.city, async q => {
     const d = await np('Address', 'searchSettlements', { CityName: q, Limit: '20', Page: '1' });
     return ((d[0] && d[0].Addresses) || []).filter(a => +a.Warehouses > 0).map(a => ({ ref: a.DeliveryCity, value: a.Present, html: `<div class="font-semibold text-graphite">${esc(a.MainDescription)}</div><div class="text-xs text-slate-500">${esc(a.Present)}</div>` }));
-  }, r => { form.city.value = r.value; cityRef = r.ref; whPicked = false; form.warehouse.disabled = false; form.warehouse.value = ''; form.warehouse.placeholder = 'Номер або адреса відділення / поштомату'; form.warehouse.focus(); });
+  }, r => { form.city.value = r.value; cityRef = r.ref; whPicked = false; form.warehouse.disabled = false; form.warehouse.value = ''; form.warehouse.placeholder = 'Номер або адреса відділення'; form.warehouse.focus(); });
   auto(form.warehouse, async q => {
-    const p = { CityRef: cityRef, Limit: '50', Page: '1', Language: 'UA' }; if (q) p.FindByString = q;
+    const p = { CityRef: cityRef, Limit: '500', Page: '1', Language: 'UA' }; if (q) p.FindByString = q;
     const d = await np('AddressGeneral', 'getWarehouses', p);
-    return d.map(w => ({ value: w.Description, html: `<span class="text-graphite">${esc(w.Description)}</span>` }));
+    /* Лише відділення, без поштоматів (рішення власника 18.12.2026) */
+    return d.filter(w => (w.CategoryOfWarehouse ? w.CategoryOfWarehouse === 'Branch' : true) && !/поштомат|почтомат/i.test(w.Description || '')).slice(0, 60).map(w => ({ value: w.Description, html: `<span class="text-graphite">${esc(w.Description)}</span>` }));
   }, r => { form.warehouse.value = r.value; whPicked = true; });
 
   /* ---------- Відправка ---------- */
@@ -311,6 +312,7 @@
     const firstName = form.firstName.value.trim(), lastName = form.lastName.value.trim(), name = `${firstName} ${lastName}`, phone = form.phone.value.trim(), city = form.city.value.trim(), wh = form.warehouse.value.trim(), noCall = form.noCall.checked, pay = (form.querySelector('input[name=pay]:checked') || {}).value || 'prepay';
     const ok = { firstName: firstName.length >= 2, lastName: lastName.length >= 2, phone: phoneOk(phone), np: city.length >= 2 && wh.length >= 1 && (!npOk || (cityRef && whPicked)) };
     Object.entries(ok).forEach(([k, v]) => err(k, !v));
+    if (ok.np && /поштомат|почтомат/i.test(wh)) { ok.np = false; err('np', true); }
     if (!ok.firstName) return form.firstName.focus(); if (!ok.lastName) return form.lastName.focus(); if (!ok.phone) return form.phone.focus(); if (!ok.np) return (cityRef ? form.warehouse : form.city).focus();
     const ls = lines(); if (!ls.length) return show('items');
     const sum = total();

@@ -162,7 +162,7 @@
   }
   async function searchWarehouses(q = '') {
     if (!cityRef) return [];
-    try { const d = await np('AddressGeneral', 'getWarehouses', { CityRef: cityRef, FindByString: q, Limit: '50' }); if (d.success && Array.isArray(d.data)) return d.data.map(w => w.Description); } catch (e) {}
+    try { const d = await np('AddressGeneral', 'getWarehouses', { CityRef: cityRef, FindByString: q, Limit: '500' }); if (d.success && Array.isArray(d.data)) return d.data.filter(w => (w.CategoryOfWarehouse ? w.CategoryOfWarehouse === 'Branch' : true) && !/поштомат|почтомат/i.test(w.Description || '')).slice(0, 60).map(w => w.Description); } catch (e) {}
     return [];
   }
   function auto(input, list, search, pick) {
@@ -199,7 +199,7 @@
     const digits = $('#fPhone').value.replace(/\D/g, '');
     if (digits.length !== 12 || !digits.startsWith('380') || !CODES.includes(digits.slice(2, 5))) showErr('phone');
     const city = npCity.value.trim(), wh = npWh.value.trim();
-    if (!city || !wh) showErr('npCity');
+    if (!city || !wh || /поштомат|почтомат/i.test(wh)) showErr('npCity');
     if (!valid) return;
     const btn = $('#submitBtn'); btn.disabled = true; $('.btn-text', btn).classList.add('hidden'); $('.btn-loader', btn).classList.remove('hidden');
     const comment = $('#fComment').value.trim();
