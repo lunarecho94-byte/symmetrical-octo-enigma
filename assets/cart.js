@@ -19,15 +19,15 @@
       ? `💳 <b>Спосіб оплати:</b> <b>ТОВАР ОНЛАЙН ${money(sum)} ₴</b> (${cfg.jar ? `банка, коментар «Замовлення ${id}»` : 'реквізити надіслати клієнту'}) — без накладеного платежу, доставку клієнт оплачує на Новій Пошті\n⚠️ Відправляти лише після надходження оплати\n`
       : `💳 <b>Спосіб оплати:</b> <b>Передоплата за доставку ${money(cfg.prepay)} ₴</b> (${cfg.jar ? `банка, коментар «Замовлення ${id}»` : 'реквізити надіслати клієнту'}) + накладений платіж ${money(sum)} ₴ за товар\n`,
     /* блок вибору оплати у формі */
-    choice: (name) => `<div class="u-pay" aria-label="Як оплатити">
+    /* Перший варіант (повернуто за рішенням власника 18.12.2026, 20:21): червоний блок + обовʼязкова позначка згоди */
+    choice: (name) => `<div class="u-pay">
       <input type="radio" name="${name}" value="prepay" checked hidden>
-      <span class="u-pay-h">Як оплатити</span>
-      <div class="u-pay-box">
-        <div class="u-pay-row"><span class="u-pay-n">1</span><span class="u-pay-t"><b>Доставка — ${money(cfg.prepay)} грн</b><small>після підтвердження замовлення менеджер надішле реквізити</small></span></div>
-        <div class="u-pay-row"><span class="u-pay-n">2</span><span class="u-pay-t"><b>Товар — <span class="js-pay-full">0</span> грн</b><small>платите на Новій Пошті, коли отримаєте посилку. Спершу можна оглянути й приміряти</small></span></div>
-        <div class="u-pay-sum">Разом: <b><span class="js-pay-total">0</span> грн</b></div>
-      </div>
+      <div class="u-prepay"><b>Передоплата 150 грн за доставку — обовʼязкова.</b> Реквізити надішле менеджер після підтвердження замовлення. За товар — <span class="js-pay-full">0</span> грн — платите у відділенні Нової Пошти після огляду.</div>
+      <label class="u-check u-prepay-ok"><input type="checkbox" name="${name}Ok" class="js-prepay-ok"><span>Погоджуюсь на передоплату 150 грн <b style="color:#C92B29">*</b></span></label>
+      <p class="u-prepay-err hidden" data-prepay-err>Без передоплати 150 грн замовлення не відправляємо</p>
     </div>`,
+    /* перевірка згоди: true — можна відправляти */
+    agreed: (root) => { const c = root.querySelector('.js-prepay-ok'), e = root.querySelector('[data-prepay-err]'); const ok = !c || c.checked; if (e) e.classList.toggle('hidden', ok); if (!ok) c.focus(); return ok; },
     fill: (root, sum) => { root.querySelectorAll('.js-pay-full').forEach(e => e.textContent = money(sum)); root.querySelectorAll('.js-pay-total').forEach(e => e.textContent = money(sum + cfg.prepay)); },
     /* що показати після замовлення */
     doneHtml: (mode, sum, id) => {
@@ -121,7 +121,7 @@
         <div id="cartFooter" class="shrink-0 border-t border-slate-200 px-5 py-4" style="padding-bottom:max(1rem,env(safe-area-inset-bottom))">
           <div class="flex items-end justify-between"><span class="text-slate-500">Разом</span><span class="font-display font-extrabold text-2xl text-fire-600"><span class="js-cart-total">0</span> грн</span></div>
           <button type="button" id="cartCheckout" class="mt-3 w-full min-h-[52px] rounded-xl bg-buy-600 hover:bg-buy-700 text-white font-bold text-lg transition">Оформити замовлення</button>
-          <p class="mt-2 text-center text-xs text-slate-500"><b class="text-fire-600">Передоплата 150 грн за доставку</b> • товар — при отриманні</p>
+          <p class="mt-2 text-center text-xs text-slate-500"><b class="text-fire-600">Передоплата 150 грн за доставку обовʼязкова</b> • товар — при отриманні</p>
         </div>
       </div>
 
@@ -317,7 +317,9 @@
     const ok = { firstName: firstName.length >= 2, lastName: lastName.length >= 2, phone: phoneOk(phone), np: city.length >= 2 && wh.length >= 1 && (!npOk || (cityRef && whPicked)) };
     Object.entries(ok).forEach(([k, v]) => err(k, !v));
     if (ok.np && /поштомат|почтомат/i.test(wh)) { ok.np = false; err('np', true); }
+    const prepayOk = window.UrbanPay.agreed(form);
     if (!ok.firstName) return form.firstName.focus(); if (!ok.lastName) return form.lastName.focus(); if (!ok.phone) return form.phone.focus(); if (!ok.np) return (cityRef ? form.warehouse : form.city).focus();
+    if (!prepayOk) return;
     const ls = lines(); if (!ls.length) return show('items');
     const sum = total();
     const list = ls.map(i => `• ${i.p.name}${i.size ? `, розмір ${i.size}` : ''} (арт. ${i.p.art || i.p.sku || i.slug}) × ${i.qty} = ${i.qty * i.p.price} грн`).join('\n');

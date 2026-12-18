@@ -1494,3 +1494,8 @@ html body .u-tag, html body .u-card .u-tags span { font-family: Manrope, Arial, 
 .u-pay-t small{display:block;font-size:13px;color:#555;line-height:1.4;margin-top:2px}
 .u-pay-sum{border-top:1px dashed #e4b3b0;padding-top:8px;font-size:14px;color:#333}
 .u-pay-sum b{color:#C92B29;font-size:15px}
+/* Перший варіант передоплати (повернуто 18.12.2026, 20:21) */
+.u-pay .u-prepay{margin-bottom:10px}
+.u-prepay-ok{margin-top:4px}
+.u-prepay-err{color:#dc2626;font-size:13px;margin-top:4px}
+.u-prepay-err.hidden{display:none}

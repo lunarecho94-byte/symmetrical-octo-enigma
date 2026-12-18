@@ -200,6 +200,7 @@
     if (digits.length !== 12 || !digits.startsWith('380') || !CODES.includes(digits.slice(2, 5))) showErr('phone');
     const city = npCity.value.trim(), wh = npWh.value.trim();
     if (!city || !wh || /поштомат|почтомат/i.test(wh)) showErr('npCity');
+    if (window.UrbanPay && !window.UrbanPay.agreed($('#payChoice1') || document)) valid = false;
     if (!valid) return;
     const btn = $('#submitBtn'); btn.disabled = true; $('.btn-text', btn).classList.add('hidden'); $('.btn-loader', btn).classList.remove('hidden');
     const comment = $('#fComment').value.trim();
