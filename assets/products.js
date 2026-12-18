@@ -2321,7 +2321,7 @@ window.PRODUCTS = [
     "price": 1370,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "2XL",
       "3XL",
@@ -2862,7 +2862,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -4040,7 +4040,7 @@ window.PRODUCTS = [
     "price": 1370,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "2XL",
       "3XL",
@@ -4188,7 +4188,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "M",
       "L",
@@ -4216,7 +4216,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -4276,7 +4276,7 @@ window.PRODUCTS = [
     "price": 1370,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "3XL",
       "4XL",
@@ -4779,7 +4779,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -4953,7 +4953,7 @@ window.PRODUCTS = [
     "price": 1370,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "2XL",
       "3XL",
@@ -5209,7 +5209,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "S",
       "M",
@@ -5321,7 +5321,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "M",
       "L",
@@ -5877,7 +5877,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "M",
       "L",
@@ -7074,7 +7074,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "M",
       "L",
@@ -7226,7 +7226,7 @@ window.PRODUCTS = [
     "price": 1320,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "knit",
     "sizes": [
       "M",
       "L",
@@ -7550,7 +7550,7 @@ window.PRODUCTS = [
     "price": 1850,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "men-jackets",
     "sizes": [
       "XL",
       "2XL",
@@ -7939,7 +7939,7 @@ window.PRODUCTS = [
     "price": 1850,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "men-jackets",
     "sizes": [
       "XL",
       "2XL",
@@ -11496,7 +11496,7 @@ window.PRODUCTS = [
     "price": 1650,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "men-jackets",
     "sizes": [
       "L",
       "XL",
@@ -14264,7 +14264,7 @@ window.PRODUCTS = [
     "price": 1650,
     "oldPrice": null,
     "badge": "🆕 Новинка",
-    "cat": "pants",
+    "cat": "men-jackets",
     "sizes": [
       "L",
       "XL",

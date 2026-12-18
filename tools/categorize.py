@@ -6,7 +6,7 @@
   3) жіноче → «Жінкам»;
   4) дублянки/шкіра → жилети → куртки → худі/світшоти → штани → кофти/светри.
 Слова з принту («з принтом скелет у плащі», «у шкіряній куртці», «в балаклаві») не враховуються.
-«Плащівка» — тканина, а не плащ."""
+«Плащівка» — тканина, а не плащ. «Джинс»/«джинсовий» — колір (светри «Модель … джинс»), у штани йдуть лише «джинси»; «джинсівка» — куртка."""
 import re
 CATS = ('men-jackets', 'leather', 'women', 'vests', 'knit', 'pants', 'hoodies', 'acc')
 _W = re.compile(r'жіноч|женск|жін\b|жiноч|для дівчат', re.I)
@@ -25,12 +25,15 @@ def guess(name):
         return 'acc'
     if women:
         return 'women'
+    # Новорічні светри «Модель "Олені" з горлом джинс» — «джинс» тут колір, а не штани (18.12.2026)
+    if re.match(r'\s*модель\s*["«“]', t) or re.search(r'з горлом|без горла', t): return 'knit'
+    if re.search(r'джинсівк|джинсовк', t): return 'men-jackets'
     if re.search(r'дублянк|шкір|кожан|косух|екошкір|замш', t): return 'leather'
     if re.search(r'жилет|безрукав', t): return 'vests'
     if re.search(r'штан|брюк|карго|джогер', t) and not re.search(r'куртк|пуховик|парк', t): return 'pants'
     if re.search(r'пуховик|куртк|парк[аи]\b|бомбер|анорак|вітрівк|ветровк|softshell|soft shell|софтшел|пальто|плащ\b|кожух', t): return 'men-jackets'
     if re.search(r'джемпер|светр|свитер|гольф|лонгслів', t): return 'knit'
     if re.search(r'худі|худи|світшот|свитшот|зіп|зип|толстовк|кенгуру', t): return 'hoodies'
-    if re.search(r'штан|джинс|брюк|карго|джогер', t): return 'pants'
+    if re.search(r'штан|джинси|джинсы|брюк|карго|джогер', t): return 'pants'
     if re.search(r'кофт|фліс|флис|реглан', t): return 'knit'
     return None
