@@ -127,7 +127,7 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
     <section id="orderForm" class="u-order scroll-mt-16">
       <div class="u-order-box">
         <h2 class="u-h2">Купити в 1 клік</h2>
-        <p class="u-muted">Залиште контакти. Оплата: передоплата 150 грн за доставку, а за товар — {fmt(p['price'])} грн — платите при отриманні.</p>
+        <p class="u-muted">Залиште контакти. Оплата: передоплата 150 грн за доставку, а за товар платите при отриманні.</p>
         <div class="u-order-item">
           <img src="{img(p)}" alt="{e(p['name'])}">
           <div><b>{e(p['name'])}</b><span>Арт. {e(p['art'])} • Розмір: <span class="js-size-label">не обрано</span></span></div>

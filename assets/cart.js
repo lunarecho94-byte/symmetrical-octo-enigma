@@ -22,7 +22,7 @@
     /* Перший варіант (повернуто за рішенням власника 18.12.2026, 20:21): червоний блок + обовʼязкова позначка згоди */
     choice: (name) => `<div class="u-pay">
       <input type="radio" name="${name}" value="prepay" checked hidden>
-      <div class="u-prepay"><b>Передоплата 150 грн за доставку — обовʼязкова.</b> Реквізити надішле менеджер після підтвердження замовлення. За товар — <span class="js-pay-full">0</span> грн — платите у відділенні Нової Пошти після огляду.</div>
+      <div class="u-prepay"><b>Передоплата 150 грн за доставку — обовʼязкова.</b> Реквізити надішле менеджер після підтвердження замовлення. За товар платите у відділенні Нової Пошти після огляду.</div>
       <label class="u-check u-prepay-ok"><input type="checkbox" name="${name}Ok" class="js-prepay-ok"><span>Погоджуюсь на передоплату 150 грн <b style="color:#C92B29">*</b></span></label>
       <p class="u-prepay-err hidden" data-prepay-err>Без передоплати 150 грн замовлення не відправляємо</p>
     </div>`,
