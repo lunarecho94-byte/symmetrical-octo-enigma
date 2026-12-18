@@ -1462,3 +1462,24 @@ html body .u-nav .u-nav-time { display: none; }
 /* Назва картки не ширша за картку (18.12.2026): у центрованій картці назва бралась за шириною тексту й налазила на сусідню */
 html body .u-card > *{max-width:100%}
 html body .u-card-name{align-self:stretch;width:100%;overflow-wrap:anywhere}
+
+/* ===== ШРИФТИ (18.12.2026, «Покращ шрифт»): Unbounded — лише логотип, заголовки, банер і ціни;
+   увесь текст (назви товарів, описи, меню, форми, кнопки) — Manrope: читається легше, гарна кирилиця ===== */
+html:not(.dark) body.u-theme, html:not(.dark) body.u-theme .font-sans,
+html:not(.dark) body.u-theme button, html:not(.dark) body.u-theme input, html:not(.dark) body.u-theme textarea, html:not(.dark) body.u-theme select,
+html:not(.dark) body.u-theme p, html:not(.dark) body.u-theme li, html:not(.dark) body.u-theme a, html:not(.dark) body.u-theme label {
+  font-family: Manrope, Arial, Helvetica, sans-serif !important; -webkit-font-smoothing: antialiased; }
+html:not(.dark) body.u-theme { font-size: 15px; letter-spacing: 0; }
+html:not(.dark) body.u-theme h1, html:not(.dark) body.u-theme h2, html:not(.dark) body.u-theme .font-display,
+html:not(.dark) body.u-theme .u-logo, html:not(.dark) body.u-theme .u-f-logo, html:not(.dark) body.u-theme .u-hero2-title, html:not(.dark) body.u-theme .u-h2, html:not(.dark) body.u-theme .u-section-title,
+html:not(.dark) body.u-theme .u-card-price, html:not(.dark) body.u-theme .u-price, html:not(.dark) body.u-theme .u-buy-price, html:not(.dark) body.u-theme .u-sticky-price, html:not(.dark) body.u-theme .u-tg-h {
+  font-family: Unbounded, Arial, Helvetica, sans-serif !important; }
+html:not(.dark) body.u-theme h3, html:not(.dark) body.u-theme h4 { font-family: Manrope, Arial, sans-serif !important; font-weight: 800; letter-spacing: -.01em; }
+/* картки товарів */
+html body .u-card-name { font-size: .9rem !important; font-weight: 600; line-height: 1.35; color: #1a1a1a; }
+@media (min-width: 640px) { html body .u-card-name { font-size: .95rem !important; } }
+html body .u-card-sizes, html body .u-card .u-sizes { font-family: Manrope, Arial, sans-serif !important; font-weight: 600; letter-spacing: .02em; }
+/* кнопки, меню, мітки — Manrope, щільно й чітко */
+html:not(.dark) body.u-theme button, .u-btn-main, .u-btn-line, html body .u-nav a { font-weight: 700; letter-spacing: .02em; }
+html body .u-tag, html body .u-card .u-tags span { font-family: Manrope, Arial, sans-serif !important; font-weight: 700; }
+.u-input, html:not(.dark) body.u-theme input, html:not(.dark) body.u-theme textarea { font-size: 16px; }
