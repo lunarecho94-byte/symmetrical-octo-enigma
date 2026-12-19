@@ -31,6 +31,176 @@ window.CATEGORIES = {
 
 window.PRODUCTS = [
   {
+    "slug": "zhinocha-uteplena-kurtka-rozheva-korotka-5582634",
+    "sku": "6027 рож",
+    "name": "Жіноча утеплена куртка рожева коротка",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1900,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-5582634-1.webp",
+    "image2": "/assets/img/w-5582634-2.webp",
+    "url": "/products/zhinocha-uteplena-kurtka-rozheva-korotka-5582634/",
+    "brand": null,
+    "brandName": "",
+    "origin": null,
+    "isNew": true,
+    "seasons": [
+      "winter",
+      "demi"
+    ],
+    "art": "6027 рож",
+    "k": "NDM2Mjg1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
+  },
+  {
+    "slug": "zhinocha-uteplena-kurtka-synia-na-pukhu-5508385",
+    "sku": "6025 син",
+    "name": "Жіноча утеплена куртка синя , на пуху",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 2500,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-5508385-1.webp",
+    "image2": "/assets/img/w-5508385-2.webp",
+    "url": "/products/zhinocha-uteplena-kurtka-synia-na-pukhu-5508385/",
+    "brand": null,
+    "brandName": "",
+    "origin": null,
+    "isNew": true,
+    "seasons": [
+      "winter",
+      "demi"
+    ],
+    "art": "6025 син",
+    "k": "NTgzODA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
+  },
+  {
+    "slug": "zhinocha-uteplena-kurtka-chorna-na-pukhu-5508388",
+    "sku": "6025 чор",
+    "name": "Жіноча утеплена куртка чорна , на пуху",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 2500,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/assets/img/w-5508388-1.webp",
+    "image2": "/assets/img/w-5508388-2.webp",
+    "url": "/products/zhinocha-uteplena-kurtka-chorna-na-pukhu-5508388/",
+    "brand": null,
+    "brandName": "",
+    "origin": null,
+    "isNew": true,
+    "seasons": [
+      "winter",
+      "demi"
+    ],
+    "art": "6025 чор",
+    "k": "ODgzODA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
+  },
+  {
+    "slug": "zhinocha-uteplena-kurtka-svitlo-sira-korotka-5563086",
+    "sku": "6027 сір",
+    "name": "Жіноча утеплена куртка світло-сіра коротка",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 1900,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "/assets/img/w-5563086-1.webp",
+    "image2": "/assets/img/w-5563086-2.webp",
+    "url": "/products/zhinocha-uteplena-kurtka-svitlo-sira-korotka-5563086/",
+    "brand": null,
+    "brandName": "",
+    "origin": null,
+    "isNew": true,
+    "seasons": [
+      "winter",
+      "demi"
+    ],
+    "art": "6027 сір",
+    "k": "NjgwMzY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
+  },
+  {
+    "slug": "zhinocha-uteplena-kurtka-podovzhena-bezheva-5563089",
+    "sku": "6028 беж",
+    "name": "Жіноча утеплена куртка подовжена бежева",
+    "short": "Якісне пошиття • Зручна посадка",
+    "price": 2000,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-5563089-1.webp",
+    "image2": "/assets/img/w-5563089-2.webp",
+    "url": "/products/zhinocha-uteplena-kurtka-podovzhena-bezheva-5563089/",
+    "brand": null,
+    "brandName": "",
+    "origin": null,
+    "isNew": true,
+    "seasons": [
+      "winter",
+      "demi"
+    ],
+    "art": "6028 беж",
+    "k": "OTgwMzY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
+  },
+  {
+    "slug": "kurtka-pal-shrk-zyma-chorna-5634860",
+    "sku": "5634860",
+    "name": "Куртка Pal&Shrk зима чорна",
+    "short": "Наповнювач: Аерогелевий утеплювач (біо пух) • це одна із самих інноваційних технологій в виробництві верхнього одягу!",
+    "price": 3900,
+    "oldPrice": null,
+    "badge": "❄️ Зима",
+    "cat": "women",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "image": "/assets/img/w-5634860-1.webp",
+    "image2": "/assets/img/w-5634860-2.webp",
+    "url": "/products/kurtka-pal-shrk-zyma-chorna-5634860/",
+    "brand": null,
+    "brandName": "",
+    "origin": null,
+    "isNew": true,
+    "seasons": [
+      "winter"
+    ],
+    "art": "5634860",
+    "k": "MDY4NDM2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
+  },
+  {
     "slug": "p-flys-kostium-zmeika-ia-524102",
     "sku": "524102",
     "name": "Флис костюм змейка IA",
@@ -4121,34 +4291,6 @@ window.PRODUCTS = [
     ],
     "art": "5523779",
     "k": "OTc3MzI1NS9wL253by9hdS5tb2MucG9yZHltLy86c3B0dGg="
-  },
-  {
-    "slug": "kurtka-pal-shrk-zyma-chorna-5634860",
-    "sku": "5634860",
-    "name": "Куртка Pal&Shrk зима чорна",
-    "short": "Наповнювач: Аерогелевий утеплювач (біо пух) • це одна із самих інноваційних технологій в виробництві верхнього одягу!",
-    "price": 3900,
-    "oldPrice": null,
-    "badge": "❄️ Зима",
-    "cat": "women",
-    "sizes": [
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
-    "image": "/assets/img/w-5634860-1.webp",
-    "image2": "/assets/img/w-5634860-2.webp",
-    "url": "/products/kurtka-pal-shrk-zyma-chorna-5634860/",
-    "brand": null,
-    "brandName": "",
-    "origin": null,
-    "isNew": true,
-    "seasons": [
-      "winter"
-    ],
-    "art": "5634860",
-    "k": "MDY4NDM2NS9wL2x2X2Vuby9hdS5tb2MucG9yZHltLy86c3B0dGg="
   },
   {
     "slug": "zip-khudi-yarm-base-gray-fleece-5506660",
@@ -8992,36 +9134,6 @@ window.PRODUCTS = [
     "k": "NTMzNDg4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
-    "slug": "zhinocha-uteplena-kurtka-podovzhena-bezheva-5563089",
-    "sku": "6028 беж",
-    "name": "Жіноча утеплена куртка подовжена бежева",
-    "short": "Якісне пошиття • Зручна посадка",
-    "price": 2000,
-    "oldPrice": null,
-    "badge": "❄️ Зима",
-    "cat": "women",
-    "sizes": [
-      "S",
-      "M",
-      "L",
-      "XL",
-      "2XL"
-    ],
-    "image": "/assets/img/w-5563089-1.webp",
-    "image2": "/assets/img/w-5563089-2.webp",
-    "url": "/products/zhinocha-uteplena-kurtka-podovzhena-bezheva-5563089/",
-    "brand": null,
-    "brandName": "",
-    "origin": null,
-    "isNew": true,
-    "seasons": [
-      "winter",
-      "demi"
-    ],
-    "art": "6028 беж",
-    "k": "OTgwMzY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
-  },
-  {
     "slug": "cholovicha-uteplena-kurtka-spruce-sira-demisezon-5212447",
     "sku": "2492 сір",
     "name": "Чоловіча утеплена куртка \"Spruce\" сіра демісезон",
@@ -12519,34 +12631,6 @@ window.PRODUCTS = [
     "k": "NDcyMTQ4NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
-    "slug": "zhinocha-uteplena-kurtka-synia-na-pukhu-5508385",
-    "sku": "6025 син",
-    "name": "Жіноча утеплена куртка синя , на пуху",
-    "short": "Якісне пошиття • Зручна посадка",
-    "price": 2500,
-    "oldPrice": null,
-    "badge": "❄️ Зима",
-    "cat": "women",
-    "sizes": [
-      "M",
-      "L",
-      "XL"
-    ],
-    "image": "/assets/img/w-5508385-1.webp",
-    "image2": "/assets/img/w-5508385-2.webp",
-    "url": "/products/zhinocha-uteplena-kurtka-synia-na-pukhu-5508385/",
-    "brand": null,
-    "brandName": "",
-    "origin": null,
-    "isNew": true,
-    "seasons": [
-      "winter",
-      "demi"
-    ],
-    "art": "6025 син",
-    "k": "NTgzODA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
-  },
-  {
     "slug": "chorna-cholovicha-shkiriana-kurtka-lehka-3754466",
     "sku": "2271 чор",
     "name": "Чорна чоловіча шкіряна куртка легка",
@@ -13612,34 +13696,6 @@ window.PRODUCTS = [
     ],
     "art": "C025",
     "k": "MDQ1MzA1NS9wL3NlaHRvbGNsYXJlbmVnL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
-  },
-  {
-    "slug": "zhinocha-uteplena-kurtka-chorna-na-pukhu-5508388",
-    "sku": "6025 чор",
-    "name": "Жіноча утеплена куртка чорна , на пуху",
-    "short": "Якісне пошиття • Зручна посадка",
-    "price": 2500,
-    "oldPrice": null,
-    "badge": "❄️ Зима",
-    "cat": "women",
-    "sizes": [
-      "M",
-      "L",
-      "XL"
-    ],
-    "image": "/assets/img/w-5508388-1.webp",
-    "image2": "/assets/img/w-5508388-2.webp",
-    "url": "/products/zhinocha-uteplena-kurtka-chorna-na-pukhu-5508388/",
-    "brand": null,
-    "brandName": "",
-    "origin": null,
-    "isNew": true,
-    "seasons": [
-      "winter",
-      "demi"
-    ],
-    "art": "6025 чор",
-    "k": "ODgzODA1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "komplekt-shapka-baf-perchatky-flisovi-khaki-3851560",
@@ -15028,34 +15084,6 @@ window.PRODUCTS = [
     "k": "ODEzMjE0NC9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
-    "slug": "zhinocha-uteplena-kurtka-svitlo-sira-korotka-5563086",
-    "sku": "6027 сір",
-    "name": "Жіноча утеплена куртка світло-сіра коротка",
-    "short": "Якісне пошиття • Зручна посадка",
-    "price": 1900,
-    "oldPrice": null,
-    "badge": "❄️ Зима",
-    "cat": "women",
-    "sizes": [
-      "S",
-      "M",
-      "L"
-    ],
-    "image": "/assets/img/w-5563086-1.webp",
-    "image2": "/assets/img/w-5563086-2.webp",
-    "url": "/products/zhinocha-uteplena-kurtka-svitlo-sira-korotka-5563086/",
-    "brand": null,
-    "brandName": "",
-    "origin": null,
-    "isNew": true,
-    "seasons": [
-      "winter",
-      "demi"
-    ],
-    "art": "6027 сір",
-    "k": "NjgwMzY1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
-  },
-  {
     "slug": "zymova-podovzhena-parka-cholovicha-temno-synia-batal-5628999",
     "sku": "2593 син",
     "name": "Зимова подовжена парка чоловіча темно-синя БАТАЛ",
@@ -15081,34 +15109,6 @@ window.PRODUCTS = [
     ],
     "art": "2593 син",
     "k": "OTk5ODI2NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
-  },
-  {
-    "slug": "zhinocha-uteplena-kurtka-rozheva-korotka-5582634",
-    "sku": "6027 рож",
-    "name": "Жіноча утеплена куртка рожева коротка",
-    "short": "Якісне пошиття • Зручна посадка",
-    "price": 1900,
-    "oldPrice": null,
-    "badge": "❄️ Зима",
-    "cat": "women",
-    "sizes": [
-      "S",
-      "M",
-      "L"
-    ],
-    "image": "/assets/img/w-5582634-1.webp",
-    "image2": "/assets/img/w-5582634-2.webp",
-    "url": "/products/zhinocha-uteplena-kurtka-rozheva-korotka-5582634/",
-    "brand": null,
-    "brandName": "",
-    "origin": null,
-    "isNew": true,
-    "seasons": [
-      "winter",
-      "demi"
-    ],
-    "art": "6027 рож",
-    "k": "NDM2Mjg1NS9wL2FyL2F1Lm1vYy5wb3JkeW0vLzpzcHR0aA=="
   },
   {
     "slug": "cholovichyi-holf-viazka-chornyi-5629014",
