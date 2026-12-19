@@ -66,18 +66,18 @@
   <!-- End Meta Pixel Code -->
 
   <!-- Стилі та скрипти з оновленою версією кешування -->
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v193">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v195">
 
   <!-- Іконки Lucide -->
   <script>window.URBAN_BRAND = "puma";
   window.URBAN_BRAND_EMPTY = function (total) { var b = document.getElementById('brandSoon'); if (!b || total) return; b.classList.remove('hidden'); document.getElementById('catalog').classList.add('hidden'); if (window.renderProducts) renderProducts(document.getElementById('brandSoonGrid'), { brand: 'none', limit: 12 }); };</script>
-  <script src="/assets/products.js?v=hn20261017-v193"></script>
-  <script src="/assets/shop.js?v=hn20261017-v193"></script>
-  <script src="/assets/icons.js?v=hn20261017-v193" defer></script>
-  <script src="/assets/cart.js?v=hn20261017-v193" defer></script>
+  <script src="/assets/products.js?v=hn20261017-v195"></script>
+  <script src="/assets/shop.js?v=hn20261017-v195"></script>
+  <script src="/assets/icons.js?v=hn20261017-v195" defer></script>
+  <script src="/assets/cart.js?v=hn20261017-v195" defer></script>
 
-  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v193">
+  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v195">
   <link rel="icon" type="image/png" href="/assets/img/favicon.png">
   <link rel="apple-touch-icon" href="/assets/img/favicon.png">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "OnlineStore", "name": "URBAN", "url": "https://urbangrid.com.ua/", "logo": "https://urbangrid.com.ua/assets/img/favicon.png", "image": "https://urbangrid.com.ua/assets/img/og-urban.jpg", "telephone": "+380974524435", "sameAs": ["https://t.me/urbangrid_ua", "https://www.instagram.com/urban__ua/"], "contactPoint": {"@type": "ContactPoint", "telephone": "+380974524435", "contactType": "customer service", "availableLanguage": ["uk", "ru"]}}</script>
@@ -419,32 +419,23 @@
   const ALL = window.PRODUCTS || [], CATS = window.CATEGORIES || {};
   const PINNED = ALL.filter(p => p.pinned);
 
-  // Фото в банері: закріплені товари (або найсвіжіші), по черзі
-  (function heroShot() {
-    const box = $('#heroShot'); if (!box) return;
-    const list = (PINNED.length ? PINNED : ALL).filter(p => p.image).slice(0, 6); if (!list.length) { box.remove(); return; }
-    const fmt = n => Number(n).toLocaleString('uk-UA').replace(/\u00a0/g, ' ');
-    const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-    const set = (p, first) => {
-      const img = new Image(); img.alt = p.name; img.src = p.image; img.width = 1000; img.height = 1000; if (first) img.fetchPriority = 'high';
-      img.className = 'sw-shot-img' + (first ? ' is-on' : '');
-      box.appendChild(img); box.href = p.url;
-      let cap = $('.sw-shot-cap', box); if (!cap) { cap = document.createElement('span'); cap.className = 'sw-shot-cap'; box.appendChild(cap); }
-      cap.innerHTML = `<span>${esc(p.name)}</span><b>${fmt(p.price)} грн</b>`;
-      if (!first) { const on = () => { requestAnimationFrame(() => img.classList.add('is-on')); setTimeout(() => $$('.sw-shot-img', box).slice(0, -1).forEach(x => x.remove()), 900); }; img.complete ? on() : (img.onload = on); }
-    };
-    set(list[0], true);
-    if (list.length < 2) return;
-    let cur = 0;
-    setInterval(() => { if (document.hidden) return; cur = (cur + 1) % list.length; set(list[cur], false); new Image().src = list[(cur + 1) % list.length].image; }, 4500);
+  // Банер: стрічка з 4 фото (закріплені товари, або найсвіжіші) — як у fashion-магазинах; на телефоні 2 фото
+  (function heroStrip() {
+    const box = $('#heroStrip'); if (!box) return;
+    const list = (PINNED.length >= 2 ? PINNED : ALL).filter(p => p.image).slice(0, 4);
+    box.innerHTML = list.map((p, i) => `<a href="${p.url}" tabindex="-1"><img src="${p.image}" alt="" width="1000" height="1000" ${i < 2 ? 'fetchpriority="high"' : 'loading="lazy"'}></a>`).join('');
   })();
 
   // Плитки категорій з фото свіжого товару й кількістю
+  // Назви з чужими брендами/логотипами — такі фото на банери категорій не беремо
+  const BRANDY = /louis|vuitton|\blv\b|gucci|prada|dior|givench|balenciag|armani|boss|lacoste|tommy|calvin|nike|adidas|puma|jordan|reebok|champion|ea7|north ?face|columbia|arc.?teryx|pal ?& ?sh|kappa|ellesse|stone|moncler|андер|under|amg|bmw|mercedes|porsche|ferrari|supreme|palm|off.?white|burberry|versace|fendi|chanel|hermes|yeezy|new balance/i;
   (function catTiles() {
     const box = $('#catTiles'); if (!box) return;
-    const used = Object.keys(CATS).map(k => [k, ALL.filter(p => p.cat === k)]).filter(x => x[1].length);
-    box.innerHTML = used.map(([k, list]) => `<a href="/?cat=${k}#catalog" class="sw-cat" data-cat="${k}"><span class="sw-cat-img"><img src="${list[0].image}" alt="" loading="lazy" width="400" height="400"></span><span class="sw-cat-t">${CATS[k]}<small>${list.length}</small></span></a>`).join('');
-    box.addEventListener('click', e => { const a = e.target.closest('.sw-cat'); if (!a) return; e.preventDefault(); state.q = ''; state.price = state.season = state.size = state.sort = ''; showCat(a.dataset.cat); goTo('#catalog'); });
+    // Великі банери категорій (по 2 в ряд): фото, жовта плашка з назвою, чорна кнопка «Перейти». Шість найбільших категорій.
+    const used = Object.keys(CATS).map(k => [k, ALL.filter(p => p.cat === k)]).filter(x => x[1].length).sort((a, b) => b[1].length - a[1].length).slice(0, 6);
+    box.innerHTML = used.map(([k, list]) => { const clean = list.filter(p => !BRANDY.test(p.name)); const ph = clean.find(p => p.image2) || clean[0] || list[0];
+      return `<a href="/?cat=${k}#catalog" class="st-cat" data-cat="${k}"><img src="${ph.image}" alt="" loading="lazy" width="1000" height="1000"><span class="st-label">${CATS[k]}</span><span class="st-cnt">${list.length} ${word(list.length)}</span><span class="st-go">Перейти</span></a>`; }).join('');
+    box.addEventListener('click', e => { const a = e.target.closest('.st-cat'); if (!a) return; e.preventDefault(); state.q = ''; state.price = state.season = state.size = state.sort = ''; state.fav = false; showCat(a.dataset.cat); goTo('#catalog'); });
   })();
 
   // Швидкий вибір: ціна для подарунка й сезон

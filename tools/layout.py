@@ -52,7 +52,7 @@ BNAV = ('<nav class="u-bnav" aria-label="Швидке меню">'
         '<button type="button" class="u-bnav-i js-cart-open"><span class="relative"><i data-lucide="shopping-cart" class="w-5 h-5"></i><span class="js-cart-count u-cart-count hidden">0</span></span><span>Кошик</span></button>'
         '</nav>')
 
-FONT = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">'
+FONT = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">'
 
 
 def footer():
