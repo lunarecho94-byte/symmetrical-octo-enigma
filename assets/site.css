@@ -2155,3 +2155,111 @@ html:not(.dark) body.u-theme .u-sticky .u-btn-main { background: #000 !important
 .u-stock-dot { background: #2BB24C; box-shadow: none; border-radius: 999px; }
 .sw-fcount[hidden], .js-fav-n[hidden] { display: none !important; }
 @media (max-width: 767px) { html:not(.dark) body.u-theme footer.u-footer .u-bnav-i { color: #000 !important; } html:not(.dark) body.u-theme footer.u-footer .u-bnav-i:hover { color: #000 !important; } }
+
+/* =====================================================================
+   КОЛЬОРИ VEXARO (19.12.2026, рішення власника: «колір сайту як у vexaro»)
+   Розкладка — стиль Staff; кольори: світло-сіре тло #F4F4F6, білі картки й панелі з рамкою #E4E4E7,
+   текст #09090B / сірий #71717A, основний смарагдово-зелений #10B981 (наведення #059669), знижки #F43F5E.
+   ===================================================================== */
+html:not(.dark) body.u-theme { --vx-bg: #F4F4F6; --vx-text: #09090B; --vx-muted: #71717A; --vx-line: #E4E4E7; --vx-green: #10B981; --vx-green-d: #059669; --vx-green-soft: #ECFDF5; --vx-rose: #F43F5E;
+  --st-yellow: #10B981; --st-red: #F43F5E; --st-grey: #F6F6F6; --st-muted: #71717A; --sw-lime: #10B981; --sw-lime-soft: #ECFDF5; --u-yellow: #10B981;
+  background: var(--vx-bg) !important; color: var(--vx-text); }
+html:not(.dark) body.u-theme main, html:not(.dark) body.u-theme #catalog { background: transparent !important; }
+/* шапка, гірлянда */
+html:not(.dark) body.u-theme .u-header { background: rgba(255,255,255,.96) !important; border-bottom: 1px solid var(--vx-line) !important; backdrop-filter: saturate(1.4) blur(8px); }
+html:not(.dark) body.u-theme .u-header .u-logo { color: var(--vx-text) !important; }
+html:not(.dark) body.u-theme .u-header .u-nav-link:hover { color: var(--vx-green) !important; box-shadow: inset 0 -2px 0 var(--vx-green); opacity: 1; }
+html:not(.dark) body.u-theme .u-header .u-icon-btn:hover { color: var(--vx-green) !important; opacity: 1; }
+html:not(.dark) body.u-theme .u-cart-count { background: var(--vx-green) !important; color: #fff !important; }
+.u-garland { background: #fff; }
+/* кнопки: головні — зелені */
+.st-btn, html:not(.dark) body.u-theme .sw-btn-dark, html:not(.dark) body.u-theme .u-btn-main, html:not(.dark) body.u-theme #catalogMore, html:not(.dark) body.u-theme .u-btn-dark,
+html:not(.dark) body.u-theme #cartCheckout, html:not(.dark) body.u-theme #cartSubmit, html:not(.dark) body.u-theme .sw-btn-lime, html:not(.dark) body.u-theme .u-pay-btn {
+  background: var(--vx-green) !important; color: #fff !important; border-color: var(--vx-green) !important; }
+.st-btn:hover, html:not(.dark) body.u-theme .sw-btn-dark:hover, html:not(.dark) body.u-theme .u-btn-main:hover, html:not(.dark) body.u-theme #catalogMore:hover, html:not(.dark) body.u-theme .u-btn-dark:hover,
+html:not(.dark) body.u-theme #cartCheckout:hover, html:not(.dark) body.u-theme #cartSubmit:hover, html:not(.dark) body.u-theme .sw-btn-lime:hover, html:not(.dark) body.u-theme .u-pay-btn:hover {
+  background: var(--vx-green-d) !important; color: #fff !important; }
+.st-hero .st-btn { background: var(--vx-green) !important; }
+.st-hero .st-btn:hover { background: #fff !important; color: var(--vx-text) !important; }
+html:not(.dark) body.u-theme .u-btn-line, html:not(.dark) body.u-theme .sw-btn-line, html:not(.dark) body.u-theme .sw-fbtn, html:not(.dark) body.u-theme .sw-sort select { background: #fff !important; border: 1px solid var(--vx-line) !important; color: var(--vx-text) !important; }
+html:not(.dark) body.u-theme .u-btn-line:hover, html:not(.dark) body.u-theme .sw-btn-line:hover, html:not(.dark) body.u-theme .sw-fbtn:hover { border-color: var(--vx-green) !important; color: var(--vx-green-d) !important; background: var(--vx-green-soft) !important; }
+.sw-fbtn.is-on { background: var(--vx-green-soft) !important; border-color: var(--vx-green) !important; color: var(--vx-green-d) !important; }
+.sw-fcount { background: var(--vx-green) !important; color: #fff !important; }
+/* плашки, смужки, крапки — зелені */
+.st-kicker, .st-label { background: var(--vx-green) !important; color: #fff !important; }
+.st-hero-title span { color: #34D399 !important; }
+.st-facts { background: #fff; border-bottom: 1px solid var(--vx-line); }
+.st-facts li::before { background: var(--vx-green) !important; outline: 0 !important; border-radius: 999px; }
+.st-go { background: var(--vx-green) !important; }
+.st-cat:hover .st-go { background: #fff !important; color: var(--vx-text) !important; }
+html:not(.dark) body.u-theme .sw-h2::after, html:not(.dark) body.u-theme .u-section-title::after, html:not(.dark) body.u-theme.u-pdp .u-h2::after, html:not(.dark) body.u-theme #delivery h2::after, html:not(.dark) body.u-theme #faq h2::after { background: var(--vx-green) !important; }
+.sw-more { border-bottom-color: var(--vx-green) !important; }
+.sw-more:hover { color: var(--vx-green-d) !important; }
+html:not(.dark) body.u-theme .sw-chip { background: #fff; border-color: var(--vx-line); }
+html:not(.dark) body.u-theme .sw-chip.is-gift { background: var(--vx-green-soft) !important; border-color: #A7F3D0 !important; color: #065F46 !important; }
+html:not(.dark) body.u-theme .sw-chip:hover { border-color: var(--vx-green) !important; }
+.sw-pill { background: var(--vx-green-soft) !important; border-color: #A7F3D0 !important; color: #065F46 !important; }
+.sw-fp-chip.is-on, html:not(.dark) body.u-theme .size-btn.is-active, html:not(.dark) body.u-theme .size-btn[aria-pressed="true"], .sw-qv-sz.is-on {
+  background: var(--vx-green) !important; border-color: var(--vx-green) !important; color: #fff !important; }
+html:not(.dark) body.u-theme .cat-chip.is-active { color: var(--vx-text) !important; box-shadow: inset 0 -2px 0 var(--vx-green) !important; }
+/* картки товарів: білі на сірому тлі */
+html:not(.dark) body.u-theme .u-card, html body .u-card { background: #fff !important; border: 1px solid var(--vx-line) !important; padding: 0 0 .9rem !important; }
+html:not(.dark) body.u-theme .u-card > *:not(.u-card-img) { padding-left: .8rem; padding-right: .8rem; }
+html:not(.dark) body.u-theme .u-card-body > * { padding-left: .8rem; padding-right: .8rem; }
+html:not(.dark) body.u-theme .u-card:hover { border-color: #D4D4D8 !important; box-shadow: 0 8px 24px rgba(9,9,11,.06) !important; }
+html:not(.dark) body.u-theme .u-card-img { background: #F6F6F6 !important; }
+html:not(.dark) body.u-theme .u-card-price { color: var(--vx-text) !important; font-weight: 700 !important; }
+html:not(.dark) body.u-theme .u-card:has(.u-card-price s) .u-card-price { color: var(--vx-text) !important; }
+html:not(.dark) body.u-theme .u-card-price s { color: var(--vx-rose) !important; font-weight: 500; }
+html:not(.dark) body.u-theme .u-card-sizes { color: var(--vx-muted) !important; }
+html:not(.dark) body.u-theme .u-tag-new { background: var(--vx-green) !important; color: #fff !important; }
+html:not(.dark) body.u-theme .u-tag-sale { background: rgba(244,63,94,.92) !important; }
+.u-fav.is-on { background: #fff !important; color: var(--vx-rose) !important; }
+.u-fav.is-on svg { fill: currentColor; }
+.u-qv-btn:hover { background: var(--vx-green) !important; color: #fff !important; }
+/* секції */
+.sw-benefits { background: transparent !important; }
+.sw-ben { background: #fff !important; border-color: var(--vx-line) !important; }
+.sw-ben svg, .sw-ben i { color: var(--vx-green) !important; }
+.sw-ben p { color: var(--vx-muted) !important; }
+html:not(.dark) body.u-theme #delivery { background: transparent !important; }
+html:not(.dark) body.u-theme #steps > div { background: #fff !important; border-color: var(--vx-line) !important; }
+html:not(.dark) body.u-theme #steps .bg-buy-600 { background: var(--vx-green-soft) !important; color: var(--vx-green-d) !important; }
+html:not(.dark) body.u-theme .u-pay-home, html:not(.dark) body.u-theme .u-pay-box { border-left-color: var(--vx-green) !important; background: #fff !important; }
+html:not(.dark) body.u-theme .u-pay-g li::before { background: var(--vx-green) !important; color: #fff !important; }
+.sw-rev-empty { background: #fff !important; border-left-color: var(--vx-green) !important; }
+html:not(.dark) body.u-theme .faq-item { background: #fff !important; border-color: var(--vx-line) !important; }
+html:not(.dark) body.u-theme .faq-item:has([aria-expanded="true"]) { border-color: var(--vx-green) !important; box-shadow: none; }
+html:not(.dark) body.u-theme .faq-icon { color: var(--vx-green) !important; }
+.sw-soc, .sw-soc-ig { background: #fff !important; color: var(--vx-text) !important; border: 1px solid var(--vx-line); }
+.sw-soc small { color: var(--vx-muted) !important; }
+.sw-soc-tg { background: #F0F9FF !important; border-color: #BAE6FD !important; }
+.sw-soc-ico { background: var(--vx-green) !important; color: #fff !important; }
+.sw-soc-tg .sw-soc-ico { background: #2AABEE !important; }
+.sw-soc > svg:last-child, .sw-soc > i:last-child { color: var(--vx-green) !important; }
+/* футер — білий */
+html:not(.dark) body.u-theme footer.u-footer { background: #fff !important; color: var(--vx-muted) !important; border-top: 1px solid var(--vx-line) !important; }
+html:not(.dark) body.u-theme footer.u-footer a { color: var(--vx-text) !important; }
+html:not(.dark) body.u-theme footer.u-footer a:hover { color: var(--vx-green) !important; }
+html:not(.dark) body.u-theme footer.u-footer .u-f-logo, html:not(.dark) body.u-theme footer.u-footer .u-f-h { color: var(--vx-text) !important; }
+html:not(.dark) body.u-theme footer.u-footer .u-f-note { border-color: var(--vx-line) !important; color: var(--vx-muted) !important; }
+html:not(.dark) body.u-theme footer.u-footer .u-f-tg { color: var(--vx-green-d) !important; }
+html:not(.dark) body.u-theme footer.u-footer .u-snow-toggle { color: var(--vx-text); border-color: var(--vx-line); }
+@media (max-width: 767px) { html:not(.dark) body.u-theme .u-bnav { background: rgba(255,255,255,.97); border-top-color: var(--vx-line); } }
+/* сторінка товару */
+html:not(.dark) body.u-theme .u-buy-kicker { color: var(--vx-green) !important; }
+html:not(.dark) body.u-theme .u-buy-price { color: var(--vx-text) !important; font-weight: 700 !important; }
+html:not(.dark) body.u-theme .u-g-main { background: #fff !important; border: 1px solid var(--vx-line); }
+.u-stock { display: inline-flex; padding: .25rem .7rem; background: var(--vx-green-soft); border: 1px solid #A7F3D0; color: #065F46; border-radius: 999px; }
+.u-stock b { color: #065F46; }
+.u-stock span:last-child { color: #047857 !important; }
+.u-stock-dot { background: var(--vx-green) !important; }
+.u-ship { background: #fff !important; border: 1px solid var(--vx-line); border-left: 4px solid var(--vx-green) !important; }
+html:not(.dark) body.u-theme .u-perks li > svg, html:not(.dark) body.u-theme .u-perks li > i { background: var(--vx-green-soft) !important; color: var(--vx-green-d) !important; }
+html:not(.dark) body.u-theme .u-order-box { background: #fff; border: 1px solid var(--vx-line); }
+html:not(.dark) body.u-theme .u-sticky .u-btn-main { background: var(--vx-green) !important; }
+.u-g-zoom:hover { background: var(--vx-green) !important; color: #fff !important; }
+.u-lb-x:hover, .u-lb-arr:hover { background: var(--vx-green) !important; color: #fff !important; }
+html:not(.dark) body.u-theme #catFilter.cat-filter { background: var(--vx-bg) !important; }
+html:not(.dark) body.u-theme #toTop, html body .u-totop { background: var(--vx-green) !important; border: 0 !important; }
+html:not(.dark) body.u-theme #toTop:hover { background: var(--vx-green-d) !important; color: #fff !important; }
