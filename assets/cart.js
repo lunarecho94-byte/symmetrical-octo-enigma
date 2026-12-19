@@ -277,7 +277,9 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !drawer.classList.contains('translate-x-full')) close(); });
   $('#cartCheckout').addEventListener('click', () => {
     show('form');
-    if (typeof fbq === 'function') fbq('track', 'InitiateCheckout', { content_ids: lines().map(i => i.p.sku || i.slug), content_type: 'product', value: total(), currency: 'UAH', num_items: count() });
+    // InitiateCheckout — один раз на той самий вміст кошика (повернення «Назад» і повторне «Оформити» не дублюють подію)
+    const icKey = lines().map(i => (i.p.sku || i.slug) + ':' + i.qty).join('|');
+    if (typeof fbq === 'function' && $('#cartCheckout')._ic !== icKey) { $('#cartCheckout')._ic = icKey; fbq('track', 'InitiateCheckout', { content_ids: lines().map(i => i.p.sku || i.slug), content_type: 'product', value: total(), currency: 'UAH', num_items: count() }); }
   });
   $('#cartBack').addEventListener('click', () => show('items'));
 

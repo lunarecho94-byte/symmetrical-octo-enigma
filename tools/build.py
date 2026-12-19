@@ -296,7 +296,10 @@ def products_js():
     _st = json.load(open(os.path.join(ROOT, 'tools/data/settings.json'), encoding='utf-8'))
     head += 'window.URBAN_PAY = ' + json.dumps({'prepay': int(_st.get('prepay', 150)), 'jar': _st.get('pay_jar', '')}, ensure_ascii=False) + ';\n'
     head += 'window.BRANDS = ' + json.dumps({k: v[0] for k, v in BR.BRANDS.items()}, ensure_ascii=False) + ';\n'
-    return head + 'window.CATEGORIES = ' + json.dumps(cats, ensure_ascii=False, indent=2) + ';\n\nwindow.PRODUCTS = ' + json.dumps(items, ensure_ascii=False, indent=2) + ';\n'
+    # Компактно (19.12.2026, швидкість): без відступів, без порожніх полів і без url — url відновлюється нижче з slug.
+    slim = [{k: v for k, v in it.items() if k != 'url' and v not in (None, False, '', [])} for it in items]
+    tail = 'window.PRODUCTS.forEach(function(p){p.url=p.url||"/products/"+p.slug+"/";if(p.oldPrice===undefined)p.oldPrice=null;if(!p.sizes)p.sizes=[];});\n'
+    return head + 'window.CATEGORIES = ' + json.dumps(cats, ensure_ascii=False, separators=(',', ':')) + ';\nwindow.PRODUCTS = ' + json.dumps(slim, ensure_ascii=False, separators=(',', ':')) + ';\n' + tail
 
 def sitemap():
     urls = ['https://urbangrid.com.ua/'] + [f'https://urbangrid.com.ua/products/{p["slug"]}/' for p in SHOWN] + \
@@ -348,6 +351,7 @@ def page2(p):
     import sizes as SZ
     p['_k'], p['_vsku'] = src_key(p), vsku(p)
     p['_chart'] = _CHARTS.get(str(p['id']))
+    p['_nimg'] = NIMG.get(p['id'], 1)
     return PG.head(TPL, p, VER, img, CATS, short(p)) + PG.body(p, NIMG.get(p['id'], 1), img, CATS, specs(p), faq_items, SZ.chart(p))
 
 BRAND_ABOUT = {

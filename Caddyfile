@@ -7,10 +7,25 @@
 	root * /srv
 	encode zstd gzip
 
-	@assets_js_css path_regexp ^/assets/.*\.(js|css)$
-	@not_assets_js_css not path_regexp ^/assets/.*\.(js|css)$
-	header @assets_js_css Cache-Control "no-cache, no-store, must-revalidate"
-	header @not_assets_js_css Cache-Control "public, max-age=0, must-revalidate"
+	# Кеш (19.12.2026, швидкість): скрипти й стилі з версією (?v=hn…) браузер тримає рік — при кожній зміні версія піднімається,
+	# тож нова версія = нова адреса. Без версії — перевіряє щоразу. Фото — день (+тиждень віддає збережене, поки перевіряє нове).
+	@assets_ver {
+		path_regexp ^/assets/.*\.(js|css)$
+		query v=*
+	}
+	@assets_nover {
+		path_regexp ^/assets/.*\.(js|css)$
+		not query v=*
+	}
+	@images path_regexp ^/assets/img/.*\.(webp|png|jpe?g|svg|gif|ico)$
+	@other {
+		not path_regexp ^/assets/.*\.(js|css)$
+		not path_regexp ^/assets/img/
+	}
+	header @assets_ver Cache-Control "public, max-age=31536000, immutable"
+	header @assets_nover Cache-Control "no-cache"
+	header @images Cache-Control "public, max-age=86400, stale-while-revalidate=604800"
+	header @other Cache-Control "public, max-age=0, must-revalidate"
 
 	route {
 		# AI-менеджер (19.12.2026): структуроване замовлення -> окремий сервіс Railway (змінна AI_URL, напр.

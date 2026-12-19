@@ -24,7 +24,35 @@ def head(tpl, p, ver, img, cats, short):
     h = re.sub(r'hn20261017-v\d+', ver, h)
     h = h.replace('<link rel="stylesheet" href="/assets/tw.css', FONT + '\n  <link rel="stylesheet" href="/assets/tw.css', 1)
     h = h.replace(f'<script src="/assets/cart.js?v={ver}" defer></script>', f'<script src="/assets/cart.js?v={ver}" defer></script>\n  <script src="/assets/size.js?v={ver}" defer></script>\n  <script src="/assets/product.js?v={ver}" defer></script>')
+    # Список усіх товарів потрібен сторінці товару лише для кошика й «Вам може сподобатись» — вантажимо його після показу сторінки
+    h = h.replace(f'<script src="/assets/products.js?v={ver}"></script>', f'<script src="/assets/products.js?v={ver}" defer></script>', 1)
+    h = h.replace('</head>', ld_json(p, img, cats, url, desc) + '\n</head>', 1)
     return h
+
+def ld_json(p, img, cats, url, desc):
+    """Розмітка для Google (19.12.2026): товар, ціна, наявність, умови повернення, хлібні крихти. Лише справжні дані."""
+    n = p.get('_nimg', 1)
+    prod = {'@context': 'https://schema.org', '@type': 'Product', 'name': p['name'], 'description': desc,
+            'image': [f'https://urbangrid.com.ua{img(p, i)}' for i in range(1, min(n, 6) + 1)],
+            'sku': str(p['sku']), 'mpn': str(p.get('art') or p['sku']), 'category': cats[p['cat']][1] if p['cat'] in cats else '',
+            'url': url,
+            'offers': {'@type': 'Offer', 'url': url, 'priceCurrency': 'UAH', 'price': str(p['price']),
+                       'availability': 'https://schema.org/OutOfStock' if p.get('hidden') else 'https://schema.org/InStock',
+                       'itemCondition': 'https://schema.org/NewCondition',
+                       'seller': {'@type': 'Organization', 'name': 'URBAN'},
+                       'hasMerchantReturnPolicy': {'@type': 'MerchantReturnPolicy', 'applicableCountry': 'UA',
+                                                   'returnPolicyCategory': 'https://schema.org/MerchantReturnFiniteReturnWindow',
+                                                   'merchantReturnDays': 14, 'returnMethod': 'https://schema.org/ReturnByMail'}}}
+    if p.get('brand'):
+        prod['brand'] = {'@type': 'Brand', 'name': BR.name(p['brand'])}
+    if not prod['category']:
+        prod.pop('category')
+    crumbs = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': 1, 'name': 'Головна', 'item': 'https://urbangrid.com.ua/'},
+        {'@type': 'ListItem', 'position': 2, 'name': cats[p['cat']][1] if p['cat'] in cats else 'Каталог', 'item': f'https://urbangrid.com.ua/?cat={p["cat"]}'},
+        {'@type': 'ListItem', 'position': 3, 'name': p['name'], 'item': url}]}
+    j = lambda o: json.dumps(o, ensure_ascii=False).replace('</', '<\\/')
+    return f'  <script type="application/ld+json">{j(prod)}</script>\n  <script type="application/ld+json">{j(crumbs)}</script>'
 
 def acc(title, body, open_=False):
     return f'<details class="u-acc"{" open" if open_ else ""}><summary>{e(title)}<i data-lucide="plus" class="w-4 h-4"></i></summary><div class="u-acc-body">{body}</div></details>'
