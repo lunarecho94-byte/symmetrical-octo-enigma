@@ -176,6 +176,7 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
     function make(top) { return { x: Math.random() * W, y: top ? -10 : Math.random() * H, r: 1 + Math.random() * 2.6, s: .35 + Math.random() * .9, d: Math.random() * 6.28, o: .5 + Math.random() * .45 }; }
     function tick() {
       ctx.clearRect(0, 0, W, H);
+      ctx.fillStyle = '#ffffff'; ctx.shadowColor = 'rgba(80,130,190,.75)'; ctx.shadowBlur = 4; // колір задаємо щокадру: зміна розміру полотна скидає його на чорний
       for (var i = 0; i < flakes.length; i++) {
         var f = flakes[i]; f.y += f.s; f.d += .01; f.x += Math.sin(f.d) * .4;
         if (f.y > H + 5) flakes[i] = make(true);
@@ -185,7 +186,7 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
     }
     function start() {
       if (!cv) { cv = document.createElement('canvas'); cv.className = 'u-snow'; cv.setAttribute('aria-hidden', 'true'); document.body.appendChild(cv); ctx = cv.getContext('2d'); window.addEventListener('resize', function () { if (cv.style.display !== 'none') size(); }); }
-      cv.style.display = ''; size(); ctx.fillStyle = '#9fb8cf';
+      cv.style.display = ''; size();
       var n = W < 768 ? 35 : 70; flakes = []; for (var i = 0; i < n; i++) flakes.push(make(false));
       cancelAnimationFrame(raf); tick();
     }
