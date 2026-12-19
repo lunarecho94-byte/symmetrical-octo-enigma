@@ -67,17 +67,17 @@
 
   <!-- Стилі та скрипти з оновленою версією кешування -->
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v184">
+  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v188">
 
   <!-- Іконки Lucide -->
   <script>window.URBAN_BRAND = "ea7";
   window.URBAN_BRAND_EMPTY = function (total) { var b = document.getElementById('brandSoon'); if (!b || total) return; b.classList.remove('hidden'); document.getElementById('catalog').classList.add('hidden'); if (window.renderProducts) renderProducts(document.getElementById('brandSoonGrid'), { brand: 'none', limit: 12 }); };</script>
-  <script src="/assets/products.js?v=hn20261017-v184"></script>
-  <script src="/assets/shop.js?v=hn20261017-v184"></script>
-  <script src="/assets/icons.js?v=hn20261017-v184" defer></script>
-  <script src="/assets/cart.js?v=hn20261017-v184" defer></script>
+  <script src="/assets/products.js?v=hn20261017-v188"></script>
+  <script src="/assets/shop.js?v=hn20261017-v188"></script>
+  <script src="/assets/icons.js?v=hn20261017-v188" defer></script>
+  <script src="/assets/cart.js?v=hn20261017-v188" defer></script>
 
-  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v184">
+  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v188">
   <link rel="icon" type="image/png" href="/assets/img/favicon.png">
   <link rel="apple-touch-icon" href="/assets/img/favicon.png">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "OnlineStore", "name": "URBAN", "url": "https://urbangrid.com.ua/", "logo": "https://urbangrid.com.ua/assets/img/favicon.png", "image": "https://urbangrid.com.ua/assets/img/og-urban.jpg", "telephone": "+380974524435", "sameAs": ["https://t.me/urbangrid_ua", "https://www.instagram.com/urban__ua/"], "contactPoint": {"@type": "ContactPoint", "telephone": "+380974524435", "contactType": "customer service", "availableLanguage": ["uk", "ru"]}}</script>
@@ -144,32 +144,15 @@
       </div>
     </section>
 
-    <!-- КАТЕГОРІЇ (сіра смуга, плитки) -->
-    <section class="u-circles-wrap"><h2 class="u-h2 u-center">Категорії</h2><div id="catCircles" class="u-circles"></div></section>
-
-    <!-- СМУГА-ПЕРЕВАГА -->
-    <section class="u-promo"><p><b>За товар платите тільки після примірки</b> — у відділенні Нової Пошти, доставку оплачуєте наперед</p></section>
-
-    <!-- ПРО МАГАЗИН ТА ПЕРЕВАГИ -->
-    <section class="bg-gradient-to-b from-orange-50/70 to-white py-12 md:py-16 border-t border-slate-100">
-      <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-8 md:gap-12 items-center">
-        <div>
-          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-fire-100 text-fire-600 text-xs font-bold mb-3">
-            <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Купуйте без ризику
-          </span>
-          <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-graphite">
-            Тепло, <span class="text-fire-600">стиль</span> і жодного ризику
-          </h2>
-          <p class="mt-4 text-base sm:text-lg text-slate-600">Зимові куртки, дублянки, утеплені джинси та костюми для міста. Замовляйте, приміряйте у відділенні Нової Пошти — і платіть лише тоді, коли все підійшло.</p>
-          <ul class="mt-6 space-y-3">
-            <li class="flex gap-3 items-start"><span class="shrink-0 w-9 h-9 rounded-xl bg-orange-100 text-fire-600 grid place-items-center"><i data-lucide="wallet" class="w-5 h-5"></i></span><span class="pt-1.5">Доставку оплачуєте наперед, товар — тільки після примірки.</span></li>
-            <li class="flex gap-3 items-start"><span class="shrink-0 w-9 h-9 rounded-xl bg-orange-100 text-fire-600 grid place-items-center"><i data-lucide="truck" class="w-5 h-5"></i></span><span class="pt-1.5">Доставка Новою Поштою за 1–3 дні по всій Україні.</span></li>
-            <li class="flex gap-3 items-start"><span class="shrink-0 w-9 h-9 rounded-xl bg-orange-100 text-fire-600 grid place-items-center"><i data-lucide="shield-check" class="w-5 h-5"></i></span><span class="pt-1.5">Не підійшов розмір — обміняємо або повернемо гроші протягом 14 днів.</span></li>
-          </ul>
-          <a href="#catalog" class="cta-pulse mt-7 inline-flex items-center justify-center gap-2 w-full sm:w-auto px-8 min-h-[52px] bg-buy-600 hover:bg-buy-700 text-white font-bold text-base rounded-xl transition shadow-md"><i data-lucide="arrow-up" class="w-4 h-4"></i> Обрати свій розмір</a>
-        </div>
-        <div class="relative fire-glow hidden md:block">
-          <div id="heroPreview" class="relative z-[1] max-w-lg mx-auto"></div>
+    <!-- ПЕРЕВАГИ (лише справжні умови магазину) -->
+    <section class="sw-benefits">
+      <div class="sw-wrap">
+        <h2 class="sw-h2">Чому купують в URBAN</h2>
+        <div class="sw-ben-grid">
+          <div class="sw-ben"><i data-lucide="shirt" class="w-6 h-6"></i><b>Примірка перед оплатою</b><p>Оглядаєте й приміряєте річ у відділенні Нової Пошти. Не підійшло — не берете.</p></div>
+          <div class="sw-ben"><i data-lucide="truck" class="w-6 h-6"></i><b>Доставка 1–3 дні</b><p>Відправляємо Новою Поштою в день замовлення або наступного дня, по всій Україні.</p></div>
+          <div class="sw-ben"><i data-lucide="rotate-cw" class="w-6 h-6"></i><b>Обмін і повернення 14 днів</b><p>Не той розмір — обміняємо або повернемо гроші за законом про захист прав споживачів.</p></div>
+          <div class="sw-ben"><i data-lucide="message-circle" class="w-6 h-6"></i><b>Менеджер на звʼязку</b><p>Щодня 09:00–21:00 у Telegram і Viber. Допоможемо з розміром і замовленням.</p></div>
         </div>
       </div>
     </section>
@@ -188,6 +171,15 @@
       </div>
     </section>
 
+    <!-- ВІДГУКИ: лише справжні. Поки їх немає — запрошення залишити відгук -->
+    <section id="reviews" class="sw-sec">
+      <div class="sw-head"><h2 class="sw-h2">Відгуки покупців</h2></div>
+      <div id="reviewsBox" class="sw-rev-empty">
+        <p><b>Ми щойно відкрили новий каталог і збираємо перші відгуки.</b> Купили в URBAN? Розкажіть, як сіла річ і як пройшла доставка — опублікуємо ваш справжній відгук.</p>
+        <a href="https://t.me/+380974524435" target="_blank" rel="noopener" class="sw-btn sw-btn-dark">Написати відгук у Telegram</a>
+      </div>
+    </section>
+
     <!-- FAQ -->
     <section id="faq" class="py-14 md:py-20 scroll-mt-16">
       <div class="max-w-3xl mx-auto px-4">
@@ -195,16 +187,17 @@
         <div id="faqList" class="mt-10 space-y-3"></div>
       </div>
     </section>
-    <!-- Telegram-канал URBAN (стилі — assets/tg.css) -->
-    <link rel="stylesheet" href="/assets/tg.css?t=20261213">
-    <section id="tg-channel" class="u-tg-cta" aria-label="Telegram-канал URBAN">
-      <div class="u-tg-in">
-        <div class="u-tg-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></div>
-        <div class="u-tg-txt">
-          <p class="u-tg-h">Новинки — першими в Telegram</p>
-          <p class="u-tg-p">Нові моделі з фото, цінами й розмірами в наявності щодня. Підписуйтесь, щоб не проґавити свій розмір.</p>
-        </div>
-        <a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener" class="u-tg-btn">Підписатися на канал</a>
+    <!-- СОЦМЕРЕЖІ -->
+    <section id="tg-channel" class="sw-social" aria-label="URBAN у соцмережах">
+      <div class="sw-wrap sw-soc-grid">
+        <a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener" class="sw-soc sw-soc-tg">
+          <span class="sw-soc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></span>
+          <span><b>Telegram-канал @urbangrid_ua</b><small>Новинки з фото, цінами й розмірами — першими</small></span><i data-lucide="arrow-right" class="w-5 h-5"></i>
+        </a>
+        <a href="https://www.instagram.com/urban__ua/" target="_blank" rel="noopener" class="sw-soc sw-soc-ig">
+          <span class="sw-soc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span>
+          <span><b>Instagram @urban__ua</b><small>Образи, нові моделі й живі фото</small></span><i data-lucide="arrow-right" class="w-5 h-5"></i>
+        </a>
       </div>
     </section>
   </main>
@@ -320,14 +313,6 @@
       return `<a href="/brands/${k}/" class="u-brand${n ? '' : ' is-soon'}${k === window.URBAN_BRAND ? ' is-active' : ''}" data-brand="${k}"><span class="u-brand-name">${brands[k]}</span><span class="u-brand-n">${n ? n + ' ' + word(n) : 'Скоро'}</span></a>`;
     }).join('');
   })();
-  (function circles() {
-    const cats = window.CATEGORIES || {}, all = window.PRODUCTS || [];
-    $('#catCircles').innerHTML = Object.keys(cats).filter(k => all.some(p => p.cat === k)).map(k => {
-      const p = all.find(x => x.cat === k);
-      return `<button type="button" class="u-circle" data-cat="${k}"><span class="u-circle-img"><img src="${p.image}" alt="" loading="lazy"></span><span class="u-circle-t">${cats[k]}</span></button>`;
-    }).join('');
-    $('#catCircles').addEventListener('click', e => { const b = e.target.closest('.u-circle'); if (!b) return; showCat(b.dataset.cat); $('#catalog').scrollIntoView({ behavior: 'smooth' }); });
-  })();
   try {
     const q = new URLSearchParams(location.search);
     const c = q.get('cat') || '', b = q.get('brand') || ''; state.q = (q.get('q') || '').trim().slice(0, 60);
@@ -340,43 +325,80 @@
   $$('.u-search').forEach(f => { const i = $('input', f); i.value = state.q; f.dataset.local = '1'; f.addEventListener('submit', e => { e.preventDefault(); state.q = i.value.trim().slice(0, 60); state.cat = state.season = state.size = state.price = ''; state.shown = PAGE; render(); $('#catalog').scrollIntoView({ behavior: 'smooth' }); if (typeof setMobileMenuState === 'function') setMobileMenuState(false); const sb = $('#searchBar'); if (sb) sb.classList.add('hidden'); i.blur(); $$('.u-search input').forEach(x => { x.value = state.q; }); }); });
   window.addEventListener('hashchange', () => {});
 
-  // Банер: три плитки найбільших категорій з фото свіжих товарів
-  (function heroTiles() {
-    const box = $('#heroTiles'), cats = window.CATEGORIES || {}, all = window.PRODUCTS || [];
-    if (!box) return;
-    const top = Object.keys(cats).map(k => [k, all.filter(p => p.cat === k)]).filter(x => x[1].length).sort((a, b) => b[1].length - a[1].length).slice(0, 3);
-    box.innerHTML = top.map(([k, list], i) => `<a href="/?cat=${k}#catalog" class="u-tile" data-cat="${k}"><img src="${list[0].image}" alt="${cats[k]}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}><span class="u-tile-t">${cats[k]}<i data-lucide="arrow-right" class="w-4 h-4"></i></span></a>`).join('');
-    box.addEventListener('click', e => { const a = e.target.closest('.u-tile'); if (!a) return; e.preventDefault(); showCat(a.dataset.cat); $('#catalog').scrollIntoView({ behavior: 'smooth' }); });
+  // ===== Етап 2 редизайну (19.12.2026): банер з фото товару, категорії, новинки, популярне, акції =====
+  const goTo = (sel) => { const el = $(sel); if (el) el.scrollIntoView({ behavior: 'smooth' }); };
+  $$('.js-go').forEach(a => a.addEventListener('click', e => { e.preventDefault(); goTo(a.dataset.go); }));
+  $$('.js-ny-go').forEach(a => a.addEventListener('click', e => { e.preventDefault(); goTo('#catalog'); }));
+  const ALL = window.PRODUCTS || [], CATS = window.CATEGORIES || {};
+  const PINNED = ALL.filter(p => p.pinned);
+
+  // Фото в банері: закріплені товари (або найсвіжіші), по черзі
+  (function heroShot() {
+    const box = $('#heroShot'); if (!box) return;
+    const list = (PINNED.length ? PINNED : ALL).filter(p => p.image).slice(0, 6); if (!list.length) { box.remove(); return; }
+    const fmt = n => Number(n).toLocaleString('uk-UA').replace(/\u00a0/g, ' ');
+    const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const set = (p, first) => {
+      const img = new Image(); img.alt = p.name; img.src = p.image; img.width = 1000; img.height = 1000; if (first) img.fetchPriority = 'high';
+      img.className = 'sw-shot-img' + (first ? ' is-on' : '');
+      box.appendChild(img); box.href = p.url;
+      let cap = $('.sw-shot-cap', box); if (!cap) { cap = document.createElement('span'); cap.className = 'sw-shot-cap'; box.appendChild(cap); }
+      cap.innerHTML = `<span>${esc(p.name)}</span><b>${fmt(p.price)} грн</b>`;
+      if (!first) { const on = () => { requestAnimationFrame(() => img.classList.add('is-on')); setTimeout(() => $$('.sw-shot-img', box).slice(0, -1).forEach(x => x.remove()), 900); }; img.complete ? on() : (img.onload = on); }
+    };
+    set(list[0], true);
+    if (list.length < 2) return;
+    let cur = 0;
+    setInterval(() => { if (document.hidden) return; cur = (cur + 1) % list.length; set(list[cur], false); new Image().src = list[(cur + 1) % list.length].image; }, 4500);
   })();
 
-  // Новорічний банер: швидкий вибір (ціна для подарунка й категорії) і відлік до Нового року
+  // Плитки категорій з фото свіжого товару й кількістю
+  (function catTiles() {
+    const box = $('#catTiles'); if (!box) return;
+    const used = Object.keys(CATS).map(k => [k, ALL.filter(p => p.cat === k)]).filter(x => x[1].length);
+    box.innerHTML = used.map(([k, list]) => `<a href="/?cat=${k}#catalog" class="sw-cat" data-cat="${k}"><span class="sw-cat-img"><img src="${list[0].image}" alt="" loading="lazy" width="400" height="400"></span><span class="sw-cat-t">${CATS[k]}<small>${list.length}</small></span></a>`).join('');
+    box.addEventListener('click', e => { const a = e.target.closest('.sw-cat'); if (!a) return; e.preventDefault(); state.q = ''; state.price = state.season = state.size = state.sort = ''; showCat(a.dataset.cat); goTo('#catalog'); });
+  })();
+
+  // Швидкий вибір: ціна для подарунка й сезон
+  (function quick() {
+    const box = $('#nyQuick'); if (!box) return;
+    const has = v => { const [lo, hi] = v.split('-').map(Number); return ALL.some(p => p.price >= lo && (!hi || p.price <= hi)); };
+    const chips = [['price', '0-1000', '🎁 До 1000 грн'], ['price', '1000-1500', '🎁 1000–1500 грн'], ['price', '1500-2000', '1500–2000 грн'], ['season', 'winter', '❄ Зима'], ['season', 'demi', 'Демісезон']]
+      .filter(([k, v]) => k !== 'price' || has(v));
+    box.innerHTML = chips.map(([k, v, t]) => `<button type="button" class="sw-chip${k === 'price' && v !== '1500-2000' ? ' is-gift' : ''}" data-k="${k}" data-v="${v}">${t}</button>`).join('');
+    box.addEventListener('click', e => {
+      const b = e.target.closest('.sw-chip'); if (!b) return;
+      state.q = ''; state.cat = ''; state.season = state.size = state.sort = state.price = '';
+      state[b.dataset.k] = b.dataset.v; state.shown = PAGE; render(); goTo('#catalog');
+    });
+  })();
+
+  // Стрічки: новинки, популярне (закріплені), акції (лише справжня стара ціна)
+  (function rails() {
+    if (!window.renderProducts) return;
+    const fill = (id, items) => { const box = $('#' + id); if (!box) return false; return renderProducts(box, { items, limit: 12 }); };
+    if (!fill('newRail', ALL.filter(p => !p.pinned).slice(0, 12)) && $('#new')) $('#new').remove();
+    if (PINNED.length >= 2 && fill('popRail', PINNED)) $('#popular').hidden = false;
+    const sale = ALL.filter(p => p.oldPrice && p.oldPrice > p.price);
+    if (sale.length && fill('saleRail', sale)) $('#sale').hidden = false;
+    $$('.u-rail-btn').forEach(b => b.addEventListener('click', () => { const box = $('#' + b.dataset.for); if (box) box.scrollBy({ left: (+b.dataset.rail) * box.clientWidth * 0.8, behavior: 'smooth' }); }));
+  })();
+
+  // Новорічний текст банера й відлік до Нового року (до 15 січня)
   (function nyHero() {
-    const box = $('#nyQuick'), cats = window.CATEGORIES || {}, all = window.PRODUCTS || [];
-    const go = () => $('#catalog').scrollIntoView({ behavior: 'smooth' });
-    if (box) {
-      const prices = [['0-1000', '🎁 До 1000 грн'], ['1000-1500', '🎁 1000–1500 грн']].filter(([v]) => { const [lo, hi] = v.split('-').map(Number); return all.some(p => p.price >= lo && p.price <= hi); });
-      const used = Object.keys(cats).map(k => [k, all.filter(p => p.cat === k).length]).filter(x => x[1]);
-      box.innerHTML = prices.map(([v, t]) => `<button type="button" class="u-ny-chip is-gift" data-price="${v}">${t}</button>`).join('') +
-        used.map(([k, n]) => `<button type="button" class="u-ny-chip" data-cat="${k}">${cats[k]}<small>${n}</small></button>`).join('');
-      box.addEventListener('click', e => {
-        const b = e.target.closest('.u-ny-chip'); if (!b) return;
-        state.q = ''; state.season = state.size = state.sort = '';
-        state.cat = b.dataset.cat || ''; state.price = b.dataset.price || ''; state.shown = PAGE; render(); go();
-      });
-    }
-    $$('.js-ny-go').forEach(a => a.addEventListener('click', e => { e.preventDefault(); go(); }));
-    const c = $('#nyCount'); if (!c) return;
-    const now = new Date(), ny = new Date(now.getFullYear() + (now.getMonth() === 0 && now.getDate() <= 14 ? 0 : 1), 0, 1);
-    const d = Math.ceil((ny - now) / 864e5);
-    if (now.getMonth() === 11 && d > 0 && d <= 31) { c.textContent = '🎄 До Нового року ' + d + ' ' + (d % 10 === 1 && d % 100 !== 11 ? 'день' : d % 10 >= 2 && d % 10 <= 4 && (d % 100 < 10 || d % 100 >= 20) ? 'дні' : 'днів'); c.hidden = false; }
-    else if (now.getMonth() === 0 && now.getDate() <= 14) { c.textContent = '✨ З Новим роком!'; c.hidden = false; }
-  })();
-
-  // Новинки: найсвіжіші товари (каталог уже відсортований від нових до старих)
-  (function newRail() {
-    const box = $('#newRail'); if (!box || !window.renderProducts) return;
-    if (!renderProducts(box, { limit: 12 })) { box.closest('section').remove(); return; }
-    $$('.u-rail-btn').forEach(b => b.addEventListener('click', () => box.scrollBy({ left: (+b.dataset.rail) * box.clientWidth * 0.8, behavior: 'smooth' })));
+    const now = new Date(), m = now.getMonth(), d0 = now.getDate();
+    const festive = (m === 11 && d0 >= 1) || (m === 0 && d0 <= 14);
+    if (!festive) return;
+    document.body.classList.add('sw-ny');
+    const k = $('.js-ny-kicker'), t = $('.js-ny-title'), c = $('.js-ny-cta');
+    if (k) k.textContent = '🎄 Новорічна колекція';
+    if (t) t.innerHTML = 'Тепло<br><span>в подарунок</span>';
+    if (c) c.textContent = 'Обрати подарунок';
+    const el = $('#nyCount'); if (!el) return;
+    const ny = new Date(now.getFullYear() + (m === 11 ? 1 : 0), 0, 1), d = Math.ceil((ny - now) / 864e5);
+    if (m === 11 && d > 0) { el.textContent = '🎄 До Нового року ' + d + ' ' + (d % 10 === 1 && d % 100 !== 11 ? 'день' : d % 10 >= 2 && d % 10 <= 4 && (d % 100 < 10 || d % 100 >= 20) ? 'дні' : 'днів'); el.hidden = false; }
+    else { el.textContent = '✨ З Новим роком!'; el.hidden = false; }
   })();
 
   // Превʼю у першому екрані: фото перших товарів

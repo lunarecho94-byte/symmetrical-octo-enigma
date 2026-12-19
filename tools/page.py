@@ -58,14 +58,14 @@ def acc(title, body, open_=False):
     return f'<details class="u-acc"{" open" if open_ else ""}><summary>{e(title)}<i data-lucide="plus" class="w-4 h-4"></i></summary><div class="u-acc-body">{body}</div></details>'
 
 JACKET_SVG = ('<svg class="u-szj-svg" viewBox="0 0 320 300" role="img" aria-label="Схема замірів куртки: 1 — від плеча до плеча, 2 — ширина грудей, 3 — довжина рукава, 4 — довжина по замку">'
-  '<defs><marker id="ua" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#C92B29"/></marker></defs>'
+  '<defs><marker id="ua" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#111111"/></marker></defs>'
   '<g fill="#fff" stroke="#9a9a9a" stroke-width="2" stroke-linejoin="round">'
   '<path d="M120 36 Q160 4 200 36 L206 62 Q160 48 114 62 Z"/>'
   '<path d="M114 62 L84 72 Q66 80 64 104 L48 262 Q47 270 56 271 L76 272 Q84 272 85 264 L100 124 L102 258 Q102 266 110 266 L210 266 Q218 266 218 258 L220 124 L235 264 Q236 272 244 272 L264 271 Q273 270 272 262 L256 104 Q254 80 236 72 L206 62 Q160 48 114 62 Z"/>'
   '</g><g stroke="#d8d8d8" stroke-width="1.4" fill="none">'
   + ''.join(f'<path d="M102 {y} L218 {y}"/>' for y in range(92, 262, 20)) +
   '<path d="M134 186 L130 226 M186 186 L190 226" stroke="#9a9a9a" stroke-width="2"/></g>'
-  '<g stroke="#C92B29" stroke-width="3" fill="none" marker-start="url(#ua)" marker-end="url(#ua)">'
+  '<g stroke="#111111" stroke-width="3" fill="none" marker-start="url(#ua)" marker-end="url(#ua)">'
   '<path d="M86 70 L234 70"/><path d="M104 118 L216 118"/><path d="M70 82 L52 262"/><path d="M160 60 L160 262"/></g>'
   '<g font-family="Unbounded, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">'
   + ''.join(f'<circle cx="{x}" cy="{y}" r="11" fill="#fff" stroke="#121212" stroke-width="1.5"/><text x="{x}" y="{y + 4.5}" fill="#121212">{n}</text>' for n, x, y in [(1, 124, 70), (2, 136, 118), (3, 60, 172), (4, 160, 196)]) +

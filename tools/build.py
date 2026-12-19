@@ -268,12 +268,13 @@ def vsku(p):
     return v if v and v != str(p['id']) else None
 
 def products_js():
+    _PINSET = {str(x).upper() for x in json.load(open(os.path.join(ROOT, 'tools/data/settings.json'), encoding='utf-8')).get('pinned', [])}
     items = []
     for p in SHOWN:
         items.append({'slug': p['slug'], 'sku': p['sku'], 'name': p['name'], 'short': short(p), 'price': p['price'], 'oldPrice': None,
                       'badge': p['badge'], 'cat': p['cat'], 'sizes': p['sizes'], 'image': img(p), 'image2': img(p, 2) if NIMG.get(p['id'], 1) > 1 else None, 'url': f'/products/{p["slug"]}/',
                       'brand': p.get('brand'), 'brandName': BR.name(p.get('brand')), 'origin': p.get('origin'),
-                      'isNew': is_new(p), 'seasons': seasons(p), 'art': p['art'], 'k': src_key(p)})
+                      'isNew': is_new(p), 'seasons': seasons(p), 'art': p['art'], 'k': src_key(p), 'pinned': str(p['sku']).upper() in _PINSET})
     head = '''/* ==========================================================
    КАТАЛОГ ТОВАРІВ URBAN (зимовий одяг)
    Один блок = один товар. З цього списку автоматично будуються
@@ -394,7 +395,7 @@ def brand_pages():
       <p>{e(BRAND_ABOUT.get(slug, ''))} У URBAN брендові речі продаються лише з підтвердженим походженням: ми не видаємо копії за оригінал.</p>
       <span class="u-bhero-note">{e(note)}</span>
     </div></section>'''
-        s = s[:s.index('<!-- БАНЕР КОЛЕКЦІЇ')] + hero + '\n\n    ' + s[s.index('<!-- КАТАЛОГ -->'):]
+        s = s[:s.index('<!-- ============ ГОЛОВНИЙ БАНЕР')] + hero + '\n\n    ' + s[s.index('<!-- КАТАЛОГ -->'):]
         s = s.replace('<h2 class="u-section-title">Бренди</h2>', '<h2 class="u-section-title">Інші бренди</h2>', 1)
         soon = f'''<section id="brandSoon" class="u-bsoon hidden"><h2>Поки товари {e(name)} на перевірці — подивіться наш одяг</h2><div id="brandSoonGrid" class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-6"></div></section>'''
         s = s.replace('<!-- КАТАЛОГ -->', soon + '\n\n    <!-- КАТАЛОГ -->', 1)
