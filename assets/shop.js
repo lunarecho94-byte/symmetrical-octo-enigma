@@ -175,10 +175,14 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
     if (new Date() > NY_UNTIL || !document.querySelector('.u-garland')) return;
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     var on = !reduce; try { var v = localStorage.getItem('u_snow'); if (v) on = v === '1'; } catch (e) {}
-    var btn = document.createElement('button');
-    btn.type = 'button'; btn.className = 'u-snow-btn'; btn.textContent = '❄';
-    btn.setAttribute('aria-label', 'Сніг на сторінці'); btn.title = 'Увімкнути або вимкнути сніг';
-    document.body.appendChild(btn);
+    // Перемикач снігу — не плаваюча кнопка (вона закривала текст), а пункт у футері й мобільному меню
+    var btns = [];
+    [document.querySelector('footer.u-footer .u-f-note'), document.getElementById('mobileMenu')].forEach(function (host) {
+      if (!host) return;
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'u-snow-toggle';
+      host.appendChild(b); btns.push(b);
+    });
+    var btn = { setAttribute: function (k, v) { btns.forEach(function (b) { b.setAttribute(k, v); b.textContent = v === 'true' ? '❄ Вимкнути сніг' : '❄ Увімкнути сніг'; }); }, addEventListener: function (ev, fn) { btns.forEach(function (b) { b.addEventListener(ev, fn); }); } };
     var cv = null, ctx, flakes = [], raf = 0, W = 0, H = 0, dpr = 1;
     function size() { dpr = Math.min(window.devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
     function make(top) { return { x: Math.random() * W, y: top ? -10 : Math.random() * H, r: 1 + Math.random() * 2.6, s: .35 + Math.random() * .9, d: Math.random() * 6.28, o: .5 + Math.random() * .45 }; }

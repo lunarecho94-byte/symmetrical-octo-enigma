@@ -1964,3 +1964,28 @@ html:not(.dark) body.u-theme .u-sticky { background: var(--sw-black) !important;
 html:not(.dark) body.u-theme .u-sticky > div span { color: #A1A1AA !important; }
 html:not(.dark) body.u-theme .u-sticky b { color: #fff !important; }
 html:not(.dark) body.u-theme .u-sticky .u-btn-main { background: var(--sw-lime) !important; color: var(--sw-black) !important; }
+
+/* ===================== ФІНАЛЬНА ПЕРЕВІРКА (19.12.2026) ===================== */
+/* перемикач снігу в футері й мобільному меню замість плаваючої кнопки */
+.u-snow-btn { display: none !important; }
+.u-snow-toggle { display: inline-flex; align-items: center; gap: .35rem; margin-top: .8rem; min-height: 40px; padding: 0 .9rem; border: 1px solid currentColor; font-weight: 700; font-size: .78rem; background: transparent; }
+html:not(.dark) body.u-theme footer.u-footer .u-snow-toggle { color: #E4E4E7; border-color: #3a3a3f; }
+html:not(.dark) body.u-theme footer.u-footer .u-snow-toggle:hover { color: var(--sw-lime); border-color: var(--sw-lime); }
+#mobileMenu .u-snow-toggle { margin: 1rem 1rem 1.2rem; color: #18181B; border-color: var(--sw-line, #e7e7ea); }
+/* банер на планшеті: фото не на весь екран */
+@media (min-width: 600px) and (max-width: 899px) {
+  .sw-hero-shot { aspect-ratio: 16 / 10; }
+  .sw-shot-img { object-position: center 25%; }
+}
+/* мобільне меню гортається всередині: на невисоких екранах низ (телефон, Telegram) був недосяжний */
+@media (max-width: 1023px) {
+  #mobileMenu { max-height: calc(100vh - var(--u-hdr, 80px)); max-height: calc(100dvh - var(--u-hdr, 80px)); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+}
+@media (max-width: 767px) {
+  #mobileMenu { max-height: calc(100vh - var(--u-hdr, 80px) - 58px - env(safe-area-inset-bottom)); max-height: calc(100dvh - var(--u-hdr, 80px) - 58px - env(safe-area-inset-bottom)); }
+}
+html:not(.dark) body.u-theme #mobileMenu .u-mnav-tg { display: flex !important; align-items: center; gap: .8rem; margin: .8rem 1rem 0; padding: .9rem 1rem; background: var(--sw-black) !important; color: #fff !important; border: 0 !important; }
+html:not(.dark) body.u-theme #mobileMenu .u-mnav-tg svg { flex: 0 0 auto; color: var(--sw-lime); }
+html:not(.dark) body.u-theme #mobileMenu .u-mnav-tg span { display: flex; flex-direction: column; gap: 2px; font-weight: 800; font-size: .9rem; }
+html:not(.dark) body.u-theme #mobileMenu .u-mnav-tg small { display: block; font-weight: 500; font-size: .75rem; color: #A1A1AA; }
+html:not(.dark) body.u-theme #mobileMenu .u-snow-toggle { width: calc(100% - 2rem); justify-content: center; }
