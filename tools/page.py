@@ -5,6 +5,11 @@ from layout import header, footer, FONT
 import brands as BR
 
 e = lambda s: html.escape(str(s), quote=True)
+import os as _os
+try:
+    PREPAY = int(json.load(open(_os.path.join(_os.path.dirname(__file__), 'data', 'settings.json'), encoding='utf-8')).get('prepay', 150))
+except Exception:
+    PREPAY = 150
 fmt = lambda n: f'{n:,}'.replace(',', ' ')
 
 def head(tpl, p, ver, img, cats, short):
@@ -110,6 +115,7 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
         <div class="u-g-main">
           <div id="galleryTrack" class="u-g-track">{slides}</div>
           <span class="u-g-badge">{e(p['badge'])}</span>
+          <button type="button" id="gZoom" class="u-g-zoom" aria-label="Збільшити фото"><i data-lucide="maximize-2" class="w-4 h-4"></i></button>
           {'<button type="button" id="gPrev" class="u-g-arrow l" aria-label="Попереднє фото"><i data-lucide="chevron-left" class="w-5 h-5"></i></button><button type="button" id="gNext" class="u-g-arrow r" aria-label="Наступне фото"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>' if n_img > 1 else ''}
           <div id="galleryDots" class="u-g-dots"></div>
         </div>
@@ -122,6 +128,7 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
         <h1 class="u-buy-title">{e(p['name'])}</h1>
         <p class="u-buy-sku">Артикул: {e(p['art'])}</p>
         <p class="u-buy-price">{fmt(p['price'])} грн</p>
+        <p class="u-stock"><span class="u-stock-dot" aria-hidden="true"></span><b>В наявності</b>{('<span>розміри: ' + ' · '.join(e(x) for x in p['sizes']) + '</span>') if p['sizes'] else ''}</p>
 
         <div id="sizes" class="u-sizes scroll-mt-24">
           <div class="u-sizes-head"><span>Розмір</span><a href="#sizeInfo" class="u-link" onclick="document.getElementById('sizeInfo').open=true">Таблиця розмірів</a></div>
@@ -131,10 +138,12 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
 
         <div id="buyBox" class="u-buy-btns">
           <button type="button" data-add-to-cart="{e(p['slug'])}" class="u-btn-main">Додати в кошик</button>
+          <button type="button" class="u-fav js-fav u-buy-fav" data-fav="{e(p['slug'])}" aria-pressed="false" aria-label="Додати в обране"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 5.2 3 1.6-1.9 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg></button>
           <a href="#orderForm" class="js-need-size u-btn-line">Купити в 1 клік</a>
         </div>
 
         {('<p class="u-origin"><i data-lucide="shield-check" class="w-5 h-5"></i><span><b>Оригінал ' + e(BR.name(p['brand'])) + '.</b> Походження підтверджено постачальником' + ((': ' + e(p['proof'].get('proof'))) if p.get('proof') and p['proof'].get('proof') else '') + '.</span></p>') if p.get('origin') == 'original' else ''}
+        <div class="u-ship"><i data-lucide="truck" class="w-5 h-5"></i><div><b>Доставка Новою Поштою — {PREPAY} грн</b><span>Оплачуєте наперед, товар — після примірки у відділенні. Отримаєте орієнтовно <b class="js-eta">за 1–3 дні</b>.</span></div></div>
         <ul class="u-perks">
           <li><i data-lucide="wallet" class="w-5 h-5"></i><span><b>Оплата товару після примірки</b> — доставку оплачуєте наперед</span></li>
           <li><i data-lucide="truck" class="w-5 h-5"></i><span><b>Доставка 1–3 дні</b> по всій Україні, відправка в день замовлення</span></li>
@@ -185,8 +194,14 @@ def body(p, n_img, img, cats, specs, faq, chart=None):
 
     <!-- Вам може сподобатись -->
     <section id="related" class="hidden u-wrap">
-      <div class="u-row-head"><h2 class="u-h2">Вам може сподобатись</h2><a href="/#catalog" class="u-link">Увесь каталог</a></div>
+      <div class="u-row-head"><h2 class="u-h2">Схожі товари</h2><a href="/#catalog" class="u-link">Увесь каталог</a></div>
       <div id="relatedGrid"></div>
+    </section>
+
+    <!-- Нещодавно переглянуті (етап 4) -->
+    <section id="seen" class="hidden u-wrap">
+      <div class="u-row-head"><h2 class="u-h2">Нещодавно переглянуті</h2></div>
+      <div id="seenGrid" class="u-rail"></div>
     </section>
 
     <!-- Питання й відгук -->

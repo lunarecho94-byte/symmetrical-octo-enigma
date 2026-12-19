@@ -1906,3 +1906,61 @@ html body .u-card { position: relative; }
 .sw-qv-perks { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin-top: .6rem; color: #52525B; font-size: .76rem; font-weight: 600; }
 .sw-qv-perks li::before { content: "✓ "; color: #6BA80F; font-weight: 800; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+/* ===================== ЕТАП 4 РЕДИЗАЙНУ: СТОРІНКА ТОВАРУ (19.12.2026) ===================== */
+html:not(.dark) body.u-theme .u-crumbs a:hover { color: #000; text-decoration: underline; text-decoration-color: var(--sw-lime); text-decoration-thickness: 2px; }
+html:not(.dark) body.u-theme .u-buy-title { font-family: Unbounded, Arial, sans-serif !important; font-weight: 700; letter-spacing: -.01em; line-height: 1.15; font-size: 1.35rem; }
+@media (min-width: 900px) { html:not(.dark) body.u-theme .u-buy-title { font-size: 1.7rem; } }
+html:not(.dark) body.u-theme .u-buy-kicker { text-transform: uppercase; letter-spacing: .1em; font-size: .7rem; font-weight: 800; color: var(--sw-muted); }
+html:not(.dark) body.u-theme .u-buy-price { font-family: Unbounded, Arial, sans-serif !important; font-weight: 800; font-size: 1.9rem; color: var(--sw-black) !important; }
+.u-stock { margin-top: .5rem; display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .6rem; font-size: .84rem; color: #3F3F46; }
+.u-stock b { color: #18181B; }
+.u-stock-dot { width: 9px; height: 9px; background: #6BC10F; box-shadow: 0 0 0 4px rgba(107,193,15,.18); }
+.u-stock span:last-child { color: var(--sw-muted, #8A8A90); }
+/* розміри */
+html:not(.dark) body.u-theme .size-btn { min-height: 48px; font-weight: 700; border-color: var(--sw-line) !important; }
+html:not(.dark) body.u-theme .size-btn:hover { border-color: var(--sw-black) !important; }
+html:not(.dark) body.u-theme .size-btn.is-active, html:not(.dark) body.u-theme .size-btn[aria-pressed="true"] { background: var(--sw-black) !important; border-color: var(--sw-black) !important; color: #fff !important; box-shadow: inset 0 -3px 0 var(--sw-lime); }
+html:not(.dark) body.u-theme .u-sizes-head span { font-weight: 800; text-transform: uppercase; letter-spacing: .08em; font-size: .75rem; }
+/* кнопки + обране */
+html:not(.dark) body.u-theme .u-buy-btns { grid-template-columns: 1fr 54px; }
+html:not(.dark) body.u-theme .u-buy-btns .u-btn-line { grid-column: 1 / -1; border-radius: 0; text-transform: uppercase; letter-spacing: .05em; font-weight: 800; }
+.u-buy-fav { position: static; width: 54px; height: 54px; }
+/* доставка */
+.u-ship { margin-top: 1.2rem; display: flex; gap: .8rem; align-items: flex-start; padding: .9rem 1rem; background: var(--sw-bg, #F5F5F6); border-left: 4px solid var(--sw-lime, #B8F135); }
+.u-ship > svg, .u-ship > i { flex: 0 0 auto; margin-top: 2px; }
+.u-ship div { display: flex; flex-direction: column; gap: .2rem; font-size: .84rem; color: #3F3F46; }
+.u-ship div > b { color: #18181B; font-size: .92rem; }
+/* переваги й акордеони */
+html:not(.dark) body.u-theme .u-perks li > svg, html:not(.dark) body.u-theme .u-perks li > i { flex: 0 0 34px; width: 34px; height: 34px; padding: 8px; background: var(--sw-black); color: var(--sw-lime); }
+html:not(.dark) body.u-theme .u-acc summary { font-weight: 800; text-transform: uppercase !important; letter-spacing: .06em !important; font-size: .8rem; }
+html:not(.dark) body.u-theme .u-acc[open] summary { box-shadow: inset 3px 0 0 var(--sw-lime); padding-left: .6rem; }
+/* галерея: кнопка збільшення */
+.u-g-zoom { position: absolute; right: .7rem; top: .7rem; z-index: 3; width: 40px; height: 40px; display: grid; place-items: center; background: rgba(255,255,255,.92); border: 1px solid var(--sw-line, #e7e7ea); color: #18181B; }
+.u-g-zoom:hover { background: var(--sw-lime, #B8F135); }
+html:not(.dark) body.u-theme .u-g-thumb.on { outline: 2px solid var(--sw-black); outline-offset: -2px; }
+html:not(.dark) body.u-theme .u-g-dots span.on { background: var(--sw-black) !important; }
+/* перегляд фото на весь екран */
+.u-lb { position: fixed; inset: 0; z-index: 90; background: #0B0B0C; color: #fff; }
+.u-lb[hidden] { display: none; }
+.u-lb-track { position: absolute; inset: 0; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.u-lb-track::-webkit-scrollbar { display: none; }
+.u-lb-slide { flex: 0 0 100%; height: 100%; display: grid; place-items: center; scroll-snap-align: center; overflow: hidden; }
+.u-lb-slide img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; cursor: zoom-in; transition: transform .25s ease; user-select: none; -webkit-user-drag: none; }
+.u-lb-slide.z img { transform: scale(2.2); cursor: zoom-out; }
+.u-lb-x { position: absolute; top: .6rem; right: .6rem; z-index: 2; width: 46px; height: 46px; display: grid; place-items: center; font-size: 2rem; line-height: 1; color: #fff; background: rgba(255,255,255,.08); }
+.u-lb-x:hover { background: var(--sw-lime, #B8F135); color: #0B0B0C; }
+.u-lb-n { position: absolute; top: 1.1rem; left: 1rem; z-index: 2; font-weight: 800; font-size: .85rem; letter-spacing: .08em; }
+.u-lb-arr { position: absolute; top: 50%; z-index: 2; width: 48px; height: 64px; margin-top: -32px; font-size: 2.4rem; line-height: 1; color: #fff; background: rgba(255,255,255,.08); }
+.u-lb-arr:hover { background: var(--sw-lime, #B8F135); color: #0B0B0C; }
+.u-lb-arr.l { left: .6rem; } .u-lb-arr.r { right: .6rem; }
+@media (hover: none) { .u-lb-arr { display: none; } }
+.u-lb-hint { position: absolute; bottom: max(1rem, env(safe-area-inset-bottom)); left: 0; right: 0; text-align: center; color: #A1A1AA; font-size: .78rem; pointer-events: none; }
+/* заголовки секцій сторінки товару */
+html:not(.dark) body.u-theme.u-pdp .u-h2 { font-family: Unbounded, Arial, sans-serif !important; font-weight: 800; text-transform: uppercase !important; letter-spacing: -.01em !important; font-size: clamp(1.2rem, 2.6vw, 1.8rem); }
+#seen { margin-top: 2.5rem; }
+/* мобільна панель «Купити» */
+html:not(.dark) body.u-theme .u-sticky { background: var(--sw-black) !important; color: #fff; border-top: 0 !important; }
+html:not(.dark) body.u-theme .u-sticky > div span { color: #A1A1AA !important; }
+html:not(.dark) body.u-theme .u-sticky b { color: #fff !important; }
+html:not(.dark) body.u-theme .u-sticky .u-btn-main { background: var(--sw-lime) !important; color: var(--sw-black) !important; }

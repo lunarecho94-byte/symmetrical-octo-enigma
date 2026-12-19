@@ -270,3 +270,14 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
   window.UrbanQuickView = { open: open, close: close };
 })();
+
+
+// ===== Нещодавно переглянуті (етап 4 редизайну, 19.12.2026) =====
+(function () {
+  var KEY = 'u_seen';
+  function get() { try { var a = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
+  window.UrbanSeen = {
+    add: function (slug) { var a = get().filter(function (s) { return s !== slug; }); a.unshift(slug); try { localStorage.setItem(KEY, JSON.stringify(a.slice(0, 24))); } catch (e) {} },
+    items: function () { var all = window.PRODUCTS || [], by = {}; all.forEach(function (p) { by[p.slug] = p; }); return get().map(function (s) { return by[s]; }).filter(Boolean); }
+  };
+})();

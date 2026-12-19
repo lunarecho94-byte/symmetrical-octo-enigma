@@ -63,6 +63,59 @@
     $('#gNext')?.addEventListener('click', () => track.scrollBy({ left: track.clientWidth, behavior: 'smooth' }));
   }
 
+  /* ---------- Збільшення фото на весь екран (етап 4) ---------- */
+  (function lightbox() {
+    const srcs = $$('.u-g-slide img').map(i => i.getAttribute('src')); if (!srcs.length) return;
+    const box = document.createElement('div');
+    box.className = 'u-lb'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'Фото товару'); box.hidden = true;
+    box.innerHTML = `<div class="u-lb-track">${srcs.map((u, i) => `<div class="u-lb-slide"><img src="${u}" alt="Фото ${i + 1}" draggable="false"></div>`).join('')}</div>
+      <button type="button" class="u-lb-x" aria-label="Закрити">×</button><span class="u-lb-n"></span>
+      ${srcs.length > 1 ? '<button type="button" class="u-lb-arr l" aria-label="Попереднє">‹</button><button type="button" class="u-lb-arr r" aria-label="Наступне">›</button>' : ''}
+      <p class="u-lb-hint">Натисніть на фото, щоб наблизити</p>`;
+    document.body.appendChild(box);
+    const tr = $('.u-lb-track', box), n = $('.u-lb-n', box);
+    const idx = () => Math.round(tr.scrollLeft / Math.max(1, tr.clientWidth));
+    const num = () => { n.textContent = (idx() + 1) + ' / ' + srcs.length; };
+    const unzoom = () => $$('.u-lb-slide.z', box).forEach(s => { s.classList.remove('z'); $('img', s).style.transformOrigin = ''; });
+    tr.addEventListener('scroll', () => { num(); }, { passive: true });
+    let last = null;
+    const open = (i) => { last = document.activeElement; box.hidden = false; document.body.style.overflow = 'hidden'; requestAnimationFrame(() => { tr.scrollLeft = i * tr.clientWidth; num(); }); $('.u-lb-x', box).focus(); };
+    const close = () => { unzoom(); box.hidden = true; document.body.style.overflow = ''; if (last) last.focus({ preventScroll: true }); };
+    const go = (d) => { unzoom(); tr.scrollTo({ left: (idx() + d) * tr.clientWidth, behavior: 'smooth' }); };
+    const cur = () => track ? Math.round(track.scrollLeft / Math.max(1, track.clientWidth)) : 0;
+    $$('.u-g-slide img').forEach(img => { img.style.cursor = 'zoom-in'; img.addEventListener('click', () => open(cur())); });
+    $('#gZoom')?.addEventListener('click', () => open(cur()));
+    $('.u-lb-x', box).addEventListener('click', close);
+    $('.u-lb-arr.l', box)?.addEventListener('click', () => go(-1));
+    $('.u-lb-arr.r', box)?.addEventListener('click', () => go(1));
+    box.addEventListener('click', e => {
+      const sl = e.target.closest('.u-lb-slide'); if (!sl || e.target.tagName !== 'IMG') { if (e.target === box || e.target.classList.contains('u-lb-slide')) close(); return; }
+      const img = e.target, r = img.getBoundingClientRect();
+      if (sl.classList.contains('z')) { unzoom(); return; }
+      img.style.transformOrigin = `${((e.clientX - r.left) / r.width) * 100}% ${((e.clientY - r.top) / r.height) * 100}%`; sl.classList.add('z');
+    });
+    box.addEventListener('mousemove', e => { const sl = e.target.closest('.u-lb-slide.z'); if (!sl) return; const img = $('img', sl), r = sl.getBoundingClientRect(); img.style.transformOrigin = `${((e.clientX - r.left) / r.width) * 100}% ${((e.clientY - r.top) / r.height) * 100}%`; });
+    document.addEventListener('keydown', e => { if (box.hidden) return; if (e.key === 'Escape') close(); if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); });
+  })();
+
+  /* ---------- Орієнтовна дата отримання: відправка сьогодні/завтра + 1–3 дні Новою Поштою ---------- */
+  (function eta() {
+    const el = $('.js-eta'); if (!el) return;
+    const now = new Date(), add = (d) => { const x = new Date(now); x.setDate(x.getDate() + d); return x; };
+    const a = add(1), b = add(now.getHours() >= 18 ? 4 : 3);
+    const day = (d) => d.toLocaleDateString('uk-UA', { day: 'numeric', month: 'long' });
+    el.textContent = a.getMonth() === b.getMonth() ? `${a.getDate()}–${day(b)}` : `${day(a)} – ${day(b)}`;
+  })();
+
+  /* ---------- Нещодавно переглянуті (зберігаються в браузері покупця) ---------- */
+  (function seen() {
+    if (!window.UrbanSeen) return;
+    window.UrbanSeen.add(PRODUCT.slug);
+    const items = window.UrbanSeen.items().filter(p => p.slug !== PRODUCT.slug).slice(0, 12);
+    const box = $('#seenGrid');
+    if (box && items.length && window.renderProducts && renderProducts(box, { items })) $('#seen').classList.remove('hidden');
+  })();
+
   /* ---------- Мобільне меню ---------- */
   const menuBtn = $('#menuBtn'), mobileMenu = $('#mobileMenu');
   if (menuBtn && mobileMenu) {
