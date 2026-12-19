@@ -296,6 +296,7 @@ def products_js():
     cats = {k: v[1] for k, v in CATS.items()}
     _st = json.load(open(os.path.join(ROOT, 'tools/data/settings.json'), encoding='utf-8'))
     head += 'window.URBAN_PAY = ' + json.dumps({'prepay': int(_st.get('prepay', 150)), 'jar': _st.get('pay_jar', '')}, ensure_ascii=False) + ';\n'
+    head += 'window.CAT_BANNERS = ' + json.dumps(_st.get('cat_banners', {}), ensure_ascii=False) + ';  // фото банерів категорій (settings.json → cat_banners), вибрані вручну без чужих логотипів\n'
     head += 'window.BRANDS = ' + json.dumps({k: v[0] for k, v in BR.BRANDS.items()}, ensure_ascii=False) + ';\n'
     # Компактно (19.12.2026, швидкість): без відступів, без порожніх полів і без url — url відновлюється нижче з slug.
     slim = [{k: v for k, v in it.items() if k != 'url' and v not in (None, False, '', [])} for it in items]

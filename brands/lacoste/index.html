@@ -67,17 +67,17 @@
 
   <!-- Стилі та скрипти з оновленою версією кешування -->
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v195">
+  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v197">
 
   <!-- Іконки Lucide -->
   <script>window.URBAN_BRAND = "lacoste";
   window.URBAN_BRAND_EMPTY = function (total) { var b = document.getElementById('brandSoon'); if (!b || total) return; b.classList.remove('hidden'); document.getElementById('catalog').classList.add('hidden'); if (window.renderProducts) renderProducts(document.getElementById('brandSoonGrid'), { brand: 'none', limit: 12 }); };</script>
-  <script src="/assets/products.js?v=hn20261017-v195"></script>
-  <script src="/assets/shop.js?v=hn20261017-v195"></script>
-  <script src="/assets/icons.js?v=hn20261017-v195" defer></script>
-  <script src="/assets/cart.js?v=hn20261017-v195" defer></script>
+  <script src="/assets/products.js?v=hn20261017-v197"></script>
+  <script src="/assets/shop.js?v=hn20261017-v197"></script>
+  <script src="/assets/icons.js?v=hn20261017-v197" defer></script>
+  <script src="/assets/cart.js?v=hn20261017-v197" defer></script>
 
-  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v195">
+  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v197">
   <link rel="icon" type="image/png" href="/assets/img/favicon.png">
   <link rel="apple-touch-icon" href="/assets/img/favicon.png">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "OnlineStore", "name": "URBAN", "url": "https://urbangrid.com.ua/", "logo": "https://urbangrid.com.ua/assets/img/favicon.png", "image": "https://urbangrid.com.ua/assets/img/og-urban.jpg", "telephone": "+380974524435", "sameAs": ["https://t.me/urbangrid_ua", "https://www.instagram.com/urban__ua/"], "contactPoint": {"@type": "ContactPoint", "telephone": "+380974524435", "contactType": "customer service", "availableLanguage": ["uk", "ru"]}}</script>
@@ -433,7 +433,7 @@
     const box = $('#catTiles'); if (!box) return;
     // Великі банери категорій (по 2 в ряд): фото, жовта плашка з назвою, чорна кнопка «Перейти». Шість найбільших категорій.
     const used = Object.keys(CATS).map(k => [k, ALL.filter(p => p.cat === k)]).filter(x => x[1].length).sort((a, b) => b[1].length - a[1].length).slice(0, 6);
-    box.innerHTML = used.map(([k, list]) => { const clean = list.filter(p => !BRANDY.test(p.name)); const ph = clean.find(p => p.image2) || clean[0] || list[0];
+    box.innerHTML = used.map(([k, list]) => { const fixed = (window.CAT_BANNERS || {})[k] && list.find(p => p.slug === window.CAT_BANNERS[k]); const clean = list.filter(p => !BRANDY.test(p.name)); const ph = fixed || clean.find(p => p.image2) || clean[0] || list[0];
       return `<a href="/?cat=${k}#catalog" class="st-cat" data-cat="${k}"><img src="${ph.image}" alt="" loading="lazy" width="1000" height="1000"><span class="st-label">${CATS[k]}</span><span class="st-cnt">${list.length} ${word(list.length)}</span><span class="st-go">Перейти</span></a>`; }).join('');
     box.addEventListener('click', e => { const a = e.target.closest('.st-cat'); if (!a) return; e.preventDefault(); state.q = ''; state.price = state.season = state.size = state.sort = ''; state.fav = false; showCat(a.dataset.cat); goTo('#catalog'); });
   })();
@@ -465,6 +465,7 @@
 
   // Новорічний текст банера й відлік до Нового року (до 15 січня)
   (function nyHero() {
+    return; // 19.12.2026, рішення власника: новорічний варіант банера прибрано — завжди «Тепло для міста»
     const now = new Date(), m = now.getMonth(), d0 = now.getDate();
     const festive = (m === 11 && d0 >= 1) || (m === 0 && d0 <= 14);
     if (!festive) return;

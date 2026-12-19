@@ -11,5 +11,13 @@
         "5634860"
     ],
     "prepay": 150,
-    "pay_jar": ""
+    "pay_jar": "",
+    "cat_banners": {
+        "hoodies": "flis-khudi-chornyi-baza-255447",
+        "knit": "flys-kostium-zk-524103",
+        "pants": "dzhynsy-mom-v-temno-synomu-kolori-5670926",
+        "sweaters": "bazovyi-holf-na-mikroflisi-chornyi-3849047",
+        "men-jackets": "kurtka-stobana-baza-575990",
+        "women": "zhinocha-uteplena-kurtka-chorna-na-pukhu-5508388"
+    }
 }
