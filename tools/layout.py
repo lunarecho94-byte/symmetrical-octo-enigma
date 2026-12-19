@@ -11,12 +11,12 @@ def header():
     desk = ''.join(f'<a href="{h}" class="u-nav-link">{t}</a>' for h, t in NAV)
     mob = ''.join(f'<a href="{h}" class="u-mnav-link">{t}<i data-lucide="chevron-right" class="w-4 h-4"></i></a>' for h, t in NAV)
     return f'''<header class="u-header sticky top-0 z-40">
-    <div class="u-header-row">
+    {GARLAND if NY else ''}<div class="u-header-row">
       <div class="u-header-left">
         <button id="menuBtn" class="u-icon-btn lg:hidden" aria-label="Меню" aria-expanded="false"><i data-lucide="menu" class="w-6 h-6"></i></button>
         <form class="u-search" action="/" method="get" role="search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="search" name="q" placeholder="пошук товарів" aria-label="Пошук товарів" autocomplete="off" enterkeyhint="search"></form>
       </div>
-      <a href="/" class="u-logo" aria-label="URBAN — зимовий одяг">URBAN</a>
+      <a href="/" class="u-logo" aria-label="URBAN — зимовий одяг">URBAN{HAT if NY else ''}</a>
       <div class="u-header-icons">
         <a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener" class="u-icon-btn u-hide-sm" aria-label="Telegram-канал URBAN" title="Telegram-канал">{TG_SVG.replace('width="22" height="22"', 'width="20" height="20"')}</a>
         <a href="tel:+380974524435" class="u-icon-btn" aria-label="Зателефонувати: +38 (097) 452-44-35" title="+38 (097) 452-44-35"><i data-lucide="phone" class="w-5 h-5"></i></a>
@@ -35,6 +35,22 @@ def header():
     </nav>
   </header>'''
 
+# Новорічне оформлення (з 19.12.2026): гірлянда над шапкою, шапочка на логотипі, нижнє меню на телефоні.
+# Після свят: NY = False і перезібрати сайт — святкові елементи зникнуть (сніг вимикається в shop.js: NY_UNTIL).
+NY = True
+GARLAND = '<div class="u-garland" aria-hidden="true"></div>'
+HAT = ('<svg class="u-ny-hat" viewBox="0 0 40 34" aria-hidden="true"><path d="M5 26C8 13 17 4 30 3c-5 5-6 12-4 23z" fill="#C92B29"/>'
+       '<path d="M30 3c4 2 6 6 6 11" stroke="#C92B29" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="36" cy="17" r="4" fill="#fff" stroke="#e5e5e5"/>'
+       '<rect x="2" y="24" width="28" height="8" rx="4" fill="#fff" stroke="#e5e5e5"/></svg>')
+# Нижнє меню на телефоні (на сторінці товару ховається — там своя панель «Купити»)
+BNAV = ('<nav class="u-bnav" aria-label="Швидке меню">'
+        '<a href="/" class="u-bnav-i"><i data-lucide="home" class="w-5 h-5"></i><span>Головна</span></a>'
+        '<a href="/#catalog" class="u-bnav-i"><i data-lucide="layout-grid" class="w-5 h-5"></i><span>Каталог</span></a>'
+        '<button type="button" class="u-bnav-i js-bnav-search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>Пошук</span></button>'
+        '<a href="https://t.me/+380974524435" target="_blank" rel="noopener" class="u-bnav-i"><i data-lucide="message-circle" class="w-5 h-5"></i><span>Написати</span></a>'
+        '<button type="button" class="u-bnav-i js-cart-open"><span class="relative"><i data-lucide="shopping-cart" class="w-5 h-5"></i><span class="js-cart-count u-cart-count hidden">0</span></span><span>Кошик</span></button>'
+        '</nav>')
+
 FONT = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">'
 
 
@@ -48,4 +64,5 @@ def footer():
       <div><p class="u-f-h">Контактна інформація</p><a href="tel:+380974524435" class="u-f-phone"><i data-lucide="phone" class="w-4 h-4"></i>+38 (097) 452-44-35</a><p>Щодня 09:00–21:00, заявки на сайті — цілодобово</p><p><a href="https://t.me/+380974524435" target="_blank" rel="noopener">Telegram</a> · <a href="viber://chat?number=%2B380974524435">Viber</a></p><a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener" class="u-f-tg">{TG_SVG.replace('width="22" height="22"', 'width="16" height="16"')}Telegram-канал @urbangrid_ua</a></div>
     </div>
     <div class="u-f-note">Колір або відтінок виробу на фото може трохи відрізнятися від реального. Характеристики товару можуть змінюватися виробником без повідомлення.</div>
+    {BNAV if NY else ''}
   </footer>'''

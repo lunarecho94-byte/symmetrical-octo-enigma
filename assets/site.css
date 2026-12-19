@@ -1511,3 +1511,84 @@ html body .u-tag, html body .u-card .u-tags span { font-family: Manrope, Arial, 
 .u-ai{margin-top:14px;padding:12px 14px;border:1px solid #e5e5e5;background:#fafafa;text-align:left}
 .u-ai p{margin:0;font-size:14px;line-height:1.45;color:#222}
 .u-ai-btn{margin-top:10px;min-height:48px}
+
+/* ===================== НОВОРІЧНИЙ ДИЗАЙН (з 19.12.2026) =====================
+   Гірлянда, шапочка на логотипі, святковий банер, швидкий вибір, сніг, нижнє меню на телефоні.
+   Вимкнути після свят: tools/layout.py NY = False (+ NY_UNTIL у shop.js) і перезібрати. */
+:root { --ny-green: #0E3B2E; --ny-green2: #15523F; --ny-gold: #F6C453; --ny-red: #C92B29; }
+.u-garland { position: relative; height: 14px; overflow: hidden; background: #fff; }
+.u-garland::before, .u-garland::after { content: ""; position: absolute; inset: 0; }
+.u-garland::before { /* провід */
+  background: radial-gradient(ellipse 22px 9px at 22px -2px, transparent 8px, #2b2b2b 8.5px, #2b2b2b 9.5px, transparent 10px) 0 0 / 44px 14px repeat-x; }
+.u-garland::after { /* лампочки */
+  background:
+    radial-gradient(circle at 11px 9px, #FF4D4D 3.4px, transparent 4px) 0 0 / 88px 14px repeat-x,
+    radial-gradient(circle at 33px 9px, #F6C453 3.4px, transparent 4px) 0 0 / 88px 14px repeat-x,
+    radial-gradient(circle at 55px 9px, #3BD16F 3.4px, transparent 4px) 0 0 / 88px 14px repeat-x,
+    radial-gradient(circle at 77px 9px, #4DA3FF 3.4px, transparent 4px) 0 0 / 88px 14px repeat-x;
+  filter: drop-shadow(0 0 3px rgba(255,210,80,.9)); animation: nyBlink 1.6s steps(2, jump-none) infinite; }
+@keyframes nyBlink { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+html body .u-header .u-logo { position: relative; }
+.u-ny-hat { position: absolute; width: 1.05em; height: auto; left: -.42em; top: -.62em; transform: rotate(-18deg); pointer-events: none; }
+
+/* Банер */
+.u-ny-hero { padding-top: 1rem; }
+.u-ny-card { position: relative; overflow: hidden; color: #fff; padding: 1.6rem 1.25rem 1.4rem;
+  background:
+    radial-gradient(circle at 12% 30%, rgba(255,255,255,.55) 1.2px, transparent 2px) 0 0 / 46px 46px,
+    radial-gradient(circle at 60% 70%, rgba(255,255,255,.35) 1px, transparent 1.8px) 0 0 / 31px 31px,
+    linear-gradient(135deg, var(--ny-green) 0%, var(--ny-green2) 60%, #1d6b52 100%); }
+html:not(.dark) body.u-theme .u-ny-card .u-hero2-title { color: #fff !important; font-size: clamp(2.1rem, 9vw, 6.2rem); position: relative; }
+.u-ny-gold { color: var(--ny-gold); }
+.u-ny-card .u-hero2-sub { color: rgba(255,255,255,.85); font-size: .9rem; position: relative; }
+.u-ny-kicker { position: relative; display: inline-block; margin-bottom: .8rem; padding: .3rem .7rem; background: var(--ny-red); font-weight: 700; font-size: .75rem; letter-spacing: .02em; }
+.u-ny-cta { position: relative; margin-top: 1.1rem; display: flex; flex-wrap: wrap; gap: .6rem .9rem; align-items: center; }
+.u-ny-btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.3rem; background: var(--ny-gold); color: #111 !important; font-weight: 800; font-size: .95rem; transition: transform .15s, background .15s; }
+.u-ny-btn:hover { background: #fff; transform: translateY(-1px); }
+.u-ny-count { font-weight: 700; font-size: .85rem; color: #fff; padding: .45rem .7rem; border: 1px dashed rgba(255,255,255,.5); }
+.u-ny-balls { position: absolute; right: 4%; top: 0; display: flex; gap: 14px; pointer-events: none; }
+.u-ny-balls i { position: relative; display: block; width: 1px; background: rgba(255,255,255,.55); animation: nySwing 3.5s ease-in-out infinite; transform-origin: top center; }
+.u-ny-balls i::after { content: ""; position: absolute; left: 50%; bottom: -26px; width: 30px; height: 30px; margin-left: -15px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff 0 3px, transparent 4px), radial-gradient(circle at 50% 50%, #ff6b6b, #b81f1d 70%); box-shadow: 0 4px 10px rgba(0,0,0,.25); }
+.u-ny-balls i:nth-child(1) { height: 40px; }
+.u-ny-balls i:nth-child(2) { height: 80px; animation-delay: -1.2s; } .u-ny-balls i:nth-child(2)::after { background: radial-gradient(circle at 35% 30%, #fff 0 3px, transparent 4px), radial-gradient(circle, #ffe08a, #d9a21b 70%); }
+.u-ny-balls i:nth-child(3) { height: 55px; animation-delay: -2.1s; } .u-ny-balls i:nth-child(3)::after { background: radial-gradient(circle at 35% 30%, #fff 0 3px, transparent 4px), radial-gradient(circle, #9fd0ff, #2a6fd6 70%); }
+@keyframes nySwing { 0%, 100% { transform: rotate(5deg); } 50% { transform: rotate(-5deg); } }
+@media (max-width: 639px) { .u-ny-card { padding: 1.2rem 1rem 1.1rem; } html:not(.dark) body.u-theme .u-ny-card .u-hero2-title { font-size: 2.15rem; } .u-ny-card .u-hero2-sub { font-size: .82rem; margin-top: .6rem; } .u-ny-kicker { margin-bottom: .6rem; } .u-ny-balls { right: 3%; gap: 8px; transform: scale(.72); transform-origin: top right; } .u-ny-card .u-hero2-title { padding-right: 2.5rem; } }
+@media (min-width: 1024px) { .u-ny-card { padding: 2.6rem 2.6rem 2.2rem; } .u-ny-balls { right: 6%; gap: 26px; transform: scale(1.4); transform-origin: top right; } }
+
+/* Швидкий вибір */
+.u-ny-quick { display: flex; gap: .45rem; overflow-x: auto; scrollbar-width: none; margin: .8rem -1rem 0; padding: 0 1rem 2px; -webkit-overflow-scrolling: touch; }
+.u-ny-quick::-webkit-scrollbar { display: none; }
+@media (min-width: 1024px) { .u-ny-quick { flex-wrap: wrap; overflow: visible; margin: .9rem 0 0; padding: 0; } }
+.u-ny-chip { flex: 0 0 auto; display: inline-flex; align-items: center; gap: .4rem; min-height: 42px; padding: 0 .9rem; border: 1px solid var(--u-line, #e5e5e5); background: #fff; color: #111; font-weight: 600; font-size: .82rem; white-space: nowrap; transition: border-color .15s, background .15s; }
+.u-ny-chip small { font-size: .7rem; color: #8a8a8a; font-weight: 600; }
+.u-ny-chip:hover { border-color: #111; }
+.u-ny-chip.is-gift { background: #FFF5DA; border-color: #F1D58A; }
+.u-ny-chip.is-gift:hover { border-color: #C9A43E; }
+
+/* Категорії каталогу липнуть під шапкою під час гортання */
+html:not(.dark) body.u-theme #catFilter.cat-filter { position: sticky; top: var(--u-hdr, 64px); z-index: 30; background: #fff; padding-top: .5rem; padding-bottom: .5rem; margin-top: -.5rem; }
+
+/* Сніг */
+.u-snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 35; }
+.u-snow-btn { position: fixed; left: 1rem; bottom: 1.5rem; z-index: 41; width: 40px; height: 40px; display: grid; place-items: center; background: #fff; border: 1px solid var(--u-line, #e5e5e5); font-size: 1.1rem; line-height: 1; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.u-snow-btn[aria-pressed="false"] { opacity: .55; filter: grayscale(1); }
+
+/* Нижнє меню на телефоні */
+.u-bnav { display: none; }
+@media (max-width: 767px) {
+  .u-bnav { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; background: #fff; border-top: 1px solid var(--u-line, #e5e5e5);
+    padding-bottom: env(safe-area-inset-bottom); box-shadow: 0 -4px 16px rgba(0,0,0,.05); }
+  .u-bnav-i { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 58px; color: #111 !important; font-size: .66rem; font-weight: 600; background: none; border: 0; }
+  .u-bnav-i:active { background: #f4f4f4; }
+  .u-bnav-i .relative { position: relative; display: inline-flex; }
+  .u-bnav-i .u-cart-count { position: absolute; top: -6px; right: -10px; }
+  body:has(.u-bnav) { padding-bottom: calc(58px + env(safe-area-inset-bottom)); }
+  body:has(.u-sticky) .u-bnav { display: none; }
+  body:has(.u-sticky) { padding-bottom: 0; }
+  body:has(.u-bnav):not(:has(.u-sticky)) #toTop { bottom: calc(70px + env(safe-area-inset-bottom)) !important; }
+  body:has(.u-bnav):not(:has(.u-sticky)) .u-snow-btn { bottom: calc(70px + env(safe-area-inset-bottom)); }
+  body:has(.u-sticky) .u-snow-btn { bottom: calc(84px + env(safe-area-inset-bottom)); }
+}
+@media (prefers-reduced-motion: reduce) { .u-garland::after, .u-ny-balls i { animation: none; } }

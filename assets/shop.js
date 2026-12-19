@@ -146,3 +146,53 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
   });
 })();
 
+
+// ===== Новорічне оформлення (з 19.12.2026): сніг з перемикачем, пошук і висота шапки для нижнього меню =====
+(function () {
+  var NY_UNTIL = new Date(2027, 0, 15); // після цієї дати сніг сам вимикається
+  function ready(f) { document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', f) : f(); }
+  // Кнопка «Пошук» у нижньому меню: відкриває рядок пошуку в шапці
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.js-bnav-search')) return;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    var bar = document.getElementById('searchBar'), btn = document.getElementById('searchBtn');
+    if (bar && bar.classList.contains('hidden') && btn) btn.click();
+    setTimeout(function () { var i = bar && bar.querySelector('input'); if (i) i.focus(); }, 250);
+  });
+  ready(function () {
+    // висота шапки — щоб рядок категорій каталогу прилипав одразу під нею
+    var h = document.querySelector('.u-header');
+    var setH = function () { if (h) document.documentElement.style.setProperty('--u-hdr', h.offsetHeight + 'px'); };
+    setH(); window.addEventListener('resize', setH);
+    if (new Date() > NY_UNTIL || !document.querySelector('.u-garland')) return;
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var on = !reduce; try { var v = localStorage.getItem('u_snow'); if (v) on = v === '1'; } catch (e) {}
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'u-snow-btn'; btn.textContent = '❄';
+    btn.setAttribute('aria-label', 'Сніг на сторінці'); btn.title = 'Увімкнути або вимкнути сніг';
+    document.body.appendChild(btn);
+    var cv = null, ctx, flakes = [], raf = 0, W = 0, H = 0, dpr = 1;
+    function size() { dpr = Math.min(window.devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+    function make(top) { return { x: Math.random() * W, y: top ? -10 : Math.random() * H, r: 1 + Math.random() * 2.6, s: .35 + Math.random() * .9, d: Math.random() * 6.28, o: .5 + Math.random() * .45 }; }
+    function tick() {
+      ctx.clearRect(0, 0, W, H);
+      for (var i = 0; i < flakes.length; i++) {
+        var f = flakes[i]; f.y += f.s; f.d += .01; f.x += Math.sin(f.d) * .4;
+        if (f.y > H + 5) flakes[i] = make(true);
+        ctx.globalAlpha = f.o; ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.283); ctx.fill();
+      }
+      raf = requestAnimationFrame(tick);
+    }
+    function start() {
+      if (!cv) { cv = document.createElement('canvas'); cv.className = 'u-snow'; cv.setAttribute('aria-hidden', 'true'); document.body.appendChild(cv); ctx = cv.getContext('2d'); window.addEventListener('resize', function () { if (cv.style.display !== 'none') size(); }); }
+      cv.style.display = ''; size(); ctx.fillStyle = '#9fb8cf';
+      var n = W < 768 ? 35 : 70; flakes = []; for (var i = 0; i < n; i++) flakes.push(make(false));
+      cancelAnimationFrame(raf); tick();
+    }
+    function stop() { cancelAnimationFrame(raf); if (cv) cv.style.display = 'none'; }
+    function apply() { btn.setAttribute('aria-pressed', on ? 'true' : 'false'); on ? start() : stop(); }
+    document.addEventListener('visibilitychange', function () { if (!on) return; document.hidden ? cancelAnimationFrame(raf) : (cancelAnimationFrame(raf), tick()); });
+    btn.addEventListener('click', function () { on = !on; try { localStorage.setItem('u_snow', on ? '1' : '0'); } catch (e) {} apply(); });
+    apply();
+  });
+})();
