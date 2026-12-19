@@ -285,3 +285,30 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
     items: function () { var all = window.PRODUCTS || [], by = {}; all.forEach(function (p) { by[p.slug] = p; }); return get().map(function (s) { return by[s]; }).filter(Boolean); }
   };
 })();
+
+// ===== Перший дотик = натискання (20.12.2026) =====
+// На деяких телефонах (iPhone) перший дотик до кнопки сприймається як «наведення», і натискання спрацьовує лише з другого разу.
+// Якщо після короткого дотику без прокрутки браузер сам не надіслав натискання — натискаємо елемент одразу. Якщо надіслав — нічого не робимо (без дублів).
+(function () {
+  if (!('ontouchstart' in window)) return;
+  var SEL = 'a[href], button, [role="button"], summary, label, .size-btn, .sw-fp-chip, .sw-chip, .cat-chip, .js-fav, .js-qv, [data-add-to-cart], [data-size]';
+  var st = null, timer = 0, pending = null;
+  document.addEventListener('touchstart', function (e) {
+    if (e.touches.length !== 1) { st = null; return; }
+    var t = e.touches[0], el = e.target.closest && e.target.closest(SEL);
+    st = el ? { el: el, x: t.clientX, y: t.clientY, time: Date.now(), sy: window.scrollY } : null;
+  }, { passive: true, capture: true });
+  document.addEventListener('touchmove', function (e) {
+    if (!st) return; var t = e.touches[0];
+    if (Math.abs(t.clientX - st.x) > 10 || Math.abs(t.clientY - st.y) > 10) st = null;
+  }, { passive: true, capture: true });
+  document.addEventListener('touchend', function () {
+    if (!st) return; var s = st; st = null;
+    if (Date.now() - s.time > 700 || Math.abs(window.scrollY - s.sy) > 4) return;
+    var el = s.el; if (el.disabled || el.closest('input, textarea, select') || el.tagName === 'SELECT') return;
+    clearTimeout(timer); pending = el;
+    timer = setTimeout(function () { if (pending === el && document.contains(el)) { pending = null; el.click(); } }, 380);
+  }, { passive: true, capture: true });
+  // справжнє натискання прийшло — запасне не потрібне
+  document.addEventListener('click', function (e) { if (pending && (pending === e.target || pending.contains(e.target) || e.target.contains(pending))) { clearTimeout(timer); pending = null; } }, true);
+})();

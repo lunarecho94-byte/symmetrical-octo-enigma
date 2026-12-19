@@ -2270,3 +2270,15 @@ html:not(.dark) body.u-theme .u-pay-g li::before { content: "" !important; posit
   background: var(--vx-green, #10B981) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 14px 14px no-repeat !important; color: transparent !important; }
 /* кнопка «Вгору» на телефоні не налазить на кнопки форм: на сторінці товару ховаємо (є нижня панель «Купити») */
 @media (max-width: 767px) { body:has(.u-sticky) #toTop { display: none !important; } }
+
+/* ===== Перший дотик = натискання (20.12.2026): на сенсорних екранах без ефектів «наведення» ===== */
+html { touch-action: manipulation; -webkit-tap-highlight-color: rgba(16,185,129,.12); }
+a, button, [role="button"], label, summary, select, .size-btn, .sw-fp-chip, .sw-chip, .cat-chip { touch-action: manipulation; }
+@media (hover: none) {
+  .u-fav:hover, .sw-soc:hover, .u-ny-btn:hover, .sw-btn:active { transform: none !important; }
+  .st-cat:hover img, .sw-cat:hover .sw-cat-img img, .u-tile:hover img, .group:hover .homenest-logo-img, .u-card:hover .u-card-img1 { transform: none !important; }
+  .u-card:hover .u-card-img2 { opacity: 0 !important; }
+  .u-card:hover .u-tags { opacity: 1 !important; }
+  html:not(.dark) body.u-theme .u-header .u-icon-btn:hover { opacity: 1 !important; }
+  .u-garland::after { animation: none !important; }
+}
