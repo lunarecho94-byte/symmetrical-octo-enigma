@@ -8,18 +8,26 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
   function productCard(p) {
     const discount = p.oldPrice && p.oldPrice > p.price ? Math.round((1 - p.price / p.oldPrice) * 100) : 0;
     const tags = [p.isNew ? '<span class="u-tag u-tag-new">Новинка</span>' : '', p.badge && !(p.isNew && /Новинка/.test(p.badge)) ? `<span class="u-tag u-tag-cat">${esc(String(p.badge).replace(/^[^\p{L}\p{N}]+/u, ''))}</span>` : '', discount ? `<span class="u-tag u-tag-sale">-${discount}%</span>` : ''].join('');
+    const fav = window.UrbanFav && window.UrbanFav.has(p.slug);
+    // Картка (етап 3): фото — посилання, сердечко «Обране» і «Швидкий перегляд» — окремі кнопки (не всередині посилання)
     return `
-      <a href="${esc(p.url)}" class="u-card group">
+      <div class="u-card group" data-slug="${esc(p.slug)}">
         <span class="u-card-img">
-          <img src="${esc(p.image)}" alt="${esc(p.name)}" width="600" height="600" loading="lazy" class="u-card-img1">
-          ${p.image2 ? `<img src="${esc(p.image2)}" alt="" width="600" height="600" loading="lazy" class="u-card-img2" aria-hidden="true">` : ''}
+          <a href="${esc(p.url)}" class="u-card-hit" tabindex="-1" aria-hidden="true">
+            <img src="${esc(p.image)}" alt="${esc(p.name)}" width="600" height="600" loading="lazy" class="u-card-img1">
+            ${p.image2 ? `<img src="${esc(p.image2)}" alt="" width="600" height="600" loading="lazy" class="u-card-img2">` : ''}
+          </a>
           ${tags ? `<span class="u-tags">${tags}</span>` : ''}
+          <button type="button" class="u-fav js-fav${fav ? ' is-on' : ''}" data-fav="${esc(p.slug)}" aria-pressed="${fav ? 'true' : 'false'}" aria-label="${fav ? 'Прибрати з обраного' : 'Додати в обране'}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 5.2 3 1.6-1.9 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg></button>
+          <button type="button" class="u-qv-btn js-qv" data-qv="${esc(p.slug)}">Швидкий перегляд</button>
         </span>
-        ${p.brand ? `<span class="u-card-brand">${esc(p.brandName)}${p.origin === 'original' ? ' · оригінал' : ''}</span>` : ''}
-        <span class="u-card-name">${esc(p.name)}</span>
-        <span class="u-card-price">${fmt(p.price)} грн${discount ? ` <s>${fmt(p.oldPrice)} грн</s>` : ''}</span>
-        ${(p.sizes && p.sizes.length) ? `<span class="u-card-sizes">${p.sizes.map(esc).join(' · ')}</span>` : ''}
-      </a>`;
+        <a href="${esc(p.url)}" class="u-card-body">
+          ${p.brand ? `<span class="u-card-brand">${esc(p.brandName)}${p.origin === 'original' ? ' · оригінал' : ''}</span>` : ''}
+          <span class="u-card-name">${esc(p.name)}</span>
+          <span class="u-card-price">${fmt(p.price)} грн${discount ? ` <s>${fmt(p.oldPrice)} грн</s>` : ''}</span>
+          ${(p.sizes && p.sizes.length) ? `<span class="u-card-sizes">${p.sizes.map(esc).join(' · ')}</span>` : ''}
+        </a>
+      </div>`;
   }
 
   // Пошук: назва, артикул, категорія, опис. Розуміє різні форми слова (куртка/куртки/куртку, штани/штанів).
@@ -196,4 +204,69 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
     btn.addEventListener('click', function () { on = !on; try { localStorage.setItem('u_snow', on ? '1' : '0'); } catch (e) {} apply(); });
     apply();
   });
+})();
+
+
+// ===== Обране й швидкий перегляд (етап 3 редизайну, 19.12.2026) =====
+(function () {
+  var KEY = 'u_fav', set = [];
+  try { set = JSON.parse(localStorage.getItem(KEY) || '[]'); if (!Array.isArray(set)) set = []; } catch (e) { set = []; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(set)); } catch (e) {} }
+  function paint() {
+    var n = set.length;
+    document.querySelectorAll('.js-fav-n').forEach(function (el) { el.textContent = n; el.hidden = !n; el.classList.toggle('hidden', !n); });
+    document.querySelectorAll('.js-fav').forEach(function (b) { var on = set.indexOf(b.dataset.fav) >= 0; b.classList.toggle('is-on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.setAttribute('aria-label', on ? 'Прибрати з обраного' : 'Додати в обране'); });
+  }
+  window.UrbanFav = {
+    has: function (s) { return set.indexOf(s) >= 0; },
+    list: function () { return set.slice(); },
+    toggle: function (s) { var i = set.indexOf(s); if (i >= 0) set.splice(i, 1); else set.unshift(s); set = set.slice(0, 200); save(); paint(); document.dispatchEvent(new CustomEvent('urban:fav', { detail: { slug: s, on: i < 0 } })); return i < 0; }
+  };
+  var esc = function (t) { return String(t == null ? '' : t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var fmt = function (n) { return Number(n).toLocaleString('uk-UA').replace(/\u00a0/g, ' '); };
+  var HEART = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 5.2 3 1.6-1.9 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>';
+  var qv, ov, last;
+  function ensure() {
+    qv = document.getElementById('qv'); ov = document.getElementById('qvOverlay');
+    if (!qv) { qv = document.createElement('div'); qv.id = 'qv'; qv.className = 'sw-qv'; qv.setAttribute('role', 'dialog'); qv.setAttribute('aria-modal', 'true'); qv.setAttribute('aria-label', 'Швидкий перегляд'); document.body.appendChild(qv); }
+    if (!ov) { ov = document.createElement('div'); ov.id = 'qvOverlay'; ov.className = 'sw-fov'; ov.hidden = true; document.body.appendChild(ov); }
+    ov.onclick = close;
+  }
+  function close() { if (!qv) return; qv.classList.remove('is-open'); qv.setAttribute('aria-hidden', 'true'); ov.hidden = true; document.body.style.overflow = ''; if (last) last.focus({ preventScroll: true }); }
+  function open(slug, btn) {
+    var p = (window.PRODUCTS || []).find(function (x) { return x.slug === slug; }); if (!p) return;
+    ensure(); last = btn;
+    var cats = window.CATEGORIES || {}, imgs = [p.image].concat(p.image2 ? [p.image2] : []), sizes = p.sizes || [];
+    var one = sizes.length === 1;
+    qv.innerHTML = '<button type="button" class="sw-x sw-qv-x" aria-label="Закрити">×</button>' +
+      '<div class="sw-qv-gal"><img class="sw-qv-main" src="' + esc(imgs[0]) + '" alt="' + esc(p.name) + '" width="1000" height="1000">' +
+      (imgs.length > 1 ? '<div class="sw-qv-th">' + imgs.map(function (u, i) { return '<button type="button" data-img="' + esc(u) + '"' + (i ? '' : ' class="is-on"') + '><img src="' + esc(u) + '" alt="" width="80" height="80"></button>'; }).join('') + '</div>' : '') + '</div>' +
+      '<div class="sw-qv-info"><span class="sw-qv-cat">' + esc(cats[p.cat] || '') + '</span><h3 class="sw-qv-name">' + esc(p.name) + '</h3>' +
+      '<span class="sw-qv-art">Артикул: ' + esc(p.art || p.sku) + '</span>' +
+      '<div class="sw-qv-price">' + fmt(p.price) + ' грн' + (p.oldPrice && p.oldPrice > p.price ? ' <s>' + fmt(p.oldPrice) + ' грн</s>' : '') + '</div>' +
+      (sizes.length ? '<div class="sw-qv-sz-h">Розмір</div><div class="sw-qv-sizes">' + sizes.map(function (s) { return '<button type="button" class="sw-qv-sz' + (one ? ' is-on' : '') + '" data-qsize="' + esc(s) + '">' + esc(s) + '</button>'; }).join('') + '</div><p class="sw-qv-err" hidden>Оберіть розмір</p>' : '') +
+      '<div class="sw-qv-act"><button type="button" class="sw-btn sw-btn-dark sw-qv-add">Додати в кошик</button><button type="button" class="u-fav js-fav sw-qv-fav" data-fav="' + esc(p.slug) + '">' + HEART + '</button></div>' +
+      '<a class="sw-qv-more" href="' + esc(p.url) + '">Детальніше про товар, розмірна сітка →</a>' +
+      '<ul class="sw-qv-perks"><li>Примірка перед оплатою</li><li>Нова Пошта 1–3 дні</li><li>Обмін і повернення 14 днів</li></ul></div>';
+    paint();
+    qv.classList.add('is-open'); qv.setAttribute('aria-hidden', 'false'); ov.hidden = false; document.body.style.overflow = 'hidden';
+    var x = qv.querySelector('.sw-qv-x'); x.onclick = close; setTimeout(function () { x.focus(); }, 30);
+    qv.onclick = function (e) {
+      var t = e.target.closest('[data-img]'); if (t) { qv.querySelector('.sw-qv-main').src = t.dataset.img; qv.querySelectorAll('[data-img]').forEach(function (b) { b.classList.toggle('is-on', b === t); }); return; }
+      var z = e.target.closest('.sw-qv-sz'); if (z) { qv.querySelectorAll('.sw-qv-sz').forEach(function (b) { b.classList.toggle('is-on', b === z); }); var er = qv.querySelector('.sw-qv-err'); if (er) er.hidden = true; return; }
+      if (e.target.closest('.sw-qv-add')) {
+        var on = qv.querySelector('.sw-qv-sz.is-on'), size = on ? on.dataset.qsize : '';
+        if (sizes.length > 1 && !size) { var er2 = qv.querySelector('.sw-qv-err'); if (er2) er2.hidden = false; return; }
+        if (window.UrbanCart) { window.UrbanCart.add(p.slug, 1, size); close(); }
+        else location.href = p.url;
+      }
+    };
+  }
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && qv && qv.classList.contains('is-open')) close(); });
+  document.addEventListener('click', function (e) {
+    var f = e.target.closest('.js-fav'); if (f) { e.preventDefault(); e.stopPropagation(); window.UrbanFav.toggle(f.dataset.fav); return; }
+    var q = e.target.closest('.js-qv'); if (q) { e.preventDefault(); open(q.dataset.qv, q); return; }
+  });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
+  window.UrbanQuickView = { open: open, close: close };
 })();

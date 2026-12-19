@@ -260,6 +260,7 @@
     if (typeof fbq === 'function') fbq('track', 'AddToCart', { content_ids: [p.sku || p.slug], content_type: 'product', value: p.price, currency: 'UAH' });
     const t = $('#cartToast'); t.classList.remove('hidden'); clearTimeout(add._t); add._t = setTimeout(() => t.classList.add('hidden'), 3500);
   }
+  window.UrbanCart = { add: (slug, qty, size) => add(slug, qty || 1, size || ''), open: () => open('items') };  // для «Швидкого перегляду»
   function setQty(key, d) {
     const it = items.find(i => keyOf(i) === key); if (!it) return;
     it.qty += d; if (it.qty <= 0) items = items.filter(i => i !== it);
