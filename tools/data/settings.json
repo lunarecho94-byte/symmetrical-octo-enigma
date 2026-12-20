@@ -2,14 +2,7 @@
     "_опис": "Налаштування каталогу. markup — націнка в гривнях до закупівельної (дроп) ціни; змінюється з панелі керування. min_sizes — мінімум розмірів у наявності, менше — товар ховається (речі одного розміру не зачіпає). pinned — артикули товарів, закріплених на самому початку каталогу (саме в такому порядку), перед новинками. prepay — обовʼязкова передоплата в гривнях. pay_jar — посилання на банку Монобанку (https://send.monobank.ua/jar/...) для онлайн-оплати; порожнє — кнопки «Оплатити» немає, реквізити надсилає менеджер.",
     "markup": 500,
     "min_sizes": 3,
-    "pinned": [
-        "6027 рож",
-        "6025 син",
-        "6025 чор",
-        "6027 сір",
-        "6028 беж",
-        "5634860"
-    ],
+    "pinned": [],
     "prepay": 150,
     "pay_jar": "",
     "cat_banners": {
@@ -19,5 +12,11 @@
         "sweaters": "bazovyi-holf-na-mikroflisi-chornyi-3849047",
         "men-jackets": "kurtka-stobana-baza-575990",
         "women": "zhinocha-uteplena-kurtka-chorna-na-pukhu-5508388"
-    }
+    },
+    "hero": [
+        "zhinocha-uteplena-kurtka-rozheva-korotka-5582634",
+        "zhinocha-uteplena-kurtka-synia-na-pukhu-5508385",
+        "zhinocha-uteplena-kurtka-chorna-na-pukhu-5508388",
+        "zhinocha-uteplena-kurtka-svitlo-sira-korotka-5563086"
+    ]
 }
