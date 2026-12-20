@@ -2282,3 +2282,30 @@ a, button, [role="button"], label, summary, select, .size-btn, .sw-fp-chip, .sw-
   html:not(.dark) body.u-theme .u-header .u-icon-btn:hover { opacity: 1 !important; }
   .u-garland::after { animation: none !important; }
 }
+
+/* ===== Центрування й банер (20.12.2026, скарга власника: «чорний квадрат», «відцентруй сайт») ===== */
+/* банер: 4 фото завжди на всю ширину — без порожнього чорного поля праворуч на широких екранах */
+@media (min-width: 768px) {
+  .st-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .st-strip a { aspect-ratio: auto !important; max-height: none !important; height: clamp(380px, 36vw, 640px); }
+  .st-strip img { object-position: center 25%; }
+}
+.st-hero { background: #2b2b2e; }
+/* однакова ширина всіх блоків головної (як у шапки й категорій) */
+html body #catalog > .max-w-6xl, html body #delivery > .max-w-6xl { max-width: 80rem !important; }
+/* телефон: логотип рівно по центру — по дві іконки з кожного боку */
+@media (max-width: 639px) {
+  html body .u-header-row { grid-template-columns: 40px 40px minmax(0, 1fr) 40px 40px !important; gap: 0 !important; padding: 0 .5rem !important; }
+  html body .u-header-left, html body .u-header-icons { display: contents !important; }
+  html body .u-header-row #menuBtn { grid-column: 1; grid-row: 1; justify-self: start; }
+  html body .u-header-row .js-fav-link { grid-column: 2; grid-row: 1; justify-self: start; }
+  html body .u-header-row .u-logo { grid-column: 3; grid-row: 1; justify-self: center; font-size: 1.85rem !important; }
+  html body .u-header-row #searchBtn { grid-column: 4; grid-row: 1; justify-self: end; }
+  html body .u-header-row .js-cart-open { grid-column: 5; grid-row: 1; justify-self: end; }
+  html body .u-header-row .u-icon-btn { width: 40px; height: 40px; }
+  html body .u-header-row > .u-search, html body .u-header-left > .u-search { display: none !important; }
+  /* кнопка «Вгору» не закриває фільтри й товари — на телефоні є нижнє меню */
+  #toTop { display: none !important; }
+}
+html body .st-hero .st-strip, html body #heroStrip { max-width: none !important; width: 100% !important; margin: 0 !important; }
+html body .st-hero .st-hero-txt { max-width: none !important; width: auto !important; left: 0 !important; right: 0 !important; margin: 0 auto !important; align-items: center !important; text-align: center !important; }
