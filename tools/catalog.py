@@ -676,3 +676,10 @@ for _p in P:
     if _p.get('cat') != 'acc' and 'Аксесуар' in str(_p.get('badge', '')):
         _t = _p.get('name', '') + ' ' + str(_p.get('material', ''))
         _p['badge'] = '🔥 На флісі' if _re.search(r'фліс|флис', _t, _re.I) else ('❄️ Зима' if _re.search(r'утепл|зим|пух|хутр|синтепон', _t, _re.I) else '🆕 Новинка')
+# Розміри завжди від меншого до більшого (22.12.2026): постачальники дають їх у довільному порядку.
+_SZ = ['XXXS', 'XXS', 'XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL', '5XL', '6XL', '7XL', '8XL']
+def _szkey(x):
+    x = str(x).strip().upper(); m = _re.match(r'\d+', x)
+    return (0, _SZ.index(x)) if x in _SZ else (1, int(m.group())) if m else (2, 0)
+for _p in P:
+    if _p.get('sizes'): _p['sizes'] = sorted(_p['sizes'], key=_szkey)

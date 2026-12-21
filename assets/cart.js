@@ -140,7 +140,7 @@
           <a href="/" class="mt-4 inline-flex items-center gap-2 font-semibold text-fire-600 hover:text-fire-700">Перейти до каталогу <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
         </div>
         <div id="cartFooter" class="shrink-0 border-t border-slate-200 px-5 py-4" style="padding-bottom:max(1rem,env(safe-area-inset-bottom))">
-          <div class="flex items-end justify-between"><span class="text-slate-500">Разом</span><span class="font-display font-extrabold text-2xl text-fire-600"><span class="js-cart-total">0</span> грн</span></div>
+          <div class="flex items-end justify-between"><span class="text-slate-500">Разом</span><span class="font-display font-extrabold text-2xl text-fire-600"><span class="js-cart-total">0</span> ₴</span></div>
           <button type="button" id="cartCheckout" class="mt-3 w-full min-h-[52px] rounded-xl bg-buy-600 hover:bg-buy-700 text-white font-bold text-lg transition">Оформити замовлення</button>
           <p class="mt-2 text-center text-xs text-slate-500">Доставку оплачуєте наперед • <b class="text-fire-600">товар — тільки після примірки</b></p>
         </div>
@@ -216,7 +216,7 @@
               <span class="w-7 text-center font-semibold text-graphite">${i.qty}</span>
               <button type="button" class="w-9 h-9 grid place-items-center text-graphite hover:text-fire-600" data-inc="${esc(i.key)}" aria-label="Більше"><i data-lucide="plus" class="w-4 h-4"></i></button>
             </div>
-            <span class="font-display font-extrabold text-fire-600 whitespace-nowrap">${fmt(i.qty * i.p.price)} грн</span>
+            <span class="font-display font-extrabold text-fire-600 whitespace-nowrap">${fmt(i.qty * i.p.price)} ₴</span>
           </div>
         </div>
         <button type="button" class="self-start w-8 h-8 grid place-items-center rounded-lg text-slate-400 hover:text-red-600" data-del="${esc(i.key)}" aria-label="Видалити"><i data-lucide="trash-2" class="w-4 h-4"></i></button>

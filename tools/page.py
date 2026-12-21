@@ -82,10 +82,9 @@ OUT_BOX = ('<div class="u-gone"><b>Зараз немає в наявності</
 def body(p, *a, **k):
     s = _body(p, *a, **k)
     if p.get('hidden'):   # 22.12.2026: немає в наявності — сторінка лишається (реклама, Google), але замовити не можна
-        s = re.sub(r'<p class="u-stock">.*?</p>', '', s, count=1, flags=re.S)
-        s = re.sub(r'<div id="sizes" class="u-sizes.*?(?=<div class="u-ship">)', lambda m: OUT_BOX, s, count=1, flags=re.S)
+        s = re.sub(r'<!--buy-->.*?<!--/buy-->', lambda m: OUT_BOX, s, count=1, flags=re.S)
         s = re.sub(r'<section id="orderForm".*?</section>', '', s, count=1, flags=re.S)
-        s = re.sub(r'<div id="stickyBar".*?</div>\s*<button.*?</button>\s*</div>', '', s, count=1, flags=re.S)
+        s = re.sub(r'<div id="stickyBar".*?</a>\s*</div>', '', s, count=1, flags=re.S)
     return s
 
 def _body(p, n_img, img, cats, specs, faq, chart=None):
@@ -114,12 +113,12 @@ def _body(p, n_img, img, cats, specs, faq, chart=None):
         hd, rows, note = chart[:3]
         size_table = ('<div class="u-sizetable-wrap"><table class="u-sizetable"><thead><tr>' + ''.join(f'<th>{e(x)}</th>' for x in hd) + '</tr></thead><tbody>'
                       + ''.join('<tr>' + ''.join(f'<td>{e(c)}</td>' for c in r) + '</tr>' for r in rows) + f'</tbody></table></div><p class="u-muted">{e(note)}</p>')
-    return f'''<body class="u-theme u-pdp bg-white text-slate-800 font-sans antialiased">
+    return f'''<body class="u-theme vx u-pdp bg-white text-slate-800 font-sans antialiased">
 
   {header()}
 
   <main id="top">
-    <nav class="u-crumbs" aria-label="Навігація"><a href="/">Головна</a><span>/</span><a href="/?cat={p['cat']}#catalog">{e(cat_title)}</a><span>/</span><b>{e(p['name'])}</b></nav>
+    <nav class="vx-crumbs" aria-label="Навігація"><a href="/?cat={p['cat']}#catalog" class="vx-back"><i data-lucide="arrow-left"></i>Назад</a><a href="/">Головна</a><i data-lucide="chevron-right"></i><a href="/?cat={p['cat']}#catalog">{e(cat_title)}</a><i data-lucide="chevron-right"></i><b>{e(p['name'])}</b></nav>
 
     <section class="u-pdp-grid">
       <!-- Галерея -->
@@ -136,30 +135,28 @@ def _body(p, n_img, img, cats, specs, faq, chart=None):
 
       <!-- Покупка -->
       <div class="u-buy">
-        <p class="u-buy-kicker">{('<a href="/?brand=' + p['brand'] + '#catalog" class="u-buy-brand">' + e(BR.name(p['brand'])) + '</a> · ') if p.get('brand') else ''}{e(cat_title)}</p>
+        <div class="vx-kick"><span>{e(BR.name(p['brand'])) if p.get('brand') else e(cats[p['cat']][1])}</span><small>Артикул: <b>{e(p['art'])}</b></small></div>
         <h1 class="u-buy-title">{e(p['name'])}</h1>
-        <p class="u-buy-sku">Артикул: {e(p['art'])}</p>
-        <p class="u-buy-price">{fmt(p['price'])} грн</p>
-        <p class="u-stock"><span class="u-stock-dot" aria-hidden="true"></span><b>В наявності</b>{('<span>розміри: ' + ' · '.join(e(x) for x in p['sizes']) + '</span>') if p['sizes'] else ''}</p>
-
-        <div id="sizes" class="u-sizes scroll-mt-24">
-          <div class="u-sizes-head"><span>Розмір</span><a href="#sizeInfo" class="u-link" onclick="document.getElementById('sizeInfo').open=true">Таблиця розмірів</a></div>
+        <div class="vx-prow"><span class="u-buy-price">{fmt(p['price'])} ₴</span>{f'<span class="vx-badge">{e(p["badge"])}</span>' if p.get('badge') else ''}{'' if p.get('hidden') else '<span class="vx-avail">В наявності</span>'}</div>
+        <!--buy-->
+        <div id="sizes" class="vx-sizes scroll-mt-24">
+          <div class="vx-sh"><div><span>Розміри в наявності</span><b>{len(p['sizes'])}</b><small>оберіть свій нижче</small></div><div><span>Ваш розмір</span><b class="js-size-big">—</b><a href="#sizeInfo" onclick="document.getElementById('sizeInfo').open=true"><i data-lucide="ruler"></i>Таблиця розмірів</a></div></div>
           <div class="size-grid" role="radiogroup" aria-label="Розмір">{sizes}</div>
           <p class="js-size-error hidden u-err">Будь ласка, оберіть розмір</p>
+          <p class="vx-tip">Не впевнені з розміром? Напишіть менеджеру свій зріст і вагу, підкажемо за кілька хвилин.</p>
         </div>
-
-        <div id="buyBox" class="u-buy-btns">
-          <button type="button" data-add-to-cart="{e(p['slug'])}" class="u-btn-main">Додати в кошик</button>
-          <button type="button" class="u-fav js-fav u-buy-fav" data-fav="{e(p['slug'])}" aria-pressed="false" aria-label="Додати в обране"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 5.2 3 1.6-1.9 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg></button>
-          <a href="#orderForm" class="js-need-size u-btn-line">Купити в 1 клік</a>
+        <div id="buyBox" class="vx-buy">
+          <a href="#orderForm" class="js-need-size vx-go"><i data-lucide="zap"></i>Оформити замовлення</a>
+          <button type="button" data-add-to-cart="{e(p['slug'])}" class="vx-b2"><i data-lucide="shopping-bag"></i>Додати в кошик</button>
+          <button type="button" class="vx-b2 vx-b2f js-fav" data-fav="{e(p['slug'])}" aria-pressed="false" aria-label="Додати в обране"><svg class="vx-heart" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 5.2 3 1.6-1.9 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg><span>В обране</span></button>
         </div>
-
+        <!--/buy-->
         {('<p class="u-origin"><i data-lucide="shield-check" class="w-5 h-5"></i><span><b>Оригінал ' + e(BR.name(p['brand'])) + '.</b> Походження підтверджено постачальником' + ((': ' + e(p['proof'].get('proof'))) if p.get('proof') and p['proof'].get('proof') else '') + '.</span></p>') if p.get('origin') == 'original' else ''}
-        <div class="u-ship"><i data-lucide="truck" class="w-5 h-5"></i><div><b>Доставка Новою Поштою — {PREPAY} грн</b><span>Оплачуєте наперед, товар — після примірки у відділенні. Отримаєте орієнтовно <b class="js-eta">за 1–3 дні</b>.</span></div></div>
-        <ul class="u-perks">
-          <li><i data-lucide="wallet" class="w-5 h-5"></i><span><b>Оплата товару після примірки</b> — доставку оплачуєте наперед</span></li>
-          <li><i data-lucide="truck" class="w-5 h-5"></i><span><b>Доставка 1–3 дні</b> по всій Україні, відправка в день замовлення</span></li>
-          <li><i data-lucide="rotate-cw" class="w-5 h-5"></i><span><b>Обмін і повернення 14 днів</b>, якщо річ не підійшла</span></li>
+        <div class="vx-tgbox"><i data-lucide="send"></i><div><b>Новинки першими в Telegram</b><p>Щодня публікуємо нові моделі з фото, розмірами й цінами.</p></div><a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener">Підписатися на канал</a></div>
+        <ul class="vx-perks">
+          <li><i data-lucide="truck"></i><p><b>Доставка Новою Поштою — {PREPAY} грн</b>Оплачуєте наперед. Отримаєте орієнтовно <span class="js-eta">за 1–3 дні</span>.</p></li>
+          <li><i data-lucide="shield-check"></i><p><b>Оплата товару після примірки</b>Оглядаєте й приміряєте у відділенні, потім платите.</p></li>
+          <li><i data-lucide="refresh-cw"></i><p><b>Обмін і повернення 14 днів</b>Якщо річ не підійшла.</p></li>
         </ul>
 
         <div class="u-accs">
@@ -180,7 +177,7 @@ def _body(p, n_img, img, cats, specs, faq, chart=None):
         <div class="u-order-item">
           <img src="{img(p)}" alt="{e(p['name'])}">
           <div><b>{e(p['name'])}</b><span>Арт. {e(p['art'])} • Розмір: <span class="js-size-label">не обрано</span></span></div>
-          <strong>{fmt(p['price'])} грн</strong>
+          <strong>{fmt(p['price'])} ₴</strong>
         </div>
         <form id="orderFormEl" class="u-form" novalidate>
           <input type="text" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
@@ -207,7 +204,7 @@ def _body(p, n_img, img, cats, specs, faq, chart=None):
     <!-- Вам може сподобатись -->
     <section id="related" class="hidden u-wrap">
       <div class="u-row-head"><h2 class="u-h2">Схожі товари</h2><a href="/#catalog" class="u-link">Увесь каталог</a></div>
-      <div id="relatedGrid"></div>
+      <div id="relatedGrid" class="vx-grid"></div>
     </section>
 
     <!-- Нещодавно переглянуті (етап 4) -->
@@ -245,9 +242,10 @@ def _body(p, n_img, img, cats, specs, faq, chart=None):
 
   {footer()}
 
-  <div id="stickyBar" class="u-sticky md:hidden translate-y-full">
-    <div><span class="js-size-label-sticky">Розмір не обрано</span><b>{fmt(p['price'])} грн</b></div>
-    <button type="button" data-add-to-cart="{e(p['slug'])}" class="u-btn-main">У кошик</button>
+  <div id="stickyBar" class="u-sticky vx-sticky md:hidden translate-y-full">
+    <div><span class="js-size-label-sticky">Розмір не обрано</span><b>{fmt(p['price'])} ₴</b></div>
+    <button type="button" class="vx-fav js-fav" data-fav="{e(p['slug'])}" aria-pressed="false" aria-label="Додати в обране"><svg class="vx-heart" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 5.2 3 1.6-1.9 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg></button>
+    <a href="#orderForm" class="js-need-size vx-go"><i data-lucide="zap"></i>Оформити</a>
   </div>
 
   <button id="toTop" class="u-totop opacity-0 pointer-events-none" aria-label="Вгору"><i data-lucide="arrow-up" class="w-5 h-5"></i></button>

@@ -65,110 +65,55 @@
   <!-- End Meta Pixel Code -->
 
   <!-- Стилі та скрипти з оновленою версією кешування -->
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v210">
+  <link rel="stylesheet" href="/assets/tw.css?v=hn20261017-v211">
 
   <!-- Іконки Lucide -->
-  <script src="/assets/products.js?v=hn20261017-v210"></script>
-  <script src="/assets/shop.js?v=hn20261017-v210"></script>
-  <script src="/assets/icons.js?v=hn20261017-v210" defer></script>
-  <script src="/assets/cart.js?v=hn20261017-v210" defer></script>
+  <script src="/assets/products.js?v=hn20261017-v211"></script>
+  <script src="/assets/shop.js?v=hn20261017-v211"></script>
+  <script src="/assets/icons.js?v=hn20261017-v211" defer></script>
+  <script src="/assets/cart.js?v=hn20261017-v211" defer></script>
 
-  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v210">
+  <link rel="stylesheet" href="/assets/site.css?v=hn20261017-v211">
+  <link rel="stylesheet" href="/assets/vx.css?v=hn20261017-v211">
   <link rel="icon" type="image/png" href="/assets/img/favicon.png">
   <link rel="apple-touch-icon" href="/assets/img/favicon.png">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "OnlineStore", "name": "URBAN", "url": "https://urbangrid.com.ua/", "logo": "https://urbangrid.com.ua/assets/img/favicon.png", "image": "https://urbangrid.com.ua/assets/img/og-urban.jpg", "telephone": "+380974524435", "sameAs": ["https://t.me/urbangrid_ua", "https://www.instagram.com/urban__ua/"], "contactPoint": {"@type": "ContactPoint", "telephone": "+380974524435", "contactType": "customer service", "availableLanguage": ["uk", "ru"]}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "URBAN", "url": "https://urbangrid.com.ua/", "potentialAction": {"@type": "SearchAction", "target": "https://urbangrid.com.ua/?q={search_term_string}", "query-input": "required name=search_term_string"}}</script>
 </head>
 
-<body class="u-theme bg-white text-slate-800 font-sans antialiased">
+<body class="u-theme vx bg-white text-slate-800 font-sans antialiased">
 
-  <header class="u-header sticky top-0 z-40">
-    <div class="u-garland" aria-hidden="true"></div><div class="u-header-row">
-      <div class="u-header-left">
-        <button id="menuBtn" class="u-icon-btn lg:hidden" aria-label="Меню" aria-expanded="false"><i data-lucide="menu" class="w-6 h-6"></i></button>
-        <form class="u-search" action="/" method="get" role="search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="search" name="q" placeholder="пошук товарів" aria-label="Пошук товарів" autocomplete="off" enterkeyhint="search"></form>
-      </div>
-      <a href="/" class="u-logo" aria-label="URBAN — зимовий одяг">URBAN<svg class="u-ny-hat" viewBox="0 0 40 34" aria-hidden="true"><path d="M5 26C8 13 17 4 30 3c-5 5-6 12-4 23z" fill="#C92B29"/><path d="M30 3c4 2 6 6 6 11" stroke="#C92B29" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="36" cy="17" r="4" fill="#fff" stroke="#e5e5e5"/><rect x="2" y="24" width="28" height="8" rx="4" fill="#fff" stroke="#e5e5e5"/></svg></a>
-      <div class="u-header-icons">
-        <a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener" class="u-icon-btn u-hide-sm" aria-label="Telegram-канал URBAN" title="Telegram-канал"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></a>
-        <a href="/?fav=1#catalog" class="u-icon-btn relative js-fav-link" aria-label="Обране" title="Обране"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 5.2 3 1.6-1.9 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg><span class="js-fav-n u-cart-count hidden">0</span></a>
-        <a href="tel:+380974524435" class="u-icon-btn u-hide-sm" aria-label="Зателефонувати: +38 (097) 452-44-35" title="+38 (097) 452-44-35"><i data-lucide="phone" class="w-5 h-5"></i></a>
-        <button type="button" id="searchBtn" class="u-icon-btn lg:hidden" aria-label="Пошук" aria-expanded="false" aria-controls="searchBar"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
-        <button type="button" class="js-cart-open u-icon-btn relative" aria-label="Кошик" title="Кошик"><i data-lucide="shopping-cart" class="w-5 h-5"></i><span class="js-cart-count u-cart-count hidden">0</span></button>
+  <header class="u-header vx-header sticky top-0 z-40">
+    <div class="u-garland vx-garland" aria-hidden="true"></div><div class="vx-hrow">
+      <a href="/" class="vx-logo" aria-label="URBAN — зимовий одяг, на головну"><span class="vx-mark" aria-hidden="true">U<svg class="u-ny-hat" viewBox="0 0 40 34" aria-hidden="true"><path d="M5 26C8 13 17 4 30 3c-5 5-6 12-4 23z" fill="#C92B29"/><path d="M30 3c4 2 6 6 6 11" stroke="#C92B29" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="36" cy="17" r="4" fill="#fff" stroke="#e5e5e5"/><rect x="2" y="24" width="28" height="8" rx="4" fill="#fff" stroke="#e5e5e5"/></svg></span><span class="vx-name"><b>URBAN</b><small>Теплий одяг для міста</small></span></a>
+      <div class="vx-acts">
+        <button type="button" id="searchBtn" class="vx-ib" aria-label="Пошук" aria-expanded="false" aria-controls="searchBar"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+        <a href="viber://chat?number=%2B380974524435" class="vx-hb vx-vb" aria-label="Написати у Viber"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>Viber</span></a>
+        <a href="https://t.me/+380974524435" target="_blank" rel="noopener" class="vx-hb vx-tg" aria-label="Написати в Telegram"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a>
+        <a href="/?fav=1#catalog" class="vx-hb vx-fv js-fav-link" aria-label="Обране"><svg class="vx-heart" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 5.2 3 1.6-1.9 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg><span>Обране</span><i class="js-fav-n vx-n hidden">0</i></a>
+        <button type="button" class="js-cart-open vx-hb vx-ct" aria-label="Кошик"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="15" rx="2.5"/><path d="M3 6l2.5-3h13L21 6M16 10a4 4 0 0 1-8 0"/></svg><span>Кошик</span><i class="js-cart-count vx-n hidden">0</i></button>
       </div>
     </div>
-    <div id="searchBar" class="u-searchbar hidden lg:hidden"><form class="u-search u-search-m" action="/" method="get" role="search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="search" name="q" placeholder="Пошук: назва або артикул" aria-label="Пошук товарів" autocomplete="off" enterkeyhint="search"></form></div>
-    <nav class="u-nav hidden lg:flex"><a href="/?cat=men-jackets#catalog" class="u-nav-link">Чоловічі куртки</a><a href="/?cat=leather#catalog" class="u-nav-link">Шкіра й дублянки</a><a href="/?cat=women#catalog" class="u-nav-link">Жінкам</a><a href="/?cat=vests#catalog" class="u-nav-link">Жилети</a><a href="/?cat=knit#catalog" class="u-nav-link">Костюми</a><a href="/?cat=sweaters#catalog" class="u-nav-link">Светри й кофти</a><a href="/?cat=pants#catalog" class="u-nav-link">Утеплені штани</a><a href="/?cat=hoodies#catalog" class="u-nav-link">Худі й світшоти</a><a href="/?cat=acc#catalog" class="u-nav-link">Аксесуари</a><a href="/#catalog" class="u-nav-link">Усі товари</a><span class="u-nav-time"><i data-lucide="clock" class="w-3.5 h-3.5"></i>Щодня 09:00–21:00</span></nav>
-    <nav id="mobileMenu" class="u-mnav hidden lg:hidden">
-      <form class="u-search u-search-m" action="/" method="get" role="search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="search" name="q" placeholder="пошук товарів" aria-label="Пошук товарів" autocomplete="off" enterkeyhint="search"></form>
-      <a href="/?cat=men-jackets#catalog" class="u-mnav-link">Чоловічі куртки<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/?cat=leather#catalog" class="u-mnav-link">Шкіра й дублянки<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/?cat=women#catalog" class="u-mnav-link">Жінкам<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/?cat=vests#catalog" class="u-mnav-link">Жилети<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/?cat=knit#catalog" class="u-mnav-link">Костюми<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/?cat=sweaters#catalog" class="u-mnav-link">Светри й кофти<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/?cat=pants#catalog" class="u-mnav-link">Утеплені штани<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/?cat=hoodies#catalog" class="u-mnav-link">Худі й світшоти<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/?cat=acc#catalog" class="u-mnav-link">Аксесуари<i data-lucide="chevron-right" class="w-4 h-4"></i></a><a href="/#catalog" class="u-mnav-link">Усі товари<i data-lucide="chevron-right" class="w-4 h-4"></i></a>
-      <a href="tel:+380974524435" class="u-mnav-phone"><i data-lucide="phone" class="w-4 h-4"></i> +38 (097) 452-44-35 <span>щодня 09:00–21:00</span></a>
-      <div class="u-mnav-msg"><a href="https://t.me/+380974524435" target="_blank" rel="noopener">Telegram</a><a href="viber://chat?number=%2B380974524435">Viber</a></div>
-      <a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener" class="u-mnav-tg"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Наш Telegram-канал<small>новинки й знижки першими</small></span></a>
-    </nav>
+    <div id="searchBar" class="vx-sbar hidden"><form class="u-search vx-search" action="/" method="get" role="search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="search" name="q" placeholder="Назва або артикул" aria-label="Пошук товарів" autocomplete="off" enterkeyhint="search"></form></div>
   </header>
 
   <main id="top">
-    <!-- ============ ГОЛОВНИЙ БАНЕР (стиль Staff, 19.12.2026: стрічка з фото товарів + напис і кнопка по центру) ============ -->
-    <section class="st-hero">
-      <div id="heroStrip" class="st-strip" aria-hidden="true"></div>
-      <div class="st-hero-txt">
-        <p class="st-kicker js-ny-kicker">Зимова колекція</p>
-        <h1 class="st-hero-title js-ny-title">Тепло<br><span>для міста</span></h1>
-        <a href="#catalog" class="st-btn js-ny-go"><span class="js-ny-cta">Перейти</span></a>
-        <span id="nyCount" class="st-count" hidden></span>
-      </div>
-    </section>
-    <ul class="st-facts"><li>Примірка перед оплатою</li><li>Обмін і повернення 14 днів</li><li>Нова Пошта 1–3 дні</li></ul>
-    <div class="sw-wrap"><div id="nyQuick" class="sw-quick" aria-label="Швидкий вибір"></div></div>
-
-    <!-- КАТЕГОРІЇ -->
-    <section class="sw-sec">
-      <div class="sw-head"><h2 class="sw-h2">Категорії</h2><a href="#catalog" class="sw-more js-go" data-go="#catalog">Усі товари <i data-lucide="arrow-right" class="w-4 h-4"></i></a></div>
-      <div id="catTiles" class="st-cats"></div>
-    </section>
-
-    <!-- АКЦІЇ: з'являється лише коли в товарів є справжня стара ціна -->
-    <section id="sale" class="sw-sec" hidden>
-      <div class="u-rail-head sw-head"><h2 class="sw-h2">Акції</h2></div>
-      <div id="saleRail" class="u-rail"></div>
-    </section>
-
+    <!-- ============ ГОЛОВНИЙ БАНЕР: немає — каталог одразу, як у VEXARO (22.12.2026) ============ -->
     <!-- КАТАЛОГ -->
-    <section id="catalog" class="pt-6 sm:pt-8 md:pt-10 pb-12 md:pb-16 scroll-mt-16 bg-white">
-      <div class="max-w-6xl mx-auto px-4">
-        <div class="flex items-end justify-between gap-4 flex-wrap mb-6 sm:mb-8">
-          <div>
-            <h2 id="catalogTitle" class="u-section-title">Каталог</h2>
-          </div>
-          <p id="catalogCount" class="text-slate-500 text-sm font-medium"></p>
-        </div>
-        <div id="catFilter" class="cat-filter -mx-4 px-4 mb-5 sm:mb-6" role="tablist" aria-label="Категорії"></div>
-        <!-- Панель каталогу (етап 3 редизайну): фільтри в шторці, обране, сортування -->
-        <div id="catBar" class="sw-cbar">
-          <button type="button" id="fOpen" class="sw-fbtn" aria-haspopup="dialog" aria-controls="fPanel"><i data-lucide="sliders-horizontal" class="w-4 h-4"></i>Фільтри<span id="fCount" class="sw-fcount" hidden></span></button>
-          <button type="button" id="favToggle" class="sw-fbtn" aria-pressed="false"><svg class="sw-heart" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 5.2 3 1.6-1.9 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>Обране<span class="js-fav-n sw-fcount" hidden></span></button>
-          <label class="sw-sort"><span class="sr-only">Сортування</span><select id="fSort" aria-label="Сортування"><option value="">Спочатку нові</option><option value="cheap">Спочатку дешевші</option><option value="dear">Спочатку дорожчі</option></select></label>
+    <section id="catalog" class="vx-w vx-catalog">
+        <div class="vx-title"><h1 id="catalogTitle">Каталог одягу</h1><p id="catalogFound"></p></div>
+        <a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener" class="vx-tgbar"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#229ED9"/><path fill="#fff" d="M17.6 7.1l-2 9.6c-.2.7-.6.8-1.1.5l-3.1-2.3-1.5 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.7-5.2c.3-.2-.1-.3-.4-.1L7.800 12.600l-3-.9c-.7-.2-.7-.7.1-1l11.700-4.500c.6-.2 1.100.1 1 .9z"/></svg><span><b>Новинки щодня в Telegram.</b> Нові моделі з фото, розмірами й цінами в каналі @urbangrid_ua.</span><em>Підписатися</em><i data-lucide="arrow-right"></i></a>
+        <div id="catFilter" class="cat-filter vx-cats" role="tablist" aria-label="Категорії"></div>
+        <div id="catBar" class="vx-bar">
+          <button type="button" id="fOpen" class="vx-fbtn" aria-haspopup="dialog" aria-controls="fPanel"><i data-lucide="sliders-horizontal"></i>Фільтри<span id="fCount" class="sw-fcount" hidden></span></button>
+          <button type="button" id="favToggle" class="vx-fbtn vx-favt" aria-pressed="false" aria-label="Показати обране"><svg class="vx-heart" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 5.2 3 1.6-1.9 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg></button>
+          <p id="catalogCount"></p>
+          <label class="vx-sort"><span class="sr-only">Сортування</span><select id="fSort" aria-label="Сортування"><option value="">Нові поставки</option><option value="cheap">Від дешевих до дорогих</option><option value="dear">Від дорогих до дешевих</option></select></label>
         </div>
         <div id="fPills" class="sw-pills"></div>
-        <div id="catalogGrid" class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-6"></div>
+        <div id="catalogGrid" class="vx-grid"></div>
         <p id="catalogEmpty" class="hidden mt-10 text-center text-slate-500" data-default="1">За цими умовами нічого не знайдено. Спробуйте скинути фільтри або змінити запит.</p>
         <div class="text-center mt-8"><button type="button" id="catalogMore" class="u-btn u-btn-dark hidden">Показати ще</button></div>
-      </div>
-    </section>
-
-    <!-- ПЕРЕВАГИ (лише справжні умови магазину) -->
-    <section class="sw-benefits">
-      <div class="sw-wrap">
-        <h2 class="sw-h2">Чому купують в URBAN</h2>
-        <div class="sw-ben-grid">
-          <div class="sw-ben"><i data-lucide="shirt" class="w-6 h-6"></i><b>Примірка перед оплатою</b><p>Оглядаєте й приміряєте річ у відділенні Нової Пошти. Не підійшло — не берете.</p></div>
-          <div class="sw-ben"><i data-lucide="truck" class="w-6 h-6"></i><b>Доставка 1–3 дні</b><p>Відправляємо Новою Поштою в день замовлення або наступного дня, по всій Україні.</p></div>
-          <div class="sw-ben"><i data-lucide="rotate-cw" class="w-6 h-6"></i><b>Обмін і повернення 14 днів</b><p>Не той розмір — обміняємо або повернемо гроші за законом про захист прав споживачів.</p></div>
-          <div class="sw-ben"><i data-lucide="message-circle" class="w-6 h-6"></i><b>Менеджер на звʼязку</b><p>Щодня 09:00–21:00 у Telegram і Viber. Допоможемо з розміром і замовленням.</p></div>
-        </div>
-      </div>
     </section>
 
     <!-- ДОСТАВКА -->
@@ -185,33 +130,11 @@
       </div>
     </section>
 
-    <!-- ВІДГУКИ: лише справжні. Поки їх немає — запрошення залишити відгук -->
-    <section id="reviews" class="sw-sec">
-      <div class="sw-head"><h2 class="sw-h2">Відгуки покупців</h2></div>
-      <div id="reviewsBox" class="sw-rev-empty">
-        <p><b>Ми щойно відкрили новий каталог і збираємо перші відгуки.</b> Купили в URBAN? Розкажіть, як сіла річ і як пройшла доставка — опублікуємо ваш справжній відгук.</p>
-        <a href="https://t.me/+380974524435" target="_blank" rel="noopener" class="sw-btn sw-btn-dark">Написати відгук у Telegram</a>
-      </div>
-    </section>
-
     <!-- FAQ -->
     <section id="faq" class="py-14 md:py-20 scroll-mt-16">
       <div class="max-w-3xl mx-auto px-4">
         <h2 class="font-display font-extrabold text-2xl sm:text-3xl md:text-4xl text-center text-graphite">Часті запитання</h2>
         <div id="faqList" class="mt-10 space-y-3"></div>
-      </div>
-    </section>
-    <!-- СОЦМЕРЕЖІ -->
-    <section id="tg-channel" class="sw-social" aria-label="URBAN у соцмережах">
-      <div class="sw-wrap sw-soc-grid">
-        <a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener" class="sw-soc sw-soc-tg">
-          <span class="sw-soc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></span>
-          <span><b>Telegram-канал @urbangrid_ua</b><small>Новинки з фото, цінами й розмірами — першими</small></span><i data-lucide="arrow-right" class="w-5 h-5"></i>
-        </a>
-        <a href="https://www.instagram.com/urban__ua/" target="_blank" rel="noopener" class="sw-soc sw-soc-ig">
-          <span class="sw-soc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span>
-          <span><b>Instagram @urban__ua</b><small>Образи, нові моделі й живі фото</small></span><i data-lucide="arrow-right" class="w-5 h-5"></i>
-        </a>
       </div>
     </section>
   </main>
@@ -235,15 +158,23 @@
   <div id="qv" class="sw-qv" role="dialog" aria-modal="true" aria-label="Швидкий перегляд" aria-hidden="true"></div>
 
   <!-- ===================== БЛОК 11: ФУТЕР ===================== -->
-  <footer class="u-footer">
-    <div class="u-footer-in">
-      <div class="u-f-brand"><a href="/" class="u-f-logo">URBAN</a><p>Теплий одяг для міста та зими.</p><p class="u-f-copy">© 2026 URBAN</p></div>
-      <div><p class="u-f-h">Каталог</p><a href="/?cat=men-jackets#catalog">Чоловічі куртки</a><a href="/?cat=leather#catalog">Шкіра й дублянки</a><a href="/?cat=women#catalog">Жінкам</a><a href="/?cat=vests#catalog">Жилети</a><a href="/?cat=knit#catalog">Костюми</a><a href="/?cat=sweaters#catalog">Светри й кофти</a><a href="/?cat=pants#catalog">Утеплені штани</a><a href="/?cat=hoodies#catalog">Худі й світшоти</a><a href="/?cat=acc#catalog">Аксесуари</a><a href="/#catalog">Усі товари</a></div>
-      <div><p class="u-f-h">Клієнтам</p><a href="/#delivery">Оплата і доставка</a><a href="#returnModal" class="js-open-modal" data-modal="returnModal">Обмін і повернення 14 днів</a><a href="#privacyModal" class="js-open-modal" data-modal="privacyModal">Політика конфіденційності</a><a href="/#faq">Часті запитання</a></div>
-      <div><p class="u-f-h">Контактна інформація</p><a href="tel:+380974524435" class="u-f-phone"><i data-lucide="phone" class="w-4 h-4"></i>+38 (097) 452-44-35</a><p>Щодня 09:00–21:00, заявки на сайті — цілодобово</p><p><a href="https://t.me/+380974524435" target="_blank" rel="noopener">Telegram</a> · <a href="viber://chat?number=%2B380974524435">Viber</a></p><a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener" class="u-f-tg"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Telegram-канал @urbangrid_ua</a></div>
+  <footer class="u-footer vx-footer">
+    <div class="vx-ben"><div class="vx-w">
+      <div><i data-lucide="truck"></i><p><b>Доставка 1–3 дні</b>Відправляємо Новою Поштою по всій Україні щодня.</p></div>
+      <div><i data-lucide="shield-check"></i><p><b>Оплата після примірки</b>Наперед лише доставка. За товар платите у відділенні, коли приміряли.</p></div>
+      <div><i data-lucide="refresh-cw"></i><p><b>Обмін та повернення</b>14 днів на обмін або повернення коштів згідно із законом України.</p></div>
+    </div></div>
+    <div class="vx-w vx-fcols">
+      <div class="vx-fb"><a href="/" class="vx-logo" aria-label="URBAN — зимовий одяг, на головну"><span class="vx-mark" aria-hidden="true">U<svg class="u-ny-hat" viewBox="0 0 40 34" aria-hidden="true"><path d="M5 26C8 13 17 4 30 3c-5 5-6 12-4 23z" fill="#C92B29"/><path d="M30 3c4 2 6 6 6 11" stroke="#C92B29" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="36" cy="17" r="4" fill="#fff" stroke="#e5e5e5"/><rect x="2" y="24" width="28" height="8" rx="4" fill="#fff" stroke="#e5e5e5"/></svg></span><span class="vx-name"><b>URBAN</b><small>Теплий одяг для міста</small></span></a><p>Зимовий і демісезонний одяг для чоловіків і жінок. Прямі поставки зі складів в Україні.</p><p>Пн–Нд: 09:00 – 21:00 (без вихідних)</p></div>
+      <div><p class="vx-fh">Каталог</p><a href="/?cat=men-jackets#catalog">Чоловічі куртки</a><a href="/?cat=leather#catalog">Шкіра й дублянки</a><a href="/?cat=women#catalog">Жінкам</a><a href="/?cat=vests#catalog">Жилети</a><a href="/?cat=knit#catalog">Костюми</a><a href="/?cat=sweaters#catalog">Светри й кофти</a><a href="/?cat=pants#catalog">Утеплені штани</a><a href="/?cat=hoodies#catalog">Худі й світшоти</a><a href="/?cat=acc#catalog">Аксесуари</a><a href="/#catalog">Усі товари</a></div>
+      <div><p class="vx-fh">Умови</p><a href="/#delivery">Доставка й оплата</a><a href="/#faq">Часті запитання</a><a href="#returnModal" class="js-open-modal" data-modal="returnModal">Повернення протягом 14 днів</a><a href="#privacyModal" class="js-open-modal" data-modal="privacyModal">Політика конфіденційності</a></div>
+      <div><p class="vx-fh">Контакти</p><a href="tel:+380974524435"><i data-lucide="phone"></i>+38 (097) 452-44-35</a><a href="viber://chat?number=%2B380974524435"><i data-lucide="message-circle"></i>Viber</a><a href="https://t.me/+380974524435" target="_blank" rel="noopener"><i data-lucide="send"></i>Telegram</a><a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener"><i data-lucide="bell"></i>Канал з новинками</a><a href="https://www.instagram.com/urban__ua/" target="_blank" rel="noopener"><i data-lucide="instagram"></i>@urban__ua</a></div>
     </div>
-    <div class="u-f-note">Колір або відтінок виробу на фото може трохи відрізнятися від реального. Характеристики товару можуть змінюватися виробником без повідомлення.</div>
-    <nav class="u-bnav" aria-label="Швидке меню"><a href="/" class="u-bnav-i"><i data-lucide="home" class="w-5 h-5"></i><span>Головна</span></a><a href="/#catalog" class="u-bnav-i"><i data-lucide="layout-grid" class="w-5 h-5"></i><span>Каталог</span></a><button type="button" class="u-bnav-i js-bnav-search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>Пошук</span></button><a href="https://t.me/+380974524435" target="_blank" rel="noopener" class="u-bnav-i"><i data-lucide="message-circle" class="w-5 h-5"></i><span>Написати</span></a><button type="button" class="u-bnav-i js-cart-open"><span class="relative"><i data-lucide="shopping-cart" class="w-5 h-5"></i><span class="js-cart-count u-cart-count hidden">0</span></span><span>Кошик</span></button></nav>
+    <div class="vx-w vx-fend">
+      <span class="vx-holi">❄️ З прийдешніми зимовими святами! ✨</span>
+      <p>© 2026 URBAN. Всі права захищено.</p>
+      <div class="u-f-note vx-fnote"><span>Відтінок на фото може трохи відрізнятися від реального.</span></div>
+    </div>
   </footer>
 
   <button type="button" id="toTop" aria-label="Повернутися на початок сторінки" title="Вгору"
@@ -310,7 +241,8 @@
     empty.textContent = !(window.PRODUCTS || []).length ? 'Каталог оновлюється — нова колекція зовсім скоро.'
       : state.fav && !FAV.list().length ? 'Тут зʼявляться товари, які ви позначите сердечком ♡ — так зручно порівняти й повернутися до них пізніше.'
       : 'За цими умовами нічого не знайдено. Спробуйте скинути фільтри або змінити запит.';
-    $('#catalogTitle').textContent = state.q ? 'Пошук: «' + state.q + '»' : state.fav ? 'Обране' : 'Каталог';
+    $('#catalogTitle').textContent = state.q ? 'Пошук: «' + state.q + '»' : state.fav ? 'Обране' : state.cat ? (window.CATEGORIES || {})[state.cat] : 'Каталог одягу';
+    { const f = $('#catalogFound'); if (f) f.textContent = total ? 'Знайдено ' + total.toLocaleString('uk-UA') + ' ' + word(total) + ' у наявності' : 'За цими умовами нічого немає'; }
     $('#catalogCount').textContent = total ? total + ' ' + word(total) : '';
     syncTools();
     const left = Math.max(0, total - state.shown);

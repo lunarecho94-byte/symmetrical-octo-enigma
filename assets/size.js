@@ -14,6 +14,7 @@
     });
     $$('.js-size-label').forEach(el => { el.textContent = selected || 'не обрано'; });
     $$('.js-size-label-sticky').forEach(el => { el.textContent = selected ? 'Розмір ' + selected : 'Розмір не обрано'; });
+    $$('.js-size-big').forEach(el => { el.textContent = selected || '—'; });
     if (selected) {
       $$('.js-size-error').forEach(el => el.classList.add('hidden'));
       $$('.js-error[data-for="size"]').forEach(el => el.classList.add('hidden'));

@@ -7,25 +7,25 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
 
   function productCard(p) {
     const discount = p.oldPrice && p.oldPrice > p.price ? Math.round((1 - p.price / p.oldPrice) * 100) : 0;
-    const tags = [p.isNew ? '<span class="u-tag u-tag-new">Новинка</span>' : '', p.badge && !(p.isNew && /Новинка/.test(p.badge)) ? `<span class="u-tag u-tag-cat">${esc(String(p.badge).replace(/^[^\p{L}\p{N}]+/u, ''))}</span>` : '', discount ? `<span class="u-tag u-tag-sale">-${discount}%</span>` : ''].join('');
     const fav = window.UrbanFav && window.UrbanFav.has(p.slug);
     // Картка (етап 3): фото — посилання, сердечко «Обране» і «Швидкий перегляд» — окремі кнопки (не всередині посилання)
+    const sz = p.sizes || [], cat = p.brand ? p.brandName : (window.CATEGORIES || {})[p.cat] || '';
     return `
-      <div class="u-card group" data-slug="${esc(p.slug)}">
-        <span class="u-card-img">
-          <a href="${esc(p.url)}" class="u-card-hit" tabindex="-1" aria-hidden="true">
-            <img src="${esc(p.image)}" alt="${esc(p.name)}" width="600" height="600" loading="lazy" class="u-card-img1">
-            ${p.image2 ? `<img src="${esc(p.image2)}" alt="" width="600" height="600" loading="lazy" class="u-card-img2">` : ''}
+      <div class="vx-card" data-slug="${esc(p.slug)}">
+        <div class="vx-ph">
+          <a href="${esc(p.url)}" tabindex="-1" aria-hidden="true">
+            <img src="${esc(p.image)}" alt="${esc(p.name)}" width="600" height="600" loading="lazy">
+            ${p.image2 ? `<img src="${esc(p.image2)}" alt="" width="600" height="600" loading="lazy" class="vx-ph2">` : ''}
           </a>
-          ${tags ? `<span class="u-tags">${tags}</span>` : ''}
-          <button type="button" class="u-fav js-fav${fav ? ' is-on' : ''}" data-fav="${esc(p.slug)}" aria-pressed="${fav ? 'true' : 'false'}" aria-label="${fav ? 'Прибрати з обраного' : 'Додати в обране'}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 5.2 3 1.6-1.9 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg></button>
-          <button type="button" class="u-qv-btn js-qv" data-qv="${esc(p.slug)}">Швидкий перегляд</button>
-        </span>
-        <a href="${esc(p.url)}" class="u-card-body">
-          ${p.brand ? `<span class="u-card-brand">${esc(p.brandName)}${p.origin === 'original' ? ' · оригінал' : ''}</span>` : ''}
-          <span class="u-card-name">${esc(p.name)}</span>
-          <span class="u-card-price">${fmt(p.price)} грн${discount ? ` <s>${fmt(p.oldPrice)} грн</s>` : ''}</span>
-          ${(p.sizes && p.sizes.length) ? `<span class="u-card-sizes">${p.sizes.map(esc).join(' · ')}</span>` : ''}
+          ${p.isNew || discount ? `<span class="vx-tags">${p.isNew ? '<i class="vx-new">Новинка</i>' : ''}${discount ? `<i class="vx-sale">-${discount}%</i>` : ''}</span>` : ''}
+          <button type="button" class="vx-fav js-fav${fav ? ' is-on' : ''}" data-fav="${esc(p.slug)}" aria-pressed="${fav ? 'true' : 'false'}" aria-label="${fav ? 'Прибрати з обраного' : 'Додати в обране'}"><svg class="vx-heart" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 5.2 3 1.6-1.9 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg></button>
+          <button type="button" class="vx-qv js-qv" data-qv="${esc(p.slug)}">Швидкий перегляд</button>
+        </div>
+        <a href="${esc(p.url)}" class="vx-cb">
+          <span class="vx-meta"><b>${esc(cat)}</b><small>арт. ${esc(p.art || p.sku)}</small></span>
+          <span class="vx-nm">${esc(p.name)}</span>
+          <span class="vx-szs">${sz.slice(0, 4).map(x => `<i>${esc(x)}</i>`).join('')}${sz.length > 4 ? `<em>+${sz.length - 4}</em>` : ''}</span>
+          <span class="vx-pr">${fmt(p.price)} ₴${discount ? ` <s>${fmt(p.oldPrice)} ₴</s>` : ''}</span>
         </a>
       </div>`;
   }
@@ -70,7 +70,7 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
         if (q.length < 2) { box.classList.add('hidden'); box.innerHTML = ''; return; }
         const hits = window.searchProducts(window.PRODUCTS || [], q);
         box.innerHTML = hits.length
-          ? hits.slice(0, 6).map(p => `<a href="${esc(p.url)}" class="u-sugg-item" role="option"><img src="${esc(p.image)}" alt="" width="48" height="48" loading="lazy"><span><b>${esc(p.name)}</b><small>${esc(p.sku || '')}</small></span><em>${fmt(p.price)} грн</em></a>`).join('') +
+          ? hits.slice(0, 6).map(p => `<a href="${esc(p.url)}" class="u-sugg-item" role="option"><img src="${esc(p.image)}" alt="" width="48" height="48" loading="lazy"><span><b>${esc(p.name)}</b><small>${esc(p.sku || '')}</small></span><em>${fmt(p.price)} ₴</em></a>`).join('') +
             `<a href="/?q=${encodeURIComponent(q)}#catalog" class="u-sugg-all" data-all>Усі результати (${hits.length})</a>`
           : `<p class="u-sugg-none">Нічого не знайдено за запитом «${esc(q)}». Спробуйте інше слово або артикул.</p>`;
         box.classList.remove('hidden');
@@ -247,7 +247,7 @@ try { document.documentElement.classList.remove('dark'); localStorage.setItem('t
       (imgs.length > 1 ? '<div class="sw-qv-th">' + imgs.map(function (u, i) { return '<button type="button" data-img="' + esc(u) + '"' + (i ? '' : ' class="is-on"') + '><img src="' + esc(u) + '" alt="" width="80" height="80"></button>'; }).join('') + '</div>' : '') + '</div>' +
       '<div class="sw-qv-info"><span class="sw-qv-cat">' + esc(cats[p.cat] || '') + '</span><h3 class="sw-qv-name">' + esc(p.name) + '</h3>' +
       '<span class="sw-qv-art">Артикул: ' + esc(p.art || p.sku) + '</span>' +
-      '<div class="sw-qv-price">' + fmt(p.price) + ' грн' + (p.oldPrice && p.oldPrice > p.price ? ' <s>' + fmt(p.oldPrice) + ' грн</s>' : '') + '</div>' +
+      '<div class="sw-qv-price">' + fmt(p.price) + ' ₴' + (p.oldPrice && p.oldPrice > p.price ? ' <s>' + fmt(p.oldPrice) + ' ₴</s>' : '') + '</div>' +
       (sizes.length ? '<div class="sw-qv-sz-h">Розмір</div><div class="sw-qv-sizes">' + sizes.map(function (s) { return '<button type="button" class="sw-qv-sz' + (one ? ' is-on' : '') + '" data-qsize="' + esc(s) + '">' + esc(s) + '</button>'; }).join('') + '</div><p class="sw-qv-err" hidden>Оберіть розмір</p>' : '') +
       '<div class="sw-qv-act"><button type="button" class="sw-btn sw-btn-dark sw-qv-add">Додати в кошик</button><button type="button" class="u-fav js-fav sw-qv-fav" data-fav="' + esc(p.slug) + '">' + HEART + '</button></div>' +
       '<a class="sw-qv-more" href="' + esc(p.url) + '">Детальніше про товар, розмірна сітка →</a>' +
