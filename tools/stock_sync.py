@@ -15,12 +15,16 @@ import urban
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ST = os.path.join(ROOT, 'tools', 'data', 'stock.json')
 JUNK = re.compile(r'брак|уцін|нюанс|sempl|семпл', re.I)
-ONE = re.compile(r'^(сірий|червоний|чорний|білий|синій|бежевий|зелений|рожевий)$|standa?rt|one ?size|універсал', re.I)
+ONE = re.compile(r'^(сірий|червоний|чорний|білий|синій|бежевий|зелений|рожевий)$|standa?rt|one ?size|універсал|универсал|^кепка$|^шапка$', re.I)
 
 def pairs():
     from catalog import P
     db = json.load(open(os.path.join(ROOT, 'tools', 'data', 'mydrop_db.json'), encoding='utf-8'))['items']
-    print(json.dumps([[p['id'], db.get(str(p['id']), {}).get('vid') or 2473] for p in P], separators=(',', ':')))
+    # 22.12.2026: товар із невідомим номером постачальника НЕ запитуємо. Раніше підставлявся номер R.A drop (2473),
+    # MyDrop відповідав «не знайдено», і 20.12 так помилково сховало 267 товарів OWN, PAVLENKO, ONE VL, Mirage та ін.
+    known = [[p['id'], db[str(p['id'])]['vid']] for p in P if db.get(str(p['id']), {}).get('vid')]
+    print(f'Пропущено (невідомий постачальник): {len(P) - len(known)}', file=sys.stderr)
+    print(json.dumps(known, separators=(',', ':')))
 
 def parse_sizes(sz):
     out = []
@@ -35,12 +39,28 @@ def parse_sizes(sz):
         if c and c not in out: out.append(c)
     return out
 
+def _whole_vendor_gone(rows, st):
+    """Запобіжник: якщо «зникли» одразу всі товари постачальника (≥5) — це збій запиту, а не розпродаж. Такі рядки не застосовуємо."""
+    from catalog import P
+    sup = {str(p['id']): p.get('supplier') for p in P}
+    tot, gone = {}, {}
+    for pid, _, _, sz in rows:
+        if st['items'].get(pid, {}).get('in_stock'):
+            tot[sup.get(pid)] = tot.get(sup.get(pid), 0) + 1
+            if sz == 'GONE': gone[sup.get(pid)] = gone.get(sup.get(pid), 0) + 1
+    bad = {k for k, n in gone.items() if n >= 5 and n >= 0.8 * tot[k]}
+    if bad: print('УВАГА, підозрілий збій, не застосовано для:', ', '.join(map(str, bad)))
+    return {pid for pid, _, _, sz in rows if sz == 'GONE' and sup.get(pid) in bad}
+
 def apply(path):
     st = json.load(open(ST, encoding='utf-8'))
     changed = []
+    _rows = [(l.split(':', 3) + ['', '', ''])[:4] for l in open(path, encoding='utf-8').read().strip().split('\n') if ':' in l]
+    _skip = _whole_vendor_gone(_rows, st)
     for line in open(path, encoding='utf-8').read().strip().split('\n'):
         if ':' not in line: continue
         pid, aw, drop, sz = (line.split(':', 3) + ['', '', ''])[:4]
+        if pid in _skip: continue
         new = {'in_stock': False, 'sizes': [], 'drop': None} if sz == 'GONE' else None
         if new is None:
             sizes = parse_sizes(sz)
