@@ -146,7 +146,7 @@
   function applyPhoneMask(input) {
     input.addEventListener('input', () => {
       let v = input.value.replace(/\D/g, '');
-      if (v.startsWith('380')) v = v.slice(2); else if (v.startsWith('80')) v = v.slice(1); else if (v.length > 0 && !v.startsWith('0')) v = '0' + v;
+      if (v.startsWith('38')) v = v.slice(2); v = v.replace(/^0+/, '0').replace(/^0?380/, '0'); if (v && v[0] !== '0') v = '0' + v;
       v = v.slice(0, 10);
       let f = '+38 (';
       if (v.length > 0) f += v.slice(0, 3);
