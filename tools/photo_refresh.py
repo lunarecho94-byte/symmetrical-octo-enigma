@@ -45,18 +45,8 @@ def square(path):
         im = trim_bars(im)
     except Exception:
         pass
-    W, H = im.size
-    sc = max(1000 / W, 1000 / H)
-    bg = im.resize((max(1, round(W * sc)), max(1, round(H * sc))), Image.LANCZOS)
-    bg = bg.crop(((bg.width - 1000) // 2, (bg.height - 1000) // 2, (bg.width - 1000) // 2 + 1000, (bg.height - 1000) // 2 + 1000))
-    bg = ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(40))).enhance(1.05)
-    bg = Image.blend(bg, Image.new('RGB', (1000, 1000), 'white'), 0.35)
-    s2 = min(1000 / W, 1000 / H)
-    fg = im.resize((max(1, round(W * s2)), max(1, round(H * s2))), Image.LANCZOS)
-    # різкість: маленький оригінал розтягнуто сильніше — підтягуємо більше; великий — ледь-ледь
-    fg = fg.filter(ImageFilter.UnsharpMask(radius=1.2, percent=70, threshold=2) if s2 > 1.15 else ImageFilter.UnsharpMask(radius=0.8, percent=35, threshold=3))
-    bg.paste(fg, ((1000 - fg.width) // 2, (1000 - fg.height) // 2))
-    return bg
+    from photo_fill import simple
+    return simple(im)  # 22.12.2026: фото на всю рамку. УВАГА: повторний запуск замінить фото, складені 22.12 з виділенням речі
 
 
 def sig(im):

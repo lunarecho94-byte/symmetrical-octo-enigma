@@ -126,10 +126,16 @@
         try {
           const bm = await createImageBitmap(await (await fetch('/vendor/products/uploads/' + f)).blob());
           const W = bm.width, H = bm.height;
-          ctx.filter = 'none'; ctx.fillStyle = '#f4f4f5'; ctx.fillRect(0, 0, 1000, 1000);
-          const sc = Math.max(1000 / W, 1000 / H); ctx.filter = 'blur(40px) brightness(1.05)'; ctx.drawImage(bm, (1000 - W * sc) / 2, (1000 - H * sc) / 2, W * sc, H * sc);
-          ctx.filter = 'none'; ctx.fillStyle = 'rgba(255,255,255,0.35)'; ctx.fillRect(0, 0, 1000, 1000);
-          const s2 = Math.min(1000 / W, 1000 / H); ctx.drawImage(bm, (1000 - W * s2) / 2, (1000 - H * s2) / 2, W * s2, H * s2);
+          // 22.12.2026: фото на всю рамку, без розмитих смуг (та сама логіка, що photo_fill.simple)
+          ctx.filter = 'none'; ctx.imageSmoothingQuality = 'high';
+          if (W >= H) ctx.drawImage(bm, (W - H) / 2, 0, H, H, 0, 0, 1000, 1000);
+          else {
+            const m = Math.max(8, Math.round(W * 0.07)), w = 1000 * W / H, l = (1000 - w) / 2, mw = 1000 * m / H;
+            const flat = [0, W - m].every(x => { ctx.drawImage(bm, x, 0, m, H, 0, 0, 16, 200); const d = ctx.getImageData(0, 0, 16, 200).data; let s = 0;
+              for (let y = 0; y < 200; y++) { let lo = 255, hi = 0; for (let k = 0; k < 16; k++) { const v = d[(y * 16 + k) * 4 + 1]; lo = Math.min(lo, v); hi = Math.max(hi, v); } s += hi - lo; } return s / 200 < 16; });
+            if (flat) { ctx.drawImage(bm, 0, 0, m, H, 0, 0, l + mw, 1000); ctx.drawImage(bm, W - m, 0, m, H, 1000 - l - mw, 0, l + mw, 1000); ctx.drawImage(bm, l, 0, w, 1000); }
+            else ctx.drawImage(bm, 0, (H - W) * 0.4, W, W, 0, 0, 1000, 1000);
+          }
           const blob = await cv.convertToBlob({ type: 'image/webp', quality: 0.8 });
           files.push({ name: `${id}-${++n}.webp`, data: new Uint8Array(await blob.arrayBuffer()) });
         } catch (e) { console.warn('[URBAN] фото', id, f, e.message); }

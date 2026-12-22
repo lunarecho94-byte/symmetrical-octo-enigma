@@ -69,4 +69,4 @@ def fix_all(dry=False):
 
 
 if __name__ == '__main__':
-    fix_all('--dry' in sys.argv)
+    sys.exit("Застаріло: з 22.12.2026 фото складає photo_fill.py без розмитих смуг") if "--force" not in sys.argv else fix_all('--dry' in sys.argv)

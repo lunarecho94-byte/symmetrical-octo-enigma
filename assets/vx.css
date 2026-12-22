@@ -304,3 +304,6 @@ html:not(.dark) body.u-theme.vx .u-sugg-item{grid-template-columns:48px minmax(0
 html:not(.dark) body.u-theme.vx .u-sugg-item b{overflow-wrap:anywhere!important}
 html:not(.dark) body.u-theme.vx #fpReset{border-radius:14px!important;text-transform:none!important;letter-spacing:0!important}
 html:not(.dark) body.u-theme.vx #cartItems .border-slate-200.rounded-lg{border-radius:10px!important}
+
+/* Фото скрізь квадратні, на всю рамку (22.12.2026) */
+html:not(.dark) body.u-theme.vx .sw-qv-main{aspect-ratio:1!important;object-fit:cover!important}

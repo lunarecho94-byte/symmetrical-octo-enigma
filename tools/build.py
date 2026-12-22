@@ -27,8 +27,10 @@ LOGO_HDR = '''<a href="/" class="inline-flex items-center gap-2 sm:gap-2.5 font-
         <span class="inline-flex items-center text-lg sm:text-xl font-extrabold tracking-[0.18em] leading-none">URBAN</span>
       </a>'''
 
+PHOTO_V = 2  # версія фото: підняти, якщо фото замінено під тими самими іменами (інакше телефони добу показують старі)
+
 def img(p, n=1):
-    return f'/assets/img/w-{p["id"]}-{n}.webp'
+    return f'/assets/img/w-{p["id"]}-{n}.webp?p={PHOTO_V}'
 
 def short(p):
     return ' • '.join(p['feats'][:2])

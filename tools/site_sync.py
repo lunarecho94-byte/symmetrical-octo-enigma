@@ -109,7 +109,7 @@ def cmd_check(ids):
 
 
 def square(data):
-    """Фото → 1000×1000 WebP тим самим способом, що й URBAN_PHOTOS: розмитий фон + фото цілком, без обрізання."""
+    """Фото → 1000×1000 WebP на всю рамку, без розмитих смуг (photo_fill.simple)."""
     from PIL import Image, ImageEnhance, ImageFilter
     from PIL import ImageOps
     im = ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert('RGB')  # поворот, записаний телефоном (EXIF)
@@ -118,15 +118,8 @@ def square(data):
         im = trim_bars(im)  # прибрати білі смуги, якими постачальник «доробив» фото до квадрата
     except Exception:
         pass
-    W, H = im.size
-    sc = max(1000 / W, 1000 / H)
-    bg = im.resize((max(1, round(W * sc)), max(1, round(H * sc))), Image.LANCZOS)
-    bg = bg.crop(((bg.width - 1000) // 2, (bg.height - 1000) // 2, (bg.width - 1000) // 2 + 1000, (bg.height - 1000) // 2 + 1000))
-    bg = ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(40))).enhance(1.05)
-    bg = Image.blend(bg, Image.new('RGB', (1000, 1000), 'white'), 0.35)
-    s2 = min(1000 / W, 1000 / H)
-    fg = im.resize((max(1, round(W * s2)), max(1, round(H * s2))), Image.LANCZOS)
-    bg.paste(fg, ((1000 - fg.width) // 2, (1000 - fg.height) // 2))
+    from photo_fill import simple
+    bg = simple(im)  # 22.12.2026: фото на всю рамку, без розмитих смуг
     buf = io.BytesIO(); bg.save(buf, 'WEBP', quality=80); return buf.getvalue()
 
 
