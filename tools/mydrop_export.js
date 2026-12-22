@@ -108,7 +108,7 @@
     return Object.values(out).join('\n');
   };
 
-  window.URBAN_PHOTOS = async function (ids, { perProduct = 4, name = 'urban-photos.zip', workers = 6, download = true } = {}) {
+  window.URBAN_PHOTOS = async function (ids, { perProduct = 10, name = 'urban-photos.zip', workers = 6, download = true } = {}) {
     const crcT = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
     const crc = (u) => { let c = 0xFFFFFFFF; for (let i = 0; i < u.length; i++) c = crcT[(c ^ u[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
     const queue = ids.map(e => Array.isArray(e) ? e : [e, null]), files = [], details = [];

@@ -22,7 +22,7 @@ DATA = os.path.join(ROOT, 'tools', 'data')
 PHOTO_URL = 'https://backend.mydrop.com.ua/vendor/products/uploads/'
 SITE = 'https://urbangrid.com.ua'
 REMOTES = ['symm', 'as_repo', 'urbangrid', 'urbangrid_ua', 'urbangridv']
-MAX_PHOTOS = 6
+MAX_PHOTOS = 10
 CHEAP_OK = re.compile(r'шкарпет|носк|набір', re.I)
 COLOR = re.compile(r'чорн|біл|сір|син|блакит|червон|бордо|зелен|хакі|олив|беж|крем|коричн|жовт|помаранч|рожев|фіолет|бузков|молочн|графіт|мокко|black|white|grey|gray|navy|blue|red|green|khaki|olive|beige|brown|pink', re.I)
 

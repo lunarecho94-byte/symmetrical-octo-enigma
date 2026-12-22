@@ -20,7 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IMG = os.path.join(ROOT, 'assets', 'img')
 CACHE = '/tmp/urban-orig'
 URL = 'https://backend.mydrop.com.ua/vendor/products/uploads/'
-MAX = 6
+MAX = 10
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 
 
