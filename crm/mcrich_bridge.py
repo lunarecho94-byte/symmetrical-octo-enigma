@@ -46,7 +46,17 @@ CANDIDATES = [
     ('path', 'https://mcrich.app/api/v1', 'xkey'),
     ('path', 'https://mcrich.app/api', 'xkey'),
     ('rpc', 'https://mcrich.app/api/rpc', 'xkey'),
+    ('slash', 'https://mcrich.app/api/v1', 'bearer'),
+    ('slash', 'https://mcrich.app/api', 'bearer'),
+    ('path', 'https://mcrich.app/api/site', 'bearer'),
+    ('path', 'https://mcrich.app/api/public', 'bearer'),
+    ('path', 'https://mcrich.app/api/trpc', 'bearer'),
+    ('mcp', 'https://mcrich.app/api/mcp', 'bearer'),
+    ('mcp', 'https://mcrich.app/mcp', 'bearer'),
+    ('jsonrpc', 'https://mcrich.app/api/', 'bearer'),
 ]
+DOC_URLS = ['https://mcrich.app/api', 'https://mcrich.app/api/', 'https://mcrich.app/api/v1', 'https://mcrich.app/api/docs',
+            'https://mcrich.app/api/openapi.json', 'https://mcrich.app/docs/api', 'https://mcrich.app/developers', 'https://mcrich.app/llms.txt']
 _mode = None
 _mode_fail = 0.0
 _mode_lock = threading.Lock()
@@ -73,6 +83,10 @@ def _raw_call(mode, method, params, timeout):
     style, base, auth = mode
     if style == 'path':
         return _http(f'{base}/{method}', params, auth, timeout)
+    if style == 'slash':
+        return _http(f'{base}/' + method.replace('.', '/'), params, auth, timeout)
+    if style == 'mcp':
+        return _http(base, {'jsonrpc': '2.0', 'id': 1, 'method': 'tools/call', 'params': {'name': method, 'arguments': params}}, auth, timeout)
     if style == 'rpc':
         return _http(base, {'method': method, 'params': params}, auth, timeout)
     return _http(base, {'jsonrpc': '2.0', 'id': 1, 'method': method, 'params': params}, auth, timeout)
@@ -88,6 +102,16 @@ def _parse(status, raw):
             e = j['error'] or {}
             raise ApiError(e.get('message') or 'помилка', str((e.get('data') or {}).get('code') if isinstance(e.get('data'), dict) else '') or str(e.get('code') or 'error'))
         j = j.get('result')
+        if isinstance(j, dict) and 'content' in j:  # MCP tools/call
+            if j.get('structuredContent') is not None:
+                j = j['structuredContent']
+            else:
+                txt = ''.join(c.get('text', '') for c in j.get('content') or [] if isinstance(c, dict))
+                m = re.search(r'\{.*\}', txt, re.S)
+                try:
+                    j = json.loads(m.group(0)) if m else {'kind': 'error', 'message': txt[:200]}
+                except ValueError:
+                    j = {'kind': 'error', 'message': txt[:200]}
     if isinstance(j, dict) and j.get('kind') == 'ok':
         return j.get('value')
     if isinstance(j, dict) and j.get('kind') in ('error', 'held'):
@@ -124,6 +148,15 @@ def _discover():
                 tried.append(f'{m[0]} {m[1]} {m[2]}: {e.code} {str(e)[:80]}')
         _mode_fail = time.time()
         log('api mode NOT found; tried:', ' | '.join(tried))
+        for u in DOC_URLS:  # підказки для налаштування: що відповідають сторінки API (без ключа)
+            try:
+                req = urllib.request.Request(u, headers={'Accept': 'application/json, text/plain, */*', 'User-Agent': 'urban-site/1.0'})
+                with urllib.request.urlopen(req, timeout=10) as r:
+                    log('doc', u, r.status, r.geturl(), r.read(600).decode('utf-8', 'replace').replace('\n', ' ')[:600])
+            except urllib.error.HTTPError as e:
+                log('doc', u, e.code, e.headers.get('Location', ''), e.read(300).decode('utf-8', 'replace').replace('\n', ' ')[:300])
+            except Exception as e:
+                log('doc', u, 'err', e.__class__.__name__)
         raise ApiError('не вдалося зʼєднатися з API McRich (адреса API невідома)', 'no_api_mode')
 
 
