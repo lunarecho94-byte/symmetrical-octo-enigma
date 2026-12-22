@@ -28,6 +28,11 @@
         (l.telegram ? `<a class="u-btn-main u-ai-btn u-ai-tg" href="${escA(l.telegram)}" target="_blank" rel="noopener">Підтвердити в Telegram</a>` : '') + `</div>`;
     },
   };
+  /* McRich (22.12.2026): копія замовлення в CRM McRich через сервер сайту (/api/crm/order, ключ лише на сервері).
+     Не блокує оформлення і нічого не показує покупцю: якщо CRM недоступна, власник отримає попередження в Telegram. */
+  window.UrbanCRM = {
+    send: (order) => { try { fetch('/api/crm/order', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(order) }).catch(() => {}); } catch (e) {} },
+  };
   window.UrbanPay = {
     prepay: cfg.prepay,
     amount: (mode, sum) => mode === 'full' ? sum : cfg.prepay,
@@ -294,7 +299,7 @@
   ph.addEventListener('blur', () => { if (digits(ph.value).length <= 1) ph.value = ''; });
 
   /* ---------- Нова Пошта ---------- */
-  let cityRef = '', whPicked = false, npOk = true;  // довідник НП відповідає й без ключа; якщо недоступний — поля заповнюються вручну
+  let cityRef = '', whRef = '', whPicked = false, npOk = true;  // довідник НП відповідає й без ключа; якщо недоступний — поля заповнюються вручну
   form.warehouse.disabled = false; form.warehouse.placeholder = 'Номер відділення або адреса';
   async function np(modelName, calledMethod, methodProperties) {
     const r = await fetch('https://api.novaposhta.ua/v2.0/json/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ apiKey: NP_API_KEY, modelName, calledMethod, methodProperties }) });
@@ -313,8 +318,8 @@
     }
     input.addEventListener('input', () => {
       if (!npOk) return; clearTimeout(t);
-      if (input === form.city) { cityRef = ''; whPicked = false; form.warehouse.value = ''; if (input.value.trim().length < 2) return hide(); }
-      else { whPicked = false; if (!cityRef) return hide(); }
+      if (input === form.city) { cityRef = ''; whRef = ''; whPicked = false; form.warehouse.value = ''; if (input.value.trim().length < 2) return hide(); }
+      else { whPicked = false; whRef = ''; if (!cityRef) return hide(); }
       t = setTimeout(run, 300);
     });
     input.addEventListener('focus', () => { if (npOk && input === form.warehouse && cityRef) run(); });
@@ -329,8 +334,8 @@
     const p = { CityRef: cityRef, Limit: '500', Page: '1', Language: 'UA' }; if (q) p.FindByString = q;
     const d = await np('AddressGeneral', 'getWarehouses', p);
     /* Лише відділення, без поштоматів (рішення власника 18.12.2026) */
-    return d.filter(w => (w.CategoryOfWarehouse ? w.CategoryOfWarehouse === 'Branch' : true) && !/поштомат|почтомат/i.test(w.Description || '')).slice(0, 60).map(w => ({ value: w.Description, html: `<span class="text-graphite">${esc(w.Description)}</span>` }));
-  }, r => { form.warehouse.value = r.value; whPicked = true; });
+    return d.filter(w => (w.CategoryOfWarehouse ? w.CategoryOfWarehouse === 'Branch' : true) && !/поштомат|почтомат/i.test(w.Description || '')).slice(0, 60).map(w => ({ value: w.Description, ref: w.Ref, html: `<span class="text-graphite">${esc(w.Description)}</span>` }));
+  }, r => { form.warehouse.value = r.value; whRef = r.ref || ''; whPicked = true; });
 
   /* ---------- Відправка ---------- */
   const err = (k, on) => { const el = $(`.c-err[data-for="${k}"]`, form); if (el) el.classList.toggle('hidden', !on); };
@@ -363,7 +368,9 @@
         fbq('track', 'Lead', data, { eventID: 'lead_' + eid });
         fbq('track', 'Purchase', data, { eventID: 'purchase_' + eid });
       }
-      items = []; save(); form.reset(); cityRef = ''; whPicked = false; form.warehouse.disabled = false;
+      window.UrbanCRM.send({ order_id: oid, name, phone, city, city_ref: cityRef, warehouse: wh, warehouse_ref: whRef, no_call: noCall, utm, website: form.website.value,
+        items: ls.map(i => ({ sku: i.p.sku || i.slug, art: i.p.art, k: i.p.k, name: i.p.name, size: i.size, qty: i.qty, price: i.p.price })) });
+      items = []; save(); form.reset(); cityRef = ''; whRef = ''; whPicked = false; form.warehouse.disabled = false;
       $('#cartDoneText').innerHTML = 'Замовлення прийнято' + (noCall ? ', номер ТТН надійде в SMS від Нової Пошти.' : '. Менеджер звʼяжеться з вами найближчим часом.') + window.UrbanPay.doneHtml(pay, sum, oid);
       render(); show('done');
       window.UrbanAI.send({ order_id: oid, name, phone, city, warehouse: wh, no_call: noCall, utm, page: location.href, website: form.website.value,

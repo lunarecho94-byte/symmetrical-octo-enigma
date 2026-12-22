@@ -202,7 +202,7 @@
 
   /* ---------- Нова Пошта ---------- */
   const npCity = $('#fCity'), npWh = $('#fWarehouse');
-  let cityRef = '';
+  let cityRef = '', whRef = '';
   const debounce = (fn, ms) => { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; };
   async function np(modelName, calledMethod, methodProperties) {
     const r = await fetch('https://api.novaposhta.ua/v2.0/json/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ apiKey: NP_API_KEY, modelName, calledMethod, methodProperties }) });
@@ -215,7 +215,7 @@
   }
   async function searchWarehouses(q = '') {
     if (!cityRef) return [];
-    try { const d = await np('AddressGeneral', 'getWarehouses', { CityRef: cityRef, FindByString: q, Limit: '500' }); if (d.success && Array.isArray(d.data)) return d.data.filter(w => (w.CategoryOfWarehouse ? w.CategoryOfWarehouse === 'Branch' : true) && !/поштомат|почтомат/i.test(w.Description || '')).slice(0, 60).map(w => w.Description); } catch (e) {}
+    try { const d = await np('AddressGeneral', 'getWarehouses', { CityRef: cityRef, FindByString: q, Limit: '500' }); if (d.success && Array.isArray(d.data)) return d.data.filter(w => (w.CategoryOfWarehouse ? w.CategoryOfWarehouse === 'Branch' : true) && !/поштомат|почтомат/i.test(w.Description || '')).slice(0, 60).map(w => ({ present: w.Description, ref: w.Ref })); } catch (e) {}
     return [];
   }
   function auto(input, list, search, pick) {
@@ -230,8 +230,9 @@
     input.addEventListener('input', run);
     document.addEventListener('click', (e) => { if (!input.contains(e.target) && !list.contains(e.target)) list.classList.add('hidden'); });
   }
-  auto(npCity, $('[data-for="npCity"]'), searchCities, (it) => { npCity.value = it.present; cityRef = it.ref; npWh.disabled = false; npWh.value = ''; npWh.placeholder = 'Номер або адреса відділення'; npWh.focus(); });
-  auto(npWh, $('[data-for="npWarehouse"]'), searchWarehouses, (it) => { npWh.value = it; });
+  auto(npCity, $('[data-for="npCity"]'), searchCities, (it) => { npCity.value = it.present; cityRef = it.ref; whRef = ''; npWh.disabled = false; npWh.value = ''; npWh.placeholder = 'Номер або адреса відділення'; npWh.focus(); });
+  auto(npWh, $('[data-for="npWarehouse"]'), searchWarehouses, (it) => { npWh.value = typeof it === 'string' ? it : it.present; whRef = (it && it.ref) || ''; });
+  npWh?.addEventListener('input', () => { whRef = ''; });  // вписане вручну відділення — без довідникового коду
   // Якщо довідник НП недоступний — дозволяємо ввести відділення вручну
   npCity?.addEventListener('blur', () => setTimeout(() => { if (npCity.value.trim().length >= 2 && npWh.disabled && !cityRef) { npWh.disabled = false; npWh.placeholder = 'Номер відділення або адреса'; } }, 400));
 
@@ -272,7 +273,9 @@
         // Замовлення в 1 клік — справжнє замовлення, як і з кошика: рахуємо його покупкою для реклами.
         fbq('track', 'Purchase', data, { eventID: 'purchase_' + eid });
       }
-      form.reset(); cityRef = ''; npWh.disabled = true; npWh.placeholder = 'Спершу оберіть місто';
+      if (window.UrbanCRM) window.UrbanCRM.send({ order_id: oid, name, phone: '+' + digits, city, city_ref: cityRef, warehouse: wh, warehouse_ref: whRef, comment, utm, website: form.website ? form.website.value : '',
+        items: [{ sku: PRODUCT.sku, art: PRODUCT.art, k: PRODUCT.k, name: PRODUCT.name, size, qty: 1, price: PRODUCT.price }] });
+      form.reset(); cityRef = ''; whRef = ''; npWh.disabled = true; npWh.placeholder = 'Спершу оберіть місто';
       const sp = $('#successPay'); if (sp) sp.innerHTML = window.UrbanPay.doneHtml(pay, PRODUCT.price, oid);
       openModal('#successModal');
       if (window.UrbanAI) window.UrbanAI.send({ order_id: oid, name, phone: '+' + digits, city, warehouse: wh, comment, utm, page: location.href,

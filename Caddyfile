@@ -45,6 +45,22 @@
 			}
 		}
 
+		# Замовлення в McRich (22.12.2026): сайт шле замовлення на /api/crm/order, міст crm/mcrich_bridge.py
+		# у цьому ж контейнері знаходить товари в McRich і створює замовлення з ключем зі змінної Railway MCRICH_API_KEY.
+		# Якщо міст недоступний — помилка лише цього запиту, оформлення й Telegram працюють як раніше.
+		@crm {
+			path /api/crm/order /api/crm/health
+		}
+		handle @crm {
+			request_body {
+				max_size 16KB
+			}
+			reverse_proxy 127.0.0.1:8091 {
+				header_up X-Forwarded-For {http.request.header.X-Forwarded-For}
+				header_up -Cookie
+			}
+		}
+
 		# Замовлення в Telegram: сайт шле текст на /api/tg, сервер додає ключ бота і чат
 		# зі змінних Railway TG_BOT_TOKEN і TG_CHAT_ID (у коді їх немає — репозиторій публічний).
 		@tg {
