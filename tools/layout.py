@@ -62,7 +62,7 @@ def footer():
     <div class="vx-w vx-fcols">
       <div class="vx-fb">{logo()}<p>Зимовий і демісезонний одяг для чоловіків і жінок. Прямі поставки зі складів в Україні.</p><p>Пн–Нд: 09:00 – 21:00 (без вихідних)</p></div>
       <div><p class="vx-fh">Каталог</p>{''.join(f'<a href="{h}">{t}</a>' for h, t in NAV)}</div>
-      <div><p class="vx-fh">Умови</p><a href="/#delivery">Доставка й оплата</a><a href="/#faq">Часті запитання</a><a href="#returnModal" class="js-open-modal" data-modal="returnModal">Повернення протягом 14 днів</a><a href="#privacyModal" class="js-open-modal" data-modal="privacyModal">Політика конфіденційності</a></div>
+      <div><p class="vx-fh">Умови</p><a href="/dostavka-ta-oplata/">Доставка й оплата</a><a href="/obmin-ta-povernennia/">Обмін і повернення 14 днів</a><a href="/#faq">Часті запитання</a><a href="/pro-nas/">Про магазин</a><a href="/polityka-konfidentsiinosti/">Політика конфіденційності</a></div>
       <div><p class="vx-fh">Контакти</p><a href="tel:+380974524435"><i data-lucide="phone"></i>+38 (097) 452-44-35</a><a href="viber://chat?number=%2B380974524435"><i data-lucide="message-circle"></i>Viber</a><a href="https://t.me/+380974524435" target="_blank" rel="noopener"><i data-lucide="send"></i>Telegram</a><a href="https://t.me/urbangrid_ua" target="_blank" rel="noopener"><i data-lucide="bell"></i>Канал з новинками</a><a href="https://www.instagram.com/urban__ua/" target="_blank" rel="noopener"><i data-lucide="instagram"></i>@urban__ua</a></div>
     </div>
     <div class="vx-w vx-fend">

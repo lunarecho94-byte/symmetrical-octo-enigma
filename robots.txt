@@ -1,8 +1,39 @@
+# URBAN — urbangrid.com.ua. Пошуковим системам і AI-пошуку (ChatGPT, Claude, Perplexity, Gemini, Copilot) сайт відкритий.
+# Закрито лише кошик, оформлення, службові адреси й сторінки пошуку.
 User-agent: *
 Disallow: /cart
 Disallow: /checkout
 Disallow: /thank-you
 Disallow: /thank-you.html
+Disallow: /api/
+Disallow: /*?search=*
+Disallow: /*&search=*
+Disallow: /*?q=*
+Disallow: /*&q=*
+
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: DuckAssistBot
+User-agent: meta-externalagent
+User-agent: MistralAI-User
+User-agent: Amzn-SearchBot
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+Disallow: /thank-you
+Disallow: /thank-you.html
+Disallow: /api/
 Disallow: /*?search=*
 Disallow: /*&search=*
 Disallow: /*?q=*

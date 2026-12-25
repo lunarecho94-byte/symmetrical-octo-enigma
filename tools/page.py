@@ -3,6 +3,7 @@
 import html, json, re
 from layout import header, footer, FONT
 import brands as BR
+import seo as SEO
 
 e = lambda s: html.escape(str(s), quote=True)
 import os as _os
@@ -15,8 +16,8 @@ fmt = lambda n: f'{n:,}'.replace(',', ' ')
 def head(tpl, p, ver, img, cats, short):
     h = tpl[:tpl.index('<body')]
     url = f'https://urbangrid.com.ua/products/{p["slug"]}/'
-    desc = f'{p["name"]}. {p["material"]}. Утеплювач: {p["fill"]}. {fmt(p["price"])} грн, товар оплачуєте після примірки, доставка Новою Поштою.'
-    h = re.sub(r'<title>.*?</title>', f'<title>{e(p["name"])} — {fmt(p["price"])} грн | URBAN</title>', h)
+    desc = meta_desc(p, cats)
+    h = re.sub(r'<title>.*?</title>', f'<title>{e(p["name"])} — купити за {fmt(p["price"])} грн | URBAN</title>', h)
     h = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{e(desc)}">', h)
     h = h.replace('<meta name="theme-color" content="#1D4ED8">', '<meta name="theme-color" content="#111111">')
     h = re.sub(r'<link rel="canonical" href=".*?">', f'<link rel="canonical" href="{url}">', h)
@@ -34,27 +35,66 @@ def head(tpl, p, ver, img, cats, short):
     h = h.replace('</head>', ld_json(p, img, cats, url, desc) + '\n</head>', 1)
     return h
 
+UNKNOWN = ('уточнюйте', '—', '-', '')
+
+def known(v):
+    v = str(v or '').strip()
+    return '' if v.lower().startswith(UNKNOWN[0]) or v in UNKNOWN else v
+
+def clip(t, n):
+    t = re.sub(r'\s+', ' ', t).strip()
+    return t if len(t) <= n else t[:n].rsplit(' ', 1)[0].rstrip(' ,.;:(') + '…'
+
+def meta_desc(p, cats):
+    """Опис для Google (25.12.2026): лише відомі дані — без «Уточнюйте в менеджера» й прочерків."""
+    parts = [f'{p["name"]} — {fmt(p["price"])} грн.']
+    cat = cats[p['cat']][0] if p['cat'] in cats else ''
+    if cat:
+        parts.append(f'{cat}.')
+    if p.get('sizes'):
+        parts.append('Розміри: ' + ', '.join(p['sizes'][:8]) + '.')
+    m, fl = known(p.get('material')), known(p.get('fill'))
+    if m:
+        parts.append('Матеріал: ' + clip(m, 60) + ('' if m.endswith('.') else '.'))
+    if fl:
+        parts.append('Утеплювач: ' + clip(fl, 40) + ('' if fl.endswith('.') else '.'))
+    parts.append('Примірка перед оплатою, доставка Новою Поштою 1–3 дні, обмін 14 днів.')
+    return clip(' '.join(parts), 250)
+
+def ld_desc(p, desc):
+    """Довший опис для розмітки товару: переваги, сезон, матеріал, утеплювач, країна (якщо відомі)."""
+    bits = [p['name'] + '.'] + [f + '.' for f in p.get('feats', [])[:4]]
+    for label, key in (('Сезон', 'season'), ('Матеріал', 'material'), ('Утеплювач', 'fill'), ('Країна виробництва', 'made')):
+        v = known(p.get(key))
+        if v:
+            bits.append(f'{label}: {clip(v, 120)}' + ('' if v.endswith('.') else '.'))
+    bits.append('Примірка перед оплатою у відділенні Нової Пошти, обмін і повернення 14 днів.')
+    return ' '.join(bits)
+
 def ld_json(p, img, cats, url, desc):
     """Розмітка для Google (19.12.2026): товар, ціна, наявність, умови повернення, хлібні крихти. Лише справжні дані."""
     n = p.get('_nimg', 1)
-    prod = {'@context': 'https://schema.org', '@type': 'Product', 'name': p['name'], 'description': desc,
+    prod = {'@context': 'https://schema.org', '@type': 'Product', 'name': p['name'], 'description': ld_desc(p, desc),
             'image': [f'https://urbangrid.com.ua{img(p, i)}' for i in range(1, min(n, 6) + 1)],
             'sku': str(p['sku']), 'mpn': str(p.get('art') or p['sku']), 'category': cats[p['cat']][1] if p['cat'] in cats else '',
             'url': url,
             'offers': {'@type': 'Offer', 'url': url, 'priceCurrency': 'UAH', 'price': str(p['price']),
                        'availability': 'https://schema.org/OutOfStock' if p.get('hidden') else 'https://schema.org/InStock',
                        'itemCondition': 'https://schema.org/NewCondition',
-                       'seller': {'@type': 'Organization', 'name': 'URBAN'},
-                       'hasMerchantReturnPolicy': {'@type': 'MerchantReturnPolicy', 'applicableCountry': 'UA',
-                                                   'returnPolicyCategory': 'https://schema.org/MerchantReturnFiniteReturnWindow',
-                                                   'merchantReturnDays': 14, 'returnMethod': 'https://schema.org/ReturnByMail'}}}
+                       'seller': {'@type': 'OnlineStore', '@id': 'https://urbangrid.com.ua/#store', 'name': 'URBAN'},
+                       'shippingDetails': SEO.shipping(PREPAY),
+                       'hasMerchantReturnPolicy': SEO.return_policy()}}
+    if p.get('sizes'):
+        prod['size'] = ', '.join(p['sizes'])
+    if p['cat'] == 'women':
+        prod['audience'] = {'@type': 'PeopleAudience', 'suggestedGender': 'female'}
     if p.get('brand'):
         prod['brand'] = {'@type': 'Brand', 'name': BR.name(p['brand'])}
     if not prod['category']:
         prod.pop('category')
     crumbs = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
         {'@type': 'ListItem', 'position': 1, 'name': 'Головна', 'item': 'https://urbangrid.com.ua/'},
-        {'@type': 'ListItem', 'position': 2, 'name': cats[p['cat']][1] if p['cat'] in cats else 'Каталог', 'item': f'https://urbangrid.com.ua/?cat={p["cat"]}'},
+        {'@type': 'ListItem', 'position': 2, 'name': cats[p['cat']][0] if p['cat'] in cats else 'Каталог', 'item': 'https://urbangrid.com.ua' + (SEO.cat_url(p['cat']) if p['cat'] in SEO.CAT_SLUG else '/')},
         {'@type': 'ListItem', 'position': 3, 'name': p['name'], 'item': url}]}
     j = lambda o: json.dumps(o, ensure_ascii=False).replace('</', '<\\/')
     return f'  <script type="application/ld+json">{j(prod)}</script>\n  <script type="application/ld+json">{j(crumbs)}</script>'
@@ -89,6 +129,7 @@ def body(p, *a, **k):
 
 def _body(p, n_img, img, cats, specs, faq, chart=None):
     cat_title = cats[p['cat']][0]
+    cat_href = SEO.cat_url(p['cat']) if p['cat'] in SEO.CAT_SLUG else f"/?cat={p['cat']}#catalog"
     _FP, _LZ = 'fetchpriority="high"', 'loading="lazy"'
     slides = ''.join(f'<div class="u-g-slide"><img src="{img(p, i)}" alt="{e(p["name"])} — фото {i}" width="1000" height="1000" {_FP if i == 1 else _LZ}></div>' for i in range(1, n_img + 1))
     thumbs = ''.join(f'<button type="button" class="u-g-thumb{" on" if i == 1 else ""}" data-thumb="{i-1}" aria-label="Фото {i}"><img src="{img(p, i)}" alt="" loading="lazy"></button>' for i in range(1, n_img + 1)) if n_img > 1 else ''
@@ -118,7 +159,7 @@ def _body(p, n_img, img, cats, specs, faq, chart=None):
   {header()}
 
   <main id="top">
-    <nav class="vx-crumbs" aria-label="Навігація"><a href="/?cat={p['cat']}#catalog" class="vx-back"><i data-lucide="arrow-left"></i>Назад</a><a href="/">Головна</a><i data-lucide="chevron-right"></i><a href="/?cat={p['cat']}#catalog">{e(cat_title)}</a><i data-lucide="chevron-right"></i><b>{e(p['name'])}</b></nav>
+    <nav class="vx-crumbs" aria-label="Навігація"><a href="{cat_href}" class="vx-back"><i data-lucide="arrow-left"></i>Назад</a><a href="/">Головна</a><i data-lucide="chevron-right"></i><a href="{cat_href}">{e(cat_title)}</a><i data-lucide="chevron-right"></i><b>{e(p['name'])}</b></nav>
 
     <section class="u-pdp-grid">
       <!-- Галерея -->
@@ -202,9 +243,9 @@ def _body(p, n_img, img, cats, specs, faq, chart=None):
     </section>
 
     <!-- Вам може сподобатись -->
-    <section id="related" class="hidden u-wrap">
-      <div class="u-row-head"><h2 class="u-h2">Схожі товари</h2><a href="/#catalog" class="u-link">Увесь каталог</a></div>
-      <div id="relatedGrid" class="vx-grid"></div>
+    <section id="related" class="{'' if p.get('_related') else 'hidden '}u-wrap">
+      <div class="u-row-head"><h2 class="u-h2">Схожі товари</h2><a href="{cat_href}" class="u-link">Усі: {e(cat_title.lower())}</a></div>
+      <div id="relatedGrid" class="vx-grid">{p.get('_related', '')}</div>
     </section>
 
     <!-- Нещодавно переглянуті (етап 4) -->

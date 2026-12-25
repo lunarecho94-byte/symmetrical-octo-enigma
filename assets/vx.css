@@ -307,3 +307,23 @@ html:not(.dark) body.u-theme.vx #cartItems .border-slate-200.rounded-lg{border-r
 
 /* Фото скрізь квадратні, на всю рамку (22.12.2026) */
 html:not(.dark) body.u-theme.vx .sw-qv-main{aspect-ratio:1!important;object-fit:cover!important}
+/* ===== SEO 25.12.2026: сторінки категорій і умов (tools/seo.py) ===== */
+html:not(.dark) body.u-theme.vx #catalog .vx-ccrumbs{padding:14px 0 8px!important;max-width:none!important}
+html:not(.dark) body.u-theme.vx .vx-cintro{margin:0 0 14px!important;font-size:14px!important;line-height:1.55!important;color:var(--m)!important;max-width:60rem!important}
+html:not(.dark) body.u-theme.vx .vx-cintro p{margin:0 0 6px!important}
+html:not(.dark) body.u-theme.vx .vx-info{padding-bottom:48px!important}
+html:not(.dark) body.u-theme.vx .vx-info .vx-crumbs{padding-left:0!important;padding-right:0!important}
+html:not(.dark) body.u-theme.vx .vx-doc{max-width:46rem!important;background:#fff!important;border:1px solid #E4E4E7!important;border-radius:16px!important;padding:24px 20px!important;color:var(--t)!important;font-size:15px!important;line-height:1.65!important}
+html:not(.dark) body.u-theme.vx .vx-doc h1{font-size:24px!important;line-height:1.25!important;font-weight:900!important;text-transform:uppercase!important;letter-spacing:-.025em!important;margin:0 0 14px!important}
+html:not(.dark) body.u-theme.vx .vx-doc h2{font-size:17px!important;font-weight:800!important;margin:22px 0 8px!important}
+html:not(.dark) body.u-theme.vx .vx-doc p{margin:0 0 10px!important}
+html:not(.dark) body.u-theme.vx .vx-doc .vx-lead{font-size:16px!important;font-weight:600!important}
+html:not(.dark) body.u-theme.vx .vx-doc ul,html:not(.dark) body.u-theme.vx .vx-doc ol{margin:0 0 10px!important;padding-left:22px!important}
+html:not(.dark) body.u-theme.vx .vx-doc ul{list-style:disc!important}
+html:not(.dark) body.u-theme.vx .vx-doc ol{list-style:decimal!important}
+html:not(.dark) body.u-theme.vx .vx-doc li{margin:0 0 4px!important}
+html:not(.dark) body.u-theme.vx .vx-doc a{color:#059669!important;text-decoration:underline!important}
+html:not(.dark) body.u-theme.vx .vx-doc .vx-doc-more{margin-top:22px!important}
+html:not(.dark) body.u-theme.vx .vx-doc .vx-doc-more a{color:#fff!important;text-decoration:none!important;display:inline-block!important}
+@media (min-width:640px){html:not(.dark) body.u-theme.vx .vx-doc{padding:36px 40px!important}html:not(.dark) body.u-theme.vx .vx-doc h1{font-size:30px!important}}
+html:not(.dark) body.u-theme.vx .vx-cats a.cat-chip{display:inline-flex!important;align-items:center!important;text-decoration:none!important}

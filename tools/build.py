@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from catalog import P, CATS
 from layout import header, FONT
 import brands as BR
+import seo as SEO
 SHOWN = [p for p in P if not p.get('hidden')]  # сховані (немає в наявності / вручну) — не в каталозі, фіді й sitemap; сторінка лишається
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -269,7 +270,8 @@ def vsku(p):
     v = str(p.get('vsku') or '').strip()
     return v if v and v != str(p['id']) else None
 
-def products_js():
+def items():
+    """Записи для products.js (і для готових карток у HTML — tools/seo.py) — у порядку каталогу."""
     _PINSET = {str(x).upper() for x in json.load(open(os.path.join(ROOT, 'tools/data/settings.json'), encoding='utf-8')).get('pinned', [])}
     items = []
     for p in SHOWN:
@@ -277,6 +279,17 @@ def products_js():
                       'badge': p['badge'], 'cat': p['cat'], 'sizes': p['sizes'], 'image': img(p), 'image2': img(p, 2) if NIMG.get(p['id'], 1) > 1 else None, 'url': f'/products/{p["slug"]}/',
                       'brand': p.get('brand'), 'brandName': BR.name(p.get('brand')), 'origin': p.get('origin'),
                       'isNew': is_new(p), 'seasons': seasons(p), 'art': p['art'], 'k': src_key(p), 'pinned': str(p['sku']).upper() in _PINSET})
+    return items
+
+ITEMS = None
+def get_items():
+    global ITEMS
+    if ITEMS is None:
+        ITEMS = items()
+    return ITEMS
+
+def products_js():
+    items = get_items()
     head = '''/* ==========================================================
    КАТАЛОГ ТОВАРІВ URBAN (зимовий одяг)
    Один блок = один товар. З цього списку автоматично будуються
@@ -300,6 +313,7 @@ def products_js():
     head += 'window.URBAN_PAY = ' + json.dumps({'prepay': int(_st.get('prepay', 150)), 'jar': _st.get('pay_jar', '')}, ensure_ascii=False) + ';\n'
     head += 'window.HERO_SLUGS = ' + json.dumps(_st.get('hero', []), ensure_ascii=False) + ';  // фото банера головної (settings.json → hero), не залежать від закріплення\n'
     head += 'window.CAT_BANNERS = ' + json.dumps(_st.get('cat_banners', {}), ensure_ascii=False) + ';  // фото банерів категорій (settings.json → cat_banners), вибрані вручну без чужих логотипів\n'
+    head += 'window.CAT_URLS = ' + json.dumps({k: SEO.cat_url(k) for k in CATS if k in SEO.CAT_SLUG}, ensure_ascii=False) + ';  // окремі сторінки категорій (tools/seo.py)\n'
     head += 'window.BRANDS = ' + json.dumps({k: v[0] for k, v in BR.BRANDS.items()}, ensure_ascii=False) + ';\n'
     # Компактно (19.12.2026, швидкість): без відступів, без порожніх полів і без url — url відновлюється нижче з slug.
     slim = [{k: v for k, v in it.items() if k != 'url' and v not in (None, False, '', [])} for it in items]
@@ -307,8 +321,11 @@ def products_js():
     return head + 'window.CATEGORIES = ' + json.dumps(cats, ensure_ascii=False, separators=(',', ':')) + ';\nwindow.PRODUCTS = ' + json.dumps(slim, ensure_ascii=False, separators=(',', ':')) + ';\n' + tail
 
 def sitemap():
-    urls = ['https://urbangrid.com.ua/'] + [f'https://urbangrid.com.ua/products/{p["slug"]}/' for p in SHOWN] + \
-        [f'https://urbangrid.com.ua/brands/{b}/' for b in BR.BRANDS]
+    # 25.12.2026: + сторінки категорій і умов; сторінки брендів — лише ті, де є товари (порожні закриті від індексації)
+    used = [k for k in CATS if k in SEO.CAT_SLUG and any(p['cat'] == k for p in SHOWN)]
+    urls = ['https://urbangrid.com.ua/'] + [SEO.SITE + SEO.cat_url(k) for k in used] + \
+        [f'{SEO.SITE}/{x}/' for x in SEO.INFO] + [f'https://urbangrid.com.ua/products/{p["slug"]}/' for p in SHOWN] + \
+        [f'https://urbangrid.com.ua/brands/{b}/' for b in BR.BRANDS if any(p.get('brand') == b for p in SHOWN)]
     body = ''.join(f'''  <url>
     <loc>{u}</loc>
     <lastmod>{TODAY}</lastmod>
@@ -357,7 +374,23 @@ def page2(p):
     p['_k'], p['_vsku'] = src_key(p), vsku(p)
     p['_chart'] = _CHARTS.get(str(p['id']))
     p['_nimg'] = NIMG.get(p['id'], 1)
+    p['_related'] = related_html(p)
     return PG.head(TPL, p, VER, img, CATS, short(p)) + PG.body(p, NIMG.get(p['id'], 1), img, CATS, specs(p), faq_items, SZ.chart(p))
+
+def related_html(p, n=8):
+    """«Схожі товари» прямо в HTML (25.12.2026): сусідні за каталогом моделі тієї ж категорії —
+    так кожен товар посилається на різні товари, і Google/AI-боти знаходять увесь каталог за посиланнями."""
+    its = get_items()
+    same = [it for it in its if it['cat'] == p['cat']]
+    if p.get('hidden') or not same:
+        pick = [it for it in same if it['slug'] != p['slug']][:n]
+    else:
+        i = next((k for k, it in enumerate(same) if it['slug'] == p['slug']), 0)
+        pick = [same[(i + d) % len(same)] for d in range(1, len(same))][:n]
+        pick = [it for it in pick if it['slug'] != p['slug']]
+    if len(pick) < 4:
+        pick += [it for it in its if it['cat'] != p['cat']][:n - len(pick)]
+    return ''.join(SEO.card(it, {k: v[1] for k, v in CATS.items()}) for it in pick)
 
 BRAND_ABOUT = {
     'nike': 'Американський спортивний бренд: худі, спортивні костюми, куртки й пуховики для міста та спорту.',
@@ -399,6 +432,10 @@ def brand_pages():
       <p>{e(BRAND_ABOUT.get(slug, ''))} У URBAN брендові речі продаються лише з підтвердженим походженням: ми не видаємо копії за оригінал.</p>
       <span class="u-bhero-note">{e(note)}</span>
     </div></section>'''
+        s = s.replace('<link rel="canonical" href="https://urbangrid.com.ua/">', '', 1)  # у сторінки бренду своя адреса (вище), без другої
+        s = re.sub(r'<!--ld-->.*?<!--/ld-->', '<!--ld--><!--/ld-->', s, count=1, flags=re.S)
+        if not n:  # порожня сторінка бренду — не показувати в Google (25.12.2026)
+            s = s.replace('<link rel="canonical"', '<meta name="robots" content="noindex, follow">\n  <link rel="canonical"', 1)
         s = s[:s.index('<!-- ============ ГОЛОВНИЙ БАНЕР')] + hero + '\n\n    ' + s[s.index('<!-- КАТАЛОГ -->'):]
         s = s.replace('<h2 class="u-section-title">Бренди</h2>', '<h2 class="u-section-title">Інші бренди</h2>', 1)
         soon = f'''<section id="brandSoon" class="u-bsoon hidden"><h2>Поки товари {e(name)} на перевірці — подивіться наш одяг</h2><div id="brandSoonGrid" class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-6"></div></section>'''
@@ -416,12 +453,12 @@ def sync_nav():
     import layout
     used = [k for k in CATS if any(p['cat'] == k for p in SHOWN)]
     if used:
-        layout.NAV[:] = [(f'/?cat={k}#catalog', CATS[k][1]) for k in used] + [('/#catalog', 'Усі товари')]
+        layout.NAV[:] = [(SEO.cat_url(k) if k in SEO.CAT_SLUG else f'/?cat={k}#catalog', CATS[k][1]) for k in used] + [('/#catalog', 'Усі товари')]
     else:
         layout.NAV[:] = [('/#catalog', 'Каталог')]
     f = os.path.join(ROOT, 'index.html'); s = open(f, encoding='utf-8').read()
     s = re.sub(r'<header class="u-header.*?</header>', lambda m: layout.header(), s, count=1, flags=re.S)
-    s = re.sub(r'<footer class="u-footer">.*?</footer>', lambda m: layout.footer(), s, count=1, flags=re.S)
+    s = re.sub(r'<footer class="u-footer[^"]*">.*?</footer>', lambda m: layout.footer(), s, count=1, flags=re.S)
     open(f, 'w', encoding='utf-8').write(s)
 
 if __name__ == '__main__':
@@ -435,5 +472,15 @@ if __name__ == '__main__':
     open(os.path.join(ROOT, 'assets/products.js'), 'w', encoding='utf-8').write(products_js())
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(sitemap())
     open(os.path.join(ROOT, 'feed.xml'), 'w', encoding='utf-8').write(feed())
+    # SEO / AI (25.12.2026): готові картки й FAQ у HTML головної, сторінки категорій і умов, llms.txt, robots.txt
+    _prepay = int(json.load(open(os.path.join(ROOT, 'tools/data/settings.json'), encoding='utf-8')).get('prepay', 150))
+    _f = os.path.join(ROOT, 'index.html')
+    _idx = SEO.home(open(_f, encoding='utf-8').read(), get_items(), {k: v[1] for k, v in CATS.items()}, _prepay)
+    open(_f, 'w', encoding='utf-8').write(_idx)
     brand_pages()
+    SEO.category_pages(ROOT, _idx, get_items(), CATS, _prepay)
+    _cl = [(SEO.cat_url(k), CATS[k][0]) for k in CATS if k in SEO.CAT_SLUG and any(p['cat'] == k for p in SHOWN)]
+    SEO.info_pages(ROOT, _idx, _prepay, _cl)
+    open(os.path.join(ROOT, 'llms.txt'), 'w', encoding='utf-8').write(SEO.llms_txt(get_items(), CATS, _prepay))
+    open(os.path.join(ROOT, 'robots.txt'), 'w', encoding='utf-8').write(SEO.robots_txt())
     print('OK', len(P), 'товарів', VER)

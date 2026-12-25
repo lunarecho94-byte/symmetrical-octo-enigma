@@ -295,7 +295,10 @@
 
   /* ---------- Вам може сподобатись ---------- */
   const rel = $('#related');
-  if (rel && window.renderProducts && renderProducts($('#relatedGrid'), { exclude: PRODUCT.slug, limit: 8 })) rel.classList.remove('hidden');
+  // 25.12.2026: «Схожі товари» вже в HTML (сусідні моделі тієї ж категорії, tools/build.py) — лише перемальовуємо ті самі картки (сердечка «Обране»)
+  const relGrid = $('#relatedGrid'), relSlugs = relGrid ? [...relGrid.querySelectorAll('.vx-card')].map(c => c.dataset.slug) : [];
+  const relItems = relSlugs.map(sl => (window.PRODUCTS || []).find(p => p.slug === sl)).filter(Boolean);
+  if (rel && window.renderProducts && renderProducts(relGrid, relItems.length ? { items: relItems } : { exclude: PRODUCT.slug, limit: 8 })) rel.classList.remove('hidden');
 
   /* ---------- Стікі-бар і кнопка «Вгору» ---------- */
   const bar = $('#stickyBar'), buy = $('#buyBox'), orderSec = $('#orderForm'), toTop = $('#toTop');
