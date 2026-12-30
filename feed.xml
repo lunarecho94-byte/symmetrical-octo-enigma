@@ -5050,7 +5050,7 @@
     <item>
       <g:id>jd704</g:id>
       <g:title>Джинси MOM світло-блакитні</g:title>
-      <g:description>Джинси MOM світло-блакитні. Уточнюйте в менеджера. Утеплювач: —. Сезон: Осінь / зима. Артикул: jd704. Розміри: 29, 32, 34, 36.</g:description>
+      <g:description>Джинси MOM світло-блакитні. Уточнюйте в менеджера. Утеплювач: —. Сезон: Осінь / зима. Артикул: jd704. Розміри: 32, 34, 36.</g:description>
       <g:link>https://urbangrid.com.ua/products/dzhynsy-mom-svitlo-blakytni-5315152/</g:link>
       <g:image_link>https://urbangrid.com.ua/assets/img/w-5315152-1.webp?p=2</g:image_link>
       <g:additional_image_link>https://urbangrid.com.ua/assets/img/w-5315152-2.webp?p=2</g:additional_image_link>
@@ -5068,7 +5068,7 @@
       <g:google_product_category>1604</g:google_product_category>
       <g:gender>male</g:gender>
       <g:age_group>adult</g:age_group>
-      <g:size>29/32/34/36</g:size>
+      <g:size>32/34/36</g:size>
     </item>
     <item>
       <g:id>6015 чор</g:id>
@@ -6098,7 +6098,7 @@
     <item>
       <g:id>jd108</g:id>
       <g:title>Джинси MOM графіт</g:title>
-      <g:description>Джинси MOM графіт. Уточнюйте в менеджера. Утеплювач: —. Сезон: Осінь / зима. Артикул: jd108. Розміри: 29, 30, 32, 33.</g:description>
+      <g:description>Джинси MOM графіт. Уточнюйте в менеджера. Утеплювач: —. Сезон: Осінь / зима. Артикул: jd108. Розміри: 29, 30, 32, 33, 34.</g:description>
       <g:link>https://urbangrid.com.ua/products/dzhynsy-mom-hrafit-5287166/</g:link>
       <g:image_link>https://urbangrid.com.ua/assets/img/w-5287166-1.webp?p=2</g:image_link>
       <g:additional_image_link>https://urbangrid.com.ua/assets/img/w-5287166-2.webp?p=2</g:additional_image_link>
@@ -6112,7 +6112,7 @@
       <g:google_product_category>1604</g:google_product_category>
       <g:gender>male</g:gender>
       <g:age_group>adult</g:age_group>
-      <g:size>29/30/32/33</g:size>
+      <g:size>29/30/32/33/34</g:size>
     </item>
     <item>
       <g:id>BB213</g:id>
@@ -8292,7 +8292,7 @@
     <item>
       <g:id>mar04</g:id>
       <g:title>Светр Oversize сірий</g:title>
-      <g:description>Светр Oversize сірий. Уточнюйте в менеджера. Утеплювач: —. Сезон: Осінь / зима. Артикул: mar04. Розміри: S, M, XL.</g:description>
+      <g:description>Светр Oversize сірий. Уточнюйте в менеджера. Утеплювач: —. Сезон: Осінь / зима. Артикул: mar04. Розміри: S, M, L, XL.</g:description>
       <g:link>https://urbangrid.com.ua/products/svetr-oversize-siryi-5484933/</g:link>
       <g:image_link>https://urbangrid.com.ua/assets/img/w-5484933-1.webp?p=2</g:image_link>
       <g:additional_image_link>https://urbangrid.com.ua/assets/img/w-5484933-2.webp?p=2</g:additional_image_link>
@@ -8308,7 +8308,7 @@
       <g:google_product_category>1604</g:google_product_category>
       <g:gender>male</g:gender>
       <g:age_group>adult</g:age_group>
-      <g:size>S/M/XL</g:size>
+      <g:size>S/M/L/XL</g:size>
     </item>
     <item>
       <g:id>jd70</g:id>
@@ -8629,6 +8629,27 @@
       <g:gender>male</g:gender>
       <g:age_group>adult</g:age_group>
       <g:size>L/2XL/3XL</g:size>
+    </item>
+    <item>
+      <g:id>mar03</g:id>
+      <g:title>Светр Oversize білий</g:title>
+      <g:description>Светр Oversize білий. Уточнюйте в менеджера. Утеплювач: —. Сезон: Осінь / зима. Артикул: mar03. Розміри: S, M, XL.</g:description>
+      <g:link>https://urbangrid.com.ua/products/svetr-oversize-bilyi-5484930/</g:link>
+      <g:image_link>https://urbangrid.com.ua/assets/img/w-5484930-1.webp?p=2</g:image_link>
+      <g:additional_image_link>https://urbangrid.com.ua/assets/img/w-5484930-2.webp?p=2</g:additional_image_link>
+      <g:additional_image_link>https://urbangrid.com.ua/assets/img/w-5484930-3.webp?p=2</g:additional_image_link>
+      <g:additional_image_link>https://urbangrid.com.ua/assets/img/w-5484930-4.webp?p=2</g:additional_image_link>
+      <g:additional_image_link>https://urbangrid.com.ua/assets/img/w-5484930-5.webp?p=2</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1600.00 UAH</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>URBAN</g:brand>
+      <g:mpn>mar03</g:mpn>
+      <g:product_type>Светри, джемпери та кофти</g:product_type>
+      <g:google_product_category>1604</g:google_product_category>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:size>S/M/XL</g:size>
     </item>
     <item>
       <g:id>5045 блак</g:id>
